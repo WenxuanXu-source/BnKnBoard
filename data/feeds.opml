@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Wenxuan Xu's Board — Feeds</title>
+  </head>
+  <body>
+    <outline text="News" title="News">
+      <outline text="BBC World" title="BBC World" type="rss" xmlUrl="https://feeds.bbci.co.uk/news/world/rss.xml" htmlUrl="https://www.bbc.com/news/world"/>
+      <outline text="The Guardian · World" title="The Guardian · World" type="rss" xmlUrl="https://www.theguardian.com/world/rss" htmlUrl="https://www.theguardian.com/world"/>
+      <outline text="The New York Times · World" title="The New York Times · World" type="rss" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://www.nytimes.com/section/world"/>
+    </outline>
+    <outline text="Academic News" title="Academic News">
+      <outline text="Nature" title="Nature" type="rss" xmlUrl="https://www.nature.com/nature.rss" htmlUrl="https://www.nature.com/nature/"/>
+      <outline text="University of Cambridge" title="University of Cambridge" type="rss" xmlUrl="https://www.cam.ac.uk/news/feed" htmlUrl="https://www.cam.ac.uk/news"/>
+      <outline text="先秦史研究室" title="先秦史研究室" type="rss" xmlUrl="https://www.xianqin.org/feed/" htmlUrl="https://www.xianqin.org/"/>
+      <outline text="Needham Research Institute" title="Needham Research Institute" type="rss" xmlUrl="https://www.nri.cam.ac.uk/feed/" htmlUrl="https://www.nri.cam.ac.uk/"/>
+      <outline text="Made in China Journal" title="Made in China Journal" type="rss" xmlUrl="https://madeinchinajournal.com/feed/" htmlUrl="https://madeinchinajournal.com/"/>
+      <outline text="The China Story" title="The China Story" type="rss" xmlUrl="https://www.thechinastory.org/feed/" htmlUrl="https://www.thechinastory.org/"/>
+      <outline text="Inside Higher Ed" title="Inside Higher Ed" type="rss" xmlUrl="https://www.insidehighered.com/rss.xml" htmlUrl="https://www.insidehighered.com/"/>
+    </outline>
+  </body>
+</opml>

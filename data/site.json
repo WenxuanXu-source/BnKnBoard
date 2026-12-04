@@ -1,0 +1,34 @@
+{
+  "name": "Wenxuan Xu's Board",
+  "domain": "board.wenxuanxu.uk",
+  "url": "https://board.wenxuanxu.uk/",
+  "motto": "一人之報，為學與聞",
+  "description": "新聞、學術動態與長期專題；訂閱外部 RSS，只存標題與摘要。",
+  "editor": "Wenxuan Xu",
+  "email": "bunkenjo@gmail.com",
+  "launch": "2026-12-04",
+  "sections": [
+    {
+      "id": "news",
+      "name": "News",
+      "zh": "新聞",
+      "page": "news.html",
+      "description": "世界要聞，按日排布。以訂閱的報刊自動填充，編選稿件隨時插入。"
+    },
+    {
+      "id": "academic",
+      "name": "Academic News",
+      "zh": "學術",
+      "page": "academic-news.html",
+      "description": "學術動態，取自期刊、書院與研究機構的 RSS；漢學與早期中國優先。"
+    },
+    {
+      "id": "special",
+      "name": "Special News",
+      "zh": "專題",
+      "page": "special.html",
+      "description": "長期彙編的題目：查到出處，附全部來源。"
+    }
+  ],
+  "updated": "2026-12-04"
+}

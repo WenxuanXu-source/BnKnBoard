@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feeds — Wenxuan Xu's Board</title>
+  <meta name="description" content="Feeds：本站訂閱的外部 RSS 一覽。只存標題與摘要，全文連結原刊。">
+  <link rel="canonical" href="https://board.wenxuanxu.uk/feeds.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wenxuan Xu's Board">
+  <meta property="og:title" content="Feeds — Wenxuan Xu's Board">
+  <meta property="og:description" content="訂閱的外部 RSS 一覽。">
+  <meta property="og:url" content="https://board.wenxuanxu.uk/feeds.html">
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <meta name="theme-color" content="#f4efe5">
+  <link rel="stylesheet" href="assets/css/board.css?v=0.1.0">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('wxboard-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <script type="module" src="assets/js/board.js?v=0.1.0"></script>
+</head>
+<body data-page="feeds" data-root="./">
+  <a class="skip" href="#main">跳至正文</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/favicon/apple-touch-icon.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">Wenxuan Xu's Board</span>
+          <span class="brand-domain">board.wenxuanxu.uk</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主導航">
+        <a href="news.html" data-nav="news">News</a>
+        <a href="academic-news.html" data-nav="academic">Academic News</a>
+        <a href="special.html" data-nav="special">Special News</a>
+        <a href="feeds.html" data-nav="feeds">Feeds</a>
+        <a href="about.html" data-nav="about">About</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="切換明暗">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="page-head">
+        <p class="kicker">Section 04 · Feeds</p>
+        <h1>Feeds <span class="zh">訂閱</span></h1>
+        <p class="standfirst">本站訂閱以下外部 RSS，由 GitHub Actions 定時抓取，緩存標題、摘要與發佈時間；不鏡像全文，點擊即回原站。訂閱清單是一份可編輯的 JSON，隨時增減。</p>
+        <p class="page-dateline" data-dateline></p>
+      </header>
+
+      <table class="feed-table">
+        <thead>
+          <tr>
+            <th>來源</th>
+            <th>版面</th>
+            <th>狀態</th>
+            <th>最近抓取</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody data-feed-rows>
+          <tr><td colspan="5" class="feed-meta">載入中…</td></tr>
+        </tbody>
+      </table>
+
+      <div class="feed-actions">
+        <button class="btn" type="button" data-opml>下載 OPML</button>
+        <a class="btn" href="https://github.com/WenxuanXu-source/BnKnBoard/blob/main/data/feeds.json" target="_blank" rel="noopener">編輯訂閱清單</a>
+        <a class="btn" href="https://github.com/WenxuanXu-source/BnKnBoard/actions" target="_blank" rel="noopener">抓取紀錄</a>
+      </div>
+      <p class="cache-note" data-cache-updated>快取尚未生成。</p>
+
+      <section class="prose-page">
+        <h2>新增一條訂閱</h2>
+        <p>在倉庫的 <code>data/feeds.json</code> 的 <code>feeds</code> 陣列中追加一項。下一次 Actions 執行（每三小時）便會抓取，並排入對應版面。</p>
+        <pre class="codeblock">{
+  "id": "nri",
+  "name": "Needham Research Institute",
+  "section": "academic",
+  "url": "https://www.nri.cam.ac.uk/feed/",
+  "site": "https://www.nri.cam.ac.uk/",
+  "language": "en",
+  "note": "李約瑟研究所動態"
+}</pre>
+        <p><code>section</code> 只接受 <code>news</code> 或 <code>academic</code>；<code>id</code> 一經使用不宜更改（快取以此為鍵）。若只是收藏、不想顯示，可加 <code>"enabled": false</code> 並在抓取腳本中略過——目前腳本會抓取所有列入的來源，增刪即生效。</p>
+
+        <h2>編選稿件</h2>
+        <p>除 RSS 外，兩個版面也接受編選稿件：<code>data/news.json</code> 與 <code>data/academic.json</code>。條目寫成 <code>{id, date, title, summary, url, source}</code>，會以「編」字標記，排在新聞流中。</p>
+
+        <h2>專題</h2>
+        <p>Special News 的子欄目由 <code>data/special/index.json</code> 索引，正文為區塊式 JSON（<code>data/special/&lt;slug&gt;.json</code>），支援表格、要點卡、時間線與編號來源。寫作規範見倉庫 <code>README.md</code>。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">
+            <img src="assets/favicon/apple-touch-icon.png" alt="" width="30" height="30">
+            <div>
+              <div class="foot-name">Wenxuan Xu's Board</div>
+              <div class="foot-domain">board.wenxuanxu.uk</div>
+            </div>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4>版面</h4>
+          <a href="news.html">News</a>
+          <a href="academic-news.html">Academic News</a>
+          <a href="special.html">Special News</a>
+          <a href="feeds.html">Feeds</a>
+        </div>
+        <div class="foot-col">
+          <h4>主站</h4>
+          <a href="https://www.wenxuanxu.uk" target="_blank" rel="noopener">www.wenxuanxu.uk</a>
+          <a href="https://news.wenxuanxu.uk" target="_blank" rel="noopener">news.wenxuanxu.uk</a>
+          <a href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div class="foot-col">
+          <h4>編務</h4>
+          <a href="about.html">關於本站</a>
+          <a href="feeds.html">RSS 訂閱</a>
+          <a href="mailto:bunkenjo@gmail.com">Email</a>
+        </div>
+      </div>
+      <p class="foot-note">© <span data-year>2026</span> Wenxuan Xu · 建於 GitHub Pages · 無追蹤 · 外部文章僅存標題與摘要，全文與著作權歸原刊所有。</p>
+    </div>
+  </footer>
+</body>
+</html>

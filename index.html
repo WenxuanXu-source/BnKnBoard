@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenxuan Xu's Board</title>
+  <meta name="description" content="Wenxuan Xu's Board：一人之報。新聞、學術動態與長期專題，訂閱外部 RSS，只存標題與摘要。">
+  <link rel="canonical" href="https://board.wenxuanxu.uk/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wenxuan Xu's Board">
+  <meta property="og:title" content="Wenxuan Xu's Board">
+  <meta property="og:description" content="一人之報：新聞、學術動態與長期專題。">
+  <meta property="og:url" content="https://board.wenxuanxu.uk/">
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <meta name="theme-color" content="#f4efe5">
+  <link rel="stylesheet" href="assets/css/board.css?v=0.1.0">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('wxboard-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <script type="module" src="assets/js/board.js?v=0.1.0"></script>
+</head>
+<body data-page="home" data-root="./">
+  <a class="skip" href="#main">跳至正文</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/favicon/apple-touch-icon.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">Wenxuan Xu's Board</span>
+          <span class="brand-domain">board.wenxuanxu.uk</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主導航">
+        <a href="news.html" data-nav="news">News</a>
+        <a href="academic-news.html" data-nav="academic">Academic News</a>
+        <a href="special.html" data-nav="special">Special News</a>
+        <a href="feeds.html" data-nav="feeds">Feeds</a>
+        <a href="about.html" data-nav="about">About</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="切換明暗">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="masthead" aria-labelledby="site-title">
+        <img class="masthead-icon" src="assets/favicon/apple-touch-icon.png" alt="Wenxuan Xu" width="58" height="58">
+        <h1 id="site-title" data-site-name>Wenxuan Xu's Board</h1>
+        <p class="masthead-domain" data-site-domain>board.wenxuanxu.uk</p>
+        <p class="masthead-motto" data-site-motto>一人之報，為學與聞</p>
+        <p class="masthead-line" data-mastline></p>
+      </section>
+
+      <section class="front-lead" data-front-lead aria-label="本期頭條">
+        <p class="empty-note">本期正在編排。</p>
+      </section>
+
+      <div class="front-columns">
+        <section class="front-col" aria-labelledby="home-news">
+          <div class="col-head">
+            <h2 id="home-news">News <span class="zh">新聞</span></h2>
+            <a class="more" href="news.html">更多 →</a>
+          </div>
+          <ul class="mini-list" data-mini="news">
+            <li class="empty-note">載入中…</li>
+          </ul>
+        </section>
+        <section class="front-col" aria-labelledby="home-academic">
+          <div class="col-head">
+            <h2 id="home-academic">Academic News <span class="zh">學術</span></h2>
+            <a class="more" href="academic-news.html">更多 →</a>
+          </div>
+          <ul class="mini-list" data-mini="academic">
+            <li class="empty-note">載入中…</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="subs-strip" aria-label="訂閱來源">
+        <span class="subs-label">訂閱的報刊</span>
+        <span class="subs-list" data-subs>載入中…</span>
+        <a class="subs-more" href="feeds.html">訂閱一覽 →</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">
+            <img src="assets/favicon/apple-touch-icon.png" alt="" width="30" height="30">
+            <div>
+              <div class="foot-name">Wenxuan Xu's Board</div>
+              <div class="foot-domain">board.wenxuanxu.uk</div>
+            </div>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4>版面</h4>
+          <a href="news.html">News</a>
+          <a href="academic-news.html">Academic News</a>
+          <a href="special.html">Special News</a>
+          <a href="feeds.html">Feeds</a>
+        </div>
+        <div class="foot-col">
+          <h4>主站</h4>
+          <a href="https://www.wenxuanxu.uk" target="_blank" rel="noopener">www.wenxuanxu.uk</a>
+          <a href="https://news.wenxuanxu.uk" target="_blank" rel="noopener">news.wenxuanxu.uk</a>
+          <a href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div class="foot-col">
+          <h4>編務</h4>
+          <a href="about.html">關於本站</a>
+          <a href="feeds.html">RSS 訂閱</a>
+          <a href="mailto:bunkenjo@gmail.com">Email</a>
+        </div>
+      </div>
+      <p class="foot-note">© <span data-year>2026</span> Wenxuan Xu · 建於 GitHub Pages · 無追蹤 · 外部文章僅存標題與摘要，全文與著作權歸原刊所有。</p>
+    </div>
+  </footer>
+</body>
+</html>

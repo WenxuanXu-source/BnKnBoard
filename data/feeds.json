@@ -1,0 +1,95 @@
+{
+  "updated": "2026-12-04",
+  "feeds": [
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "section": "news",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "site": "https://www.bbc.com/news/world",
+      "language": "en",
+      "note": "BBC 國際要聞"
+    },
+    {
+      "id": "guardian-world",
+      "name": "The Guardian · World",
+      "section": "news",
+      "url": "https://www.theguardian.com/world/rss",
+      "site": "https://www.theguardian.com/world",
+      "language": "en",
+      "note": "衛報國際版"
+    },
+    {
+      "id": "nyt-world",
+      "name": "The New York Times · World",
+      "section": "news",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "site": "https://www.nytimes.com/section/world",
+      "language": "en",
+      "note": "紐約時報國際版"
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "section": "academic",
+      "url": "https://www.nature.com/nature.rss",
+      "site": "https://www.nature.com/nature/",
+      "language": "en",
+      "note": "《自然》期刊"
+    },
+    {
+      "id": "cam-news",
+      "name": "University of Cambridge",
+      "section": "academic",
+      "url": "https://www.cam.ac.uk/news/feed",
+      "site": "https://www.cam.ac.uk/news",
+      "language": "en",
+      "note": "劍橋大學新聞"
+    },
+    {
+      "id": "xianqin",
+      "name": "先秦史研究室",
+      "section": "academic",
+      "url": "https://www.xianqin.org/feed/",
+      "site": "https://www.xianqin.org/",
+      "language": "zh",
+      "note": "先秦史研究動態"
+    },
+    {
+      "id": "nri",
+      "name": "Needham Research Institute",
+      "section": "academic",
+      "url": "https://www.nri.cam.ac.uk/feed/",
+      "site": "https://www.nri.cam.ac.uk/",
+      "language": "en",
+      "note": "李約瑟研究所"
+    },
+    {
+      "id": "made-in-china",
+      "name": "Made in China Journal",
+      "section": "academic",
+      "url": "https://madeinchinajournal.com/feed/",
+      "site": "https://madeinchinajournal.com/",
+      "language": "en",
+      "note": "中國研究期刊"
+    },
+    {
+      "id": "china-story",
+      "name": "The China Story",
+      "section": "academic",
+      "url": "https://www.thechinastory.org/feed/",
+      "site": "https://www.thechinastory.org/",
+      "language": "en",
+      "note": "Australian Centre on China in the World"
+    },
+    {
+      "id": "inside-higher-ed",
+      "name": "Inside Higher Ed",
+      "section": "academic",
+      "url": "https://www.insidehighered.com/rss.xml",
+      "site": "https://www.insidehighered.com/",
+      "language": "en",
+      "note": "高等教育新聞"
+    }
+  ]
+}

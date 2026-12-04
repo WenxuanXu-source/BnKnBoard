@@ -1,0 +1,1544 @@
+{
+  "generated": "2026-12-03T16:34:20.150Z",
+  "generator": "scripts/fetch-feeds.mjs",
+  "feeds": [
+    {
+      "id": "bbc-world",
+      "name": "BBC World",
+      "section": "news",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "site": "https://www.bbc.com/news/world",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:09.197Z",
+      "count": 30,
+      "items": [
+        {
+          "id": "99d99dde1f419bb5",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T14:55:41.000Z",
+          "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+          "author": ""
+        },
+        {
+          "id": "ccbcfff061d1ceee",
+          "title": "Record-breaking El Niño pushes global temperatures to new heights",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T09:49:12.000Z",
+          "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+          "author": ""
+        },
+        {
+          "id": "d6925e01e7541239",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T15:10:27.000Z",
+          "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+          "author": ""
+        },
+        {
+          "id": "54d363acb68d835d",
+          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T07:16:28.000Z",
+          "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+          "author": ""
+        },
+        {
+          "id": "d3ef9cb6556ae7ab",
+          "title": "Race to form new Israeli governing coalition hit by ultimatum",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T13:51:18.000Z",
+          "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+          "author": ""
+        },
+        {
+          "id": "8ab41453b62c35e3",
+          "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T10:41:17.000Z",
+          "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+          "author": ""
+        },
+        {
+          "id": "c552e20474d39409",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T15:17:53.000Z",
+          "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+          "author": ""
+        },
+        {
+          "id": "19db9604a3e764be",
+          "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+          "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T14:20:47.000Z",
+          "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
+          "author": ""
+        },
+        {
+          "id": "b9dcc656f7080f79",
+          "title": "Nepal confirms thousands more deaths from August floods",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T09:28:18.000Z",
+          "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+          "author": ""
+        },
+        {
+          "id": "93940b08d2b76ef6",
+          "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T12:44:57.000Z",
+          "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+          "author": ""
+        },
+        {
+          "id": "787f405fb2b72116",
+          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T13:56:25.000Z",
+          "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+          "author": ""
+        },
+        {
+          "id": "af6b96c65779eb14",
+          "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+          "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T08:10:06.000Z",
+          "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+          "author": ""
+        },
+        {
+          "id": "56e64c018aa69c76",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T23:41:16.000Z",
+          "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+          "author": ""
+        },
+        {
+          "id": "e1d01b48ac596395",
+          "title": "Trump condemns decision to strip John Wayne's name from California airport",
+          "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T03:46:06.000Z",
+          "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+          "author": ""
+        },
+        {
+          "id": "adc3d1b20fab1734",
+          "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T10:18:44.000Z",
+          "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+          "author": ""
+        },
+        {
+          "id": "6ecc1752aa2f1a7c",
+          "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T16:57:18.000Z",
+          "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+          "author": ""
+        },
+        {
+          "id": "f1bd1b6264c0ff85",
+          "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T14:53:53.000Z",
+          "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+          "author": ""
+        },
+        {
+          "id": "6cde322fefd08eab",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T11:04:20.000Z",
+          "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+          "author": ""
+        },
+        {
+          "id": "76b35b15999a7791",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T05:04:02.000Z",
+          "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+          "author": ""
+        },
+        {
+          "id": "11d00c241d553410",
+          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T17:17:36.000Z",
+          "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
+          "author": ""
+        },
+        {
+          "id": "20127ba4ccaedf15",
+          "title": "Two children and police officer killed by man in New Jersey",
+          "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T16:11:27.000Z",
+          "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+          "author": ""
+        },
+        {
+          "id": "b1de004ebc137e0f",
+          "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T13:50:57.000Z",
+          "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+          "author": ""
+        },
+        {
+          "id": "7b5c4cf059aa2f5f",
+          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T09:37:40.000Z",
+          "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+          "author": ""
+        },
+        {
+          "id": "b8fc6d73d2ce95fe",
+          "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+          "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T13:58:20.000Z",
+          "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
+          "author": ""
+        },
+        {
+          "id": "fbaf0a64b8d8ecd1",
+          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T05:11:47.000Z",
+          "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+          "author": ""
+        },
+        {
+          "id": "499d0d8580d74120",
+          "title": "Watch: How Warren Buffett became a billionaire through investing",
+          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T04:49:26.000Z",
+          "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+          "author": ""
+        },
+        {
+          "id": "7f629cfbb40f4204",
+          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T01:54:24.000Z",
+          "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+          "author": ""
+        },
+        {
+          "id": "788d134030e23aac",
+          "title": "Trump given ‘magnificent’ rug with his face on it",
+          "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-01T19:43:01.000Z",
+          "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+          "author": ""
+        },
+        {
+          "id": "4b6bc1fe700352c1",
+          "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+          "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T00:31:07.000Z",
+          "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+          "author": ""
+        },
+        {
+          "id": "c2b0b8a0805f98d5",
+          "title": "Afghans face deportation from US despite fears for their safety",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T03:32:31.000Z",
+          "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+          "author": ""
+        }
+      ]
+    },
+    {
+      "id": "guardian-world",
+      "name": "The Guardian · World",
+      "section": "news",
+      "url": "https://www.theguardian.com/world/rss",
+      "site": "https://www.theguardian.com/world",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:09.747Z",
+      "count": 30,
+      "items": [
+        {
+          "id": "95529749bbdda10e",
+          "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+          "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+          "published": "2026-12-03T16:13:15.000Z",
+          "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage…",
+          "author": "Eromo Egbejule in Abidjan"
+        },
+        {
+          "id": "8bf4220f2b75ab4b",
+          "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+          "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+          "published": "2026-12-03T05:00:42.000Z",
+          "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles b…",
+          "author": "Eromo Egbejule in Abidjan"
+        },
+        {
+          "id": "05e423b95faa53b1",
+          "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+          "published": "2026-12-03T00:01:35.000Z",
+          "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine…",
+          "author": "Nadia Khomami Arts and culture correspondent"
+        },
+        {
+          "id": "7cbcc47b8d68ebe4",
+          "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+          "published": "2026-12-02T16:56:00.000Z",
+          "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The …",
+          "author": "Patrick Wintour"
+        },
+        {
+          "id": "82649ab6fd367fa2",
+          "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+          "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+          "published": "2026-12-02T07:00:25.000Z",
+          "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed…",
+          "author": "Angela Giuffrida in Rome"
+        },
+        {
+          "id": "0ecefdceaa2dc3b2",
+          "title": "British police fly to Grenada to investigate suspicious death of UK national",
+          "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
+          "published": "2026-12-03T14:57:17.000Z",
+          "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an almost year-long campai…",
+          "author": "Natricia Duncan"
+        },
+        {
+          "id": "3dd3f85aafb7163c",
+          "title": "British charity runner in critical condition after Colombia road incident",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
+          "published": "2026-12-03T10:06:02.000Z",
+          "summary": "Mike Humphreys was 150 miles from end of challenge to run length of South America when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a road incident in Rio…",
+          "author": "Mark Brown North of England correspondent"
+        },
+        {
+          "id": "654897e713d5821b",
+          "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
+          "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+          "published": "2026-12-01T17:18:09.000Z",
+          "summary": "Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in Christmas decor…",
+          "author": "Tom Phillips in Rio de Janeiro"
+        },
+        {
+          "id": "cc16b5b021bf6f90",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "published": "2026-12-01T03:19:08.000Z",
+          "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned th…",
+          "author": "Guardian staff and agencies"
+        },
+        {
+          "id": "a71f9fca4efe1f39",
+          "title": "Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates",
+          "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+          "published": "2026-11-30T19:51:44.000Z",
+          "summary": "Opposition leader sets out blueprint for her country’s future after returning from exile Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched her blueprint for the country’s future. Nearly 8 million people …",
+          "author": "Tom Phillips Latin America correspondent"
+        },
+        {
+          "id": "971e0ab2093e87e9",
+          "title": "China proposes ‘emotions kill switch’ for robot companions",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+          "published": "2026-12-03T15:37:09.000Z",
+          "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing…",
+          "author": "Rebecca Bailey"
+        },
+        {
+          "id": "cd5e64d23a70692e",
+          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+          "published": "2026-12-03T13:55:56.000Z",
+          "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence. Violence has swept across Indonesia’s Papua region, with angry mobs burning homes, shops and vehicles and killing at least 38 people amid heightened tensions surrounding the ann…",
+          "author": "Associated Press"
+        },
+        {
+          "id": "f980c26947cd4ef6",
+          "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+          "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+          "published": "2026-12-03T03:00:38.000Z",
+          "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama p…",
+          "author": "Rebecca Bailey China correspondent"
+        },
+        {
+          "id": "67fc04491e96bacd",
+          "title": "A hedgehog in NZ scampered a record-breaking 4km in one night... and that’s a big worry",
+          "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+          "published": "2026-12-03T02:19:42.000Z",
+          "summary": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its wa…",
+          "author": "Eva Corlett in Wellington"
+        },
+        {
+          "id": "70d68cdfa61e3c26",
+          "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
+          "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
+          "published": "2026-12-02T06:28:52.000Z",
+          "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two men, three decades ap…",
+          "author": "Amy Hawkins in Beijing"
+        },
+        {
+          "id": "d85b8adfad599da9",
+          "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
+          "published": "2026-12-03T14:00:19.000Z",
+          "summary": "Australia declines to make statement at first review conference of Treaty on the Prohibition of Nuclear Weapons at United Nations in New York Get our daily political email, free app or daily news podcast The Australian government is continuing to stall on a global treaty to outla…",
+          "author": "Ben Doherty in New York"
+        },
+        {
+          "id": "d70021771100b64b",
+          "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+          "published": "2026-12-03T14:00:18.000Z",
+          "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email, free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with r…",
+          "author": "Josh Butler"
+        },
+        {
+          "id": "c401a12d399fd1f3",
+          "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
+          "published": "2026-12-03T13:01:51.000Z",
+          "summary": "Online safety commissioner says abusive behaviour is disturbing and has no place in Australian workplaces – yet only 15% of incidents are reported Get our breaking news email, free app or daily news podcast Workers who have been spied on by their bosses via cameras, or harassed b…",
+          "author": "Josh Taylor Technology reporter"
+        },
+        {
+          "id": "15001f74a15532f7",
+          "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+          "published": "2026-12-03T13:01:50.000Z",
+          "summary": "Months out from state election, New South Wales says it will follow Victoria and Western Australia in banning state hardwood forest harvesting Get our breaking news email, free app or daily news podcast Native forest logging will cease in New South Wales by 2030, the Minns govern…",
+          "author": "Penry Buckley NSW state reporter"
+        },
+        {
+          "id": "00899b7c2eaf332a",
+          "title": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/03/asio-warns-jewish-communities-face-heightened-threat-period-for-terrorism-as-hanukah-begins-ntwnfb",
+          "published": "2026-12-03T10:07:42.000Z",
+          "summary": "National spy agency issues new threat assessment as anniversary of Bondi terror attack approaches Get our breaking news email, free app or daily news podcast Australia faces a “heightened terrorist threat” as the Jewish community prepares to mark the first day of Hanukah on Frida…",
+          "author": "Caitlin Cassidy"
+        },
+        {
+          "id": "99e871eb04f13326",
+          "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+          "published": "2026-12-03T16:24:30.000Z",
+          "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over …",
+          "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
+        },
+        {
+          "id": "e4c8ecf2b1de901a",
+          "title": "Norway ousts Nobel peace prize head, handing Donald Trump ‘political bias’ ammunition",
+          "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
+          "published": "2026-12-03T16:14:00.000Z",
+          "summary": "Ruling Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term and offer zero explanation The head of the Nobel peace prize committee has been ousted by politicians from Noway’s governing Labour party in an unprecedented move that was leapt upon by D…",
+          "author": "Miranda Bryant Nordic correspondent"
+        },
+        {
+          "id": "fc9cd608f19c9188",
+          "title": "Extreme weather this summer cost EU €112bn, double last year’s damages, study says",
+          "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
+          "published": "2026-12-03T16:00:19.000Z",
+          "summary": "Experts expect damages from heat, drought and floods to rise as the costs accumulate Extreme weather this summer cost the EU more than €112bn (£93bn), research co-authored with the European Central Bank has found, more than double the amount in 2025. Heat, drought and floods hit …",
+          "author": "Ajit Niranjan"
+        },
+        {
+          "id": "1cdb32f20966f481",
+          "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+          "published": "2026-12-03T15:39:28.000Z",
+          "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk…",
+          "author": "Jennifer Rankin in Brussels"
+        },
+        {
+          "id": "ba099ace2f6a0a0b",
+          "title": "Russian embassy demands release of journalist allegedly detained by ICE",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+          "published": "2026-12-03T15:33:38.000Z",
+          "summary": "Embassy says DHS agents detained Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One The Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it claimed was detained by US De…",
+          "author": "Anna Betts"
+        },
+        {
+          "id": "807bb8c6c3092e66",
+          "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+          "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+          "published": "2026-12-03T11:02:37.000Z",
+          "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning docum…",
+          "author": "Philip Oltermann European culture editor"
+        },
+        {
+          "id": "9523e201c303982f",
+          "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+          "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+          "published": "2026-12-03T08:59:58.000Z",
+          "summary": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endan…",
+          "author": "Julian Borger in London and Seham Tantesh in Khan Younis"
+        },
+        {
+          "id": "97b3123dcbd7ca0f",
+          "title": "Syrian ex-general accused over chemical weapons use held in France",
+          "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
+          "published": "2026-12-02T22:56:58.000Z",
+          "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terro…",
+          "author": "Agence France-Presse"
+        },
+        {
+          "id": "54f2ccf16b344dad",
+          "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
+          "url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
+          "published": "2026-12-02T18:06:56.000Z",
+          "summary": "Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon The BBC board has announced an “independent, impartial, transparent, thorough and balanced” review of the broadcaster’s handling of the Israel-P…",
+          "author": "Geneva Abdul"
+        },
+        {
+          "id": "bcbac6b2724002ac",
+          "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
+          "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+          "published": "2026-12-02T16:12:06.000Z",
+          "summary": "Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate Iran’s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for possible street protests triggered by the anniversary of the…",
+          "author": "Patrick Wintour Diplomatic editor"
+        }
+      ]
+    },
+    {
+      "id": "nyt-world",
+      "name": "The New York Times · World",
+      "section": "news",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "site": "https://www.nytimes.com/section/world",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:10.234Z",
+      "count": 30,
+      "items": [
+        {
+          "id": "91a2166b93ee6489",
+          "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+          "published": "2026-12-03T13:48:12.000Z",
+          "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+          "author": "Constant Méheut and Olha Konovalova"
+        },
+        {
+          "id": "b9ad4cfcb829aafe",
+          "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+          "published": "2026-12-03T15:51:24.000Z",
+          "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+          "author": "Isabel Kershner"
+        },
+        {
+          "id": "e510d79aa44ae0e1",
+          "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+          "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+          "published": "2026-12-03T15:37:40.000Z",
+          "summary": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
+          "author": "Jeremy W. Peters and Hari Kumar"
+        },
+        {
+          "id": "4ace4ea87a4271a5",
+          "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+          "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+          "published": "2026-12-03T15:18:17.000Z",
+          "summary": "The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.",
+          "author": "David Belcher"
+        },
+        {
+          "id": "faf563cb75ad2335",
+          "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+          "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+          "published": "2026-12-03T15:29:50.000Z",
+          "summary": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
+          "author": "Javier C. Hernández and Hisako Ueno"
+        },
+        {
+          "id": "de204545e498f6bd",
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+          "published": "2026-12-03T14:43:54.000Z",
+          "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+          "author": "Constant Méheut"
+        },
+        {
+          "id": "dbf3ba3d2c5db820",
+          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+          "published": "2026-12-03T15:05:50.000Z",
+          "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+          "author": "Lynsey Chutel"
+        },
+        {
+          "id": "f4d11e909b09a268",
+          "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+          "published": "2026-12-03T15:29:46.000Z",
+          "summary": "Gadi Eisenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "418e8f95c8fb81a8",
+          "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
+          "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+          "published": "2026-12-02T14:37:06.000Z",
+          "summary": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
+          "author": "Verena Hölzl and Jason Gutierrez"
+        },
+        {
+          "id": "aaf7be629751e7ca",
+          "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+          "published": "2026-12-02T14:28:58.000Z",
+          "summary": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
+          "author": "Andrew E. Kramer and Mauricio Lima"
+        },
+        {
+          "id": "86b2eacb7fdebd0d",
+          "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+          "published": "2026-12-03T07:33:10.000Z",
+          "summary": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
+          "author": "Carlos Barragán"
+        },
+        {
+          "id": "e1b2e26c0b0e710c",
+          "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "published": "2026-12-02T18:23:29.000Z",
+          "summary": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+          "author": "Christina Goldbaum"
+        },
+        {
+          "id": "7912fe6a7c6dce2a",
+          "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+          "published": "2026-12-02T18:37:30.000Z",
+          "summary": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
+          "author": "Christopher F. Schuetze, Philip Kaleta and Jim Tankersley"
+        },
+        {
+          "id": "592cc868cb6cda71",
+          "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+          "published": "2026-12-02T19:12:16.000Z",
+          "summary": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+          "author": "Lynsey Chutel and Henrik Pryser Libell"
+        },
+        {
+          "id": "45bf3775824d4c19",
+          "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
+          "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
+          "published": "2026-12-03T10:03:44.000Z",
+          "summary": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.",
+          "author": "Claire Moses"
+        },
+        {
+          "id": "ff48f5fea8d3c4ae",
+          "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
+          "published": "2026-12-03T06:09:38.000Z",
+          "summary": "The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.",
+          "author": "Neil Vigdor"
+        },
+        {
+          "id": "311ccff43c384dca",
+          "title": "The Aftermath of a Strike in Central Kyiv",
+          "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+          "published": "2026-12-03T10:31:51.000Z",
+          "summary": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian officials. Constant Méheut…",
+          "author": "Constant Méheut, Rebecca Suner and Joey Sendaydiego"
+        },
+        {
+          "id": "62e40f95a72c0281",
+          "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+          "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+          "published": "2026-12-02T21:31:22.000Z",
+          "summary": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+          "author": "Matthew Mpoke Bigg and Vivian Nereim"
+        },
+        {
+          "id": "8b9544743d44f6c9",
+          "title": "Where Chinese A.I. Goes From Here",
+          "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
+          "published": "2026-12-03T05:48:44.000Z",
+          "summary": "As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "b4f9eae4ad8a64cc",
+          "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
+          "published": "2026-12-02T19:15:37.000Z",
+          "summary": "A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.",
+          "author": "Stephen Castle"
+        },
+        {
+          "id": "54c95e1eb8b2e17f",
+          "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
+          "published": "2026-12-02T20:34:50.000Z",
+          "summary": "Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.",
+          "author": "Jason Horowitz"
+        },
+        {
+          "id": "3b1346cdcf21256c",
+          "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+          "published": "2026-12-02T18:56:34.000Z",
+          "summary": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
+          "author": "Amelia Nierenberg and Egill Bjarnason"
+        },
+        {
+          "id": "3ab3abba3ee6c35b",
+          "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+          "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+          "published": "2026-12-02T20:58:12.000Z",
+          "summary": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
+          "author": "Ruth Maclean"
+        },
+        {
+          "id": "d8555ed9e2af0a1b",
+          "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+          "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+          "published": "2026-12-02T16:28:19.000Z",
+          "summary": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
+          "author": "Ian Austen"
+        },
+        {
+          "id": "50a9436c571539e9",
+          "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+          "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+          "published": "2026-12-02T06:19:42.000Z",
+          "summary": "The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.",
+          "author": "Victoria Kim"
+        },
+        {
+          "id": "4eed7f8a7627a848",
+          "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+          "url": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+          "published": "2026-12-02T10:32:07.000Z",
+          "summary": "Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?",
+          "author": "Elian Peltier"
+        },
+        {
+          "id": "cc8b738c85e6f00b",
+          "title": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires",
+          "url": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
+          "published": "2026-12-02T04:30:05.000Z",
+          "summary": "In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.",
+          "author": "Helen Shaw"
+        },
+        {
+          "id": "bfe5163627d25964",
+          "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
+          "published": "2026-12-02T00:03:52.000Z",
+          "summary": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
+          "author": "Anton Troianovski"
+        },
+        {
+          "id": "2e34cda0ceb2521a",
+          "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+          "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+          "published": "2026-12-02T14:12:41.000Z",
+          "summary": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.",
+          "author": "Chico Harlan"
+        },
+        {
+          "id": "8379e5cb6a0dba14",
+          "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+          "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+          "published": "2026-12-01T23:54:12.000Z",
+          "summary": "A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.",
+          "author": "Zane Irwin"
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "section": "academic",
+      "url": "https://www.nature.com/nature.rss",
+      "site": "https://www.nature.com/nature/",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:11.000Z",
+      "count": 30,
+      "items": [
+        {
+          "id": "e11a8ae27f32e4fb",
+          "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+          "url": "https://www.nature.com/articles/s41586-026-11476-6",
+          "published": "2026-12-03T00:00:00.000Z",
+          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+          "author": "Paola Zacchi"
+        },
+        {
+          "id": "a4c8d6eff25d5f05",
+          "title": "Photochemical isomerization of alkyl pyridines",
+          "url": "https://www.nature.com/articles/s41586-026-11500-9",
+          "published": "2026-12-03T00:00:00.000Z",
+          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines",
+          "author": "Colin C. Regli"
+        },
+        {
+          "id": "6bc1595e1e7ab8f7",
+          "title": "Meet the moth with a magnificent moustache — November’s best science images",
+          "url": "https://www.nature.com/articles/d41586-026-03794-6",
+          "published": "2026-12-03T00:00:00.000Z",
+          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03794-6 The month’s sharpest science shots, selected by Nature’s photo team.",
+          "author": "Miryam Naddaf"
+        },
+        {
+          "id": "3273a104eceeaee1",
+          "title": "Cracked: researchers solve the paradox of eggshells’ strength",
+          "url": "https://www.nature.com/articles/d41586-026-03931-1",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.",
+          "author": "Nick Petrić Howe"
+        },
+        {
+          "id": "2691bf1b6d2ea640",
+          "title": "‘Ghost’ ships revealed by microphone-toting seabirds",
+          "url": "https://www.nature.com/articles/d41586-026-03903-5",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5 Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
+          "author": ""
+        },
+        {
+          "id": "919340a5a67a449f",
+          "title": "Second light",
+          "url": "https://www.nature.com/articles/d41586-026-03524-y",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-y Another round?",
+          "author": "John Gilbey"
+        },
+        {
+          "id": "621c40648768c888",
+          "title": "Inverted shock waves turn gas physics upside down",
+          "url": "https://www.nature.com/articles/d41586-026-03616-9",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time.",
+          "author": "Stefan aus der Wiesche"
+        },
+        {
+          "id": "03eef7c5fca0eab7",
+          "title": "Ice-age France witnessed various population influxes",
+          "url": "https://www.nature.com/articles/d41586-026-03289-4",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4 Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region. This indicates that po…",
+          "author": ""
+        },
+        {
+          "id": "0dd292bab080038f",
+          "title": "Author Correction: Virus reactivation in acute and long COVID-19",
+          "url": "https://www.nature.com/articles/s41586-026-11447-x",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11447-x Author Correction: Virus reactivation in acute and long COVID-19",
+          "author": "Cole Maguire"
+        },
+        {
+          "id": "0ac3b9a7cbbcd774",
+          "title": "How rainforest swallows savannah",
+          "url": "https://www.nature.com/articles/d41586-026-03614-x",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03614-x In central Africa, rainforest has been found to advance into savannah as scattered thickets in which trees shield one another from fire. How general is this route?",
+          "author": "Nicolas Barbier"
+        },
+        {
+          "id": "8d96a29b65efccc5",
+          "title": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
+          "url": "https://www.nature.com/articles/d41586-026-03892-5",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03892-5 A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institutions, too.",
+          "author": ""
+        },
+        {
+          "id": "70d40c2ed43b42eb",
+          "title": "The hack that super-tough tardigrades use to survive total dehydration",
+          "url": "https://www.nature.com/articles/d41586-026-03916-0",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03916-0 Wee ‘water bears’ bounce back after years of desiccation by turning cells’ interiors into what might be a glass-like state.",
+          "author": "Gemma Conroy"
+        },
+        {
+          "id": "9490b64edc969df5",
+          "title": "Microbes remain stable in a changing Arctic",
+          "url": "https://www.nature.com/articles/d41586-026-03685-w",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03685-w Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas emissions.",
+          "author": "Steven D. Allison"
+        },
+        {
+          "id": "9d03a90d4320df29",
+          "title": "A molecular ‘Archimedes screw’ that facilitates the flow of electrons",
+          "url": "https://www.nature.com/articles/d41586-026-03433-0",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03433-0 Rotation of a machine known as an Archimedes screw can cause fluid to flow; conversely, a fluid stream can induce its rotation. When an electric current is applied to a molecular version of an Archimedes s…",
+          "author": ""
+        },
+        {
+          "id": "ed26c2a0f1b73f6b",
+          "title": "Pangenome filtering and Asgard contributions to eukaryotes",
+          "url": "https://www.nature.com/articles/s41586-026-11261-5",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11261-5 Pangenome filtering and Asgard contributions to eukaryotes",
+          "author": "James O. McInerney"
+        },
+        {
+          "id": "29ab28c50e5d19c5",
+          "title": "How eggshells both resist and enable fractures",
+          "url": "https://www.nature.com/articles/d41586-026-03612-z",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03612-z A biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that they crack only when a chick is ready to emerge.",
+          "author": "S. N. Patek"
+        },
+        {
+          "id": "3137075c7d4d04f1",
+          "title": "How the brain makes sense of nerve signals from the gut",
+          "url": "https://www.nature.com/articles/d41586-026-03615-w",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03615-w Training mice to report nerve stimulation shows that a brain region both represents the inputs and shapes judgements about whether they occurred.",
+          "author": "Sung-Yon Kim"
+        },
+        {
+          "id": "ab4fcbd0ed1f3c49",
+          "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+          "url": "https://www.nature.com/articles/d41586-026-03898-z",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03898-z Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
+          "author": "Sarah Wild"
+        },
+        {
+          "id": "1c94ede9dcacb344",
+          "title": "Preprints are surging: how will science deal with the deluge?",
+          "url": "https://www.nature.com/articles/d41586-026-03881-8",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03881-8 Some researchers argue that unreviewed manuscripts posted online are the future of science.",
+          "author": "Holly Else"
+        },
+        {
+          "id": "a792c0a367c7ad3f",
+          "title": "‘We are very scared right now’ — super El Niño linked to mass animal die-offs",
+          "url": "https://www.nature.com/articles/d41586-026-03917-z",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03917-z The unseasonably warm waters in the Pacific Ocean have disrupted food webs, leaving seabirds and sea lions starving.",
+          "author": "Mohana Basu"
+        },
+        {
+          "id": "b4bd05984eed8da3",
+          "title": "Cooperation and conflict below ground",
+          "url": "https://www.nature.com/articles/d41586-026-03686-9",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03686-9 Plants rely on microbes for nutrients such as nitrogen. Now it emerges that a fungus and a bacterium together boost plant growth when nitrogen is scarce, yet stay rivals.",
+          "author": "Xiaowei Han"
+        },
+        {
+          "id": "f125d260c9597af3",
+          "title": "Clinical trials happen where the resources are, not where the diseases are",
+          "url": "https://www.nature.com/articles/d41586-026-03613-y",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03613-y Participation in clinical trials is biased towards high-income countries. This affects the generalizability of results, health equity and the development of research systems.",
+          "author": "Carel IJsselmuiden"
+        },
+        {
+          "id": "0b92477468619aaa",
+          "title": "Most detailed Milky Way map yet reveals hidden black holes and host of new planets",
+          "url": "https://www.nature.com/articles/d41586-026-03929-9",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03929-9 Europe’s Gaia space observatory releases massive trove of data — wowing astronomers.",
+          "author": "Alexandra Witze"
+        },
+        {
+          "id": "3db89cbf9cfd90f0",
+          "title": "How centuries of peatland drainage have heated Earth",
+          "url": "https://www.nature.com/articles/d41586-026-03868-5",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03868-5 The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect resulting from a reduction in methane emissions, explaining about 3% of current anthropogenic g…",
+          "author": ""
+        },
+        {
+          "id": "e3ede7cb3760767a",
+          "title": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
+          "url": "https://www.nature.com/articles/d41586-026-03611-0",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03611-0 The discovery of simple compounds, known as phosphoesters, in samples collected from an asteroid has far‑reaching implications for the origin of life.",
+          "author": "Valentine Megevand"
+        },
+        {
+          "id": "4c7f10bc743aeb4d",
+          "title": "Reply to: Pangenome filtering and Asgard contributions to eukaryotes",
+          "url": "https://www.nature.com/articles/s41586-026-11260-6",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11260-6 Reply to: Pangenome filtering and Asgard contributions to eukaryotes",
+          "author": "Victor Tobiasson"
+        },
+        {
+          "id": "7774f1d975da7df3",
+          "title": "Prion strain evolution across a species barrier viewed at molecular scale",
+          "url": "https://www.nature.com/articles/s41586-026-11392-9",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11392-9 Prions constitute an ensemble and novel folds can be generated on crossing a species transmission barrier.",
+          "author": "Adam Wenborn"
+        },
+        {
+          "id": "523d3e3e61c55b4a",
+          "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+          "url": "https://www.nature.com/articles/s41586-026-11355-0",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11355-0 A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to realizing wafer-scale fa…",
+          "author": "Lillian Thiel"
+        },
+        {
+          "id": "c34cd97642a3587d",
+          "title": "Topologically selective deconstruction of polymers",
+          "url": "https://www.nature.com/articles/s41586-026-11343-4",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11343-4 An analysis of polymer topology shows that polymer networks are disassembled by enzymes in a topology-dependent manner; their mechanism informs mimicry in synthetically catalysed systems.",
+          "author": "Anna G. Davis"
+        },
+        {
+          "id": "ef86c4b64833fc61",
+          "title": "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions",
+          "url": "https://www.nature.com/articles/s41586-026-11291-z",
+          "published": "2026-12-02T00:00:00.000Z",
+          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11291-z A new autonomous method combining closed-loop acquisition with liquid-cell transmission electron microscopy is described for generating 4D datasets of nanoparticle transformations at subnanometre voxel res…",
+          "author": "Zhiheng Lyu"
+        }
+      ]
+    },
+    {
+      "id": "cam-news",
+      "name": "University of Cambridge",
+      "section": "academic",
+      "url": "https://www.cam.ac.uk/news/feed",
+      "site": "https://www.cam.ac.uk/news",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:12.878Z",
+      "count": 15,
+      "items": [
+        {
+          "id": "52ed97548bcadda8",
+          "title": "AI could widen gender gap in finance unless bosses act, report warns",
+          "url": "https://www.cam.ac.uk/research/news/ai-could-widen-gender-gap-in-finance-unless-bosses-act-report-warns",
+          "published": "2026-12-03T10:48:09.000Z",
+          "summary": "The refreshed Women in Finance Charter Blueprint, developed by researchers at Cambridge Judge Business School with Bain & Company and Nationwide, and supported by HM Treasury, says decisions on how AI is deployed should be non-delegable CEO decisions to ensure women are present i…",
+          "author": "Sarah Collins"
+        },
+        {
+          "id": "b00e29396a359e44",
+          "title": "Force AI firms to reveal training data, creative industries tell UK government – report",
+          "url": "https://www.cam.ac.uk/research/news/force-ai-firms-to-reveal-training-data-creative-industries-tell-uk-government-report",
+          "published": "2026-12-03T08:30:30.000Z",
+          "summary": "Writers, artists and performers in the UK still have little or no idea how their work is being used to train generative AI, with the vast majority yet to grant permission or receive fair – if any – payment, a new Cambridge University report suggests. Professionals from the creati…",
+          "author": "Fred Lewsey"
+        },
+        {
+          "id": "181300a39d98a455",
+          "title": "Women with high blood pressure disorders during pregnancy twice as likely to have heart attack or stroke in later life",
+          "url": "https://www.cam.ac.uk/research/news/women-with-high-blood-pressure-disorders-during-pregnancy-twice-as-likely-to-have-heart-attack-or",
+          "published": "2026-12-01T19:00:00.000Z",
+          "summary": "The findings, published in PLOS Medicine, show that women from all ethnic groups face increased risks, but South Asian women and Black African and Caribbean women are most affected. High blood pressure problems – known as hypertensive disorders - during pregnancy occur in almost …",
+          "author": "Craig Brierley"
+        },
+        {
+          "id": "6182e5ae306aaaac",
+          "title": "AI tutor kept students working on difficult maths – but real teachers made it feel easier",
+          "url": "https://www.cam.ac.uk/research/news/ai-tutor-kept-students-working-on-difficult-maths-but-real-teachers-made-it-feel-easier",
+          "published": "2026-11-30T12:57:57.000Z",
+          "summary": "University of Cambridge researchers studied how 149 sixth formers handled a series of maths problems they had never been taught to solve, when given different types of support: from a human teacher, an AI chatbot, and an internet search engine. As the task developed, students usi…",
+          "author": "Fred Lewsey"
+        },
+        {
+          "id": "873a2580676e1d28",
+          "title": "New UK hub launches to advance next-generation human disease models",
+          "url": "https://www.cam.ac.uk/research/news/new-uk-hub-launches-to-advance-next-generation-human-disease-models",
+          "published": "2026-11-27T08:15:02.000Z",
+          "summary": "Hundreds of sophisticated models have already been developed by researchers, but they are currently rarely used beyond the lab or institution where they were created. Despite these scientific advances, many promising models struggle to achieve adoption at scale because of challen…",
+          "author": "Craig Brierley"
+        },
+        {
+          "id": "8e1ffb6e1a35e395",
+          "title": "Cambridge's shared future: building a stronger city together",
+          "url": "https://www.cam.ac.uk/news/cambridges-shared-future-building-a-stronger-city-together",
+          "published": "2026-11-26T13:18:35.000Z",
+          "summary": "Since moving to the UK from America I have come to appreciate the extraordinary contribution which this country’s universities make to its intellectual, cultural and economic life. Few institutions embody that contribution more profoundly than the University of Cambridge. When I …",
+          "author": "Jessica Keating"
+        },
+        {
+          "id": "f7562073c6c514f5",
+          "title": "University of Cambridge and CPCA announce fully funded internships for local young people",
+          "url": "https://www.cam.ac.uk/news/university-of-cambridge-and-cpca-announce-fully-funded-internships-for-local-young-people",
+          "published": "2026-11-25T10:49:13.000Z",
+          "summary": "The University of Cambridge has today announced plans to offer up to 15 funded internships for local young people who are not currently in education, employment or training, thanks to funding from the Cambridgeshire and Peterborough Combined Authority (CPCA). The announcement was…",
+          "author": "Jessica Keating"
+        },
+        {
+          "id": "8a866181b98bbddc",
+          "title": "Whole genome screening identifies opportunities for more patients to benefit from existing therapies",
+          "url": "https://www.cam.ac.uk/research/news/whole-genome-screening-identifies-opportunities-for-more-patients-to-benefit-from-existing-therapies",
+          "published": "2026-11-24T00:01:00.000Z",
+          "summary": "Researchers at the University of Cambridge found one in five primary cancers and one in four metastatic cancers contained changes to their DNA associated with targeted therapies already approved for use in at least one cancer type – but many of these changes occur in cancers wher…",
+          "author": "Craig Brierley"
+        },
+        {
+          "id": "42c0a7eaea2b8d99",
+          "title": "Cambridge co-leading world’s largest trial to use AI to help detect breast cancers earlier",
+          "url": "https://www.cam.ac.uk/research/news/cambridge-co-leading-worlds-largest-trial-to-use-ai-to-help-detect-breast-cancers-earlier",
+          "published": "2026-11-23T08:24:11.000Z",
+          "summary": "The £10 million NIHR-funded trial is the largest in the world to use an artificial intelligence-assisted tool in breast cancer screening. Cambridgeshire is the first location to launch the trial, which will soon be running at 30 breast screening sites across the UK. All women age…",
+          "author": "Craig Brierley"
+        },
+        {
+          "id": "ac4a40616b217b98",
+          "title": "Cambridge Dictionary reveals Word of the Year 2026",
+          "url": "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026",
+          "published": "2026-11-17T15:22:48.000Z",
+          "summary": "The year has been defined by global debates on what it means to be human when AI is blurring the boundaries between people and machines. 'Human' is defined in the Cambridge Dictionary as ‘having the qualities, faults, and feelings that people have, as opposed to gods, animals, or…",
+          "author": "Hilary Fletcher"
+        },
+        {
+          "id": "69c994207075c1d0",
+          "title": "From awareness to action: launching Embers of Hope: Science Behind the Series as COP31 begins",
+          "url": "https://www.cam.ac.uk/news/from-awareness-to-action-launching-embers-of-hope-science-behind-the-series-as-cop31-begins",
+          "published": "2026-11-13T15:51:36.000Z",
+          "summary": "As world leaders, negotiators, scientists and civil society organisations gather in Turkey for COP31, attention is once again focused on one of the defining challenges of our time: how to respond to accelerating environmental change while building a more sustainable and equitable…",
+          "author": "Paul Casciato"
+        },
+        {
+          "id": "740087372b67a188",
+          "title": "Heatwaves are threatening Europe’s power supplies, researchers warn",
+          "url": "https://www.cam.ac.uk/research/news/heatwaves-are-threatening-europes-power-supplies-researchers-warn",
+          "published": "2026-11-13T15:59:37.000Z",
+          "summary": "An international team of researchers have shown how heatwaves impact European countries’ ability to generate and supply power, and how they pose an increasing threat to vital national infrastructure. The team, from the University of Cambridge, City University of Hong Kong, and Th…",
+          "author": "rg580"
+        },
+        {
+          "id": "186c90b512dbcd03",
+          "title": "‘Fossil record’ in stored blood samples lets scientists trace leukaemia back decades before diagnosis",
+          "url": "https://www.cam.ac.uk/research/news/fossil-record-in-stored-blood-samples-lets-scientists-trace-leukaemia-back-decades-before-diagnosis",
+          "published": "2026-11-11T16:00:00.000Z",
+          "summary": "The discovery could help predict whether an individual will develop the disease years – or even decades – before symptoms arise, raising the possibility of preventing the disease before it develops. In research published today in Nature, a team at the University of Cambridge and …",
+          "author": "Craig Brierley"
+        },
+        {
+          "id": "e5cb55fb8ae707db",
+          "title": "Over 9 million lives could be saved every year if countries met WHO air quality guidelines",
+          "url": "https://www.cam.ac.uk/research/news/over-9-million-lives-could-be-saved-every-year-if-countries-met-who-air-quality-guidelines",
+          "published": "2026-11-10T00:01:00.000Z",
+          "summary": "It would also bring substantial savings from reduced illness, including lower healthcare costs and increased productivity as individuals take less time off work resulting from preventable illness. Outdoor air pollution is the largest environmental threat to human health worldwide…",
+          "author": "Craig Brierley"
+        },
+        {
+          "id": "f2541c97ad46fb93",
+          "title": "Cambridge Enterprise opens new hub in South Korea",
+          "url": "https://www.cam.ac.uk/news/cambridge-enterprise-opens-new-hub-south-korea",
+          "published": "2026-11-09T14:18:49.000Z",
+          "summary": "Leaps, a Cambridge Enterprise initiative, is creating a bridge between Cambridge and key innovation hotspots around the world. The initiative will give selected Cambridge Enterprise portfolio companies access to new markets, talent and investment, opening the pathways for deep co…",
+          "author": "Sarah Fell"
+        }
+      ]
+    },
+    {
+      "id": "xianqin",
+      "name": "先秦史研究室",
+      "section": "academic",
+      "url": "https://www.xianqin.org/feed/",
+      "site": "https://www.xianqin.org/",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:14.281Z",
+      "count": 10,
+      "items": [
+        {
+          "id": "ad97ae4c719f2d7d",
+          "title": "甲骨試綴第107-108則【秦楓】",
+          "url": "https://www.xianqin.org/blog/archives/27836.html",
+          "published": "2026-11-29T10:01:48.000Z",
+          "summary": "甲骨試綴第107-108則 秦楓 政治大學中文系博士生 第107則 A： 冬320 B：上博17...",
+          "author": "muztach"
+        },
+        {
+          "id": "853b0b922771e162",
+          "title": "甲骨試綴第五十一則【丁澤佳】",
+          "url": "https://www.xianqin.org/blog/archives/27794.html",
+          "published": "2026-11-21T10:54:49.000Z",
+          "summary": "甲骨試綴第五十一則 丁澤佳 2026級博士 首都師範大學甲骨文研究中心 甲骨試綴第五十一則：河南...",
+          "author": "dingzejia"
+        },
+        {
+          "id": "0e159e2b66dfa3c6",
+          "title": "甲骨拼綴第178-179則【姚鎔燁】",
+          "url": "https://www.xianqin.org/blog/archives/27816.html",
+          "published": "2026-11-21T08:37:55.000Z",
+          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第178則...",
+          "author": "鎔燁 姚"
+        },
+        {
+          "id": "ed0c6ef18fc42f68",
+          "title": "卜旬甲骨綴合六組【李愛輝】",
+          "url": "https://www.xianqin.org/blog/archives/27801.html",
+          "published": "2026-11-21T01:37:45.000Z",
+          "summary": "卜旬甲骨綴合六組 李愛輝 首都師範大學甲骨文研究中心 第一組：合集16824+合集16869 第二組：合集26...",
+          "author": "hui"
+        },
+        {
+          "id": "fc44ef13807b02d3",
+          "title": "甲骨試綴第106則【秦楓】",
+          "url": "https://www.xianqin.org/blog/archives/27784.html",
+          "published": "2026-11-18T12:06:14.000Z",
+          "summary": "甲骨試綴第106則 秦楓 政治大學中文系博士生 A： 冬279(合集04662、南無249) B：上博1764...",
+          "author": "muztach"
+        },
+        {
+          "id": "1fbbb49987da22b0",
+          "title": "甲骨拼綴第175-177則【姚鎔燁】",
+          "url": "https://www.xianqin.org/blog/archives/27774.html",
+          "published": "2026-11-18T09:45:15.000Z",
+          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第175則...",
+          "author": "鎔燁 姚"
+        },
+        {
+          "id": "e6b52c4d681b2442",
+          "title": "甲骨試綴第二則【潘天形】",
+          "url": "https://www.xianqin.org/blog/archives/27757.html",
+          "published": "2026-11-05T04:51:43.000Z",
+          "summary": "甲骨試綴第二則 潘天形 政大中文系碩士 一、著錄號 A：《輯佚》559 B：《村中南》51 二、圖版 三、說明...",
+          "author": "muztach"
+        },
+        {
+          "id": "1b53e107cbdbf8df",
+          "title": "甲骨試綴第一則【潘天形】",
+          "url": "https://www.xianqin.org/blog/archives/27753.html",
+          "published": "2026-11-04T04:46:56.000Z",
+          "summary": "甲骨試綴第一則 潘天形 政大中文系碩士 一、著錄號 A：《合集》35013（上博新...",
+          "author": "muztach"
+        },
+        {
+          "id": "7b0504de83328be8",
+          "title": "甲骨拼綴第173-174則【姚鎔燁】",
+          "url": "https://www.xianqin.org/blog/archives/27745.html",
+          "published": "2026-10-29T08:45:18.000Z",
+          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第173則...",
+          "author": "鎔燁 姚"
+        },
+        {
+          "id": "dc1e71a3c9403d4a",
+          "title": "甲骨試綴第105則【秦楓】",
+          "url": "https://www.xianqin.org/blog/archives/27741.html",
+          "published": "2026-10-29T08:18:58.000Z",
+          "summary": "甲骨試綴第105則 秦楓 政治大學中文系博士生 A： 冬235 B：上博17645.797",
+          "author": "muztach"
+        }
+      ]
+    },
+    {
+      "id": "nri",
+      "name": "Needham Research Institute",
+      "section": "academic",
+      "url": "https://www.nri.cam.ac.uk/feed/",
+      "site": "https://www.nri.cam.ac.uk/",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:15.341Z",
+      "count": 1,
+      "items": [
+        {
+          "id": "4495236ffebdc1ee",
+          "title": "Hello world!",
+          "url": "https://www.nri.cam.ac.uk/hello-world/",
+          "published": "2024-11-22T11:05:26.000Z",
+          "summary": "Welcome to WordPress. This is your first post. Edit or delete it, then start writing! The post Hello world! first appeared on Needham Research Institute.",
+          "author": "nr_admin"
+        }
+      ]
+    },
+    {
+      "id": "made-in-china",
+      "name": "Made in China Journal",
+      "section": "academic",
+      "url": "https://madeinchinajournal.com/feed/",
+      "site": "https://madeinchinajournal.com/",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:17.031Z",
+      "count": 10,
+      "items": [
+        {
+          "id": "4a096ce0dcdf5ea4",
+          "title": "Internet Vulgarities in China: A Conversation with Dino Ge Zhang and Jian Xu",
+          "url": "https://madeinchinajournal.com/2026/12/02/internet-vulgarities-in-china-a-conversation-with-dino-ge-zhang-and-jian-xu/",
+          "published": "2026-12-02T09:01:21.000Z",
+          "summary": "In Internet Vulgarities in China: Cultures, Governance and Politics (Routledge, 2026), Jian Xu and Dino Ge Zhang offer the first comprehensive examination of internet vulgarities in contemporary Chinese society. Bringing together 12 chapters by various authors, the volume draws o…",
+          "author": "John Postill"
+        },
+        {
+          "id": "8fc5cfbbc66d4683",
+          "title": "Infrastructural Urbanism in Contemporary China",
+          "url": "https://madeinchinajournal.com/2026/11/30/infrastructural-urbanism-in-contemporary-china/",
+          "published": "2026-11-30T10:11:52.000Z",
+          "summary": "In Infrastructural Urbanism in Contemporary China (Leiden University Press, 2026), Ka-Ming Wu evokes collective memories of China’s post-millennial urban infrastructural transformation and invites us to reconsider it as a history of volunteering. This history, as Wu argues, unfol…",
+          "author": "Hao Wang"
+        },
+        {
+          "id": "b511c3a13497acdc",
+          "title": "Episode 14: Saving the Earth",
+          "url": "https://madeinchinajournal.com/2026/11/24/episode-14-saving-the-earth/",
+          "published": "2026-11-24T16:09:00.000Z",
+          "summary": "Generations of Chinese schoolchildren were taught the Maoist slogan, ‘Humankind is certain to conquer nature’, while the current Chinese leadership under Xi Jinping has rebranded itself as a champion of environmental protection. Echoing the past, the Chinese Government’s ‘green d…",
+          "author": "Gateway to Global China Podcast"
+        },
+        {
+          "id": "a6c16fd29c4cf0d0",
+          "title": "Reporting the Future to Mao: Time-Travel Web Novels and the Digital Afterlives of Maoism",
+          "url": "https://madeinchinajournal.com/2026/11/13/reporting-the-future-to-mao-time-travel-web-novels-and-the-digital-afterlives-of-maoism/",
+          "published": "2026-11-13T08:40:49.000Z",
+          "summary": "Memories of the Mao era are usually sought in state commemoration or personal recollection. This essay turns instead to Chinese web fiction, examining a genre of time-travel novels in which a protagonist from the 2020s returns to 1950 and reports China’s future to Mao Zedong. The…",
+          "author": "Zewei Wu"
+        },
+        {
+          "id": "9b42b5b5a8b4a996",
+          "title": "The Chinese Boy with Golden Hair and Jade-Green Eyes",
+          "url": "https://madeinchinajournal.com/2026/11/10/the-chinese-boy-with-golden-hair-and-jade-green-eyes/",
+          "published": "2026-11-10T08:17:14.000Z",
+          "summary": "Growing up in Beijing under Maoist rule, my father always stood out because of his golden hair and jade-green eyes, or what locals would call 金发碧眼. One afternoon, sitting in his living room in Helsinki, he told me how he learned to circumvent the public curiosity his appearance a…",
+          "author": "Suvi Rautio"
+        },
+        {
+          "id": "224874279f260952",
+          "title": "A Hundred Flowers: A Conversation with Dayton Lekner",
+          "url": "https://madeinchinajournal.com/2026/11/02/a-hundred-flowers-a-conversation-with-dayton-lekner/",
+          "published": "2026-11-02T15:56:03.000Z",
+          "summary": "In A Hundred Flowers: How Literature Shaped Maoism (Cambridge University Press, 2025), Dayton Lekner presents a detailed historical account of the influence of literary practice and circulation on Mao Zedong–era politics and mass campaigns in China. His approach differs from main…",
+          "author": "Dayton Lekner"
+        },
+        {
+          "id": "74f338937f878785",
+          "title": "Borne Back Ceaselessly into the Past: Reactionary Politics in China",
+          "url": "https://madeinchinajournal.com/2026/10/29/borne-back-ceaselessly-into-the-past-reactionary-politics-in-china/",
+          "published": "2026-10-29T09:29:33.000Z",
+          "summary": "When the libertarian looks upon society, he does not see isolated individuals; he sees private, often hierarchical, groups, where a father governs his family and an owner his employees. —Corey Robin (2011: 16) What is reactionary politics? The global resurgence of the reactionary…",
+          "author": "Minglu Chen"
+        },
+        {
+          "id": "068ee1d0f6ddc80a",
+          "title": "Episode 13 | Arise, Workers of China",
+          "url": "https://madeinchinajournal.com/2026/10/26/episode-13-arise-workers-of-china/",
+          "published": "2026-10-26T11:21:20.000Z",
+          "summary": "Growing up in 1990s China, Yangyang encountered two contradictory narratives about what it meant to be a worker. In older periodicals and occasionally in state media, workers were hailed as the ‘master class’ and being one was glorious. Many of her relatives and teachers, however…",
+          "author": "Gateway to Global China Podcast"
+        },
+        {
+          "id": "67d9d6fe21f2ada4",
+          "title": "On Bureaucratic Ownership: From Anti-Bureaucratism to Anti-Official Profiteering",
+          "url": "https://madeinchinajournal.com/2026/10/20/on-bureaucratic-ownership-from-anti-bureaucratism-to-anti-official-profiteering/",
+          "published": "2026-10-20T07:40:33.000Z",
+          "summary": "Scholars have long debated whether the transition from the Mao Zedong era to Deng Xiaoping’s Reform and Opening Up was a moment of rupture or continuity. One influential view holds that the 1980s saw a rise of Western-influenced liberalism (Calhoun 1994) and Deng’s program marked…",
+          "author": "Shao Jiang"
+        },
+        {
+          "id": "e4d74b58f5b76a4e",
+          "title": "Homesick Nation: A Conversation with Linda Qian",
+          "url": "https://madeinchinajournal.com/2026/10/13/homesick-nation-a-conversation-with-linda-qian/",
+          "published": "2026-10-13T09:26:31.000Z",
+          "summary": "Linda Qian’s Homesick Nation: Development, Migration and Yearning in Rural China (Cambridge University Press, 2026) examines rural development in contemporary China through the lens of 乡愁 xiangchou, a concept connoting homesickness and rural nostalgia. Centred on Heyang, a herita…",
+          "author": "Linda Qian"
+        }
+      ]
+    },
+    {
+      "id": "china-story",
+      "name": "The China Story",
+      "section": "academic",
+      "url": "https://www.thechinastory.org/feed/",
+      "site": "https://www.thechinastory.org/",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:19.436Z",
+      "count": 10,
+      "items": [
+        {
+          "id": "aaf0ce21b04d42d0",
+          "title": "(Identity) Politics in Command: Xi Jinping’s July Visit to Xinjiang",
+          "url": "https://www.thechinastory.org/identity-politics-in-command-xi-jinpings-july-visit-to-xinjiang/",
+          "published": "2022-08-16T05:15:31.000Z",
+          "summary": "Xi Jinping, the paramount leader of the People’s Republic of China (PRC), toured eastern Xinjiang on a four-day ‘investigative tour’ 考察调研 in mid-July — his first visit to the Uyghur Region since 2014. On the surface, the trip and its public messaging do not appear to differ much …",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "451c4a72853d6d5c",
+          "title": "China’s ‘Green Steel’ and its Implications for Australia",
+          "url": "https://www.thechinastory.org/chinas-green-steel-and-its-implications-for-australia/",
+          "published": "2022-08-04T06:59:17.000Z",
+          "summary": "In June 2022, the Chinese Ministry of Ecology and Environment and sixteen other government departments jointly released their ‘National Climate Change Adaptation Strategy’. The document outlined plans for the People’s Republic of China (PRC) to become a ‘climate-resilient society…",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "43fb5169d99466b5",
+          "title": "The Emerging World-class Navy: How China Acquired Its First Aircraft Carrier",
+          "url": "https://www.thechinastory.org/the-emerging-world-class-navy-how-china-acquired-its-first-aircraft-carrier/",
+          "published": "2022-07-11T07:32:41.000Z",
+          "summary": "The People’s Liberation Army Navy (PLAN) is increasingly making its presence felt regionally and globally. The China-Solomon Islands security pact signed in April 2022 opens the possibility for Chinese maritime security vessels to operate deep in the Pacific. In May, a Chinese su…",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "d9db8ac6819ad33a",
+          "title": "Water Security in Rural China: The View from a Zhejiang Village",
+          "url": "https://www.thechinastory.org/water-security-in-rural-china-the-view-from-a-zhejiang-village/",
+          "published": "2022-06-28T00:25:34.000Z",
+          "summary": "In September 2021, the Minister for Water Resources announced in a press release that under the Thirteenth Five-Year Plan (2016-2020), centralised water supply and tap water coverage in rural areas had risen from 82 percent and 76 percent respectively, to 88 percent and 83 percen…",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "044af8b49aa2e66c",
+          "title": "China’s Extreme Cancel Culture and Increasingly Hostile Online Environment",
+          "url": "https://www.thechinastory.org/chinas-extreme-cancel-culture-and-increasingly-hostile-online-environment/",
+          "published": "2022-06-14T05:36:34.000Z",
+          "summary": "Many of us are familiar with the concept of cancel culture in the West. Merriam-Webster defines it as ‘the practice or tendency of engaging in mass cancelling as a way of expressing disapproval and exerting social pressure’. Though not without controversy, at the core of Western …",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "033e8256021010f1",
+          "title": "The China-Solomon Islands Security Agreement: Clear and Present Danger",
+          "url": "https://www.thechinastory.org/the-china-solomon-islands-security-agreement-clear-and-present-danger/",
+          "published": "2022-06-06T05:23:35.000Z",
+          "summary": "Revelations during the Australian federal election that the Solomon Islands Government was in the process of concluding a secret security agreement with the People’s Republic of China (PRC) sounded alarm bells in security circles. It generated dire predictions of a future Chinese…",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "91a7998d2e917081",
+          "title": "What Have We Learned from ‘the Woman in Chains?’",
+          "url": "https://www.thechinastory.org/what-have-we-learned-from-the-woman-in-chains/",
+          "published": "2022-05-09T00:06:32.000Z",
+          "summary": "In the chilly days before the Lunar New Year of 2022, a video began circulating on Chinese social media of a woman standing alone in an outdoor shed wearing a thin pink sweater. She is shackled to the wall by a chain around her neck. The man behind the camera asks if she is cold,…",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "e7b1ee4a9f0d9caa",
+          "title": "New Chinese Ambassador Provides Opportunity for a Rethink of Australia’s China Policy",
+          "url": "https://www.thechinastory.org/new-chinese-ambassador-provides-opportunity-for-a-rethink-of-australias-china-policy/",
+          "published": "2022-04-26T03:30:05.000Z",
+          "summary": "The Australia-China relationship, which turns fifty in 2022, has in recent years become a seemingly endless narrative of contradiction and acrimony. On 26 January 2022, an opportunity for a reset came with the arrival of a new Chinese ambassador to Canberra, Xiao Qian 肖千. Speakin…",
+          "author": "Annie Luman Ren"
+        },
+        {
+          "id": "fb905954f21d44a7",
+          "title": "Glib Talk with Chinese Characteristics Will Never Redeem Characteristically Chinese Pig-headedness",
+          "url": "https://www.thechinastory.org/glib-talk-with-chinese-characteristics-can-never-redeem-characteristically-chinese-pig-headedness/",
+          "published": "2022-03-31T01:59:51.000Z",
+          "summary": "Ngan Shun-kau 顏純鈎 (Yan Chun-gou, born 1948) is a writer, literary editor, and a seasoned observer of Chinese politics. Born in Hong Kong, Ngan grew up in the coastal province of Fujian. Like many of the youth in his generation, Ngan threw himself wholeheartedly into the Cultural …",
+          "author": "Shun-kau Ngan"
+        },
+        {
+          "id": "f69b7d029b949b6e",
+          "title": "(Wo)men’s voices, rights, and the vision of the state",
+          "url": "https://www.thechinastory.org/womens-voices-rights-and-the-vision-of-the-state/",
+          "published": "2022-03-08T02:45:54.000Z",
+          "summary": "‘Contradiction’ 矛盾 was a hallmark of gender and social relations in 2021. Along with a rising wave of feminism in fields ranging from comedy to podcasting, gender wars erupted in cyberspace between feminists and anti-feminists, with both sides fighting with greater anger and inte…",
+          "author": "Pan Wang"
+        }
+      ]
+    },
+    {
+      "id": "inside-higher-ed",
+      "name": "Inside Higher Ed",
+      "section": "academic",
+      "url": "https://www.insidehighered.com/rss.xml",
+      "site": "https://www.insidehighered.com/",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-03T16:34:19.897Z",
+      "count": 10,
+      "items": [
+        {
+          "id": "23b1196515e690d1",
+          "title": "The State of the College Student Experience",
+          "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "IHE’s Colleen Flaherty discusses what the latest Student Voice survey reveals about students’ evolving needs, priorities and expectations of higher education.",
+          "author": "Joshua.Bay"
+        },
+        {
+          "id": "8ebeefdc5a9ff723",
+          "title": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds",
+          "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t.",
+          "author": "Emma Whitford"
+        },
+        {
+          "id": "7496f82fdaf379ed",
+          "title": "Law Prof Who Called for War on Israel Returns to Teaching",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/03/law-prof-who-called-war-israel-returns-teaching",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "Byline(s) Kathryn Palmer Law Prof Who Called for War on Israel Returns to Teaching kathryn.palmer… Thu, 12/03/2026 - 03:00 AM",
+          "author": "kathryn.palmer@insidehighered.com"
+        },
+        {
+          "id": "d7ae19e09778918e",
+          "title": "What Next for a Shrinking Sector?",
+          "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/03/what-next-shrinking-sector",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "Accepting early that change must happen could spell life or death for a college.",
+          "author": "sara.custer@insidehighered.com"
+        },
+        {
+          "id": "a49635d9d8b37b91",
+          "title": "The Legal Battle to Reveal Universities’ Foreign Funders",
+          "url": "https://www.insidehighered.com/news/global/us-colleges-world/2026/12/03/legal-battle-reveal-universities-foreign-funders",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "The Education Department told institutions for years that it wouldn’t release their major overseas donors’ names. After the agency changed its mind, court battles erupted.",
+          "author": "Ryan Quinn"
+        },
+        {
+          "id": "691bb58c0bd40512",
+          "title": "Late Fall Brings Cuts and Buyouts",
+          "url": "https://www.insidehighered.com/news/business/cost-cutting/2026/12/03/late-fall-brings-cuts-and-buyouts",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "Colleges announced cost-cutting moves in November that include layoffs, buyouts and outsourcing campus services. Many institutions are making cuts to address deficits.",
+          "author": "Josh Moody"
+        },
+        {
+          "id": "8923976262113f7d",
+          "title": "Bellarmine Drops Push to Remove Racial Criteria From Dead Donors’ Scholarships",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/03/bellarmine-drops-push-end-racial-criteria-scholarships",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "Byline(s) Ryan Quinn Bellarmine Drops Push to Remove Racial Criteria From Dead Donors’ Scholarships Ryan Quinn Thu, 12/03/2026 - 03:00 AM",
+          "author": "Ryan Quinn"
+        },
+        {
+          "id": "6db39e8edc6d5cfc",
+          "title": "Accreditors Can Help Solve the Transfer Credit Problem",
+          "url": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/03/accreditors-can-do-more-enforce-new-regulations",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "Accreditors can do more than enforce the new regulations.",
+          "author": "quintina.barnett-gallion@sova.org"
+        },
+        {
+          "id": "050c0f1878291e98",
+          "title": "Rowan University Revives MLK Day Breakfast for One More Year",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/03/rowan-university-revives-mlk-day-breakfast-one-more-year",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "Byline(s) Sara Weissman Rowan University Revives MLK Day Breakfast for One More Year Sara Weissman Thu, 12/03/2026 - 03:00 AM",
+          "author": "Sara Weissman"
+        },
+        {
+          "id": "7fb498cfd9e3cff7",
+          "title": "How Philanthropy Can Fill the Student Loan Gap",
+          "url": "https://www.insidehighered.com/opinion/views/2026/12/03/how-philanthropy-can-fill-student-loan-gap-opinion",
+          "published": "2026-12-03T08:00:00.000Z",
+          "summary": "With new federal loan caps in place, interest-free loan programs merit more attention.",
+          "author": "Elizabeth Redden"
+        }
+      ]
+    }
+  ]
+}

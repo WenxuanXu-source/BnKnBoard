@@ -1,0 +1,922 @@
+{
+  "id": "cambridge-early-china",
+  "title": "負笈劍橋：早期中國研究 MPhil 申請彙編",
+  "subtitle": "政策、課程、師資、三一學院、北大交換與胡司德",
+  "summary": "從項目正名、2027 入學截止日、北大—三一交換項目的資助邏輯、課程結構、學費與獎學金，到三一學院的住宿現實、胡司德（Roel Sterckx）的教學與指導，逐一核對官方頁面，附全部來源。",
+  "updated": "2026-12-04",
+  "asOf": "2026-12-04",
+  "reading": "約 30 分鐘",
+  "tags": ["升學", "劍橋", "早期中國", "漢學"],
+  "note": "本文為個人申請研究整理，非劍橋大學官方文件；費率、日期與開課安排以遞交申請前的官方頁面為準。",
+  "blocks": [
+    {
+      "type": "callout",
+      "label": "編者按",
+      "body": [
+        "先說最重要的一句：劍橋沒有獨立名為「早期中國」的 MPhil。所謂早期中國方向，正式歸屬是 MPhil in Asian and Middle Eastern Studies (Chinese Studies) 的 Pre-Modern 分流，核心是一篇名為 Early China, specified topic 的 paper。[[s:cam-mphil-study]]",
+        "2027 入學的課程 funding 截止日為 2026-12-08（英國時間 23:59）。若你要爭取大學、Gates、Cambridge Trust 或學院獎學金，這一天是真正的第一道死線；正式申請截止雖在 2027-05-13，但屆時主要獎學金多已截止。[[s:cam-mphil-finance]] [[s:cam-deadlines]]",
+        "若你走的是北大（人文學部／燕京學堂）與三一學院的碩士交換項目，資助由三一另行提供，2026-12-08 不是你的獎學金生死線；但劍橋 MPhil 仍須獨立申請並獲錄取，通知亦要求及早遞交。詳見第二節末。[[s:pku-trinity-2027]]",
+        "本文以官方頁面為據，逐條附註來源；官方未公開或需校內登入者，一律標明「待確認」，不以推測補足。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "先說結論"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**項目正名**：申請的是 MPhil in Asian and Middle Eastern Studies (Chinese Studies)（代碼 AMAMMPCHS，十一個月授課式），在 Pre-Modern 分流中選修 Early China, specified topic 與 Classical and Literary Chinese Texts。[[s:cam-mphil]] [[s:cam-mphil-study]]",
+        "**另一條路**：MPhil by Research（AMAMMPCHR，十二個月）只寫 25,000 字論文，適合已有明確文本題目、無需再上方法課者。[[s:cam-mphilr]]",
+        "**日期**：2026-09-09 開放；2026-12-08 課程 funding 截止；2027-01-06 第二輪大學 funding；2027-05-13 正式截止；2027-10-01 開學。[[s:cam-mphil-finance]] [[s:cam-deadlines]]",
+        "**北大—三一交換**：北大與三一設有碩士交換項目，2027 入學的校內申請已於 2026-11-27 10:00 截止；入選且獲劍橋 MPhil 錄取後，三一提供一年學費、三一生活費（按劍橋最低標準）與一張英國—北京往返機票。此資助不經劍橋中央獎學金競爭。[[s:pku-trinity-2027]]",
+        "**費用**：2027/28 海外生 UCF £41,332；生活費 £18,975（授課式十一個月）或 £20,700（研究式十二個月）；申請費 £85。[[s:cam-mphil-finance]] [[s:cam-mphilr-finance]] [[s:cam-appfee]]",
+        "**錄取**：學術錄取由 AMES 的 Degree Committee 決定，學院不參與學術評審；學院志願最多兩個，獲 offer 前可改一次，入學後一般不能轉院。[[s:cam-mphil]] [[s:cam-colleges]]",
+        "**三一學院**：官方明載「少於 25% 以 Trinity 為第一志願的 offer-holder 獲分配」；2025-26 有 301 名研究生、250 間單人房，2026/27 月租 £614–£966。[[s:cam-college-listing]]",
+        "**胡司德**：李約瑟中國歷史、科學與文明講席教授，Clare College 院士；頁面明言可指導 MPhil 與 PhD，歡迎周至漢的思想與文化史題目，且未列休假。[[s:ames-sterckx]] [[s:clare-sterckx]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "一、項目正名：Early China 在哪裡"
+    },
+    {
+      "type": "p",
+      "text": "在劍橋的課程目錄裡，檢索不到一個名為 Early China 的獨立 MPhil。與早期中國最直接相關的，是 Chinese Studies pathway 之下 Pre-Modern Chinese Studies 分流；該分流要求從六篇 paper 中選三篇，其中兩篇與早期中國關係最深：Classical and Literary Chinese Texts（傳世與出土文本、寫本）與 Early China, specified topic。[[s:cam-mphil-study]]"
+    },
+    {
+      "type": "p",
+      "text": "因此，較準確的表述是：MPhil in Asian and Middle Eastern Studies (Chinese Studies)，Pre-Modern 分流，以 Early China 與 Classical and Literary Chinese Texts 為核心，論文做先秦至秦漢題目。官方沒有為「早期中國」指定唯一路線，這是由 paper 組合與論文題目形成的方向。[[s:cam-mphil]] [[s:cam-mphil-study]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "正式名稱", "v": "MPhil in Asian and Middle Eastern Studies (Chinese Studies)[[s:cam-mphil]]" },
+        { "k": "課程代碼", "v": "AMAMMPCHS（授課式）／AMAMMPCHR（研究式）[[s:cam-mphil]] [[s:cam-mphilr]]" },
+        { "k": "時長", "v": "十一個月（授課式）／十二個月（研究式）[[s:cam-mphil]] [[s:cam-mphilr]]" },
+        { "k": "模式", "v": "Taught／Research" },
+        { "k": "分流", "v": "Modern and Contemporary Chinese Studies／Pre-Modern Chinese Studies[[s:cam-mphil-study]]" },
+        { "k": "授予學位", "v": "Master of Philosophy (MPhil)" }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "兩條路線"
+    },
+    {
+      "type": "table",
+      "head": ["項目", "授課式", "研究式"],
+      "rows": [
+        ["正式名稱", "MPhil in AMES (Chinese Studies)", "MPhil in AMES by Research (Chinese Studies)"],
+        ["代碼", "AMAMMPCHS", "AMAMMPCHR"],
+        ["時長", "十一個月", "十二個月"],
+        ["評核", "三篇各 5,000 字 coursework ＋ 15,000 字論文[[s:cam-mphil-study]]", "25,000 字論文 ＋ 口試[[s:cam-mphilr]]"],
+        ["2027/28 海外 UCF", "£41,332[[s:cam-mphil-finance]]", "£41,332[[s:cam-mphilr-finance]]"],
+        ["生活費估算", "£18,975[[s:cam-mphil-finance]]", "£20,700[[s:cam-mphilr-finance]]"],
+        ["合計", "£60,307", "£62,032"]
+      ],
+      "note": "學費與生活費為 2027/28 公布值；UCF 已含學院設施與支援，MPhil 不另收 College fee。[[s:cam-fees]]"
+    },
+    {
+      "type": "p",
+      "text": "選擇的判準不複雜：若你需要 Classical and Literary Chinese Texts 的文本訓練與方法論課程，選授課式；若古漢語與史料能力已足以獨立完成 25,000 字論文，且題目明確，研究式更省時。官方並未規定早期中國必須走哪一條。[[s:cam-mphilr]] [[s:ames-mphil]]"
+    },
+    {
+      "type": "callout",
+      "label": "開課警告",
+      "body": [
+        "官方對 paper 的開設有兩條限制：「papers are usually only offered if there are at least two takers」；「Modules offered vary according to the staff available each academic year and the interests of students」。[[s:cam-mphil-study]]",
+        "這意味著 Early China, specified topic 不保證每年開設。申請前必須向潛在指導教授確認 2027-28 是否開課、由誰教，以及選課人數不足時的替代方案。[[s:cam-mphil-study]] [[s:ames-mphil]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "二、2027 入學時間表"
+    },
+    {
+      "type": "p",
+      "text": "以下日期為課程頁「Dates and deadlines」所載，適用於 Michaelmas 2027、Lent 2028 與 Easter 2028 入學；所有截止時間為英國時間 23:59。AMES 官網亦已標明 2027/8 的 MPhil 與 PhD 申請開放。[[s:cam-mphil-finance]] [[s:cam-deadlines]] [[s:ames-prospective]]"
+    },
+    {
+      "type": "timeline",
+      "items": [
+        { "date": "2026-09-09", "title": "申請開放", "text": "可建立 Applicant Portal 帳戶並開始填表。[[s:cam-mphil-finance]]" },
+        { "date": "2026-10-14", "title": "Gates 美國輪截止", "text": "僅限美國申請人；其他申請人不適用。[[s:gates]]" },
+        { "date": "2026-12-08", "title": "課程 funding 截止", "text": "大學、Faculty、Gates 國際輪、Cambridge Trust 與多數學院獎學金的最後共同期限；推薦信須已上傳。[[s:cam-mphil-finance]]" },
+        { "date": "2027-01-06", "title": "第二輪大學 funding 截止", "text": "錯過 12-08 者的第二次機會，但額度較少。[[s:cam-deadlines]]" },
+        { "date": "2027-05-13", "title": "正式申請截止", "text": "此後原則上關閉；部分課程可能提早額滿。[[s:cam-mphil-finance]]" },
+        { "date": "2027-10-01", "title": "開學", "text": "Michaelmas 2027。[[s:cam-mphil-finance]]" }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "課程頁另註明「Some courses can close early」。對爭取資助者而言，實質死線是 2026-12-08，而非 2027-05-13。[[s:cam-mphil-finance]]"
+    },
+    {
+      "type": "p",
+      "text": "在 funding 截止前遞交的申請按 gathered field 集中評審；截止後遞交者，系方一般在十二週內以 rolling basis 處理。[[s:cam-mphil-apply]]"
+    },
+    {
+      "type": "callout",
+      "label": "時間提醒",
+      "body": [
+        "距離 12-08 只有四天。若尚未遞交，優先次序應是：確定兩位推薦人已收到系統連結並完成上傳、把 research proposal 壓到 600 字、備妥兩份各不超過 3,000 字的 writing sample。[[s:cam-mphil-apply]]",
+        "若你已進入北大—三一交換管道，12-08 的意義從「獎學金死線」變成「MPhil 申請安全目標日」；仍應及早遞交，並向項目主管確認三一 studentship 的申請手續。[[s:pku-trinity-2027]]"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "北大—三一交換項目：另一條資助路線"
+    },
+    {
+      "type": "p",
+      "text": "如果你所說的「體制」是北京大學與劍橋三一學院的碩士研究生交換項目，那麼它確實存在：2017 年秋季起試行，每年至少選派一名北大的人文學部或燕京學堂學生，赴三一進行為期一年的 MPhil 學習。2027 年秋季入學的通知由北大哲學系於 2026-11-16 發布。[[s:pku-trinity-2027]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "派出時間", "v": "2027-10-01 至 2028-09-30[[s:pku-trinity-2027]]" },
+        { "k": "校內申請", "v": "至 2026-11-27（週五）10:00 截止（北京時間）[[s:pku-trinity-2027]]" },
+        { "k": "面試", "v": "12 月初之前另行通知[[s:pku-trinity-2027]]" },
+        { "k": "名額", "v": "推薦候選人 3–4 名，由三一最終確定；每年至少 1 人[[s:pku-trinity-2027]]" },
+        { "k": "資助", "v": "MPhil 一年學費＋三一生活費（按劍橋最低標準）＋英國—北京一張往返機票[[s:pku-trinity-2027]]" },
+        { "k": "生效條件", "v": "先入選項目，並獲劍橋相關 MPhil 錄取；兩者缺一不可[[s:pku-trinity-2027]]" }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "資格不是「哲學系學生」而已：北大人文學部 2025 級、2026 級註冊在讀中國籍非畢業班碩士生，燕京學堂 2025 級、2026 級中國籍碩士生，以及人文學部（含元培學院相關專業）2027 年夏季畢業的中國籍本科生（含已保研者）都可申請；中國籍不含港澳台。在讀碩士或已保研者若入選，須保證順利完成北大碩士學業。[[s:pku-trinity-2027]]"
+    },
+    {
+      "type": "p",
+      "text": "流程是：專家評審組篩選面試名單 → 人文學部評審團面試 → 推薦 3–4 名候選人 → 三一最終確定人選 → 候選人在劍橋研究生院獨立申請 MPhil → 獲院系錄取後，三一獎學金才生效。申請 MPhil 時須註明三一為第一志願，並申請三一的相關獎學金；通知特別提醒，部分 MPhil 的申請截止早於本項目選拔結果公布，為確保成行應及早申請。[[s:pku-trinity-2027]]"
+    },
+    {
+      "type": "callout",
+      "label": "那 2026-12-08 還要管嗎？",
+      "body": [
+        "**如果你已在 2027 管道內**（已於 11-27 前遞交校內申請）：三一的資助是獨立 studentship，不靠劍橋中央獎學金競爭，所以 12-08 不再是你的「獎學金生死線」。但通知要求你獨立完成 MPhil 申請、以三一為第一志願並申請三一獎學金，且部分 MPhil 截止更早；把 12-08 當作「MPhil 申請安全目標日」仍然值得。[[s:pku-trinity-2027]]",
+        "**如果你不在管道內**（錯過 11-27、或不符合資格）：這一屆的校內通道已關閉；12-08 仍是你走普通申請時的 funding 截止日，不能忽略。下一屆（2028 入學）的校內通知大約會在 2027 年 11 月發布。[[s:pku-trinity-2027]]",
+        "**如果任何一環未成**（未入選、三一未最終選中、院系未錄取）：三一資助不生效，12-08 與 2027-01-06 的普通 funding 截止日重新變成關鍵。不要在錄取與資助書面確認前，把所有退路押在交換項目上。[[s:pku-trinity-2027]]"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "對本文的早期中國 MPhil 而言，通知沒有指定具體課程，只說「選擇相應的 MPhil 項目」；Chinese Studies (Early China) 屬 AMES 的人文範疇，理論上在可選範圍內。但三一是學院（college），不是系；學術錄取仍由 AMES 的 Degree Committee 決定，學院只負責 membership 與資助。申請前應向項目主管 Jean Khalfa（jk118@cam.ac.uk）與哲學系吳天岳（wutianyue@pku.edu.cn）書面確認：這個 MPhil 是否在三一交換項目的支持範圍內、三一 studentship 的申請手續，以及是否受 12-08 約束。[[s:pku-trinity-2027]] [[s:cam-colleges]]"
+    },
+    {
+      "type": "h2",
+      "text": "三、課程結構與考核"
+    },
+    {
+      "type": "h3",
+      "text": "兩個分流，三篇 paper"
+    },
+    {
+      "type": "p",
+      "text": "入學後須在 Modern and Contemporary 與 Pre-Modern 之間擇一；經指導教授與授課老師同意，可跨分流選課。Pre-Modern 分流從六篇中選三篇。[[s:cam-mphil-study]]"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Classical and Literary Chinese Texts（傳世與出土文本、寫本）",
+        "Early China, specified topic",
+        "Medieval China, specified topic",
+        "Imperial China（如禮儀與宗教）",
+        "Asia in Theory（須指導教授同意）",
+        "Alternative Paper（可跨系，如 History、Divinity、Anthropology、Development Studies、POLIS）"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Modern 分流則以 Asia in Theory 為必修，另選兩篇，範圍包括現代文學、現代史、人類學、語言學與高階中文閱讀。[[s:cam-mphil-study]]"
+    },
+    {
+      "type": "h3",
+      "text": "評核"
+    },
+    {
+      "type": "table",
+      "head": ["項目", "要求"],
+      "rows": [
+        ["學位論文", "不超過 15,000 字，題目須經 Degree Committee 核准；八月中遞交[[s:cam-mphil-study]]"],
+        ["Coursework", "三篇各 5,000 字，分別對應三篇 paper；可為一篇長文或數篇短文合計[[s:cam-mphil-study]]"],
+        ["考試", "部分高階文本 paper 以考試評核；經 Degree Committee 批准，可以考試替代部分 coursework[[s:cam-mphil-study]]"],
+        ["口試", "考官可選擇舉行 oral examination，非必然[[s:cam-mphil-study]]"],
+        ["教學時數", "每科全學年最少 48 小時[[s:cam-mphil-study]]"],
+        ["論文指導", "最少四小時一對一 supervision；不含 copy-editing 或 proofreading[[s:cam-mphil-study]]"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "若考慮續讀博士，授課式頁面明載：校內 MPhil by Advanced Studies 學生欲升讀 AMES 博士，須取得整體至少 67%，並符合 Degree Committee 的其他要求。[[s:cam-mphil]]"
+    },
+    {
+      "type": "small",
+      "text": "每篇 paper 的書單、授課教師與評核細節，公開頁面未列；AMES 的 paper 資訊頁需校內 Raven 登入，本文無法核實，列為待確認。[[s:ames-paper-info]]"
+    },
+    {
+      "type": "h2",
+      "text": "四、入學要求與申請材料"
+    },
+    {
+      "type": "h3",
+      "text": "學歷門檻"
+    },
+    {
+      "type": "p",
+      "text": "課程要求 High II.i（高等二等一）或同等學歷。對中國本科學歷，大學給出的對照如下。[[s:cam-mphil-requirements]] [[s:cam-intl-quals]]"
+    },
+    {
+      "type": "table",
+      "head": ["劍橋等級", "Group A 院校", "Group B 院校", "其他認可院校"],
+      "rows": [
+        ["2:1", "85% 或 GPA 3.5/4.0", "88% 或 GPA 3.7/4.0", "90% 或 GPA 3.9/4.0"],
+        ["High 2:1", "88% 或 GPA 3.65/4.0", "90% 或 GPA 3.8/4.0", "93% 或 GPA 3.95/4.0"],
+        ["First", "90% 或 GPA 3.8/4.0", "92% 或 GPA 3.9/4.0", "95% 或 GPA 4.0/4.0"]
+      ],
+      "note": "Group A 為大學列出的 985／雙一流名單；Group B 為另一批院校；其餘按「其他認可院校」一欄。數字為官方換算表，個案仍由 Degree Committee 判斷。[[s:cam-intl-quals]]"
+    },
+    {
+      "type": "h3",
+      "text": "英語要求"
+    },
+    {
+      "type": "table",
+      "head": ["考試", "總分", "各項最低"],
+      "rows": [
+        ["IELTS Academic", "7.5", "7.0（聽、說、讀、寫四項）"],
+        ["TOEFL iBT", "110", "25（四項各 25）"]
+      ],
+      "note": "英語成績須於遞交申請時一併上傳。[[s:cam-mphil-requirements]]"
+    },
+    {
+      "type": "h3",
+      "text": "申請材料"
+    },
+    {
+      "type": "table",
+      "head": ["材料", "規格"],
+      "rows": [
+        ["推薦信", "兩封，學術或專業皆可；須於截止前由推薦人上傳"],
+        ["成績單", "本科與碩士完整成績單"],
+        ["CV", "一般一至兩頁"],
+        ["Research proposal", "最多 600 字"],
+        ["Writing samples", "兩份，每份最多 3,000 字；第二份可由 1,500 字 extended proposal 取代"],
+        ["Statement of interest", "1,500 字元"],
+        ["Proposed supervisors", "200 字元"],
+        ["Project title", "250 字元"],
+        ["英語證明", "IELTS／TOEFL 等"],
+        ["AMES language attainments form", "系方指定表格，列出中文讀寫能力"],
+        ["申請費", "£85[[s:cam-appfee]]"]
+      ],
+      "note": "材料規格見課程 How to Apply 頁。[[s:cam-mphil-apply]]"
+    },
+    {
+      "type": "p",
+      "text": "系方明言，未聚焦、且無可識別潛在指導教授的申請處於明顯劣勢；申請人應先以電郵聯絡指導教授，討論題目並確認其指導意願與容量。[[s:cam-mphil-apply]] [[s:ames-mphil]]"
+    },
+    {
+      "type": "p",
+      "text": "入圍者一般以視訊面試。[[s:cam-mphil-apply]]"
+    },
+    {
+      "type": "h2",
+      "text": "五、學費、生活費與獎學金"
+    },
+    {
+      "type": "p",
+      "text": "以課程 Finance 頁的費用計算器查得 2027/28 費率如下。[[s:cam-mphil-finance]] [[s:cam-mphilr-finance]]"
+    },
+    {
+      "type": "table",
+      "head": ["項目", "授課式（十一個月）", "研究式（十二個月）"],
+      "rows": [
+        ["University Composition Fee（海外）", "£41,332", "£41,332"],
+        ["生活費估算", "£18,975", "£20,700"],
+        ["合計（海外）", "£60,307", "£62,032"],
+        ["合計（本地 Home）", "£36,563", "£38,288"]
+      ],
+      "note": "UCF 涵蓋教學、指導與大學／學院設施及支援服務，由學院於學期初代收；MPhil 不另收 College fee。學費每年檢討，遞交前應以 Finance 頁再核。[[s:cam-fees]]"
+    },
+    {
+      "type": "p",
+      "text": "以上不含機票、簽證與 IHS。以海外生、授課式、住 Trinity 估算，年度總支出約 £62,000–£66,000。[[s:cam-mphil-finance]] [[s:cam-college-listing]]"
+    },
+    {
+      "type": "h3",
+      "text": "可申請的獎學金"
+    },
+    {
+      "type": "table",
+      "head": ["獎學金", "金額", "條件與截止"],
+      "rows": [
+        ["北大—三一交換項目（Trinity studentship）", "MPhil 一年學費＋三一生活費（劍橋最低標準）＋英國—北京往返機票", "北大人文學部／燕京學堂校內選拔；2027 入學申請已於 2026-11-27 截止；須獲劍橋 MPhil 錄取；三一為第一志願[[s:pku-trinity-2027]]"],
+        ["Gates Cambridge", "UCF ＋ 生活費 £23,152（2026-27 費率）＋機票、簽證／IHS、學術發展津貼", "非英國籍；MPhil 合資格；國際輪隨課程 funding 截止（2026-12-08），美國輪已於 2026-10-14 截止；須另寫四題並附 Gates 專用推薦[[s:gates]]"],
+        ["Cambridge Trust Masters Studentship (International)", "學費（International rate）", "任何學院；已持有或即將取得碩士／博士者不符資格；以課程申請為準[[s:cambridge-trust-masters]]"],
+        ["Jardine Cambridge Graduate Scholarship", "全額學費＋生活費＋機票＋簽證／IHS＋學術發展", "中國等地申請人；只可在 Trinity、Downing、Magdalene、Peterhouse 持有；先經課程申請初篩[[s:jardine]]"],
+        ["Louis Cha Scholarship（St John's）", "UCF ＋ £20,700／年，最多三年", "1912 年前中國文學、史學、文化；MPhil 或 PhD；必須以 St John's 為第一志願；2027-03-01 前送達學院[[s:stjohns-louischa]]"],
+        ["Trinity Dunlevie King's Hall Studentships", "學費＋UKRI 生活費＋機票", "人文社科碩士；Home 與 Overseas 皆可；須以 Trinity 為第一志願[[s:trin-funding]]"],
+        ["Trinity External Research Studentships", "學費＋UKRI 生活費（MPhil 按比例）＋機票", "MPhil 且有志續讀博士；須已獲 Trinity 錄取；競爭激烈[[s:trin-funding]]"],
+        ["Trinity Tarner Studentship", "學費＋UKRI 生活費＋機票", "科學哲學或科學思想史；MPhil 可；須為 Trinity 成員[[s:trin-funding]]"],
+        ["Trinity Overseas Bursaries", "需求型補助", "已獲 Trinity 錄取的海外研究生[[s:trin-funding]]"]
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "兩個必須先想清楚的取捨",
+      "body": [
+        "Louis Cha 是與早期中國最貼題的獎學金，但它要求 St John's 為第一志願；Trinity 與 St John's 只能選一個放首位。[[s:stjohns-louischa]]",
+        "若你已持有碩士學位，Cambridge Trust 的 Masters Studentship 明文不符資格；Gates 仍可申請。[[s:cambridge-trust-masters]] [[s:gates]]"
+      ]
+    },
+    {
+      "type": "small",
+      "text": "北大—三一交換項目的 studentship 不列入上表的中央競爭，但須先經校內選拔並獲劍橋 MPhil 錄取；2027 入學的校內申請已於 2026-11-27 截止。[[s:pku-trinity-2027]]"
+    },
+    {
+      "type": "small",
+      "text": "已排除：Ogden-TCRS 僅限 Home fee status；GBCET Chinese Student Awards 僅限博士第三年起，明文排除 taught 研究生。[[s:ames-funding]] [[s:gbcc]] CSC 是否涵蓋此 MPhil，未找到劍橋官方頁面確認，列為待確認。"
+    },
+    {
+      "type": "h2",
+      "text": "六、三一學院：現實與住宿"
+    },
+    {
+      "type": "p",
+      "text": "學院與學術錄取是兩件事。學術決定在 AMES 的 Degree Committee；學院只處理 membership、住宿、餐飲、部分獎學金與社群。你可在申請表填最多兩個志願，大學先考慮第一志願，額滿再看第二志願，仍未分配則由大學統籌；獲 offer 前可改一次，入學後一般不能轉院。[[s:cam-colleges]]"
+    },
+    {
+      "type": "p",
+      "text": "Trinity 的官方說明很直接：「Less than 25% of offer-holders selecting this College as their first preference are given membership here.」大學另發布歷年學院分配統計，供比較各院競爭程度。[[s:cam-college-listing]] [[s:cam-college-stats]]"
+    },
+    {
+      "type": "table",
+      "head": ["項目", "數字"],
+      "rows": [
+        ["創立", "1546"],
+        ["Fellows", "195"],
+        ["本科生", "689"],
+        ["研究生", "301（83% 研究型）"],
+        ["國際生比例", "61%"],
+        ["單人房／studio", "250 間（約 50% 獨立衛浴）"],
+        ["2026/27 月租", "£614–£966"],
+        ["研究生住學院比例", "約 70%"],
+        ["第一志願成功率", "少於 25%"]
+      ],
+      "note": "數字取自大學 College listing 的 2025-26 學生統計與 2026/27 住宿資料。[[s:cam-college-listing]]"
+    },
+    {
+      "type": "p",
+      "text": "研究生住宿由主校區與 Burrell's Field 組成；學院對新入學研究生盡可能保證住宿，碩士一般可住全期，博士則一般為首三年。[[s:trin-life]] [[s:trin-accommodation]]"
+    },
+    {
+      "type": "callout",
+      "label": "一個容易弄錯的地名",
+      "body": [
+        "Wychfield 是 Trinity Hall 的宿舍區，不是 Trinity College。Trinity 的兩大研究生住宿點是 Burrell's Field 與主校區；在申請或聯絡信中若提到「希望住 Wychfield」，會顯得對學院不熟。[[s:trin-life]] [[s:trin-accommodation]]"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "志願策略"
+    },
+    {
+      "type": "table",
+      "head": ["策略", "第一志願", "第二志願", "適用"],
+      "rows": [
+        ["Trinity 優先", "Trinity", "住宿與研究生社群良好、競爭較低的學院（如 Clare Hall、Wolfson、St Edmund's、Hughes Hall）", "重視 Trinity 品牌與傳統，接受低於 25% 的成功率，經費靠 Gates、Cambridge Trust、Jardine 或 Trinity 自家獎學金"],
+        ["經費優先", "St John's", "Trinity", "最大化 Louis Cha 機會（UCF ＋ £20,700／年），代價是放棄 Trinity"]
+      ],
+      "note": "Trinity 與 St John's 同屬競爭最激烈的學院；無論哪種策略，都應有被分到第二志願或統籌分配的心理準備。[[s:cam-college-listing]]"
+    },
+    {
+      "type": "h2",
+      "text": "七、胡司德：其人、其學、其課"
+    },
+    {
+      "type": "p",
+      "text": "胡司德（Roel Sterckx），劍橋大學 Joseph Needham Professor of Chinese History, Science and Civilization，屬亞洲與中東研究系（AMES）東亞研究部；Clare College 院士、Director of Studies、International Tutor；2013 年當選英國學術院院士（FBA）。電郵 rs10009@cam.ac.uk。[[s:ames-sterckx]] [[s:clare-sterckx]]"
+    },
+    {
+      "type": "h3",
+      "text": "研究"
+    },
+    {
+      "type": "p",
+      "text": "他的自述範圍是：古典與文學漢語、文獻學；先秦至秦漢文化史，包括生態與農業、博物學、動物研究、飲食文化、禮儀與宗教、經濟與政治思想，以及道德與物質價值的互動。[[s:ames-sterckx]]"
+    },
+    {
+      "type": "p",
+      "text": "若用一句話概括他的問題意識：道德判斷離不開物質實踐。祭品、味道、畜養、肥料、魚塭這些「不入正統思想史」的題材，在他筆下成為理解倫理、政治與宇宙觀的入口。[[s:ames-sterckx]]"
+    },
+    {
+      "type": "h3",
+      "text": "代表作"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "*The Animal and the Daemon in Early China*（SUNY Press, 2002）",
+        "*Food, Sacrifice, and Sagehood in Early China*（Cambridge University Press, 2011）",
+        "*Chinese Thought: From Confucius to Cook Ding*（Penguin, 2019）／北美版 *Ways of Heaven*（Basic Books, 2019）",
+        "合編 *Animals through Chinese History: Earliest Times to 1911*（Cambridge University Press, 2019，Open Access）",
+        "*Thinking Through Agriculture in Early China*（Cambridge University Press，即出）",
+        "2025 年《通報》論文：Fish Farming in Pre-modern China"
+      ]
+    },
+    {
+      "type": "small",
+      "text": "著作清單與即出書目見其 AMES 個人頁；部分中譯本資訊未在官方頁逐一列出，本文不引。[[s:ames-sterckx]]"
+    },
+    {
+      "type": "h3",
+      "text": "開課"
+    },
+    {
+      "type": "table",
+      "head": ["代碼", "科目", "層級"],
+      "rows": [
+        ["C.3", "Literary Chinese, 1", "本科"],
+        ["C.13", "Literary Chinese, 3", "本科"],
+        ["CM8", "Chinese Texts", "MPhil"],
+        ["CM9", "Early China", "MPhil"]
+      ],
+      "note": "科目代碼與名稱見其個人頁。[[s:ames-sterckx]]"
+    },
+    {
+      "type": "p",
+      "text": "CM8 與 CM9 正好對應 MPhil Pre-Modern 分流的文本閱讀與早期中國專題；公開頁面未逐一列出科目代碼與分流 paper 的對應，這一對應屬高可能性推論，選課前仍應向系方確認。[[s:ames-sterckx]] [[s:cam-mphil-study]]"
+    },
+    {
+      "type": "h3",
+      "text": "指導"
+    },
+    {
+      "type": "p",
+      "text": "他的頁面明言可指導碩士與博士，歡迎的題目是「Chinese thought and the cultural history of the pre-imperial and early imperial period (Zhou through Han)」，尤其歡迎探討自然與資源的觀念、禮的角色，以及物質價值如何塑造倫理、哲學與政治思想。[[s:ames-sterckx]]"
+    },
+    {
+      "type": "p",
+      "text": "他亦明言：申請博士者應在入學前具備中高階文言能力；若本科訓練不足或仍需補強文言，應先申請 MPhil。[[s:ames-sterckx]]"
+    },
+    {
+      "type": "p",
+      "text": "近年由他指導完成的博士論文包括甲骨數位整理（2026）、早期詩歌中的鳥（2026）、韓非與明主（2024），可見其指導範圍不止動物與飲食。他亦為 Needham Research Institute 的 Trustee。[[s:ames-sterckx]] [[s:nri-trustees]]"
+    },
+    {
+      "type": "p",
+      "text": "同系已公布的休假名單中沒有他；AMES MPhil 頁列出的 2027-28 休假安排未見 Sterckx。[[s:ames-mphil]]"
+    },
+    {
+      "type": "callout",
+      "label": "Louis Cha 的線索",
+      "body": [
+        "他在個人頁面直接點名 Louis Cha Scholarship，並註明須以 St John's College 為第一志願。這不是系方獎學金，而是學院獎學金；若你希望他指導又需要這筆資助，學院志願就要填 St John's，而非 Trinity。[[s:ames-sterckx]] [[s:stjohns-louischa]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "八、我能不能上他的課？"
+    },
+    {
+      "type": "p",
+      "text": "答案取決於你的身分。[[s:ames-sterckx]] [[s:cam-mphil-study]]"
+    },
+    {
+      "type": "table",
+      "head": ["情境", "能否上課", "說明"],
+      "rows": [
+        ["已獲 AMES MPhil（Chinese Studies）錄取", "可以，但取決於開班", "可修 CM8 Chinese Texts 與 CM9 Early China；paper 通常須至少兩人選修，且隨師資與學生興趣變動[[s:ames-sterckx]] [[s:cam-mphil-study]]"],
+        ["已獲劍橋 BA Chinese Studies 錄取", "可以", "他講授 C.3 與 C.13 文學中文[[s:ames-sterckx]]"],
+        ["未註冊的校外人士想旁聽", "無公開制度", "劍橋沒有公開的 audit 規則；須個別向系方或他本人請求，不保證"],
+        ["公眾講座", "可以", "NRI Friday Seminars 官網明言 All welcome[[s:nri-seminars]]"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "至於請他指導：頁面明言 available to supervise masters students 與 doctoral students，所以制度上沒有障礙；真正的變數是 2027-28 的 supervising capacity 與你的題目契合度。系方要求申請前先聯絡潛在指導教授，討論研究計劃並確認意願與容量。[[s:ames-sterckx]] [[s:ames-mphil]]"
+    },
+    {
+      "type": "callout",
+      "label": "2027-28 的指導人力",
+      "body": [
+        "AMES MPhil 頁列有部分教師的休假安排（例如 Inwood 於 2027-10 至 2028-04），名單中沒有 Sterckx。[[s:ames-mphil]]",
+        "若你的題目落在先秦至秦漢，實際可選的主要是 Sterckx 與 Ling Zhang（古典漢語與中古中國）；Ganany 的研究在晚期帝國，不適合早期中國。[[s:ames-people]]",
+        "這使「先寫信確認容量」不只是禮貌，而是申請成敗的關鍵一步。[[s:ames-mphil]]"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "第一封信怎麼寫"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "主旨清楚：Prospective MPhil applicant (Early China) — 你的姓名。",
+        "一頁 CV，附 300 字題目摘要：時段、材料、問題、方法。",
+        "問三件事：2027-28 是否仍有指導容量；Early China, specified topic 是否開設、由誰教；可否先看書單與評核方式。",
+        "同時知會 gpa@ames.cam.ac.uk 詢問程序問題，但不以系辦代替與導師的聯繫。[[s:ames-mphil]]"
+      ]
+    },
+    {
+      "type": "small",
+      "text": "Ling Zhang 電郵 lz231@cam.ac.uk；系方研究生事務 gpa@ames.cam.ac.uk。資料以官方頁面為準。[[s:ames-people]] [[s:ames-mphil]]"
+    },
+    {
+      "type": "h2",
+      "text": "九、其他師資與研究資源"
+    },
+    {
+      "type": "p",
+      "text": "除 Sterckx 外，系內與早期中國最接近的是 Ling Zhang（University Associate Professor in Classical Chinese and Middle Period China），研究涉及政治經濟、科學技術、環境與生態、知識體系，歡迎前現代中國的研究生。[[s:ames-people]]"
+    },
+    {
+      "type": "p",
+      "text": "Noga Ganany 研究明清文學與宗教，適合晚期帝國題目，不宜作為早期中國的主指導。[[s:ames-people]]"
+    },
+    {
+      "type": "p",
+      "text": "早期中國的跨學科資源，核心在 Needham Research Institute（NRI）。現任所長梅建軍（Jianjun Mei）是考古冶金學家，專長早期中國冶金與中西交流；NRI 藏有東亞科學史圖書館，每週五下午的 Friday Seminars 對外開放。[[s:nri]] [[s:nri-staff]] [[s:nri-seminars]]"
+    },
+    {
+      "type": "p",
+      "text": "劍橋大學圖書館中文部是中國以外最重要的中文館藏之一，含甲骨（包括 Hopkins 舊藏八百餘片）、Wade Collection、逾三十五萬種印刷專著，並設有中文研究 LibGuide。[[s:cul-chinese]]"
+    },
+    {
+      "type": "p",
+      "text": "亞洲與中東研究系圖書館學期中週一至週五 09:00–18:00 開放。[[s:ames-library]]"
+    },
+    {
+      "type": "h2",
+      "text": "十、行動清單"
+    },
+    {
+      "type": "p",
+      "text": "按時間與優先次序排列。[[s:cam-mphil-finance]] [[s:cam-mphil-apply]]"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**先確認管道**：2027 入學的北大—三一交換項目校內申請已於 2026-11-27 10:00 截止；若你已遞交，現在應在等 12 月初的面試通知，並可開始準備劍橋 MPhil 申請；若未遞交，這一屆校內通道已關閉，12-08 仍是普通申請的 funding 死線。[[s:pku-trinity-2027]]",
+        "**今天**：以電郵聯絡 Sterckx 與 Ling Zhang，附一頁 CV 與 300 字題目摘要，問指導容量、Early China paper 是否開設、可否看書單。",
+        "**2026-12-08 前**：完成並遞交申請；確認兩位推薦人已上傳推薦信；proposal 壓到 600 字；兩份 writing sample 各不超過 3,000 字。",
+        "**同時**：決定學院策略。要 Trinity 就接受低於 25% 的成功率；要 Louis Cha 就把 St John's 放第一志願。[[s:stjohns-louischa]]",
+        "**若英語未達標**：IELTS 7.5（四項 7.0）或 TOEFL 110（四項 25），把考試排進十二月前。[[s:cam-mphil-requirements]]",
+        "**2027-01-06**：若錯過 12-08，這是最後一個主要 funding 截止日。[[s:cam-deadlines]]",
+        "**面試**：一般為視訊，準備五分鐘研究陳述與史料問題。[[s:cam-mphil-apply]]",
+        "**獲 offer 後**：處理 funding 結果、簽證與 IHS、住宿確認。"
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "文件優先次序",
+      "body": [
+        "在時間有限的情況下，最常導致「明明交了卻算逾期」的是推薦信未上傳；其次是 proposal 過長、偏離 600 字限制；第三是 writing sample 與題目脫節。先把這三件事做完，再談潤色。[[s:cam-mphil-apply]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "十一、常見問題"
+    },
+    {
+      "type": "h3",
+      "text": "劍橋有「早期中國 MPhil」嗎？"
+    },
+    {
+      "type": "p",
+      "text": "沒有獨立課程。Early China 是 MPhil in AMES (Chinese Studies) Pre-Modern 分流的一篇 paper；學位名稱仍是 Chinese Studies。[[s:cam-mphil-study]]"
+    },
+    {
+      "type": "h3",
+      "text": "沒有古典漢語基礎，能申請嗎？"
+    },
+    {
+      "type": "p",
+      "text": "課程預設你具備良好的現代中文閱讀能力，古漢語訓練以文本閱讀 paper 的形式提供；若文言基礎不足，應在 proposal 中誠實定位，並在入學前補強。Sterckx 對博士申請者明言：文言不足者應先讀 MPhil。[[s:cam-mphil]] [[s:ames-sterckx]]"
+    },
+    {
+      "type": "h3",
+      "text": "Trinity 與 St John's 怎麼選？"
+    },
+    {
+      "type": "p",
+      "text": "若你把 Trinity 的品牌與傳統放在第一位，選 Trinity，並接受低於 25% 的成功率；若你需要 Louis Cha 的全額資助，選 St John's。兩者不可兼得，因為獎學金要求第一志願。[[s:cam-college-listing]] [[s:stjohns-louischa]]"
+    },
+    {
+      "type": "h3",
+      "text": "可以同時申請授課式與研究式嗎？"
+    },
+    {
+      "type": "p",
+      "text": "可以，但屬兩個課程申請，須分別遞交並分別繳交 £85 申請費。[[s:cam-appfee]]"
+    },
+    {
+      "type": "h3",
+      "text": "何時知道結果？"
+    },
+    {
+      "type": "p",
+      "text": "funding 截止前遞交者按 gathered field 集中評審；截止後遞交者一般在十二週內以 rolling basis 處理。入圍者一般以視訊面試。[[s:cam-mphil-apply]]"
+    },
+    {
+      "type": "h3",
+      "text": "這份彙編是官方建議嗎？"
+    },
+    {
+      "type": "p",
+      "text": "不是。本文是個人申請研究整理，所有事實以文末官方來源為準；制度與費率可能變動，遞交前應再核對課程頁。[[s:cam-mphil]]"
+    },
+    {
+      "type": "h2",
+      "text": "十二、資料核對說明"
+    },
+    {
+      "type": "p",
+      "text": "本文所有來源均於 2026-12-04 查閱。優先採用大學、院系、學院與獎學金機構的官方頁面；第二手資料僅用於交叉印證，不作為關鍵事實的唯一依據。"
+    },
+    {
+      "type": "p",
+      "text": "以下事項官方未公開或需校內登入，文中已標明待確認：每篇 paper 的授課教師、書單與評核細節；Sterckx 與 Ling Zhang 是否允許共同指導；NRI 所長梅建軍能否掛名指導；CSC 是否涵蓋此 MPhil；Trinity Wren Library 是否有中文特藏。"
+    },
+    {
+      "type": "p",
+      "text": "學費與生活費為 2027/28 現行公布值，大學每年檢討；簽證與 IHS 金額依 2027 年政策，本文未計入。[[s:cam-fees]]"
+    },
+    {
+      "type": "small",
+      "text": "本頁為個人編纂，非劍橋大學官方文件。引用時請以所附來源為準。"
+    },
+    {
+      "type": "divider"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cam-mphil",
+      "title": "MPhil in Asian and Middle Eastern Studies (Chinese Studies) — Overview",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchs",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-mphil-study",
+      "title": "MPhil in Asian and Middle Eastern Studies (Chinese Studies) — Study",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchs/study",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-mphil-requirements",
+      "title": "MPhil in Asian and Middle Eastern Studies (Chinese Studies) — Requirements",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchs/requirements",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-mphil-apply",
+      "title": "MPhil in Asian and Middle Eastern Studies (Chinese Studies) — How to Apply",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchs/apply",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-mphil-finance",
+      "title": "MPhil in Asian and Middle Eastern Studies (Chinese Studies) — Finance",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchs/finance",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-mphilr",
+      "title": "MPhil in Asian and Middle Eastern Studies by Research (Chinese Studies)",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchr",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-mphilr-finance",
+      "title": "MPhil in Asian and Middle Eastern Studies by Research (Chinese Studies) — Finance",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchr/finance",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-deadlines",
+      "title": "Application and funding deadlines",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/apply/application-deadlines",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-appfee",
+      "title": "Application fee",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-fees",
+      "title": "Tuition fees and the University Composition Fee",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/finance/fees",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-intl-quals",
+      "title": "International qualifications — China",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/international/international-qualifications",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-colleges",
+      "title": "Colleges and college preferences",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/colleges",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-college-listing",
+      "title": "College listing — Trinity College",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/colleges/college-listing",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cam-college-stats",
+      "title": "Postgraduate College membership statistics",
+      "publisher": "University of Cambridge, Postgraduate Study",
+      "url": "https://www.postgraduate.study.cam.ac.uk/download/pg-college-membership-statistics",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ames-mphil",
+      "title": "Master's degree (MPhil) — AMES",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/study-with-us/postgraduate-study/masters-degree-mphil",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ames-prospective",
+      "title": "Prospective Master's students — AMES",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/postgraduates/prospective-masters-students",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ames-sterckx",
+      "title": "Professor Roel Sterckx FBA",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/people/professor-roel-sterckx-fba",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ames-people",
+      "title": "People — East Asian Studies",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/our-people/people-east-asian-studies",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "clare-sterckx",
+      "title": "Roel Sterckx — Governing Body Fellows",
+      "publisher": "Clare College, Cambridge",
+      "url": "https://www.clare.cam.ac.uk/about/people/master-and-fellowship/governing-body-fellows/roel-sterckx",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "nri",
+      "title": "Needham Research Institute",
+      "publisher": "Needham Research Institute, Cambridge",
+      "url": "https://www.nri.cam.ac.uk/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "nri-staff",
+      "title": "NRI staff",
+      "publisher": "Needham Research Institute, Cambridge",
+      "url": "https://www.nri.cam.ac.uk/staff/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "nri-trustees",
+      "title": "NRI Trustees",
+      "publisher": "Needham Research Institute, Cambridge",
+      "url": "https://www.nri.cam.ac.uk/trustees/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "nri-seminars",
+      "title": "Friday Seminars",
+      "publisher": "Needham Research Institute, Cambridge",
+      "url": "https://www.nri.cam.ac.uk/category/friday-seminars/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cul-chinese",
+      "title": "Chinese collections",
+      "publisher": "Cambridge University Library",
+      "url": "https://www.lib.cam.ac.uk/collections/departments/chinese-collections",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ames-library",
+      "title": "Faculty Library",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/faculty-library",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "stjohns-louischa",
+      "title": "The Louis Cha Scholarship",
+      "publisher": "St John's College, Cambridge",
+      "url": "https://www.joh.cam.ac.uk/apply/financial-support/financial-support-for-postgraduates/the-louis-cha-scholarship",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "cambridge-trust-masters",
+      "title": "Cambridge Masters Studentship (International)",
+      "publisher": "Cambridge Trust",
+      "url": "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gates",
+      "title": "Application timeline and eligibility",
+      "publisher": "Gates Cambridge Scholarship",
+      "url": "https://www.gatescambridge.org/apply/timeline/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "jardine",
+      "title": "Jardine Cambridge Graduate Scholarship",
+      "publisher": "Cambridge Trust",
+      "url": "https://www.cambridgetrust.org/scholarship/jardine-cambridge-graduate-scholarship/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "trin-funding",
+      "title": "Postgraduate funding awards",
+      "publisher": "Trinity College, Cambridge",
+      "url": "https://www.trin.cam.ac.uk/postgraduate/funding-awards/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "trin-life",
+      "title": "Life at Trinity — postgraduates",
+      "publisher": "Trinity College, Cambridge",
+      "url": "https://www.trin.cam.ac.uk/postgraduate/life-at-trinity/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "trin-accommodation",
+      "title": "Accommodation — prospective students",
+      "publisher": "Trinity College, Cambridge",
+      "url": "https://www.trin.cam.ac.uk/accommodation/prospective-students/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ames-paper-info",
+      "title": "Chinese Studies MPhil paper information（需校內登入）",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/chinese-studies-mphil-paper-information",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "ames-funding",
+      "title": "Postgraduate funding — AMES",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/postgraduates/postgraduate-funding",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "gbcc",
+      "title": "GBCET Chinese Student Awards",
+      "publisher": "Great Britain-China Centre",
+      "url": "https://gbcc.org.uk/educational-grants-great-britain-china-educational-trust/",
+      "accessed": "2026-12-04"
+    },
+    {
+      "id": "pku-trinity-2027",
+      "title": "2027年秋季學期劍橋大學三一學院交流項目申請通知",
+      "publisher": "北京大學哲學系",
+      "url": "http://www.phil.pku.edu.cn/xwgg/tzgg/f893df1dcb8a4d328378214c0cba470e.htm",
+      "accessed": "2026-12-04"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-04",
+      "note": "建立子欄目，開始核對官方資料。"
+    },
+    {
+      "date": "2026-12-04",
+      "note": "全文刊出：核對課程結構、2027 入學日期、2027/28 學費、Trinity 統計與胡司德資料；全數來源附查閱日期。"
+    },
+    {
+      "date": "2026-12-04",
+      "note": "補入北大—三一交換項目：核對 2027 入學的校內截止、選拔流程、三一資助範圍，以及其與劍橋 funding 截止日的關係。"
+    }
+  ]
+}

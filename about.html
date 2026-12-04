@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Wenxuan Xu's Board</title>
+  <meta name="description" content="關於 Wenxuan Xu's Board：一份为一人而編的報紙，承接主站 www.wenxuanxu.uk 的設計血脈。">
+  <link rel="canonical" href="https://board.wenxuanxu.uk/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wenxuan Xu's Board">
+  <meta property="og:title" content="About — Wenxuan Xu's Board">
+  <meta property="og:description" content="關於本站與編輯原則。">
+  <meta property="og:url" content="https://board.wenxuanxu.uk/about.html">
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+  <meta name="theme-color" content="#f4efe5">
+  <link rel="stylesheet" href="assets/css/board.css?v=0.1.0">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('wxboard-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <script type="module" src="assets/js/board.js?v=0.1.0"></script>
+</head>
+<body data-page="about" data-root="./">
+  <a class="skip" href="#main">跳至正文</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/favicon/apple-touch-icon.png" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">Wenxuan Xu's Board</span>
+          <span class="brand-domain">board.wenxuanxu.uk</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主導航">
+        <a href="news.html" data-nav="news">News</a>
+        <a href="academic-news.html" data-nav="academic">Academic News</a>
+        <a href="special.html" data-nav="special">Special News</a>
+        <a href="feeds.html" data-nav="feeds">Feeds</a>
+        <a href="about.html" data-nav="about">About</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="切換明暗">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="page-head">
+        <p class="kicker">Colophon</p>
+        <h1>About <span class="zh">關於</span></h1>
+        <p class="standfirst">一人之報。為自己編的紙面：新聞、學術動態，以及肯花時間查清楚的專題。</p>
+        <p class="page-dateline" data-dateline></p>
+      </header>
+
+      <section class="prose-page">
+        <h2>這份報紙</h2>
+        <p><strong>Wenxuan Xu's Board</strong> 是一個私人的閱讀與研究版面。三個版面各司其職：News 收世界要聞；Academic News 收學術動態與早期中國相關的研究訊息；Special News 放長期彙編的專題——不求快，只求把一個題目查到出處，排成可以反覆讀的長文。</p>
+        <p>網址是 <span class="mono">board.wenxuanxu.uk</span>，與主站 <a href="https://www.wenxuanxu.uk" target="_blank" rel="noopener">www.wenxuanxu.uk</a> 同源。牌匾、icon 與色調承接主站，但刻意降一格：暖紙為底，墨色為文，鎏金只作眉批；襯線字排正文，等寬字只做小注。</p>
+
+        <h2>怎麼運作</h2>
+        <ul>
+          <li><strong>RSS 訂閱</strong>：外部報刊與研究機構的 RSS 列在 <code>data/feeds.json</code>，由 GitHub Actions 每三小時抓取一次，緩存標題、摘要與時間；不鏡像全文。</li>
+          <li><strong>編選</strong>：重要條目可以手工寫進 <code>data/news.json</code> 或 <code>data/academic.json</code>，以「編」字標記。</li>
+          <li><strong>專題</strong>：Special News 的子欄目由 <code>data/special/</code> 下的區塊式 JSON 組成，附編號來源。</li>
+          <li><strong>資料</strong>：所有頁面直接讀 JSON，無框架、無資料庫、無構建步驟；倉庫即資料。</li>
+        </ul>
+
+        <h2>編輯原則</h2>
+        <p>一、事實以官方頁面為準，並注明查閱日期；政策、截止日、金額尤其如此。二、每一條重要陳述附來源編號，讀者可以自行核對。三、AI 可以協助搜集與起草，但核對與取捨由編者負責；寧可留白，不急於補齊。四、外部文章只存標題與摘要，著作權歸原刊。</p>
+
+        <h2>設計</h2>
+        <p>紙色取自暖紙，文字用冷墨，眉批用鎏金——與主站同一套根，但這裡更簡、更靜：雙線牌匾、細分割線、襯線正文、等寬小字。icon 沿用主站的像素人像。夜間可切換暗色，選擇只存於本機。</p>
+
+        <h2>私隱</h2>
+        <p>本站不設追蹤、不設 cookies、不載入外部字體與腳本；唯一的本機存儲是主題偏好。RSS 抓取在 GitHub Actions 上完成，讀者瀏覽時不接觸任何第三方。</p>
+
+        <h2>聯絡</h2>
+        <p>信郵：<a href="mailto:bunkenjo@gmail.com">bunkenjo@gmail.com</a>；源碼與資料在 <a href="https://github.com/WenxuanXu-source/BnKnBoard" target="_blank" rel="noopener">GitHub</a>。若發現事實錯誤或連結失效，歡迎來信指出。</p>
+
+        <p class="small">© <span data-year>2026</span> Wenxuan Xu · 建於 GitHub Pages。</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand">
+            <img src="assets/favicon/apple-touch-icon.png" alt="" width="30" height="30">
+            <div>
+              <div class="foot-name">Wenxuan Xu's Board</div>
+              <div class="foot-domain">board.wenxuanxu.uk</div>
+            </div>
+          </div>
+        </div>
+        <div class="foot-col">
+          <h4>版面</h4>
+          <a href="news.html">News</a>
+          <a href="academic-news.html">Academic News</a>
+          <a href="special.html">Special News</a>
+          <a href="feeds.html">Feeds</a>
+        </div>
+        <div class="foot-col">
+          <h4>主站</h4>
+          <a href="https://www.wenxuanxu.uk" target="_blank" rel="noopener">www.wenxuanxu.uk</a>
+          <a href="https://news.wenxuanxu.uk" target="_blank" rel="noopener">news.wenxuanxu.uk</a>
+          <a href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div class="foot-col">
+          <h4>編務</h4>
+          <a href="about.html">關於本站</a>
+          <a href="feeds.html">RSS 訂閱</a>
+          <a href="mailto:bunkenjo@gmail.com">Email</a>
+        </div>
+      </div>
+      <p class="foot-note">© <span data-year>2026</span> Wenxuan Xu · 建於 GitHub Pages · 無追蹤 · 外部文章僅存標題與摘要，全文與著作權歸原刊所有。</p>
+    </div>
+  </footer>
+</body>
+</html>
