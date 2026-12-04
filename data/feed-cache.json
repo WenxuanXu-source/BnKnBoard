@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:11:30.585Z",
+  "generated": "2026-12-04T07:06:41.661Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:18.701Z",
+      "fetched": "2026-12-04T07:06:27.185Z",
       "count": 30,
       "items": [
         {
@@ -22,19 +22,35 @@
           "author": ""
         },
         {
+          "id": "f56ad9d81b70ff35",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T04:38:48.000Z",
+          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+          "author": ""
+        },
+        {
+          "id": "77d35ff677ab6e78",
+          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T03:39:36.000Z",
+          "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+          "author": ""
+        },
+        {
+          "id": "8ab0cbef1984b982",
+          "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T04:22:31.000Z",
+          "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+          "author": ""
+        },
+        {
           "id": "37ef6eb2b5771f02",
           "title": "Carney abandons 2030 climate target as his major projects bill advances",
           "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T01:41:18.000Z",
           "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-          "author": ""
-        },
-        {
-          "id": "d6925e01e7541239",
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:21:29.000Z",
-          "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
           "author": ""
         },
         {
@@ -46,15 +62,15 @@
           "author": ""
         },
         {
-          "id": "1420e26d702a5ae6",
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T19:10:57.000Z",
-          "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+          "id": "148f6e194f6a663c",
+          "title": "New York City to ban fast e-bikes after fatal crashes",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T00:19:25.000Z",
+          "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
           "author": ""
         },
         {
-          "id": "903c456d4221a6e7",
+          "id": "cfe16c4bbe8e3e30",
           "title": "China seeks to regulate relationships between humans and robots",
           "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T18:53:03.000Z",
@@ -62,11 +78,19 @@
           "author": ""
         },
         {
-          "id": "148f6e194f6a663c",
-          "title": "New York City to ban fast e-bikes after fatal crashes",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T00:19:25.000Z",
-          "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+          "id": "0620ff6479bd8a3e",
+          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T19:10:57.000Z",
+          "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+          "author": ""
+        },
+        {
+          "id": "1587c0c7cbb1efe8",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T22:21:29.000Z",
+          "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
           "author": ""
         },
         {
@@ -78,19 +102,19 @@
           "author": ""
         },
         {
+          "id": "44440611e6614692",
+          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T05:10:30.000Z",
+          "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+          "author": ""
+        },
+        {
           "id": "68bc8cf2e98c2992",
           "title": "Tech companies issue urgent call for advanced security over AI threat",
           "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T14:55:41.000Z",
           "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-          "author": ""
-        },
-        {
-          "id": "44440611e6614692",
-          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T00:22:08.000Z",
-          "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
           "author": ""
         },
         {
@@ -206,30 +230,6 @@
           "author": ""
         },
         {
-          "id": "6ecc1752aa2f1a7c",
-          "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T16:57:18.000Z",
-          "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-          "author": ""
-        },
-        {
-          "id": "f1bd1b6264c0ff85",
-          "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-          "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T14:53:53.000Z",
-          "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-          "author": ""
-        },
-        {
-          "id": "6cde322fefd08eab",
-          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T11:04:20.000Z",
-          "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-          "author": ""
-        },
-        {
           "id": "66e74aa82ef87dc2",
           "title": "What we learned from Jensen Huang's tense Senate hearing",
           "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:19.038Z",
+      "fetched": "2026-12-04T07:06:27.520Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,14 @@
           "author": "Angela Giuffrida in Rome"
         },
         {
+          "id": "f79410a96f3d0a6d",
+          "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+          "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+          "published": "2026-12-04T05:24:32.000Z",
+          "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure…",
+          "author": "Associated Press"
+        },
+        {
           "id": "434cef46de2b5561",
           "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
           "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
@@ -339,12 +347,12 @@
           "author": "Mark Brown North of England correspondent"
         },
         {
-          "id": "654897e713d5821b",
-          "title": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry",
-          "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
-          "published": "2026-12-01T17:18:09.000Z",
-          "summary": "Mayor forced to remove displays as prosecutors investigate ‘incompatibility’ between cost and appearance of ornaments Public prosecutors in São Paulo have launched an investigation after residents woke up to find Latin America’s largest city had been decked out in Christmas decor…",
-          "author": "Tom Phillips in Rio de Janeiro"
+          "id": "c506b2bc795bc4e4",
+          "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+          "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+          "published": "2026-12-04T05:24:48.000Z",
+          "summary": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of he…",
+          "author": "Associated Press"
         },
         {
           "id": "971e0ab2093e87e9",
@@ -379,52 +387,60 @@
           "author": "Eva Corlett in Wellington"
         },
         {
-          "id": "70d68cdfa61e3c26",
-          "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-          "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
-          "published": "2026-12-02T06:28:52.000Z",
-          "summary": "Xi knows it will be a major diplomatic coup if he can deliver Donald Trump a meeting with North Korean leader Walking down the sumptuous red carpet in Beijing’s Great Hall of the People, Kim Jong-un beamed as he approached Xi Jinping, China’s leader. The two men, three decades ap…",
-          "author": "Amy Hawkins in Beijing"
+          "id": "be465b2e26a09f56",
+          "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
+          "published": "2026-12-04T05:42:14.000Z",
+          "summary": "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles Get our breaking news email, free app or daily news podcast Australia’s dominant supermarkets, Coles and Woolworths, have spent years playing …",
+          "author": "Jonathan Barrett"
+        },
+        {
+          "id": "0cf40a9729530a51",
+          "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+          "published": "2026-12-04T05:42:12.000Z",
+          "summary": "Birdsville temperature over 44C as parts of coastal NSW register eight to 12 degrees above December average Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email, free app or daily news podcast The temperature has climbed higher than 41C in parts of S…",
+          "author": "Nick Visser and Petra Stock"
+        },
+        {
+          "id": "1f2832ab4a039988",
+          "title": "Man shot dead at suburban Sydney pub",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+          "published": "2026-12-04T04:36:55.000Z",
+          "summary": "Paramedics pronounce man found with gunshot wounds at Canley hotel in Sydney’s south-west dead at the scene Get our breaking news email, free app or daily news podcast A man has been shot dead at a suburban Sydney pub at lunchtime. Emergency services received reports of gunshots …",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "15001f74a15532f7",
+          "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+          "published": "2026-12-04T04:11:09.000Z",
+          "summary": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email, free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030 …",
+          "author": "Penry Buckley NSW state reporter"
         },
         {
           "id": "c1456e61d497e5c4",
           "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
           "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
           "published": "2026-12-04T04:00:22.000Z",
-          "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 A former union adviser to ex-Victorian premier Daniel Andrews has faced questions over his dealings with senior CFMEU organisers. …",
+          "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email, free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews has face…",
           "author": "Australian Associated Press"
         },
         {
-          "id": "c06bc55b7be8b2e0",
-          "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-          "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-          "published": "2026-12-04T03:04:00.000Z",
-          "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email, free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, th…",
-          "author": "Catie McLeod and Jonathan Barrett"
+          "id": "17404e6beb546d6d",
+          "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
+          "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
+          "published": "2026-12-04T05:00:37.000Z",
+          "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in th…",
+          "author": "Angela Giuffrida in Rome"
         },
         {
-          "id": "0cf40a9729530a51",
-          "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-          "published": "2026-12-04T02:14:15.000Z",
-          "summary": "Birdsville temperature over 43C as parts of coastal NSW register eight to 12 degrees above December average Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email, free app or daily news podcast The temperature has climbed higher than 41C in Sydney and…",
-          "author": "Nick Visser"
-        },
-        {
-          "id": "47fdcf5ac0b1018a",
-          "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
-          "published": "2026-12-03T23:53:47.000Z",
-          "summary": "Morton was tasked with improving party’s internal processes but tenure was marred by series of leaks and disputes Get our daily political email, free app or daily news podcast One Nation’s general manager and national treasurer, Kelvin Morton, has resigned from the party less tha…",
-          "author": "Sarah Basford Canales and Tess Ikonomou"
-        },
-        {
-          "id": "d85b8adfad599da9",
-          "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
-          "published": "2026-12-03T14:00:19.000Z",
-          "summary": "Australia declines to make statement at first review conference of Treaty on the Prohibition of Nuclear Weapons at United Nations in New York Get our daily political email, free app or daily news podcast The Australian government is continuing to stall on a global treaty to outla…",
-          "author": "Ben Doherty in New York"
+          "id": "74b5c95d19690b54",
+          "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
+          "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
+          "published": "2026-12-04T05:00:37.000Z",
+          "summary": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US It’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia. Oisín McKnight created the trivia …",
+          "author": "Rory Carroll Ireland correspondent"
         },
         {
           "id": "ba099ace2f6a0a0b",
@@ -449,22 +465,6 @@
           "published": "2026-12-03T19:15:52.000Z",
           "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people…",
           "author": "Dan Sabbagh and Artem Mazhulin"
-        },
-        {
-          "id": "e4c8ecf2b1de901a",
-          "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
-          "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
-          "published": "2026-12-03T17:18:12.000Z",
-          "summary": "Labour politicians decline to nominate Jørgen Watne Frydnes for customary second term, prompting Donald Trump to claim decision ‘proves’ political bias The head of the Nobel peace prize committee has been ousted by politicians from Norway’s governing Labour party in an unpreceden…",
-          "author": "Miranda Bryant Nordic correspondent"
-        },
-        {
-          "id": "99e871eb04f13326",
-          "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-          "published": "2026-12-03T16:57:33.000Z",
-          "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend…",
-          "author": "Jakub Krupa (now and earlier) and Tom Ambrose (earlier)"
         },
         {
           "id": "221207fb58438d94",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:19.433Z",
+      "fetched": "2026-12-04T07:06:27.859Z",
       "count": 30,
       "items": [
         {
@@ -563,7 +563,7 @@
           "id": "f7f255a60e63ae56",
           "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
           "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-          "published": "2026-12-03T17:09:12.000Z",
+          "published": "2026-12-04T06:28:41.000Z",
           "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
           "author": "Raja Abdulrahim"
         },
@@ -632,6 +632,22 @@
           "author": "Carlos Barragán"
         },
         {
+          "id": "f49ccb83b60c6aa0",
+          "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+          "published": "2026-12-04T05:01:14.000Z",
+          "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
+          "author": "Jason Horowitz"
+        },
+        {
+          "id": "0b3f9be7f4a84200",
+          "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+          "published": "2026-12-04T05:01:07.000Z",
+          "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+          "author": "Ben Hubbard and Elif Ince"
+        },
+        {
           "id": "400d2fdab479146c",
           "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
           "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
@@ -643,7 +659,7 @@
           "id": "ccd34a6304122eca",
           "title": "Prepping Goes Mainstream",
           "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
-          "published": "2026-12-03T20:40:35.000Z",
+          "published": "2026-12-04T05:36:48.000Z",
           "summary": "It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.",
           "author": "Katrin Bennhold"
         },
@@ -742,22 +758,6 @@
           "published": "2026-12-02T18:56:34.000Z",
           "summary": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
           "author": "Amelia Nierenberg and Egill Bjarnason"
-        },
-        {
-          "id": "3ab3abba3ee6c35b",
-          "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-          "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-          "published": "2026-12-02T20:58:12.000Z",
-          "summary": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
-          "author": "Ruth Maclean"
-        },
-        {
-          "id": "d8555ed9e2af0a1b",
-          "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-          "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-          "published": "2026-12-02T16:28:19.000Z",
-          "summary": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
-          "author": "Ian Austen"
         }
       ]
     },
@@ -769,9 +769,17 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:19.872Z",
+      "fetched": "2026-12-04T07:06:28.310Z",
       "count": 30,
       "items": [
+        {
+          "id": "f22385f75e0797d1",
+          "title": "A rare runaway pulsar hurtles away from home",
+          "url": "https://www.nature.com/articles/d41586-026-03915-1",
+          "published": "2026-12-04T00:00:00.000Z",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+          "author": ""
+        },
         {
           "id": "e11a8ae27f32e4fb",
           "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
@@ -1003,14 +1011,6 @@
           "published": "2026-12-02T00:00:00.000Z",
           "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03868-5 The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect resulting from a reduction in methane emissions, explaining about 3% of current anthropogenic g…",
           "author": ""
-        },
-        {
-          "id": "e3ede7cb3760767a",
-          "title": "Chemical bonds essential to life formed abiotically in ancient celestial bodies",
-          "url": "https://www.nature.com/articles/d41586-026-03611-0",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03611-0 The discovery of simple compounds, known as phosphoesters, in samples collected from an asteroid has far‑reaching implications for the origin of life.",
-          "author": "Valentine Megevand"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:20.803Z",
+      "fetched": "2026-12-04T07:06:28.681Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:25.710Z",
+      "fetched": "2026-12-04T07:06:36.261Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:26.770Z",
+      "fetched": "2026-12-04T07:06:37.149Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:27.272Z",
+      "fetched": "2026-12-04T07:06:37.507Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:29.970Z",
+      "fetched": "2026-12-04T07:06:41.075Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T04:11:30.335Z",
+      "fetched": "2026-12-04T07:06:41.410Z",
       "count": 10,
       "items": [
         {
