@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T00:30:03.484Z",
+  "generated": "2026-12-04T04:11:30.585Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:50.856Z",
+      "fetched": "2026-12-04T04:11:18.701Z",
       "count": 30,
       "items": [
         {
@@ -25,7 +25,7 @@
           "id": "37ef6eb2b5771f02",
           "title": "Carney abandons 2030 climate target as his major projects bill advances",
           "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:01:10.000Z",
+          "published": "2026-12-04T01:41:18.000Z",
           "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
           "author": ""
         },
@@ -38,19 +38,19 @@
           "author": ""
         },
         {
+          "id": "1c13ae15cbc7566c",
+          "title": "Number of billionaires hits record high, banking giant says",
+          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T01:51:56.000Z",
+          "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+          "author": ""
+        },
+        {
           "id": "1420e26d702a5ae6",
           "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
           "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T19:10:57.000Z",
           "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-          "author": ""
-        },
-        {
-          "id": "2ebd9c40123245b1",
-          "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T18:50:25.000Z",
-          "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
           "author": ""
         },
         {
@@ -62,7 +62,15 @@
           "author": ""
         },
         {
-          "id": "d3ef9cb6556ae7ab",
+          "id": "148f6e194f6a663c",
+          "title": "New York City to ban fast e-bikes after fatal crashes",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T00:19:25.000Z",
+          "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+          "author": ""
+        },
+        {
+          "id": "6878703ccaee6ad7",
           "title": "Race to form new Israeli governing coalition hit by ultimatum",
           "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T13:51:18.000Z",
@@ -75,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T14:55:41.000Z",
           "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+          "author": ""
+        },
+        {
+          "id": "44440611e6614692",
+          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T00:22:08.000Z",
+          "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
           "author": ""
         },
         {
@@ -91,6 +107,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T09:49:12.000Z",
           "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+          "author": ""
+        },
+        {
+          "id": "9f669535944d357a",
+          "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T18:50:25.000Z",
+          "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
           "author": ""
         },
         {
@@ -206,27 +230,11 @@
           "author": ""
         },
         {
-          "id": "76b35b15999a7791",
-          "title": "North Korea and China pledged closer ties in Kim's first state visit",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T05:04:02.000Z",
-          "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-          "author": ""
-        },
-        {
-          "id": "11d00c241d553410",
-          "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T17:17:36.000Z",
-          "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
-          "author": ""
-        },
-        {
-          "id": "20127ba4ccaedf15",
-          "title": "Two children and police officer killed by man in New Jersey",
-          "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T16:11:27.000Z",
-          "summary": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+          "id": "66e74aa82ef87dc2",
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T22:57:43.000Z",
+          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
           "author": ""
         },
         {
@@ -238,19 +246,11 @@
           "author": ""
         },
         {
-          "id": "b8fc6d73d2ce95fe",
-          "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-          "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T13:58:20.000Z",
-          "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-          "author": ""
-        },
-        {
-          "id": "fbaf0a64b8d8ecd1",
-          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-          "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T05:11:47.000Z",
-          "summary": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+          "id": "188918cb6851e87d",
+          "title": "How El Niño is impacting global weather",
+          "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T18:02:08.000Z",
+          "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
           "author": ""
         }
       ]
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:51.228Z",
+      "fetched": "2026-12-04T04:11:19.038Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,30 @@
           "author": "Amy Hawkins in Beijing"
         },
         {
+          "id": "c1456e61d497e5c4",
+          "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+          "published": "2026-12-04T04:00:22.000Z",
+          "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 A former union adviser to ex-Victorian premier Daniel Andrews has faced questions over his dealings with senior CFMEU organisers. …",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "c06bc55b7be8b2e0",
+          "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+          "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+          "published": "2026-12-04T03:04:00.000Z",
+          "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email, free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, th…",
+          "author": "Catie McLeod and Jonathan Barrett"
+        },
+        {
+          "id": "0cf40a9729530a51",
+          "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+          "published": "2026-12-04T02:14:15.000Z",
+          "summary": "Birdsville temperature over 43C as parts of coastal NSW register eight to 12 degrees above December average Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email, free app or daily news podcast The temperature has climbed higher than 41C in Sydney and…",
+          "author": "Nick Visser"
+        },
+        {
           "id": "47fdcf5ac0b1018a",
           "title": "One Nation’s controversial general manager Kelvin Morton resigns, ‘effective immediately’",
           "url": "https://www.theguardian.com/australia-news/2026/dec/03/one-nation-general-manager-kelvin-morton-resigns-effective-immediately-ntwnfb",
@@ -395,36 +419,12 @@
           "author": "Sarah Basford Canales and Tess Ikonomou"
         },
         {
-          "id": "c06bc55b7be8b2e0",
-          "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
-          "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
-          "published": "2026-12-03T23:46:37.000Z",
-          "summary": "Finding delivers blow to country’s largest supermarket chain after concluding it contravened consumer law Get our breaking news email, free app or daily news podcast Woolworths misled Australian shoppers by promoting illusory “Prices Dropped” discounts on common grocery items, th…",
-          "author": "Catie McLeod and Jonathan Barrett"
-        },
-        {
           "id": "d85b8adfad599da9",
           "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
           "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
           "published": "2026-12-03T14:00:19.000Z",
           "summary": "Australia declines to make statement at first review conference of Treaty on the Prohibition of Nuclear Weapons at United Nations in New York Get our daily political email, free app or daily news podcast The Australian government is continuing to stall on a global treaty to outla…",
           "author": "Ben Doherty in New York"
-        },
-        {
-          "id": "d70021771100b64b",
-          "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-          "published": "2026-12-03T14:00:18.000Z",
-          "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email, free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with r…",
-          "author": "Josh Butler"
-        },
-        {
-          "id": "c401a12d399fd1f3",
-          "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
-          "published": "2026-12-03T13:01:51.000Z",
-          "summary": "Online safety commissioner says abusive behaviour is disturbing and has no place in Australian workplaces – yet only 15% of incidents are reported Get our breaking news email, free app or daily news podcast Workers who have been spied on by their bosses via cameras, or harassed b…",
-          "author": "Josh Taylor Technology reporter"
         },
         {
           "id": "ba099ace2f6a0a0b",
@@ -516,22 +516,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:51.585Z",
+      "fetched": "2026-12-04T04:11:19.433Z",
       "count": 30,
       "items": [
         {
           "id": "91a2166b93ee6489",
           "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
           "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-          "published": "2026-12-03T13:48:12.000Z",
+          "published": "2026-12-03T13:48:13.000Z",
           "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
           "author": "Constant Méheut and Olha Konovalova"
         },
         {
           "id": "01a71e1dc4042b41",
-          "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+          "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
           "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-          "published": "2026-12-03T19:57:54.000Z",
+          "published": "2026-12-04T02:36:54.000Z",
           "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
           "author": "Julie Turkewitz"
         },
@@ -547,7 +547,7 @@
           "id": "b9ad4cfcb829aafe",
           "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
           "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-          "published": "2026-12-03T21:02:44.000Z",
+          "published": "2026-12-03T21:02:45.000Z",
           "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
           "author": "Isabel Kershner"
         },
@@ -579,7 +579,7 @@
           "id": "faf563cb75ad2335",
           "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
           "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-          "published": "2026-12-03T17:55:38.000Z",
+          "published": "2026-12-03T17:55:39.000Z",
           "summary": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
           "author": "Javier C. Hernández and Hisako Ueno"
         },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:51.914Z",
+      "fetched": "2026-12-04T04:11:19.872Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:52.503Z",
+      "fetched": "2026-12-04T04:11:20.803Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:57.358Z",
+      "fetched": "2026-12-04T04:11:25.710Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:58.636Z",
+      "fetched": "2026-12-04T04:11:26.770Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:29:59.002Z",
+      "fetched": "2026-12-04T04:11:27.272Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:30:02.876Z",
+      "fetched": "2026-12-04T04:11:29.970Z",
       "count": 10,
       "items": [
         {
@@ -1455,9 +1455,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T00:30:03.234Z",
+      "fetched": "2026-12-04T04:11:30.335Z",
       "count": 10,
       "items": [
+        {
+          "id": "cef5fe61efbe2f7d",
+          "title": "Law School Accreditation Decision Poses Threat to Veterans, Experts Say",
+          "url": "https://www.insidehighered.com/news/government/2026/12/03/aba-accreditation-decision-could-hurt-student-veterans",
+          "published": "2026-12-04T01:11:00.000Z",
+          "summary": "The GI Bill can only be used at law schools approved by a federally recognized accreditor. If Trump officials follow through with a plan to strip recognition from the ABA’s accrediting arm, that means no law schools will be eligible.",
+          "author": "jessica.blake@insidehighered.com"
+        },
         {
           "id": "23b1196515e690d1",
           "title": "The State of the College Student Experience",
@@ -1529,14 +1537,6 @@
           "published": "2026-12-03T08:00:00.000Z",
           "summary": "Byline(s) Sara Weissman Rowan University Revives MLK Day Breakfast for One More Year Sara Weissman Thu, 12/03/2026 - 03:00 AM",
           "author": "Sara Weissman"
-        },
-        {
-          "id": "7fb498cfd9e3cff7",
-          "title": "How Philanthropy Can Fill the Student Loan Gap",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/03/how-philanthropy-can-fill-student-loan-gap-opinion",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "With new federal loan caps in place, interest-free loan programs merit more attention.",
-          "author": "Elizabeth Redden"
         }
       ]
     }
