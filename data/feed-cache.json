@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T18:57:28.127Z",
+  "generated": "2026-12-04T21:46:26.371Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:17.466Z",
+      "fetched": "2026-12-04T21:46:16.455Z",
       "count": 30,
       "items": [
         {
@@ -25,7 +25,7 @@
           "id": "682150d63f632a6b",
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:24:10.000Z",
+          "published": "2026-12-04T21:13:36.000Z",
           "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
           "author": ""
         },
@@ -33,16 +33,16 @@
           "id": "cb58767dc8313087",
           "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
           "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:54:42.000Z",
-          "summary": "Trump's former national security adviser is sentenced to six months in prison.",
+          "published": "2026-12-04T20:13:49.000Z",
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
           "author": ""
         },
         {
-          "id": "f56ad9d81b70ff35",
-          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T04:38:48.000Z",
-          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+          "id": "8f79d3fe6fb234b5",
+          "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+          "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T19:02:19.000Z",
+          "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
           "author": ""
         },
         {
@@ -57,7 +57,7 @@
           "id": "3ce196133337f692",
           "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
           "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:33:59.000Z",
+          "published": "2026-12-04T21:14:42.000Z",
           "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
           "author": ""
         },
@@ -70,11 +70,11 @@
           "author": ""
         },
         {
-          "id": "8feabc33f7fa88a9",
-          "title": "Second US judge blocks Trump's plan to build giant arch",
-          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:05:34.000Z",
-          "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+          "id": "7237d88ccdb758fb",
+          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T20:54:46.000Z",
+          "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
           "author": ""
         },
         {
@@ -83,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T14:59:42.000Z",
           "summary": "Economists had expected the economy to add 90,000 in the month.",
+          "author": ""
+        },
+        {
+          "id": "5eeff91837b1b271",
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T21:35:48.000Z",
+          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
           "author": ""
         },
         {
@@ -105,7 +113,7 @@
           "id": "abb75b51258fedb9",
           "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T12:00:42.000Z",
+          "published": "2026-12-04T21:32:30.000Z",
           "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
           "author": ""
         },
@@ -123,6 +131,22 @@
           "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T13:26:00.000Z",
           "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+          "author": ""
+        },
+        {
+          "id": "8feabc33f7fa88a9",
+          "title": "Second US judge blocks Trump's plan to build giant arch",
+          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T14:05:34.000Z",
+          "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+          "author": ""
+        },
+        {
+          "id": "c5baff836f45126f",
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T21:00:52.000Z",
+          "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
           "author": ""
         },
         {
@@ -190,22 +214,6 @@
           "author": ""
         },
         {
-          "id": "68bc8cf2e98c2992",
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T14:55:41.000Z",
-          "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-          "author": ""
-        },
-        {
-          "id": "8b1c1cddf7b307a5",
-          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T16:46:35.000Z",
-          "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-          "author": ""
-        },
-        {
           "id": "5a8e0d6308b938f0",
           "title": "How deadly riots in Indonesia's Papua region unfolded",
           "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
@@ -244,14 +252,6 @@
           "published": "2026-12-03T22:57:43.000Z",
           "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
           "author": ""
-        },
-        {
-          "id": "55d6b0fa9e814929",
-          "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-          "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:59:13.000Z",
-          "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:17.785Z",
+      "fetched": "2026-12-04T21:46:16.803Z",
       "count": 30,
       "items": [
         {
@@ -308,11 +308,11 @@
         },
         {
           "id": "7eb60f2afc5eca5d",
-          "title": "Thousands flock to shipwreck off Cuban coast in search of washed-up goods",
+          "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
           "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
           "published": "2026-12-04T18:38:47.000Z",
-          "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along beach after cargo ship sank in storm Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to beer cans, Marlboro cigarettes and re…",
-          "author": "Dave Sherwood, Reuters"
+          "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and…",
+          "author": "Reuters"
         },
         {
           "id": "1d0ab31c2deb1738",
@@ -427,8 +427,16 @@
           "author": "Penry Buckley NSW state reporter"
         },
         {
+          "id": "c31c0509203c0fd8",
+          "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+          "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+          "published": "2026-12-04T19:14:04.000Z",
+          "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity C…",
+          "author": "Jess Cartner-Morley in Dublin"
+        },
+        {
           "id": "484962c0c831d35c",
-          "title": "Burnham and Macron rebuke Russia for ‘crude disinformation’ over supposed Kaliningrad plot",
+          "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
           "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
           "published": "2026-12-04T18:49:14.000Z",
           "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supp…",
@@ -439,7 +447,7 @@
           "title": "Girl dies after incident on small boat trying to cross Channel",
           "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
           "published": "2026-12-04T18:08:58.000Z",
-          "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment onboar…",
+          "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment on boa…",
           "author": "Priya Bharadia"
         },
         {
@@ -457,14 +465,6 @@
           "published": "2026-12-04T16:07:39.000Z",
           "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny ⁠Novgorod region, emergency services have said. The emergency situations ‌ministry sai…",
           "author": "Jason Burke and agencies"
-        },
-        {
-          "id": "4b006b0393e44570",
-          "title": "Russia threatens Britain, France with ‘retaliatory actions’ over false transcript of Burnham and Macron call – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-          "published": "2026-12-04T15:53:09.000Z",
-          "summary": "This blog is now closed Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot again in the next hour as they will be holding a press conference in Paris. We will bring you that when…",
-          "author": "Jakub Krupa"
         },
         {
           "id": "4cd3f04cdd7804a6",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:18.140Z",
+      "fetched": "2026-12-04T21:46:17.123Z",
       "count": 30,
       "items": [
         {
@@ -547,8 +547,8 @@
           "id": "a1d9912cc9acd2d4",
           "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
           "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-          "published": "2026-12-04T17:37:19.000Z",
-          "summary": "A small plane dropped papers over the Cuban capital calling for the fall of the government, just as the Trump administration has sought to topple the country's leadership.",
+          "published": "2026-12-04T19:17:46.000Z",
+          "summary": "A small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans in the humanitarian crisis.",
           "author": "Jack Nicas and Diana Karla Hernández"
         },
         {
@@ -632,10 +632,18 @@
           "author": "Isabel Kershner"
         },
         {
+          "id": "1256fc6ca7383382",
+          "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+          "published": "2026-12-04T21:12:43.000Z",
+          "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+          "author": "Michael Levenson"
+        },
+        {
           "id": "f4e848f34bf739b5",
           "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
-          "published": "2026-12-04T18:43:51.000Z",
+          "published": "2026-12-04T20:17:51.000Z",
           "summary": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
           "author": "Tung Ngo and Karla Adam"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-02T21:31:22.000Z",
           "summary": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
           "author": "Matthew Mpoke Bigg and Vivian Nereim"
-        },
-        {
-          "id": "de204545e498f6bd",
-          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-          "published": "2026-12-03T17:34:19.000Z",
-          "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
-          "author": "Constant Méheut"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:18.521Z",
+      "fetched": "2026-12-04T21:46:17.515Z",
       "count": 30,
       "items": [
         {
@@ -797,6 +797,14 @@
           "author": ""
         },
         {
+          "id": "0a7a9d7912cdd611",
+          "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+          "url": "https://www.nature.com/articles/d41586-026-03930-2",
+          "published": "2026-12-04T00:00:00.000Z",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.",
+          "author": "Rachel Fieldhouse"
+        },
+        {
           "id": "5e4d6b36081dd558",
           "title": "Why AI alone can’t end language inequality in science",
           "url": "https://www.nature.com/articles/d41586-026-03959-3",
@@ -819,6 +827,14 @@
           "published": "2026-12-04T00:00:00.000Z",
           "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9 Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
           "author": "Xiaoying You"
+        },
+        {
+          "id": "1ad032e9c4452eec",
+          "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+          "url": "https://www.nature.com/articles/d41586-026-03976-2",
+          "published": "2026-12-04T00:00:00.000Z",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2 The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+          "author": "James Dinneen"
         },
         {
           "id": "ce37c8c8a989a81e",
@@ -995,22 +1011,6 @@
           "published": "2026-12-02T00:00:00.000Z",
           "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03612-z A biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that they crack only when a chick is ready to emerge.",
           "author": "S. N. Patek"
-        },
-        {
-          "id": "3137075c7d4d04f1",
-          "title": "How the brain makes sense of nerve signals from the gut",
-          "url": "https://www.nature.com/articles/d41586-026-03615-w",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03615-w Training mice to report nerve stimulation shows that a brain region both represents the inputs and shapes judgements about whether they occurred.",
-          "author": "Sung-Yon Kim"
-        },
-        {
-          "id": "ab4fcbd0ed1f3c49",
-          "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
-          "url": "https://www.nature.com/articles/d41586-026-03898-z",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03898-z Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
-          "author": "Sarah Wild"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:19.211Z",
+      "fetched": "2026-12-04T21:46:17.909Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:22.766Z",
+      "fetched": "2026-12-04T21:46:21.669Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:24.069Z",
+      "fetched": "2026-12-04T21:46:22.735Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:24.522Z",
+      "fetched": "2026-12-04T21:46:23.192Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:27.498Z",
+      "fetched": "2026-12-04T21:46:25.797Z",
       "count": 10,
       "items": [
         {
@@ -1455,9 +1455,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T18:57:27.877Z",
+      "fetched": "2026-12-04T21:46:26.121Z",
       "count": 10,
       "items": [
+        {
+          "id": "8b8cbcb134291cb4",
+          "title": "NIH Plans to Require Grantees to Publish Preprints of Findings",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
+          "published": "2026-12-04T16:15:00.000Z",
+          "summary": "Byline(s) Ryan Quinn NIH Plans to Require Grantees to Publish Preprints of Findings Ryan Quinn Fri, 12/04/2026 - 11:15 AM",
+          "author": "Ryan Quinn"
+        },
         {
           "id": "5612c5ff86b89813",
           "title": "HUD Probes 28 Colleges for Alleged Racial Housing Discrimination",
@@ -1529,14 +1537,6 @@
           "published": "2026-12-04T08:00:00.000Z",
           "summary": "Byline(s) Sara Weissman MacKenzie Scott Gives $50M to College Possible Sara Weissman Fri, 12/04/2026 - 03:00 AM",
           "author": "Sara Weissman"
-        },
-        {
-          "id": "c6028117a89c933e",
-          "title": "‘Seen but Not Heard’: A Review",
-          "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/04/seen-not-heard-review",
-          "published": "2026-12-04T08:00:00.000Z",
-          "summary": "Bracing, sometimes depressing and utterly necessary.",
-          "author": "Sara Brady"
         }
       ]
     }
