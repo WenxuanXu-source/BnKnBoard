@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T13:10:25.414Z",
+  "generated": "2026-12-04T15:56:35.920Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:12.029Z",
+      "fetched": "2026-12-04T15:56:23.897Z",
       "count": 30,
       "items": [
         {
           "id": "74cf79aeb737f2cd",
-          "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
           "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T09:21:24.000Z",
-          "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
+          "published": "2026-12-04T15:41:38.000Z",
+          "summary": "Emergency officials say there is \"no threat\" after the incident at a nuclear research and development facility.",
           "author": ""
         },
         {
-          "id": "3cfdce1100ec3d12",
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T12:41:08.000Z",
-          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+          "id": "682150d63f632a6b",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T15:08:12.000Z",
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
           "author": ""
         },
         {
@@ -62,7 +62,23 @@
           "author": ""
         },
         {
-          "id": "1c13ae15cbc7566c",
+          "id": "550a2aef6258dda4",
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T14:59:42.000Z",
+          "summary": "Economists had expected the economy to add 90,000 in the month.",
+          "author": ""
+        },
+        {
+          "id": "9eaf93c03eca8224",
+          "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+          "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T14:55:25.000Z",
+          "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+          "author": ""
+        },
+        {
+          "id": "11333a4b8fbd6234",
           "title": "Number of billionaires hits record high, banking giant says",
           "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T01:51:56.000Z",
@@ -83,6 +99,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T09:35:40.000Z",
           "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+          "author": ""
+        },
+        {
+          "id": "80c9e1263d00708f",
+          "title": "Remains of another 21 infants found at former mother-and-baby home",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T13:37:02.000Z",
+          "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
           "author": ""
         },
         {
@@ -150,91 +174,19 @@
           "author": ""
         },
         {
-          "id": "0a7fcb9afd59a406",
-          "title": "Record-breaking El Niño pushes global temperatures to new heights",
-          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T09:49:12.000Z",
-          "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+          "id": "70315687fbe042d5",
+          "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+          "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T14:52:51.000Z",
+          "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
           "author": ""
         },
         {
-          "id": "9f669535944d357a",
-          "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T18:50:25.000Z",
-          "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-          "author": ""
-        },
-        {
-          "id": "205b64774e4b9af8",
-          "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-          "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T14:52:17.000Z",
-          "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-          "author": ""
-        },
-        {
-          "id": "dfb38e51a17f1555",
-          "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T10:41:17.000Z",
-          "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
-          "author": ""
-        },
-        {
-          "id": "c552e20474d39409",
-          "title": "Norway ousts Nobel Peace Prize chair in rare move",
-          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T15:17:53.000Z",
-          "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-          "author": ""
-        },
-        {
-          "id": "19db9604a3e764be",
-          "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-          "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T14:20:47.000Z",
-          "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-          "author": ""
-        },
-        {
-          "id": "b9dcc656f7080f79",
-          "title": "Nepal confirms thousands more deaths from August floods",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T09:28:18.000Z",
-          "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-          "author": ""
-        },
-        {
-          "id": "93940b08d2b76ef6",
-          "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T12:44:57.000Z",
-          "summary": "Gen Juan José Zúñiga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
-          "author": ""
-        },
-        {
-          "id": "787f405fb2b72116",
-          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T13:56:25.000Z",
-          "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-          "author": ""
-        },
-        {
-          "id": "af6b96c65779eb14",
-          "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-          "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T23:15:32.000Z",
-          "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
-          "author": ""
-        },
-        {
-          "id": "66e74aa82ef87dc2",
-          "title": "What we learned from Jensen Huang's tense Senate hearing",
-          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:57:43.000Z",
-          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+          "id": "6c108ee368d15516",
+          "title": "What we know about deadly accident at Russian nuclear centre",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T14:19:25.000Z",
+          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
           "author": ""
         },
         {
@@ -246,11 +198,59 @@
           "author": ""
         },
         {
+          "id": "66e74aa82ef87dc2",
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T22:57:43.000Z",
+          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+          "author": ""
+        },
+        {
           "id": "188918cb6851e87d",
           "title": "How El Niño is impacting global weather",
           "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-03T18:02:08.000Z",
           "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+          "author": ""
+        },
+        {
+          "id": "55d6b0fa9e814929",
+          "title": "The Taliban didn't ban the use of women's names - but it's complicated",
+          "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T22:59:13.000Z",
+          "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+          "author": ""
+        },
+        {
+          "id": "fc106b75480211a9",
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T18:48:17.000Z",
+          "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+          "author": ""
+        },
+        {
+          "id": "4b6bc1fe700352c1",
+          "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+          "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T00:31:07.000Z",
+          "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+          "author": ""
+        },
+        {
+          "id": "c2b0b8a0805f98d5",
+          "title": "Afghans face deportation from US despite fears for their safety",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T03:32:31.000Z",
+          "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+          "author": ""
+        },
+        {
+          "id": "791582bbcad30075",
+          "title": "What we know about the Senegal migrant boat tragedy",
+          "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T16:26:47.000Z",
+          "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
           "author": ""
         }
       ]
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:12.316Z",
+      "fetched": "2026-12-04T15:56:24.208Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,30 @@
           "author": "Patrick Wintour"
         },
         {
+          "id": "1d0ab31c2deb1738",
+          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+          "published": "2026-12-04T14:14:50.000Z",
+          "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country afte…",
+          "author": "Tom Phillips Latin America correspondent"
+        },
+        {
+          "id": "80c850c1b71bc354",
+          "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+          "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+          "published": "2026-12-04T14:00:55.000Z",
+          "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of…",
+          "author": "Natricia Duncan in Bridgetown"
+        },
+        {
+          "id": "9708cef64ce4b2cf",
+          "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+          "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+          "published": "2026-12-04T13:55:17.000Z",
+          "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron …",
+          "author": "Ashifa Kassam European community affairs correspondent"
+        },
+        {
           "id": "f79410a96f3d0a6d",
           "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
           "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
@@ -323,36 +347,12 @@
           "author": "Leyland Cecco in Toronto"
         },
         {
-          "id": "60afa2581124cb11",
-          "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-          "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-          "published": "2026-12-03T17:27:47.000Z",
-          "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s municipalities, a study …",
-          "author": "Tom Phillips in Rio de Janeiro"
-        },
-        {
-          "id": "0ecefdceaa2dc3b2",
-          "title": "British police fly to Grenada to investigate suspicious death of UK national",
-          "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
-          "published": "2026-12-03T14:57:17.000Z",
-          "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to investigate the suspicious death of a British man in Grenada after an almost year-long campai…",
-          "author": "Natricia Duncan"
-        },
-        {
-          "id": "3dd3f85aafb7163c",
-          "title": "British charity runner in critical condition after Colombia road incident",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-          "published": "2026-12-03T10:06:02.000Z",
-          "summary": "Mike Humphreys was 150 miles from end of challenge to run length of South America when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a road incident in Rio…",
-          "author": "Mark Brown North of England correspondent"
-        },
-        {
           "id": "3d7f28a1392b585f",
-          "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
           "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "published": "2026-12-04T07:38:20.000Z",
-          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A to…",
-          "author": ""
+          "published": "2026-12-04T14:46:45.000Z",
+          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police h…",
+          "author": "Agence France-Presse in Jakarta"
         },
         {
           "id": "c506b2bc795bc4e4",
@@ -428,27 +428,35 @@
         },
         {
           "id": "4b006b0393e44570",
-          "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+          "title": "Russia threatens Britain, France with ‘retaliatory actions’ over false transcript of Burnham and Macron call – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-          "published": "2026-12-04T12:52:39.000Z",
+          "published": "2026-12-04T15:53:09.000Z",
           "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot agai…",
           "author": "Jakub Krupa"
+        },
+        {
+          "id": "94b54a2cd076125b",
+          "title": "French police arrest climate academic Andreas Malm",
+          "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+          "published": "2026-12-04T15:49:29.000Z",
+          "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK, has been detained by French authorities in Paris, local media have reported…",
+          "author": "Jon Henley in Paris"
+        },
+        {
+          "id": "99a67a6f25281443",
+          "title": "Five killed in fire at Russian nuclear research centre",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "published": "2026-12-04T13:27:38.000Z",
+          "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny ⁠Novgorod region, emergency services have said. The emergency situations ‌ministry sai…",
+          "author": "Jason Burke and agencies"
         },
         {
           "id": "2e8843a06cf2f88f",
           "title": "Bonhams withdraws ancient Greek object from London auction after looting claims",
           "url": "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
           "published": "2026-12-04T12:48:12.000Z",
-          "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele, estimated to fetch between £25,000 and £30,000 Bonhams has withdrawn an ancient Greek antiquity from its London auction amid claims that it had been looted. The auction house had initially refused t…",
+          "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele estimated at between £25,000 and £30,000 Bonhams has withdrawn an ancient Greek antiquity from a London auction amid claims that it may have been looted. The auction house had initially refused to ca…",
           "author": "Dalya Alberge"
-        },
-        {
-          "id": "99a67a6f25281443",
-          "title": "Five killed in fire at Russian nuclear research centre",
-          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-          "published": "2026-12-04T11:51:52.000Z",
-          "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies m…",
-          "author": "Jason Burke and agencies"
         },
         {
           "id": "709dc10eebc02a9c",
@@ -459,12 +467,12 @@
           "author": "Oliver Wyndham-Lewis and Ed Walton for MetDesk"
         },
         {
-          "id": "12960fcc2ab7bbfb",
-          "title": "Number of youth mobility scheme places in UK for each EU country revealed",
-          "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
-          "published": "2026-12-04T09:12:47.000Z",
-          "summary": "Exclusive: Only 15,000 young people from France to come to Britain under the agreement – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young people each from France or Germany and just 1,400 from Bulgaria will be abl…",
-          "author": "Lisa O’Carroll Senior correspondent"
+          "id": "7046ea5dc16acded",
+          "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+          "published": "2026-12-04T15:04:53.000Z",
+          "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition g…",
+          "author": "William Christou"
         },
         {
           "id": "221207fb58438d94",
@@ -497,14 +505,6 @@
           "published": "2026-12-03T08:59:58.000Z",
           "summary": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endan…",
           "author": "Julian Borger in London and Seham Tantesh in Khan Younis"
-        },
-        {
-          "id": "97b3123dcbd7ca0f",
-          "title": "Syrian ex-general accused over chemical weapons use held in France",
-          "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-          "published": "2026-12-02T22:56:58.000Z",
-          "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terro…",
-          "author": "Agence France-Presse"
         }
       ]
     },
@@ -516,12 +516,12 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:12.592Z",
+      "fetched": "2026-12-04T15:56:24.513Z",
       "count": 30,
       "items": [
         {
           "id": "103be5a13346498b",
-          "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+          "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
           "published": "2026-12-04T11:19:33.000Z",
           "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
@@ -537,11 +537,11 @@
         },
         {
           "id": "e4d16c9b5808fbe0",
-          "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+          "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-          "published": "2026-12-04T11:50:04.000Z",
-          "summary": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
-          "author": "Stephen Castle"
+          "published": "2026-12-04T15:14:39.000Z",
+          "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+          "author": "Paul Sonne and Stephen Castle"
         },
         {
           "id": "0b3f9be7f4a84200",
@@ -555,7 +555,7 @@
           "id": "01f88775c68eb417",
           "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-          "published": "2026-12-04T13:01:31.000Z",
+          "published": "2026-12-04T13:53:15.000Z",
           "summary": "The authorities said that the situation was under control.",
           "author": "Polina Ivanova"
         },
@@ -563,7 +563,7 @@
           "id": "6fe00a7cb121afbc",
           "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
           "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-          "published": "2026-12-04T12:38:51.000Z",
+          "published": "2026-12-04T12:38:52.000Z",
           "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
           "author": "Hari Raj and Mike Ives"
         },
@@ -767,11 +767,19 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-04T10:02:05.955Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-04T15:56:24.841Z",
       "count": 30,
       "items": [
+        {
+          "id": "d1a607e04133c510",
+          "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+          "url": "https://www.nature.com/articles/s41586-026-11503-6",
+          "published": "2026-12-04T00:00:00.000Z",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+          "author": "Marcello Righetto"
+        },
         {
           "id": "f22385f75e0797d1",
           "title": "A rare runaway pulsar hurtles away from home",
@@ -779,6 +787,30 @@
           "published": "2026-12-04T00:00:00.000Z",
           "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
           "author": ""
+        },
+        {
+          "id": "5e4d6b36081dd558",
+          "title": "Why AI alone can’t end language inequality in science",
+          "url": "https://www.nature.com/articles/d41586-026-03959-3",
+          "published": "2026-12-04T00:00:00.000Z",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
+          "author": "Tatsuya Amano"
+        },
+        {
+          "id": "cf17250ab05fbd13",
+          "title": "What the world’s biggest AI research conference reveals about the future of the field",
+          "url": "https://www.nature.com/articles/d41586-026-02726-8",
+          "published": "2026-12-04T00:00:00.000Z",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+          "author": "Elizabeth Gibney"
+        },
+        {
+          "id": "ce37c8c8a989a81e",
+          "title": "The suns of Jupiter",
+          "url": "https://www.nature.com/articles/d41586-026-03526-w",
+          "published": "2026-12-04T00:00:00.000Z",
+          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-w Gas pressure.",
+          "author": "J. L. Rifkin"
         },
         {
           "id": "e11a8ae27f32e4fb",
@@ -979,38 +1011,6 @@
           "published": "2026-12-02T00:00:00.000Z",
           "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03917-z The unseasonably warm waters in the Pacific Ocean have disrupted food webs, leaving seabirds and sea lions starving.",
           "author": "Mohana Basu"
-        },
-        {
-          "id": "b4bd05984eed8da3",
-          "title": "Cooperation and conflict below ground",
-          "url": "https://www.nature.com/articles/d41586-026-03686-9",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03686-9 Plants rely on microbes for nutrients such as nitrogen. Now it emerges that a fungus and a bacterium together boost plant growth when nitrogen is scarce, yet stay rivals.",
-          "author": "Xiaowei Han"
-        },
-        {
-          "id": "f125d260c9597af3",
-          "title": "Clinical trials happen where the resources are, not where the diseases are",
-          "url": "https://www.nature.com/articles/d41586-026-03613-y",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03613-y Participation in clinical trials is biased towards high-income countries. This affects the generalizability of results, health equity and the development of research systems.",
-          "author": "Carel IJsselmuiden"
-        },
-        {
-          "id": "0b92477468619aaa",
-          "title": "Most detailed Milky Way map yet reveals hidden black holes and host of new planets",
-          "url": "https://www.nature.com/articles/d41586-026-03929-9",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03929-9 Europe’s Gaia space observatory releases massive trove of data — wowing astronomers.",
-          "author": "Alexandra Witze"
-        },
-        {
-          "id": "3db89cbf9cfd90f0",
-          "title": "How centuries of peatland drainage have heated Earth",
-          "url": "https://www.nature.com/articles/d41586-026-03868-5",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03868-5 The warming effect from carbon dioxide released by draining peatlands since 1800 outweighs the cooling effect resulting from a reduction in methane emissions, explaining about 3% of current anthropogenic g…",
-          "author": ""
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:14.049Z",
+      "fetched": "2026-12-04T15:56:25.317Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:20.514Z",
+      "fetched": "2026-12-04T15:56:30.874Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:21.448Z",
+      "fetched": "2026-12-04T15:56:31.773Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:21.916Z",
+      "fetched": "2026-12-04T15:56:32.159Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:24.863Z",
+      "fetched": "2026-12-04T15:56:35.332Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T13:10:25.164Z",
+      "fetched": "2026-12-04T15:56:35.670Z",
       "count": 10,
       "items": [
         {
