@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T10:02:14.978Z",
+  "generated": "2026-12-04T13:10:25.414Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,22 +10,22 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:04.404Z",
+      "fetched": "2026-12-04T13:10:12.029Z",
       "count": 30,
       "items": [
         {
           "id": "74cf79aeb737f2cd",
-          "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+          "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
           "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T09:21:24.000Z",
-          "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+          "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
           "author": ""
         },
         {
           "id": "3cfdce1100ec3d12",
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T07:16:32.000Z",
+          "published": "2026-12-04T12:41:08.000Z",
           "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
           "author": ""
         },
@@ -39,10 +39,10 @@
         },
         {
           "id": "77d35ff677ab6e78",
-          "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T07:12:22.000Z",
-          "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+          "published": "2026-12-04T12:00:42.000Z",
+          "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
           "author": ""
         },
         {
@@ -67,6 +67,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T01:51:56.000Z",
           "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+          "author": ""
+        },
+        {
+          "id": "4a914829272e1c0d",
+          "title": "Young Africans increasingly keen to study and work in China, report shows",
+          "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T09:59:28.000Z",
+          "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
           "author": ""
         },
         {
@@ -222,14 +230,6 @@
           "author": ""
         },
         {
-          "id": "56e64c018aa69c76",
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T23:41:16.000Z",
-          "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-          "author": ""
-        },
-        {
           "id": "66e74aa82ef87dc2",
           "title": "What we learned from Jensen Huang's tense Senate hearing",
           "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:04.951Z",
+      "fetched": "2026-12-04T13:10:12.316Z",
       "count": 30,
       "items": [
         {
@@ -427,10 +427,26 @@
           "author": "Penry Buckley NSW state reporter"
         },
         {
+          "id": "4b006b0393e44570",
+          "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+          "published": "2026-12-04T12:52:39.000Z",
+          "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re going to hear from Britain’s Miliband and France’s Barrot agai…",
+          "author": "Jakub Krupa"
+        },
+        {
+          "id": "2e8843a06cf2f88f",
+          "title": "Bonhams withdraws ancient Greek object from London auction after looting claims",
+          "url": "https://www.theguardian.com/science/2026/dec/04/bonhams-withdraws-ancient-greek-object-london-auction-looting-claims",
+          "published": "2026-12-04T12:48:12.000Z",
+          "summary": "Exclusive: Auction house originally refused to cancel sale of marble grave stele, estimated to fetch between £25,000 and £30,000 Bonhams has withdrawn an ancient Greek antiquity from its London auction amid claims that it had been looted. The auction house had initially refused t…",
+          "author": "Dalya Alberge"
+        },
+        {
           "id": "99a67a6f25281443",
-          "title": "Five die in fire at Russian nuclear research centre",
+          "title": "Five killed in fire at Russian nuclear research centre",
           "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-          "published": "2026-12-04T09:50:17.000Z",
+          "published": "2026-12-04T11:51:52.000Z",
           "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies m…",
           "author": "Jason Burke and agencies"
         },
@@ -439,32 +455,16 @@
           "title": "Record rainfall in California triggers widespread flooding and mudslides",
           "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
           "published": "2026-12-04T09:32:55.000Z",
-          "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system At the start of this week, parts of California experienced significant flooding as a result of a powerful low-pressure system in the region on Tuesday. The rapidly deepenin…",
+          "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system Parts of California experienced significant flooding as a result of a powerful low-pressure system on Tuesday. The rapidly deepening system brought unusually high amounts o…",
           "author": "Oliver Wyndham-Lewis and Ed Walton for MetDesk"
-        },
-        {
-          "id": "4b006b0393e44570",
-          "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-          "published": "2026-12-04T09:24:27.000Z",
-          "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Meanwhile, five ⁠people died ⁠in ​an incident that sparked a fire at Russia’s nuclear research centre in the Nizhny ⁠Novgorod region, but authorities insiste…",
-          "author": "Jakub Krupa"
         },
         {
           "id": "12960fcc2ab7bbfb",
           "title": "Number of youth mobility scheme places in UK for each EU country revealed",
           "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
           "published": "2026-12-04T09:12:47.000Z",
-          "summary": "Exclusive: Only 15,000 young people from France to come to Britain under scheme – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young people each from France or Germany and just 1,400 from Bulgaria will be able come …",
+          "summary": "Exclusive: Only 15,000 young people from France to come to Britain under the agreement – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young people each from France or Germany and just 1,400 from Bulgaria will be abl…",
           "author": "Lisa O’Carroll Senior correspondent"
-        },
-        {
-          "id": "17404e6beb546d6d",
-          "title": "‘Setting the agenda’: Meloni to welcome Le Pen and Abascal at meeting of Europe’s aspiring far right",
-          "url": "https://www.theguardian.com/world/2026/dec/04/giorgia-meloni-welcomes-marine-le-pen-meeting-europe-aspiring-far-right",
-          "published": "2026-12-04T05:00:37.000Z",
-          "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in th…",
-          "author": "Angela Giuffrida in Rome"
         },
         {
           "id": "221207fb58438d94",
@@ -476,10 +476,10 @@
         },
         {
           "id": "761d5da5b644be63",
-          "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
+          "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
           "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
           "published": "2026-12-03T19:22:03.000Z",
-          "summary": "Seizure of explosives destined for militants has sparked country’s sharpest civil confrontation in almost 20 years In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint,…",
+          "summary": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The sol…",
           "author": "William Christou in Beirut"
         },
         {
@@ -516,9 +516,17 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:05.468Z",
+      "fetched": "2026-12-04T13:10:12.592Z",
       "count": 30,
       "items": [
+        {
+          "id": "103be5a13346498b",
+          "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+          "published": "2026-12-04T11:19:33.000Z",
+          "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
+          "author": "Constant Méheut and Somini Sengupta"
+        },
         {
           "id": "f49ccb83b60c6aa0",
           "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
@@ -528,18 +536,34 @@
           "author": "Jason Horowitz"
         },
         {
+          "id": "e4d16c9b5808fbe0",
+          "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+          "published": "2026-12-04T11:50:04.000Z",
+          "summary": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
+          "author": "Stephen Castle"
+        },
+        {
           "id": "0b3f9be7f4a84200",
-          "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+          "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-          "published": "2026-12-04T05:01:07.000Z",
+          "published": "2026-12-04T12:50:15.000Z",
           "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
           "author": "Ben Hubbard and Elif Ince"
+        },
+        {
+          "id": "01f88775c68eb417",
+          "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "published": "2026-12-04T13:01:31.000Z",
+          "summary": "The authorities said that the situation was under control.",
+          "author": "Polina Ivanova"
         },
         {
           "id": "6fe00a7cb121afbc",
           "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
           "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-          "published": "2026-12-04T09:31:57.000Z",
+          "published": "2026-12-04T12:38:51.000Z",
           "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
           "author": "Hari Raj and Mike Ives"
         },
@@ -608,12 +632,12 @@
           "author": "Javier C. Hernández and Hisako Ueno"
         },
         {
-          "id": "de204545e498f6bd",
-          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-          "published": "2026-12-03T17:34:19.000Z",
-          "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
-          "author": "Constant Méheut"
+          "id": "9574885e04cc2b52",
+          "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+          "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+          "published": "2026-12-04T10:02:55.000Z",
+          "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+          "author": "David Gelles"
         },
         {
           "id": "4d159cd476c7dfef",
@@ -624,18 +648,10 @@
           "author": "Eric Nagourney and Paul Sonne"
         },
         {
-          "id": "dbf3ba3d2c5db820",
-          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-          "published": "2026-12-03T15:05:50.000Z",
-          "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
-          "author": "Lynsey Chutel"
-        },
-        {
           "id": "400d2fdab479146c",
           "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
           "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-          "published": "2026-12-03T21:57:50.000Z",
+          "published": "2026-12-04T12:21:51.000Z",
           "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
           "author": "John Darnton"
         },
@@ -654,6 +670,14 @@
           "published": "2026-12-03T18:50:45.000Z",
           "summary": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
           "author": "Claire Brown"
+        },
+        {
+          "id": "dbf3ba3d2c5db820",
+          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+          "published": "2026-12-03T15:05:50.000Z",
+          "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+          "author": "Lynsey Chutel"
         },
         {
           "id": "45bf3775824d4c19",
@@ -686,6 +710,14 @@
           "published": "2026-12-02T21:31:22.000Z",
           "summary": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
           "author": "Matthew Mpoke Bigg and Vivian Nereim"
+        },
+        {
+          "id": "de204545e498f6bd",
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+          "published": "2026-12-03T17:34:19.000Z",
+          "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+          "author": "Constant Méheut"
         },
         {
           "id": "8b9544743d44f6c9",
@@ -726,38 +758,6 @@
           "published": "2026-12-03T19:21:14.000Z",
           "summary": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
           "author": "Lynsey Chutel and Henrik Pryser Libell"
-        },
-        {
-          "id": "54c95e1eb8b2e17f",
-          "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
-          "published": "2026-12-02T20:34:50.000Z",
-          "summary": "Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.",
-          "author": "Jason Horowitz"
-        },
-        {
-          "id": "e1b2e26c0b0e710c",
-          "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-          "published": "2026-12-02T18:23:29.000Z",
-          "summary": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
-          "author": "Christina Goldbaum"
-        },
-        {
-          "id": "3b1346cdcf21256c",
-          "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
-          "published": "2026-12-02T18:56:34.000Z",
-          "summary": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
-          "author": "Amelia Nierenberg and Egill Bjarnason"
-        },
-        {
-          "id": "418e8f95c8fb81a8",
-          "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
-          "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-          "published": "2026-12-02T14:37:06.000Z",
-          "summary": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
-          "author": "Verena Hölzl and Jason Gutierrez"
         }
       ]
     },
@@ -767,8 +767,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-04T10:02:05.955Z",
       "count": 30,
       "items": [
@@ -1022,9 +1022,25 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:06.458Z",
+      "fetched": "2026-12-04T13:10:14.049Z",
       "count": 15,
       "items": [
+        {
+          "id": "e8771716c2319636",
+          "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
+          "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+          "published": "2026-12-04T10:00:00.000Z",
+          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost nine in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early …",
+          "author": "Craig Brierley"
+        },
+        {
+          "id": "5e63b9dd479eab89",
+          "title": "AI points researchers to novel coronaviruses in museum’s frozen bats",
+          "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
+          "published": "2026-12-04T10:00:18.000Z",
+          "summary": "In a study led by the University of Cambridge, sixteen coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three …",
+          "author": "Jacqueline Garget"
+        },
         {
           "id": "52ed97548bcadda8",
           "title": "AI could widen gender gap in finance unless bosses act, report warns",
@@ -1128,22 +1144,6 @@
           "published": "2026-11-11T16:00:00.000Z",
           "summary": "The discovery could help predict whether an individual will develop the disease years – or even decades – before symptoms arise, raising the possibility of preventing the disease before it develops. In research published today in Nature, a team at the University of Cambridge and …",
           "author": "Craig Brierley"
-        },
-        {
-          "id": "e5cb55fb8ae707db",
-          "title": "Over 9 million lives could be saved every year if countries met WHO air quality guidelines",
-          "url": "https://www.cam.ac.uk/research/news/over-9-million-lives-could-be-saved-every-year-if-countries-met-who-air-quality-guidelines",
-          "published": "2026-11-10T00:01:00.000Z",
-          "summary": "It would also bring substantial savings from reduced illness, including lower healthcare costs and increased productivity as individuals take less time off work resulting from preventable illness. Outdoor air pollution is the largest environmental threat to human health worldwide…",
-          "author": "Craig Brierley"
-        },
-        {
-          "id": "f2541c97ad46fb93",
-          "title": "Cambridge Enterprise opens new hub in South Korea",
-          "url": "https://www.cam.ac.uk/news/cambridge-enterprise-opens-new-hub-south-korea",
-          "published": "2026-11-09T14:18:49.000Z",
-          "summary": "Leaps, a Cambridge Enterprise initiative, is creating a bridge between Cambridge and key innovation hotspots around the world. The initiative will give selected Cambridge Enterprise portfolio companies access to new markets, talent and investment, opening the pathways for deep co…",
-          "author": "Sarah Fell"
         }
       ]
     },
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:09.765Z",
+      "fetched": "2026-12-04T13:10:20.514Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:11.317Z",
+      "fetched": "2026-12-04T13:10:21.448Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:11.754Z",
+      "fetched": "2026-12-04T13:10:21.916Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:14.328Z",
+      "fetched": "2026-12-04T13:10:24.863Z",
       "count": 10,
       "items": [
         {
@@ -1455,88 +1455,88 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T10:02:14.728Z",
+      "fetched": "2026-12-04T13:10:25.164Z",
       "count": 10,
       "items": [
         {
-          "id": "cef5fe61efbe2f7d",
-          "title": "Law School Accreditation Decision Poses Threat to Veterans, Experts Say",
-          "url": "https://www.insidehighered.com/news/government/2026/12/03/aba-accreditation-decision-could-hurt-student-veterans",
-          "published": "2026-12-04T01:11:00.000Z",
-          "summary": "The GI Bill can only be used at law schools approved by a federally recognized accreditor. If Trump officials follow through with a plan to strip recognition from the ABA’s accrediting arm, that means no law schools will be eligible.",
+          "id": "5612c5ff86b89813",
+          "title": "HUD Probes 28 Colleges for Alleged Racial Housing Discrimination",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/hud-probes-28-colleges-racial-housing-discrimination",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "Byline(s) Jessica Blake HUD Probes 28 Colleges for Alleged Racial Housing Discrimination jessica.blake@… Fri, 12/04/2026 - 03:00 AM",
           "author": "jessica.blake@insidehighered.com"
         },
         {
-          "id": "23b1196515e690d1",
-          "title": "The State of the College Student Experience",
-          "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "IHE’s Colleen Flaherty discusses what the latest Student Voice survey reveals about students’ evolving needs, priorities and expectations of higher education.",
+          "id": "3bbf24f83be58ac5",
+          "title": "How States Can Advance College Student Success",
+          "url": "https://www.insidehighered.com/news/student-success/life-after-college/2026/12/04/how-states-can-advance-college-student-success",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "At ExcelinEd’s National Summit on Education, speakers explored how state policy can strengthen postsecondary outcomes and promote economic mobility.",
           "author": "Joshua.Bay"
         },
         {
-          "id": "8ebeefdc5a9ff723",
-          "title": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds",
-          "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t.",
-          "author": "Emma Whitford"
+          "id": "5b5f16145bd462c7",
+          "title": "Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose",
+          "url": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/austin-peay-state-apologizes-response-noose",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "University leaders said the placement of the noose by a student was not racially motivated, but acknowledged they could have issued clearer communication denouncing hate.",
+          "author": "Olivia.sanchez"
         },
         {
-          "id": "7496f82fdaf379ed",
-          "title": "Law Prof Who Called for War on Israel Returns to Teaching",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/03/law-prof-who-called-war-israel-returns-teaching",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "Byline(s) Kathryn Palmer Law Prof Who Called for War on Israel Returns to Teaching kathryn.palmer… Thu, 12/03/2026 - 03:00 AM",
-          "author": "kathryn.palmer@insidehighered.com"
+          "id": "e721506518e2f644",
+          "title": "ED Rescinds ‘Outdated’ Guidance Docs",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/ed-rescinds-outdated-guidance-docs",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "Byline(s) Katherine Knott ED Rescinds ‘Outdated’ Guidance Docs Katherine Knott Fri, 12/04/2026 - 03:00 AM",
+          "author": "Katherine Knott"
         },
         {
-          "id": "d7ae19e09778918e",
-          "title": "What Next for a Shrinking Sector?",
-          "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/03/what-next-shrinking-sector",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "Accepting early that change must happen could spell life or death for a college.",
+          "id": "5ca55184452eb4f7",
+          "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat",
+          "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/04/universities-urged-upgrade-cybersecurity",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "Education and research institutions seen as among the most vulnerable as advances in quantum computing render traditional defenses ineffective.",
           "author": "sara.custer@insidehighered.com"
         },
         {
-          "id": "a49635d9d8b37b91",
-          "title": "The Legal Battle to Reveal Universities’ Foreign Funders",
-          "url": "https://www.insidehighered.com/news/global/us-colleges-world/2026/12/03/legal-battle-reveal-universities-foreign-funders",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "The Education Department told institutions for years that it wouldn’t release their major overseas donors’ names. After the agency changed its mind, court battles erupted.",
+          "id": "30add01b13e7e097",
+          "title": "AAMG Condemns ‘Irreversible Harm’ of Campus Museum Closures",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/aamg-condemns-irreversible-harm-campus-museum-closures",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "Byline(s) Kathryn Palmer AAMG Condemns ‘Irreversible Harm’ of Campus Museum Closures kathryn.palmer… Fri, 12/04/2026 - 03:00 AM",
+          "author": "kathryn.palmer@insidehighered.com"
+        },
+        {
+          "id": "ffa173cc32c31996",
+          "title": "Harvard Cancels Event After New House Members Refuse to Cross Picket Line",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/harvard-cancels-event-after-us-reps-wont-cross-picket-line",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "Byline(s) Ryan Quinn Harvard Cancels Event After New House Members Refuse to Cross Picket Line Ryan Quinn Fri, 12/04/2026 - 03:00 AM",
           "author": "Ryan Quinn"
         },
         {
-          "id": "691bb58c0bd40512",
-          "title": "Late Fall Brings Cuts and Buyouts",
-          "url": "https://www.insidehighered.com/news/business/cost-cutting/2026/12/03/late-fall-brings-cuts-and-buyouts",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "Colleges announced cost-cutting moves in November that include layoffs, buyouts and outsourcing campus services. Many institutions are making cuts to address deficits.",
+          "id": "eb3200d9b0158921",
+          "title": "Connecticut Warns Yale Over Prediction Markets",
+          "url": "https://www.insidehighered.com/news/governance/state-oversight/2026/12/04/connecticut-warns-yale-over-prediction-markets",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "As Connecticut clashes with prediction markets, the state attorney general has called on Yale to disclose and divest from such holdings in any company, amplifying student demands.",
           "author": "Josh Moody"
         },
         {
-          "id": "8923976262113f7d",
-          "title": "Bellarmine Drops Push to Remove Racial Criteria From Dead Donors’ Scholarships",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/03/bellarmine-drops-push-end-racial-criteria-scholarships",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "Byline(s) Ryan Quinn Bellarmine Drops Push to Remove Racial Criteria From Dead Donors’ Scholarships Ryan Quinn Thu, 12/03/2026 - 03:00 AM",
-          "author": "Ryan Quinn"
-        },
-        {
-          "id": "6db39e8edc6d5cfc",
-          "title": "Accreditors Can Help Solve the Transfer Credit Problem",
-          "url": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/03/accreditors-can-do-more-enforce-new-regulations",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "Accreditors can do more than enforce the new regulations.",
-          "author": "quintina.barnett-gallion@sova.org"
-        },
-        {
-          "id": "050c0f1878291e98",
-          "title": "Rowan University Revives MLK Day Breakfast for One More Year",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/03/rowan-university-revives-mlk-day-breakfast-one-more-year",
-          "published": "2026-12-03T08:00:00.000Z",
-          "summary": "Byline(s) Sara Weissman Rowan University Revives MLK Day Breakfast for One More Year Sara Weissman Thu, 12/03/2026 - 03:00 AM",
+          "id": "2465c23892cabdb2",
+          "title": "MacKenzie Scott Gives $50M to College Possible",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/mackenzie-scott-gives-50m-college-possible",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "Byline(s) Sara Weissman MacKenzie Scott Gives $50M to College Possible Sara Weissman Fri, 12/04/2026 - 03:00 AM",
           "author": "Sara Weissman"
+        },
+        {
+          "id": "c6028117a89c933e",
+          "title": "‘Seen but Not Heard’: A Review",
+          "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/04/seen-not-heard-review",
+          "published": "2026-12-04T08:00:00.000Z",
+          "summary": "Bracing, sometimes depressing and utterly necessary.",
+          "author": "Sara Brady"
         }
       ]
     }
