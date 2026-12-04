@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T07:06:41.661Z",
+  "generated": "2026-12-04T10:02:14.978Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,30 +10,38 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:27.185Z",
+      "fetched": "2026-12-04T10:02:04.404Z",
       "count": 30,
       "items": [
+        {
+          "id": "74cf79aeb737f2cd",
+          "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T09:21:24.000Z",
+          "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+          "author": ""
+        },
         {
           "id": "3cfdce1100ec3d12",
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T23:02:31.000Z",
+          "published": "2026-12-04T07:16:32.000Z",
           "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
           "author": ""
         },
         {
           "id": "f56ad9d81b70ff35",
-          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
           "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T04:38:48.000Z",
-          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+          "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
           "author": ""
         },
         {
           "id": "77d35ff677ab6e78",
           "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
           "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T03:39:36.000Z",
+          "published": "2026-12-04T07:12:22.000Z",
           "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
           "author": ""
         },
@@ -62,7 +70,15 @@
           "author": ""
         },
         {
-          "id": "148f6e194f6a663c",
+          "id": "1ad182e71cd285a4",
+          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T09:35:40.000Z",
+          "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+          "author": ""
+        },
+        {
+          "id": "7553a8410154515d",
           "title": "New York City to ban fast e-bikes after fatal crashes",
           "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T00:19:25.000Z",
@@ -214,22 +230,6 @@
           "author": ""
         },
         {
-          "id": "e1d01b48ac596395",
-          "title": "Trump condemns decision to strip John Wayne's name from California airport",
-          "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T03:46:06.000Z",
-          "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-          "author": ""
-        },
-        {
-          "id": "adc3d1b20fab1734",
-          "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-02T10:18:44.000Z",
-          "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-          "author": ""
-        },
-        {
           "id": "66e74aa82ef87dc2",
           "title": "What we learned from Jensen Huang's tense Senate hearing",
           "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
@@ -263,9 +263,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:27.520Z",
+      "fetched": "2026-12-04T10:02:04.951Z",
       "count": 30,
       "items": [
+        {
+          "id": "4a68d6bcd9295ad4",
+          "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+          "published": "2026-12-04T07:00:39.000Z",
+          "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife tr…",
+          "author": "Peter Muiruri in Nairobi"
+        },
         {
           "id": "95529749bbdda10e",
           "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
@@ -297,14 +305,6 @@
           "published": "2026-12-02T16:56:00.000Z",
           "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The …",
           "author": "Patrick Wintour"
-        },
-        {
-          "id": "82649ab6fd367fa2",
-          "title": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-          "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-          "published": "2026-12-02T07:00:25.000Z",
-          "summary": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy Milan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week. It is the first time La Scala has dispensed…",
-          "author": "Angela Giuffrida in Rome"
         },
         {
           "id": "f79410a96f3d0a6d",
@@ -347,6 +347,14 @@
           "author": "Mark Brown North of England correspondent"
         },
         {
+          "id": "3d7f28a1392b585f",
+          "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+          "published": "2026-12-04T07:38:20.000Z",
+          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said. “A to…",
+          "author": ""
+        },
+        {
           "id": "c506b2bc795bc4e4",
           "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
           "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
@@ -379,12 +387,28 @@
           "author": "Rebecca Bailey China correspondent"
         },
         {
-          "id": "67fc04491e96bacd",
-          "title": "A hedgehog in NZ scampered a record-breaking 4km in one night... and that’s a big worry",
-          "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
-          "published": "2026-12-03T02:19:42.000Z",
-          "summary": "Female adult hedgehog named HH7 covered a huge distance, but scientist fear its sizeable range puts threatened native species in peril On a spring night in New Zealand’s north, a hedgehog set out on a mammoth journey in search of food, snuffling across farmland and picking its wa…",
-          "author": "Eva Corlett in Wellington"
+          "id": "c1456e61d497e5c4",
+          "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+          "published": "2026-12-04T07:59:53.000Z",
+          "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email, free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews left a l…",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "1f2832ab4a039988",
+          "title": "Police hunt for gunman after man shot dead at Sydney pub",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
+          "published": "2026-12-04T07:08:07.000Z",
+          "summary": "Shooting at Canley hotel in Sydney’s south-west appears to be ‘targeted attack’, police say Get our breaking news email, free app or daily news podcast A gunman remains at large after walking into a suburban Sydney pub and shooting a man as he sat down for lunch. Investigators su…",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "0cf40a9729530a51",
+          "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+          "published": "2026-12-04T07:00:38.000Z",
+          "summary": "Hottest temperature recorded by early evening Friday was at Morawa, north of Perth, at 44.9C Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email, free app or daily news podcast Calls to triple zero in New South Wales are expected to leap by 25% in 2…",
+          "author": "Nick Visser, Caitlin Cassidy and Petra Stock"
         },
         {
           "id": "be465b2e26a09f56",
@@ -395,22 +419,6 @@
           "author": "Jonathan Barrett"
         },
         {
-          "id": "0cf40a9729530a51",
-          "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-          "published": "2026-12-04T05:42:12.000Z",
-          "summary": "Birdsville temperature over 44C as parts of coastal NSW register eight to 12 degrees above December average Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email, free app or daily news podcast The temperature has climbed higher than 41C in parts of S…",
-          "author": "Nick Visser and Petra Stock"
-        },
-        {
-          "id": "1f2832ab4a039988",
-          "title": "Man shot dead at suburban Sydney pub",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-          "published": "2026-12-04T04:36:55.000Z",
-          "summary": "Paramedics pronounce man found with gunshot wounds at Canley hotel in Sydney’s south-west dead at the scene Get our breaking news email, free app or daily news podcast A man has been shot dead at a suburban Sydney pub at lunchtime. Emergency services received reports of gunshots …",
-          "author": "Australian Associated Press"
-        },
-        {
           "id": "15001f74a15532f7",
           "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
           "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
@@ -419,12 +427,36 @@
           "author": "Penry Buckley NSW state reporter"
         },
         {
-          "id": "c1456e61d497e5c4",
-          "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-          "published": "2026-12-04T04:00:22.000Z",
-          "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email, free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews has face…",
-          "author": "Australian Associated Press"
+          "id": "99a67a6f25281443",
+          "title": "Five die in fire at Russian nuclear research centre",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "published": "2026-12-04T09:50:17.000Z",
+          "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in the Nizhny ⁠Novgorod region of Russia, but there is no threat to the public or environment, ⁠the emergencies m…",
+          "author": "Jason Burke and agencies"
+        },
+        {
+          "id": "709dc10eebc02a9c",
+          "title": "Record rainfall in California triggers widespread flooding and mudslides",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
+          "published": "2026-12-04T09:32:55.000Z",
+          "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system At the start of this week, parts of California experienced significant flooding as a result of a powerful low-pressure system in the region on Tuesday. The rapidly deepenin…",
+          "author": "Oliver Wyndham-Lewis and Ed Walton for MetDesk"
+        },
+        {
+          "id": "4b006b0393e44570",
+          "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
+          "published": "2026-12-04T09:24:27.000Z",
+          "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Meanwhile, five ⁠people died ⁠in ​an incident that sparked a fire at Russia’s nuclear research centre in the Nizhny ⁠Novgorod region, but authorities insiste…",
+          "author": "Jakub Krupa"
+        },
+        {
+          "id": "12960fcc2ab7bbfb",
+          "title": "Number of youth mobility scheme places in UK for each EU country revealed",
+          "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+          "published": "2026-12-04T09:12:47.000Z",
+          "summary": "Exclusive: Only 15,000 young people from France to come to Britain under scheme – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer than 20,000 young people each from France or Germany and just 1,400 from Bulgaria will be able come …",
+          "author": "Lisa O’Carroll Senior correspondent"
         },
         {
           "id": "17404e6beb546d6d",
@@ -433,38 +465,6 @@
           "published": "2026-12-04T05:00:37.000Z",
           "summary": "Gathering in Rome allows Italian PM to position herself as a unifying figure of various political factions ahead of series of key elections All roads lead to Rome for European far-right leaders – including France’s Marine Le Pen and Spain’s Santiago Abascal – as they gather in th…",
           "author": "Angela Giuffrida in Rome"
-        },
-        {
-          "id": "74b5c95d19690b54",
-          "title": "Irish trivia game Boreen goes global as players take a trip down memory lane",
-          "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
-          "published": "2026-12-04T05:00:37.000Z",
-          "summary": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US It’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia. Oisín McKnight created the trivia …",
-          "author": "Rory Carroll Ireland correspondent"
-        },
-        {
-          "id": "ba099ace2f6a0a0b",
-          "title": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-          "published": "2026-12-03T20:12:48.000Z",
-          "summary": "DHS says agents arrested Mikhail Akinchenko, a journalist for Russian state broadcaster Channel One, in Virginia The Russian embassy in Washington has demanded the “immediate release” of a correspondent for one of its state television broadcasters, who it said was detained by US …",
-          "author": "Anna Betts"
-        },
-        {
-          "id": "562d7bcac3fbac22",
-          "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-          "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-          "published": "2026-12-03T20:00:46.000Z",
-          "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham …",
-          "author": "Andrew Roth Global affairs correspondent"
-        },
-        {
-          "id": "ac419ddb627ae2b2",
-          "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-          "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-          "published": "2026-12-03T19:15:52.000Z",
-          "summary": "Five killed and 19 hospitalised in Thursday’s strikes on mall in Obolon district and elsewhere in Ukraine’s capital Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people…",
-          "author": "Dan Sabbagh and Artem Mazhulin"
         },
         {
           "id": "221207fb58438d94",
@@ -516,9 +516,33 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:27.859Z",
+      "fetched": "2026-12-04T10:02:05.468Z",
       "count": 30,
       "items": [
+        {
+          "id": "f49ccb83b60c6aa0",
+          "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+          "published": "2026-12-04T05:01:15.000Z",
+          "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
+          "author": "Jason Horowitz"
+        },
+        {
+          "id": "0b3f9be7f4a84200",
+          "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+          "published": "2026-12-04T05:01:07.000Z",
+          "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+          "author": "Ben Hubbard and Elif Ince"
+        },
+        {
+          "id": "6fe00a7cb121afbc",
+          "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+          "published": "2026-12-04T09:31:57.000Z",
+          "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+          "author": "Hari Raj and Mike Ives"
+        },
         {
           "id": "91a2166b93ee6489",
           "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
@@ -531,7 +555,7 @@
           "id": "01a71e1dc4042b41",
           "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
           "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-          "published": "2026-12-04T02:36:54.000Z",
+          "published": "2026-12-04T07:45:53.000Z",
           "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
           "author": "Julie Turkewitz"
         },
@@ -608,46 +632,6 @@
           "author": "Lynsey Chutel"
         },
         {
-          "id": "418e8f95c8fb81a8",
-          "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
-          "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-          "published": "2026-12-02T14:37:06.000Z",
-          "summary": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
-          "author": "Verena Hölzl and Jason Gutierrez"
-        },
-        {
-          "id": "aaf7be629751e7ca",
-          "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
-          "published": "2026-12-02T14:28:58.000Z",
-          "summary": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
-          "author": "Andrew E. Kramer and Mauricio Lima"
-        },
-        {
-          "id": "86b2eacb7fdebd0d",
-          "title": "Spanish Police Ask to Investigate Pedro Sánchez",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
-          "published": "2026-12-03T07:33:10.000Z",
-          "summary": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
-          "author": "Carlos Barragán"
-        },
-        {
-          "id": "f49ccb83b60c6aa0",
-          "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
-          "published": "2026-12-04T05:01:14.000Z",
-          "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
-          "author": "Jason Horowitz"
-        },
-        {
-          "id": "0b3f9be7f4a84200",
-          "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-          "published": "2026-12-04T05:01:07.000Z",
-          "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
-          "author": "Ben Hubbard and Elif Ince"
-        },
-        {
           "id": "400d2fdab479146c",
           "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
           "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
@@ -675,7 +659,7 @@
           "id": "45bf3775824d4c19",
           "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
           "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
-          "published": "2026-12-03T10:03:44.000Z",
+          "published": "2026-12-04T09:25:30.000Z",
           "summary": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.",
           "author": "Claire Moses"
         },
@@ -720,6 +704,14 @@
           "author": "David M. Halbfinger"
         },
         {
+          "id": "86b2eacb7fdebd0d",
+          "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+          "published": "2026-12-03T07:33:10.000Z",
+          "summary": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
+          "author": "Carlos Barragán"
+        },
+        {
           "id": "b4f9eae4ad8a64cc",
           "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
           "url": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
@@ -758,6 +750,14 @@
           "published": "2026-12-02T18:56:34.000Z",
           "summary": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
           "author": "Amelia Nierenberg and Egill Bjarnason"
+        },
+        {
+          "id": "418e8f95c8fb81a8",
+          "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
+          "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+          "published": "2026-12-02T14:37:06.000Z",
+          "summary": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
+          "author": "Verena Hölzl and Jason Gutierrez"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:28.310Z",
+      "fetched": "2026-12-04T10:02:05.955Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:28.681Z",
+      "fetched": "2026-12-04T10:02:06.458Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:36.261Z",
+      "fetched": "2026-12-04T10:02:09.765Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:37.149Z",
+      "fetched": "2026-12-04T10:02:11.317Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:37.507Z",
+      "fetched": "2026-12-04T10:02:11.754Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:41.075Z",
+      "fetched": "2026-12-04T10:02:14.328Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T07:06:41.410Z",
+      "fetched": "2026-12-04T10:02:14.728Z",
       "count": 10,
       "items": [
         {
