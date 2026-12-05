@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T09:48:30.312Z",
+  "generated": "2026-12-05T12:52:19.159Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,47 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:17.789Z",
+      "fetched": "2026-12-05T12:52:05.022Z",
       "count": 28,
       "items": [
         {
-          "id": "da2e1beffc33a516",
-          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T03:44:06.000Z",
-          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+          "id": "d3be0b41e4ede575",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T12:28:39.000Z",
+          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
           "author": ""
         },
         {
           "id": "1d08dbcc8da14fc4",
           "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T08:10:36.000Z",
+          "published": "2026-12-05T11:46:11.000Z",
           "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
           "author": ""
         },
         {
-          "id": "3b5db4424698c45b",
-          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T05:25:10.000Z",
-          "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-          "author": ""
-        },
-        {
-          "id": "d3be0b41e4ede575",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T08:40:39.000Z",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "author": ""
-        },
-        {
-          "id": "cb58767dc8313087",
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T03:48:08.000Z",
-          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "id": "dd694deb1b187113",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T10:04:08.000Z",
+          "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
           "author": ""
         },
         {
@@ -62,11 +46,51 @@
           "author": ""
         },
         {
+          "id": "cb58767dc8313087",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T03:48:08.000Z",
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "author": ""
+        },
+        {
+          "id": "04d8b3bb24388039",
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T10:59:40.000Z",
+          "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+          "author": ""
+        },
+        {
           "id": "a800658e56ef952b",
           "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
           "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T08:54:40.000Z",
           "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+          "author": ""
+        },
+        {
+          "id": "71140e5e82e04b46",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T03:44:06.000Z",
+          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+          "author": ""
+        },
+        {
+          "id": "c5baff836f45126f",
+          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T12:07:15.000Z",
+          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+          "author": ""
+        },
+        {
+          "id": "7237d88ccdb758fb",
+          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T20:54:46.000Z",
+          "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
           "author": ""
         },
         {
@@ -78,19 +102,11 @@
           "author": ""
         },
         {
-          "id": "d506aa95f915c4e6",
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T06:57:02.000Z",
-          "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-          "author": ""
-        },
-        {
-          "id": "c5baff836f45126f",
-          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T02:00:24.000Z",
-          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+          "id": "5eeff91837b1b271",
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T21:55:57.000Z",
+          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
           "author": ""
         },
         {
@@ -131,22 +147,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T02:34:15.000Z",
           "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "author": ""
-        },
-        {
-          "id": "7237d88ccdb758fb",
-          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T20:54:46.000Z",
-          "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-          "author": ""
-        },
-        {
-          "id": "5eeff91837b1b271",
-          "title": "Trump posthumously pardons jazz legend Billie Holiday",
-          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:55:57.000Z",
-          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
           "author": ""
         },
         {
@@ -247,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:18.122Z",
+      "fetched": "2026-12-05T12:52:05.324Z",
       "count": 30,
       "items": [
         {
@@ -331,6 +331,22 @@
           "author": "Ashifa Kassam European community affairs correspondent"
         },
         {
+          "id": "8748d7412442450c",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "published": "2026-12-05T11:24:02.000Z",
+          "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-…",
+          "author": "Donna Ferguson and agencies"
+        },
+        {
+          "id": "0bdd67eb90ca1968",
+          "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+          "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+          "published": "2026-12-05T11:00:24.000Z",
+          "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, ac…",
+          "author": "Jasper Jolly and Alex Daniel"
+        },
+        {
           "id": "3d7f28a1392b585f",
           "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
           "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
@@ -353,22 +369,6 @@
           "published": "2026-12-03T15:37:09.000Z",
           "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing…",
           "author": "Rebecca Bailey"
-        },
-        {
-          "id": "cd5e64d23a70692e",
-          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-          "published": "2026-12-03T13:55:56.000Z",
-          "summary": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence. Violence has swept across Indonesia’s Papua region, with angry mobs burning homes, shops and vehicles and killing at least 38 people amid heightened tensions surrounding the ann…",
-          "author": "Associated Press"
-        },
-        {
-          "id": "f980c26947cd4ef6",
-          "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-          "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-          "published": "2026-12-03T03:00:38.000Z",
-          "summary": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama p…",
-          "author": "Rebecca Bailey China correspondent"
         },
         {
           "id": "bf21887d952d29f6",
@@ -411,6 +411,22 @@
           "author": "Australian Associated Press"
         },
         {
+          "id": "90f0ee29165b4347",
+          "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "published": "2026-12-05T11:28:06.000Z",
+          "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s MI6 intelligence agency has warned of the “potentially ca…",
+          "author": "Patrick Wintour in Doha"
+        },
+        {
+          "id": "c710bcb83504a98d",
+          "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+          "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+          "published": "2026-12-05T10:00:24.000Z",
+          "summary": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes In the east of Kharkiv, 20 miles from the Russian border, the impact of the previous night’s bombing is all too evident. The first snow of the winter is fal…",
+          "author": "Dan Sabbagh in Kharkiv; photography by Julia Kochetova"
+        },
+        {
           "id": "b7bf1f64800f4d16",
           "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
           "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
@@ -435,20 +451,12 @@
           "author": "Rowena Mason Whitehall editor"
         },
         {
-          "id": "2b06f1c3775fafd3",
-          "title": "Girl dies after incident on small boat trying to cross Channel",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-          "published": "2026-12-04T18:08:58.000Z",
-          "summary": "Police investigation has begun, officials say, into death of child who is believed to be of primary school age A girl has died after an incident on a small boat crossing the Channel. Kent police were notified at 9.15am on Friday that a child was receiving medical treatment on boa…",
-          "author": "Priya Bharadia"
-        },
-        {
-          "id": "94b54a2cd076125b",
-          "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
-          "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
-          "published": "2026-12-04T17:33:32.000Z",
-          "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK, has been expelled from France after being detained overnight by authorities…",
-          "author": "Jon Henley in Paris"
+          "id": "0390b98656d741bc",
+          "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "published": "2026-12-05T11:39:34.000Z",
+          "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the …",
+          "author": "Patrick Wintour in Doha"
         },
         {
           "id": "4cd3f04cdd7804a6",
@@ -481,14 +489,6 @@
           "published": "2026-12-03T19:22:03.000Z",
           "summary": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The sol…",
           "author": "William Christou in Beirut"
-        },
-        {
-          "id": "807bb8c6c3092e66",
-          "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-          "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-          "published": "2026-12-03T11:02:37.000Z",
-          "summary": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning docum…",
-          "author": "Philip Oltermann European culture editor"
         }
       ]
     },
@@ -500,7 +500,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:18.449Z",
+      "fetched": "2026-12-05T12:52:05.737Z",
       "count": 30,
       "items": [
         {
@@ -537,9 +537,9 @@
         },
         {
           "id": "c84d6a66593a4740",
-          "title": "Israel Says It Killed Armed Militants in Southern Syria",
+          "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
           "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-          "published": "2026-12-04T17:28:55.000Z",
+          "published": "2026-12-05T09:51:11.000Z",
           "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
           "author": "Abdi Latif Dahir"
         },
@@ -616,10 +616,42 @@
           "author": "Isabel Kershner"
         },
         {
+          "id": "2bff6c022d1c0738",
+          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "published": "2026-12-05T12:11:47.000Z",
+          "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+          "author": "Michael Schwirtz and Adam Goldman"
+        },
+        {
+          "id": "718372cdb1c7f609",
+          "title": "Annual Review",
+          "url": "https://www.nytimes.com/2026/12/05/briefing/annual-review.html",
+          "published": "2026-12-05T11:46:18.000Z",
+          "summary": "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?",
+          "author": "Melissa Kirsch"
+        },
+        {
+          "id": "02fed2bacb6df00c",
+          "title": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
+          "url": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
+          "published": "2026-12-05T11:00:07.000Z",
+          "summary": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
+          "author": "Ian Austen"
+        },
+        {
+          "id": "246082c700464c75",
+          "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+          "published": "2026-12-05T11:12:17.000Z",
+          "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+          "author": "Saikou Jammeh and Muhamadou Bittaye"
+        },
+        {
           "id": "66ec206af1760551",
           "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
           "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-          "published": "2026-12-05T05:24:34.000Z",
+          "published": "2026-12-05T09:55:43.000Z",
           "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
           "author": "Lily Kuo"
         },
@@ -651,7 +683,7 @@
           "id": "c1010f422b3a0d79",
           "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T08:29:03.000Z",
+          "published": "2026-12-05T10:16:42.000Z",
           "summary": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
           "author": "Zia ur-Rehman"
         },
@@ -710,38 +742,6 @@
           "published": "2026-12-03T18:50:45.000Z",
           "summary": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
           "author": "Claire Brown"
-        },
-        {
-          "id": "f7f255a60e63ae56",
-          "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-          "published": "2026-12-04T06:28:42.000Z",
-          "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
-          "author": "Raja Abdulrahim"
-        },
-        {
-          "id": "faf563cb75ad2335",
-          "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
-          "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-          "published": "2026-12-03T17:55:39.000Z",
-          "summary": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
-          "author": "Javier C. Hernández and Hisako Ueno"
-        },
-        {
-          "id": "dbf3ba3d2c5db820",
-          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-          "published": "2026-12-03T15:05:50.000Z",
-          "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
-          "author": "Lynsey Chutel"
-        },
-        {
-          "id": "e510d79aa44ae0e1",
-          "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
-          "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
-          "published": "2026-12-03T15:37:40.000Z",
-          "summary": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
-          "author": "Jeremy W. Peters and Hari Kumar"
         }
       ]
     },
@@ -751,8 +751,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-05T09:48:18.734Z",
       "count": 30,
       "items": [
@@ -1006,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:19.759Z",
+      "fetched": "2026-12-05T12:52:07.041Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:24.918Z",
+      "fetched": "2026-12-05T12:52:14.521Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:25.797Z",
+      "fetched": "2026-12-05T12:52:15.653Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:26.152Z",
+      "fetched": "2026-12-05T12:52:16.190Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:29.741Z",
+      "fetched": "2026-12-05T12:52:18.605Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T09:48:30.063Z",
+      "fetched": "2026-12-05T12:52:18.910Z",
       "count": 10,
       "items": [
         {
