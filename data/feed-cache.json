@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T06:59:56.452Z",
+  "generated": "2026-12-05T09:48:30.312Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:45.864Z",
-      "count": 30,
+      "fetched": "2026-12-05T09:48:17.789Z",
+      "count": 28,
       "items": [
         {
           "id": "da2e1beffc33a516",
@@ -19,6 +19,14 @@
           "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T03:44:06.000Z",
           "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+          "author": ""
+        },
+        {
+          "id": "1d08dbcc8da14fc4",
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T08:10:36.000Z",
+          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
           "author": ""
         },
         {
@@ -33,7 +41,7 @@
           "id": "d3be0b41e4ede575",
           "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
           "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T03:57:42.000Z",
+          "published": "2026-12-05T08:40:39.000Z",
           "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
           "author": ""
         },
@@ -46,23 +54,23 @@
           "author": ""
         },
         {
-          "id": "8f79d3fe6fb234b5",
-          "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-          "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T19:02:19.000Z",
-          "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+          "id": "5ea291d7aacecf8c",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T06:05:38.000Z",
+          "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
           "author": ""
         },
         {
-          "id": "1a7cb387551a92e7",
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:34:47.000Z",
-          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+          "id": "a800658e56ef952b",
+          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T08:54:40.000Z",
+          "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
           "author": ""
         },
         {
-          "id": "c73846f39d74ac81",
+          "id": "fa740f8a033916b7",
           "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
           "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T01:42:21.000Z",
@@ -78,19 +86,27 @@
           "author": ""
         },
         {
-          "id": "8fe2240854760f7c",
-          "title": "The biggest revelations of Jensen Huang's week in Washington",
-          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T02:08:26.000Z",
-          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-          "author": ""
-        },
-        {
           "id": "c5baff836f45126f",
           "title": "US Supreme Court will not stop Fort Hood attacker's execution",
           "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T02:00:24.000Z",
           "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+          "author": ""
+        },
+        {
+          "id": "77477c394a54188a",
+          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T18:34:47.000Z",
+          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+          "author": ""
+        },
+        {
+          "id": "8fe2240854760f7c",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T02:08:26.000Z",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
           "author": ""
         },
         {
@@ -107,14 +123,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T17:17:58.000Z",
           "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
-          "author": ""
-        },
-        {
-          "id": "6cbc625e90493cae",
-          "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-          "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T00:11:33.000Z",
-          "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
           "author": ""
         },
         {
@@ -150,6 +158,14 @@
           "author": ""
         },
         {
+          "id": "81b0f696a0bc64b9",
+          "title": "Meet the face behind a viral AI chatbot",
+          "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T06:56:25.000Z",
+          "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+          "author": ""
+        },
+        {
           "id": "6c108ee368d15516",
           "title": "What we know about deadly accident at Russian nuclear centre",
           "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
@@ -174,14 +190,6 @@
           "author": ""
         },
         {
-          "id": "70315687fbe042d5",
-          "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-          "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:52:51.000Z",
-          "summary": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-          "author": ""
-        },
-        {
           "id": "4523265bf2563982",
           "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
           "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
@@ -190,11 +198,27 @@
           "author": ""
         },
         {
-          "id": "66e74aa82ef87dc2",
-          "title": "What we learned from Jensen Huang's tense Senate hearing",
-          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:57:43.000Z",
-          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+          "id": "a51f7cd9ac3e99ec",
+          "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+          "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T00:11:33.000Z",
+          "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+          "author": ""
+        },
+        {
+          "id": "1d957f99a35a164f",
+          "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+          "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T19:02:19.000Z",
+          "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+          "author": ""
+        },
+        {
+          "id": "8e12c0e0cb39a537",
+          "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T06:02:51.000Z",
+          "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
           "author": ""
         },
         {
@@ -212,46 +236,6 @@
           "published": "2026-12-05T01:32:28.000Z",
           "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
           "author": ""
-        },
-        {
-          "id": "17765715289d5a78",
-          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T16:52:39.000Z",
-          "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
-          "author": ""
-        },
-        {
-          "id": "55d6b0fa9e814929",
-          "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-          "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:59:13.000Z",
-          "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-          "author": ""
-        },
-        {
-          "id": "fc106b75480211a9",
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T18:48:17.000Z",
-          "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-          "author": ""
-        },
-        {
-          "id": "4b6bc1fe700352c1",
-          "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-          "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T00:31:07.000Z",
-          "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-          "author": ""
-        },
-        {
-          "id": "c2b0b8a0805f98d5",
-          "title": "Afghans face deportation from US despite fears for their safety",
-          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T03:32:31.000Z",
-          "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:46.195Z",
+      "fetched": "2026-12-05T09:48:18.122Z",
       "count": 30,
       "items": [
         {
@@ -391,7 +375,7 @@
           "title": "At least two Australians among miners taken hostage in Pakistan",
           "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
           "published": "2026-12-05T04:46:18.000Z",
-          "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among 30 hostages reportedly taken by separatist milit…",
+          "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among up to 30 hostages reportedly taken by separatist…",
           "author": "Agence France-Presse and Reuters"
         },
         {
@@ -516,7 +500,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:46.611Z",
+      "fetched": "2026-12-05T09:48:18.449Z",
       "count": 30,
       "items": [
         {
@@ -667,8 +651,8 @@
           "id": "c1010f422b3a0d79",
           "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T00:28:51.000Z",
-          "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+          "published": "2026-12-05T08:29:03.000Z",
+          "summary": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
           "author": "Zia ur-Rehman"
         },
         {
@@ -769,7 +753,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:46.957Z",
+      "fetched": "2026-12-05T09:48:18.734Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:47.659Z",
+      "fetched": "2026-12-05T09:48:19.759Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:50.951Z",
+      "fetched": "2026-12-05T09:48:24.918Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:52.373Z",
+      "fetched": "2026-12-05T09:48:25.797Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:52.861Z",
+      "fetched": "2026-12-05T09:48:26.152Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:55.887Z",
+      "fetched": "2026-12-05T09:48:29.741Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T06:59:56.202Z",
+      "fetched": "2026-12-05T09:48:30.063Z",
       "count": 10,
       "items": [
         {
