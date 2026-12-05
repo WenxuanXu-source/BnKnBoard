@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T18:44:20.947Z",
+  "generated": "2026-12-05T21:41:30.291Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,22 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:10.723Z",
-      "count": 25,
+      "fetched": "2026-12-05T21:41:19.942Z",
+      "count": 24,
       "items": [
+        {
+          "id": "f17926461001943b",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T21:02:42.000Z",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "author": ""
+        },
         {
           "id": "1d08dbcc8da14fc4",
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T18:08:07.000Z",
+          "published": "2026-12-05T20:30:55.000Z",
           "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "author": ""
         },
@@ -30,59 +38,51 @@
           "author": ""
         },
         {
+          "id": "acac1fcc5c515f4c",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T20:46:13.000Z",
+          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+          "author": ""
+        },
+        {
           "id": "d3be0b41e4ede575",
           "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
           "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T12:28:39.000Z",
+          "published": "2026-12-05T19:04:15.000Z",
           "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
           "author": ""
         },
         {
-          "id": "5ea291d7aacecf8c",
+          "id": "9107c3eab4d35314",
+          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T18:55:01.000Z",
+          "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+          "author": ""
+        },
+        {
+          "id": "515ba646e0a51835",
+          "title": "Trump renames California forest after film star John Wayne",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T16:59:38.000Z",
+          "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+          "author": ""
+        },
+        {
+          "id": "76b87e871be281d6",
+          "title": "Greece tax site temporarily taken offline over cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T20:16:36.000Z",
+          "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+          "author": ""
+        },
+        {
+          "id": "edbfa9b9302fba03",
           "title": "Highway tunnel fire in China kills 26, state media reports",
           "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T06:05:38.000Z",
           "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-          "author": ""
-        },
-        {
-          "id": "cb58767dc8313087",
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T03:48:08.000Z",
-          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-          "author": ""
-        },
-        {
-          "id": "04d8b3bb24388039",
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T10:59:40.000Z",
-          "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-          "author": ""
-        },
-        {
-          "id": "a800658e56ef952b",
-          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T08:54:40.000Z",
-          "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-          "author": ""
-        },
-        {
-          "id": "71140e5e82e04b46",
-          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T03:44:06.000Z",
-          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-          "author": ""
-        },
-        {
-          "id": "c5baff836f45126f",
-          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T15:11:37.000Z",
-          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
           "author": ""
         },
         {
@@ -94,43 +94,19 @@
           "author": ""
         },
         {
-          "id": "fa740f8a033916b7",
-          "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-          "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T01:42:21.000Z",
-          "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+          "id": "6ddcaa63df471ca8",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T03:48:08.000Z",
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
           "author": ""
         },
         {
-          "id": "ff4ee063f73cdafb",
-          "title": "Trump renames California forest after film star John Wayne",
-          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T16:59:38.000Z",
-          "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-          "author": ""
-        },
-        {
-          "id": "8fe2240854760f7c",
-          "title": "The biggest revelations of Jensen Huang's week in Washington",
-          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T02:08:26.000Z",
-          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-          "author": ""
-        },
-        {
-          "id": "d9df8d86a2f325e1",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T02:34:15.000Z",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "author": ""
-        },
-        {
-          "id": "8feabc33f7fa88a9",
-          "title": "Second US judge blocks Trump's plan to build giant arch",
-          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T01:32:05.000Z",
-          "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+          "id": "71140e5e82e04b46",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T03:44:06.000Z",
+          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
           "author": ""
         },
         {
@@ -182,6 +158,14 @@
           "author": ""
         },
         {
+          "id": "acea5a14a50c9d8c",
+          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T08:54:40.000Z",
+          "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+          "author": ""
+        },
+        {
           "id": "1d957f99a35a164f",
           "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
           "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
@@ -212,6 +196,14 @@
           "published": "2026-12-05T01:32:28.000Z",
           "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
           "author": ""
+        },
+        {
+          "id": "89c495d50591666c",
+          "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+          "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T01:42:21.000Z",
+          "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+          "author": ""
         }
       ]
     },
@@ -223,7 +215,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:11.076Z",
+      "fetched": "2026-12-05T21:41:20.299Z",
       "count": 30,
       "items": [
         {
@@ -347,6 +339,22 @@
           "author": "Rebecca Bailey"
         },
         {
+          "id": "5f3986c0e3f20012",
+          "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+          "published": "2026-12-05T19:00:35.000Z",
+          "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email, free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its ope…",
+          "author": "Douglas Smith Indigenous affairs reporter"
+        },
+        {
+          "id": "5388da2a78c3f5d9",
+          "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+          "published": "2026-12-05T19:00:33.000Z",
+          "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email, free app or daily news podcast When Bob Russell did the maths earlier this mont…",
+          "author": "Catie McLeod Consumer affairs reporter"
+        },
+        {
           "id": "bf21887d952d29f6",
           "title": "At least two Australians among miners taken hostage in Pakistan",
           "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
@@ -369,22 +377,6 @@
           "published": "2026-12-05T02:32:25.000Z",
           "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email, free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideall…",
           "author": "Nick Visser"
-        },
-        {
-          "id": "c1456e61d497e5c4",
-          "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-          "published": "2026-12-04T07:59:53.000Z",
-          "summary": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024 Get our breaking news email, free app or daily news podcast A former union adviser to ex-Victorian premier Daniel Andrews left a l…",
-          "author": "Australian Associated Press"
-        },
-        {
-          "id": "1f2832ab4a039988",
-          "title": "Police hunt for gunman after man shot dead at Sydney pub",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-          "published": "2026-12-04T07:08:07.000Z",
-          "summary": "Shooting at Canley hotel in Sydney’s south-west appears to be ‘targeted attack’, police say Get our breaking news email, free app or daily news podcast A gunman remains at large after walking into a suburban Sydney pub and shooting a man as he sat down for lunch. Investigators su…",
-          "author": "Australian Associated Press"
         },
         {
           "id": "2b06f1c3775fafd3",
@@ -476,7 +468,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:11.429Z",
+      "fetched": "2026-12-05T21:41:20.672Z",
       "count": 30,
       "items": [
         {
@@ -515,8 +507,8 @@
           "id": "c1010f422b3a0d79",
           "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T17:49:13.000Z",
-          "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests.",
+          "published": "2026-12-05T20:38:32.000Z",
+          "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
           "author": "Zia ur-Rehman"
         },
         {
@@ -729,7 +721,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:11.743Z",
+      "fetched": "2026-12-05T21:41:21.008Z",
       "count": 30,
       "items": [
         {
@@ -982,7 +974,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:12.154Z",
+      "fetched": "2026-12-05T21:41:21.506Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1107,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:15.739Z",
+      "fetched": "2026-12-05T21:41:25.605Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1200,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:16.765Z",
+      "fetched": "2026-12-05T21:41:26.615Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1221,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:17.117Z",
+      "fetched": "2026-12-05T21:41:26.969Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1314,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:20.369Z",
+      "fetched": "2026-12-05T21:41:29.714Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1407,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T18:44:20.697Z",
+      "fetched": "2026-12-05T21:41:30.041Z",
       "count": 10,
       "items": [
         {
