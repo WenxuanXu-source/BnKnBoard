@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T03:54:50.682Z",
+  "generated": "2026-12-05T06:59:56.452Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:41.137Z",
+      "fetched": "2026-12-05T06:59:45.864Z",
       "count": 30,
       "items": [
         {
-          "id": "74cf79aeb737f2cd",
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:19:52.000Z",
-          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+          "id": "da2e1beffc33a516",
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T03:44:06.000Z",
+          "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
           "author": ""
         },
         {
-          "id": "682150d63f632a6b",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T02:34:15.000Z",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "id": "3b5db4424698c45b",
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T05:25:10.000Z",
+          "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+          "author": ""
+        },
+        {
+          "id": "d3be0b41e4ede575",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T03:57:42.000Z",
+          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
           "author": ""
         },
         {
@@ -54,91 +62,27 @@
           "author": ""
         },
         {
-          "id": "3ce196133337f692",
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:14:42.000Z",
-          "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+          "id": "c73846f39d74ac81",
+          "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+          "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T01:42:21.000Z",
+          "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
           "author": ""
         },
         {
-          "id": "04132f5d55846ddd",
-          "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-          "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:55:25.000Z",
-          "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+          "id": "d506aa95f915c4e6",
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T06:57:02.000Z",
+          "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
           "author": ""
         },
         {
-          "id": "7237d88ccdb758fb",
-          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T20:54:46.000Z",
-          "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-          "author": ""
-        },
-        {
-          "id": "550a2aef6258dda4",
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:59:42.000Z",
-          "summary": "Economists had expected the economy to add 90,000 in the month.",
-          "author": ""
-        },
-        {
-          "id": "5eeff91837b1b271",
-          "title": "Trump posthumously pardons jazz legend Billie Holiday",
-          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:55:57.000Z",
-          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-          "author": ""
-        },
-        {
-          "id": "11333a4b8fbd6234",
-          "title": "Number of billionaires hits record high, banking giant says",
-          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T01:51:56.000Z",
-          "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-          "author": ""
-        },
-        {
-          "id": "4a914829272e1c0d",
-          "title": "Young Africans increasingly keen to study and work in China, report shows",
-          "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T09:59:28.000Z",
-          "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-          "author": ""
-        },
-        {
-          "id": "abb75b51258fedb9",
-          "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:32:30.000Z",
-          "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-          "author": ""
-        },
-        {
-          "id": "80c9e1263d00708f",
-          "title": "Remains of another 21 infants found at former mother-and-baby home",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T13:37:02.000Z",
-          "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-          "author": ""
-        },
-        {
-          "id": "5adc5e8f522e324d",
-          "title": "Wall Street to launch all-night share trading",
-          "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T13:26:00.000Z",
-          "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-          "author": ""
-        },
-        {
-          "id": "8feabc33f7fa88a9",
-          "title": "Second US judge blocks Trump's plan to build giant arch",
-          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T01:32:05.000Z",
-          "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+          "id": "8fe2240854760f7c",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T02:08:26.000Z",
+          "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
           "author": ""
         },
         {
@@ -150,67 +94,75 @@
           "author": ""
         },
         {
-          "id": "1ad182e71cd285a4",
-          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T16:52:39.000Z",
-          "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+          "id": "e8722b192ee6cace",
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T18:19:52.000Z",
+          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
           "author": ""
         },
         {
-          "id": "0454f7e918eafc33",
-          "title": "Carney abandons 2030 climate target as his major projects bill advances",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T01:41:18.000Z",
-          "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+          "id": "022fa48b2697800e",
+          "title": "Chris Hemsworth charged at by man at Avengers event",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T17:17:58.000Z",
+          "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
           "author": ""
         },
         {
-          "id": "7553a8410154515d",
-          "title": "New York City to ban fast e-bikes after fatal crashes",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T00:19:25.000Z",
-          "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+          "id": "6cbc625e90493cae",
+          "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+          "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T00:11:33.000Z",
+          "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
           "author": ""
         },
         {
-          "id": "cfe16c4bbe8e3e30",
-          "title": "China seeks to regulate relationships between humans and robots",
-          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T18:53:03.000Z",
-          "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+          "id": "d9df8d86a2f325e1",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T02:34:15.000Z",
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
           "author": ""
         },
         {
-          "id": "0620ff6479bd8a3e",
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T19:10:57.000Z",
-          "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+          "id": "7237d88ccdb758fb",
+          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T20:54:46.000Z",
+          "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
           "author": ""
         },
         {
-          "id": "1587c0c7cbb1efe8",
-          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T22:21:29.000Z",
-          "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+          "id": "5eeff91837b1b271",
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T21:55:57.000Z",
+          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
           "author": ""
         },
         {
-          "id": "6878703ccaee6ad7",
-          "title": "Race to form new Israeli governing coalition hit by ultimatum",
-          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T13:51:18.000Z",
-          "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+          "id": "8feabc33f7fa88a9",
+          "title": "Second US judge blocks Trump's plan to build giant arch",
+          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T01:32:05.000Z",
+          "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
           "author": ""
         },
         {
-          "id": "44440611e6614692",
-          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T05:10:30.000Z",
-          "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+          "id": "6c108ee368d15516",
+          "title": "What we know about deadly accident at Russian nuclear centre",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T14:19:25.000Z",
+          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+          "author": ""
+        },
+        {
+          "id": "bd5446200c712f4d",
+          "title": "Why are Cubans scavenging for goods on a beach?",
+          "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T23:00:13.000Z",
+          "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
           "author": ""
         },
         {
@@ -230,14 +182,6 @@
           "author": ""
         },
         {
-          "id": "6c108ee368d15516",
-          "title": "What we know about deadly accident at Russian nuclear centre",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:19:25.000Z",
-          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-          "author": ""
-        },
-        {
           "id": "4523265bf2563982",
           "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
           "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
@@ -252,6 +196,62 @@
           "published": "2026-12-03T22:57:43.000Z",
           "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
           "author": ""
+        },
+        {
+          "id": "6567094ac935c344",
+          "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+          "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T20:03:12.000Z",
+          "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+          "author": ""
+        },
+        {
+          "id": "77d0a60cf5792a8a",
+          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T01:32:28.000Z",
+          "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+          "author": ""
+        },
+        {
+          "id": "17765715289d5a78",
+          "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-04T16:52:39.000Z",
+          "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+          "author": ""
+        },
+        {
+          "id": "55d6b0fa9e814929",
+          "title": "The Taliban didn't ban the use of women's names - but it's complicated",
+          "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T22:59:13.000Z",
+          "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+          "author": ""
+        },
+        {
+          "id": "fc106b75480211a9",
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T18:48:17.000Z",
+          "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+          "author": ""
+        },
+        {
+          "id": "4b6bc1fe700352c1",
+          "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+          "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T00:31:07.000Z",
+          "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+          "author": ""
+        },
+        {
+          "id": "c2b0b8a0805f98d5",
+          "title": "Afghans face deportation from US despite fears for their safety",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-03T03:32:31.000Z",
+          "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:41.432Z",
+      "fetched": "2026-12-05T06:59:46.195Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,14 @@
           "author": "Patrick Wintour"
         },
         {
+          "id": "6630969ea4080be9",
+          "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+          "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+          "published": "2026-12-05T06:33:58.000Z",
+          "summary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airport A Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and droppi…",
+          "author": "Ruaridh Nicoll in Havana"
+        },
+        {
           "id": "7eb60f2afc5eca5d",
           "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
           "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
@@ -337,14 +345,6 @@
           "published": "2026-12-04T13:55:17.000Z",
           "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron …",
           "author": "Ashifa Kassam European community affairs correspondent"
-        },
-        {
-          "id": "f79410a96f3d0a6d",
-          "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-          "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-          "published": "2026-12-04T05:24:32.000Z",
-          "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure…",
-          "author": "Associated Press"
         },
         {
           "id": "3d7f28a1392b585f",
@@ -387,6 +387,22 @@
           "author": "Rebecca Bailey China correspondent"
         },
         {
+          "id": "bf21887d952d29f6",
+          "title": "At least two Australians among miners taken hostage in Pakistan",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+          "published": "2026-12-05T04:46:18.000Z",
+          "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among 30 hostages reportedly taken by separatist milit…",
+          "author": "Agence France-Presse and Reuters"
+        },
+        {
+          "id": "d0a17fb2ab62ddec",
+          "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+          "published": "2026-12-05T04:23:36.000Z",
+          "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email, free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner …",
+          "author": "Caitlin Cassidy"
+        },
+        {
           "id": "b27022ff705957cc",
           "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
           "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
@@ -411,20 +427,12 @@
           "author": "Australian Associated Press"
         },
         {
-          "id": "0cf40a9729530a51",
-          "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
-          "published": "2026-12-04T07:00:38.000Z",
-          "summary": "Hottest temperature recorded by early evening Friday was at Morawa, north of Perth, at 44.9C Five ways to beat the heatwave as temperatures hit 40C Get our breaking news email, free app or daily news podcast Calls to triple zero in New South Wales are expected to leap by 25% in 2…",
-          "author": "Nick Visser, Caitlin Cassidy and Petra Stock"
-        },
-        {
-          "id": "be465b2e26a09f56",
-          "title": "Coles and Woolworths illegally misled customers on prices. You can bet your Tiny Teddy they’re still playing tricks",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks",
-          "published": "2026-12-04T05:42:14.000Z",
-          "summary": "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles Get our breaking news email, free app or daily news podcast Australia’s dominant supermarkets, Coles and Woolworths, have spent years playing …",
-          "author": "Jonathan Barrett"
+          "id": "b7bf1f64800f4d16",
+          "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
+          "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+          "published": "2026-12-05T05:00:16.000Z",
+          "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” –…",
+          "author": "Sam Jones in Madrid"
         },
         {
           "id": "c31c0509203c0fd8",
@@ -457,14 +465,6 @@
           "published": "2026-12-04T17:33:32.000Z",
           "summary": "Pro-Palestine activist and award-winning author was recently barred from entering the UK Andreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK, has been expelled from France after being detained overnight by authorities…",
           "author": "Jon Henley in Paris"
-        },
-        {
-          "id": "99a67a6f25281443",
-          "title": "Five killed in fire at Russian nuclear research centre",
-          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-          "published": "2026-12-04T16:07:39.000Z",
-          "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s central Nizhny ⁠Novgorod region, emergency services have said. The emergency situations ‌ministry sai…",
-          "author": "Jason Burke and agencies"
         },
         {
           "id": "4cd3f04cdd7804a6",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:41.716Z",
+      "fetched": "2026-12-05T06:59:46.611Z",
       "count": 30,
       "items": [
         {
@@ -632,6 +632,38 @@
           "author": "Isabel Kershner"
         },
         {
+          "id": "66ec206af1760551",
+          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+          "published": "2026-12-05T05:24:34.000Z",
+          "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+          "author": "Lily Kuo"
+        },
+        {
+          "id": "cc26eed44c564882",
+          "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+          "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+          "published": "2026-12-05T05:01:18.000Z",
+          "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
+          "author": "Declan Walsh"
+        },
+        {
+          "id": "ff620d6b583250a9",
+          "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
+          "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+          "published": "2026-12-05T05:01:10.000Z",
+          "summary": "For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.",
+          "author": "Hannah Beech"
+        },
+        {
+          "id": "6d593f0f0026276a",
+          "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+          "published": "2026-12-05T05:01:08.000Z",
+          "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+          "author": "Jeanna Smialek"
+        },
+        {
           "id": "c1010f422b3a0d79",
           "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
@@ -643,7 +675,7 @@
           "id": "1256fc6ca7383382",
           "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
-          "published": "2026-12-04T22:26:34.000Z",
+          "published": "2026-12-05T04:33:16.000Z",
           "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
           "author": "Michael Levenson"
         },
@@ -726,38 +758,6 @@
           "published": "2026-12-03T15:37:40.000Z",
           "summary": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
           "author": "Jeremy W. Peters and Hari Kumar"
-        },
-        {
-          "id": "45bf3775824d4c19",
-          "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
-          "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
-          "published": "2026-12-04T09:25:30.000Z",
-          "summary": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.",
-          "author": "Claire Moses"
-        },
-        {
-          "id": "4ace4ea87a4271a5",
-          "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-          "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-          "published": "2026-12-03T15:18:17.000Z",
-          "summary": "The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.",
-          "author": "David Belcher"
-        },
-        {
-          "id": "ff48f5fea8d3c4ae",
-          "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
-          "published": "2026-12-03T06:09:39.000Z",
-          "summary": "The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.",
-          "author": "Neil Vigdor"
-        },
-        {
-          "id": "311ccff43c384dca",
-          "title": "The Aftermath of a Strike in Central Kyiv",
-          "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-          "published": "2026-12-03T10:31:51.000Z",
-          "summary": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian officials. Constant Méheut…",
-          "author": "Constant Méheut, Rebecca Suner and Joey Sendaydiego"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:42.034Z",
+      "fetched": "2026-12-05T06:59:46.957Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:42.643Z",
+      "fetched": "2026-12-05T06:59:47.659Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:45.593Z",
+      "fetched": "2026-12-05T06:59:50.951Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:47.605Z",
+      "fetched": "2026-12-05T06:59:52.373Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:48.137Z",
+      "fetched": "2026-12-05T06:59:52.861Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:50.116Z",
+      "fetched": "2026-12-05T06:59:55.887Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T03:54:50.432Z",
+      "fetched": "2026-12-05T06:59:56.202Z",
       "count": 10,
       "items": [
         {
