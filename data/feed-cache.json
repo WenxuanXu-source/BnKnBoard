@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T21:46:26.371Z",
+  "generated": "2026-12-05T01:04:19.132Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:16.455Z",
+      "fetched": "2026-12-05T01:04:09.947Z",
       "count": 30,
       "items": [
         {
@@ -33,7 +33,7 @@
           "id": "cb58767dc8313087",
           "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
           "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T20:13:49.000Z",
+          "published": "2026-12-04T22:26:29.000Z",
           "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
           "author": ""
         },
@@ -89,7 +89,7 @@
           "id": "5eeff91837b1b271",
           "title": "Trump posthumously pardons jazz legend Billie Holiday",
           "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:35:48.000Z",
+          "published": "2026-12-04T21:55:57.000Z",
           "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
           "author": ""
         },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:16.803Z",
+      "fetched": "2026-12-05T01:04:10.248Z",
       "count": 30,
       "items": [
         {
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:17.123Z",
+      "fetched": "2026-12-05T01:04:10.540Z",
       "count": 30,
       "items": [
         {
@@ -545,11 +545,11 @@
         },
         {
           "id": "a1d9912cc9acd2d4",
-          "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+          "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
           "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-          "published": "2026-12-04T19:17:46.000Z",
-          "summary": "A small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans in the humanitarian crisis.",
-          "author": "Jack Nicas and Diana Karla Hernández"
+          "published": "2026-12-05T00:49:20.000Z",
+          "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+          "author": "Jack Nicas, David Ovalle and Diana Karla Hernández"
         },
         {
           "id": "c84d6a66593a4740",
@@ -632,10 +632,18 @@
           "author": "Isabel Kershner"
         },
         {
+          "id": "c1010f422b3a0d79",
+          "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "published": "2026-12-05T00:28:50.000Z",
+          "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
+          "author": "Zia ur-Rehman"
+        },
+        {
           "id": "1256fc6ca7383382",
           "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
-          "published": "2026-12-04T21:12:43.000Z",
+          "published": "2026-12-04T22:26:34.000Z",
           "summary": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
           "author": "Michael Levenson"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-03T10:31:51.000Z",
           "summary": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian officials. Constant Méheut…",
           "author": "Constant Méheut, Rebecca Suner and Joey Sendaydiego"
-        },
-        {
-          "id": "62e40f95a72c0281",
-          "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
-          "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-          "published": "2026-12-02T21:31:22.000Z",
-          "summary": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
-          "author": "Matthew Mpoke Bigg and Vivian Nereim"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:17.515Z",
+      "fetched": "2026-12-05T01:04:10.839Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:17.909Z",
+      "fetched": "2026-12-05T01:04:11.466Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:21.669Z",
+      "fetched": "2026-12-05T01:04:14.134Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:22.735Z",
+      "fetched": "2026-12-05T01:04:15.991Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:23.192Z",
+      "fetched": "2026-12-05T01:04:16.516Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:25.797Z",
+      "fetched": "2026-12-05T01:04:18.588Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-04T21:46:26.121Z",
+      "fetched": "2026-12-05T01:04:18.883Z",
       "count": 10,
       "items": [
         {
