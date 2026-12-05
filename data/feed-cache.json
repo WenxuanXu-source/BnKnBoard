@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T15:40:50.869Z",
+  "generated": "2026-12-05T18:44:20.947Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:39.331Z",
-      "count": 28,
+      "fetched": "2026-12-05T18:44:10.723Z",
+      "count": 25,
       "items": [
         {
           "id": "1d08dbcc8da14fc4",
-          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T15:39:33.000Z",
-          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+          "published": "2026-12-05T18:08:07.000Z",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "author": ""
         },
         {
@@ -87,9 +87,9 @@
         },
         {
           "id": "7237d88ccdb758fb",
-          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
           "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T20:54:46.000Z",
+          "published": "2026-12-05T15:55:50.000Z",
           "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
           "author": ""
         },
@@ -102,19 +102,11 @@
           "author": ""
         },
         {
-          "id": "5eeff91837b1b271",
-          "title": "Trump posthumously pardons jazz legend Billie Holiday",
-          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:55:57.000Z",
-          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-          "author": ""
-        },
-        {
-          "id": "77477c394a54188a",
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:34:47.000Z",
-          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+          "id": "ff4ee063f73cdafb",
+          "title": "Trump renames California forest after film star John Wayne",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T16:59:38.000Z",
+          "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
           "author": ""
         },
         {
@@ -123,22 +115,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T02:08:26.000Z",
           "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-          "author": ""
-        },
-        {
-          "id": "e8722b192ee6cace",
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T18:19:52.000Z",
-          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-          "author": ""
-        },
-        {
-          "id": "022fa48b2697800e",
-          "title": "Chris Hemsworth charged at by man at Avengers event",
-          "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T17:17:58.000Z",
-          "summary": "Australian police have charged a 27-year-old with causing public nuisance.",
           "author": ""
         },
         {
@@ -247,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:39.721Z",
+      "fetched": "2026-12-05T18:44:11.076Z",
       "count": 30,
       "items": [
         {
@@ -411,6 +387,22 @@
           "author": "Australian Associated Press"
         },
         {
+          "id": "2b06f1c3775fafd3",
+          "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+          "published": "2026-12-05T16:49:57.000Z",
+          "summary": "Police investigation has begun, officials say, into death of child who was Turkish national A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday the child was 11 years old and a Turkish national. Continue reading...",
+          "author": "Priya Bharadia"
+        },
+        {
+          "id": "e36e885a55b5aab8",
+          "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+          "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+          "published": "2026-12-05T15:56:01.000Z",
+          "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children. …",
+          "author": "Peter Beaumont in Zaporizhzhia"
+        },
+        {
           "id": "ce30e699c3120eb1",
           "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
           "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
@@ -435,26 +427,10 @@
           "author": "Dan Sabbagh in Kharkiv; photography by Julia Kochetova"
         },
         {
-          "id": "b7bf1f64800f4d16",
-          "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-          "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
-          "published": "2026-12-05T05:00:16.000Z",
-          "summary": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” –…",
-          "author": "Sam Jones in Madrid"
-        },
-        {
-          "id": "c31c0509203c0fd8",
-          "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-          "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-          "published": "2026-12-04T19:14:04.000Z",
-          "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity C…",
-          "author": "Jess Cartner-Morley in Dublin"
-        },
-        {
           "id": "0390b98656d741bc",
           "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
           "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-          "published": "2026-12-05T11:39:34.000Z",
+          "published": "2026-12-05T16:23:16.000Z",
           "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the …",
           "author": "Patrick Wintour in Doha"
         },
@@ -500,14 +476,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:40.098Z",
+      "fetched": "2026-12-05T18:44:11.429Z",
       "count": 30,
       "items": [
         {
           "id": "2bff6c022d1c0738",
           "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
           "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "published": "2026-12-05T13:03:12.000Z",
+          "published": "2026-12-05T17:13:38.000Z",
           "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
           "author": "Michael Schwirtz and Adam Goldman"
         },
@@ -537,17 +513,17 @@
         },
         {
           "id": "c1010f422b3a0d79",
-          "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T10:16:42.000Z",
-          "summary": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
+          "published": "2026-12-05T17:49:13.000Z",
+          "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests.",
           "author": "Zia ur-Rehman"
         },
         {
           "id": "cc26eed44c564882",
           "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
           "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-          "published": "2026-12-05T05:01:18.000Z",
+          "published": "2026-12-05T05:01:19.000Z",
           "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
           "author": "Declan Walsh"
         },
@@ -619,7 +595,7 @@
           "id": "3b9527f1e27b6ada",
           "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
           "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-          "published": "2026-12-05T15:13:10.000Z",
+          "published": "2026-12-05T15:13:11.000Z",
           "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
           "author": "Euan Ward"
         },
@@ -753,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:40.514Z",
+      "fetched": "2026-12-05T18:44:11.743Z",
       "count": 30,
       "items": [
         {
@@ -1006,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:41.050Z",
+      "fetched": "2026-12-05T18:44:12.154Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:45.360Z",
+      "fetched": "2026-12-05T18:44:15.739Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:46.561Z",
+      "fetched": "2026-12-05T18:44:16.765Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:47.078Z",
+      "fetched": "2026-12-05T18:44:17.117Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:50.304Z",
+      "fetched": "2026-12-05T18:44:20.369Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T15:40:50.619Z",
+      "fetched": "2026-12-05T18:44:20.697Z",
       "count": 10,
       "items": [
         {
