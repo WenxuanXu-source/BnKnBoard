@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T12:52:19.159Z",
+  "generated": "2026-12-05T15:40:50.869Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,22 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:05.022Z",
+      "fetched": "2026-12-05T15:40:39.331Z",
       "count": 28,
       "items": [
-        {
-          "id": "d3be0b41e4ede575",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T12:28:39.000Z",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "author": ""
-        },
         {
           "id": "1d08dbcc8da14fc4",
           "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T11:46:11.000Z",
+          "published": "2026-12-05T15:39:33.000Z",
           "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
           "author": ""
         },
@@ -35,6 +27,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T10:04:08.000Z",
           "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+          "author": ""
+        },
+        {
+          "id": "d3be0b41e4ede575",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T12:28:39.000Z",
+          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
           "author": ""
         },
         {
@@ -81,7 +81,7 @@
           "id": "c5baff836f45126f",
           "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
           "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T12:07:15.000Z",
+          "published": "2026-12-05T15:11:37.000Z",
           "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
           "author": ""
         },
@@ -247,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:05.324Z",
+      "fetched": "2026-12-05T15:40:39.721Z",
       "count": 30,
       "items": [
         {
@@ -334,7 +334,7 @@
           "id": "8748d7412442450c",
           "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
           "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-          "published": "2026-12-05T11:24:02.000Z",
+          "published": "2026-12-05T13:01:34.000Z",
           "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-…",
           "author": "Donna Ferguson and agencies"
         },
@@ -411,12 +411,20 @@
           "author": "Australian Associated Press"
         },
         {
+          "id": "ce30e699c3120eb1",
+          "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+          "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+          "published": "2026-12-05T14:07:48.000Z",
+          "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek…",
+          "author": "Donna Ferguson"
+        },
+        {
           "id": "90f0ee29165b4347",
           "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
           "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-          "published": "2026-12-05T11:28:06.000Z",
-          "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s MI6 intelligence agency has warned of the “potentially ca…",
-          "author": "Patrick Wintour in Doha"
+          "published": "2026-12-05T13:49:14.000Z",
+          "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentiall…",
+          "author": "Patrick Wintour in Doha, and Geneva Abdul"
         },
         {
           "id": "c710bcb83504a98d",
@@ -441,14 +449,6 @@
           "published": "2026-12-04T19:14:04.000Z",
           "summary": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland On Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town. As Trinity C…",
           "author": "Jess Cartner-Morley in Dublin"
-        },
-        {
-          "id": "484962c0c831d35c",
-          "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-          "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-          "published": "2026-12-04T18:49:14.000Z",
-          "summary": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin Andy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supp…",
-          "author": "Rowena Mason Whitehall editor"
         },
         {
           "id": "0390b98656d741bc",
@@ -500,16 +500,72 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:05.737Z",
+      "fetched": "2026-12-05T15:40:40.098Z",
       "count": 30,
       "items": [
         {
-          "id": "f4c00ffc665d0a10",
-          "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-          "published": "2026-12-04T17:47:35.000Z",
-          "summary": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
-          "author": "David M. Halbfinger"
+          "id": "2bff6c022d1c0738",
+          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "published": "2026-12-05T13:03:12.000Z",
+          "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+          "author": "Michael Schwirtz and Adam Goldman"
+        },
+        {
+          "id": "246082c700464c75",
+          "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+          "published": "2026-12-05T13:23:06.000Z",
+          "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+          "author": "Saikou Jammeh and Muhamadou Bittaye"
+        },
+        {
+          "id": "6d593f0f0026276a",
+          "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+          "published": "2026-12-05T05:01:08.000Z",
+          "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+          "author": "Jeanna Smialek"
+        },
+        {
+          "id": "66ec206af1760551",
+          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+          "published": "2026-12-05T09:55:43.000Z",
+          "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+          "author": "Lily Kuo"
+        },
+        {
+          "id": "c1010f422b3a0d79",
+          "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "published": "2026-12-05T10:16:42.000Z",
+          "summary": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
+          "author": "Zia ur-Rehman"
+        },
+        {
+          "id": "cc26eed44c564882",
+          "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+          "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+          "published": "2026-12-05T05:01:18.000Z",
+          "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
+          "author": "Declan Walsh"
+        },
+        {
+          "id": "a1d9912cc9acd2d4",
+          "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+          "published": "2026-12-05T00:49:20.000Z",
+          "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+          "author": "Jack Nicas, David Ovalle and Diana Karla Hernández"
+        },
+        {
+          "id": "f4e848f34bf739b5",
+          "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+          "published": "2026-12-04T20:17:51.000Z",
+          "summary": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+          "author": "Tung Ngo and Karla Adam"
         },
         {
           "id": "103be5a13346498b",
@@ -528,36 +584,12 @@
           "author": "Paul Sonne and Stephen Castle"
         },
         {
-          "id": "a1d9912cc9acd2d4",
-          "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-          "published": "2026-12-05T00:49:20.000Z",
-          "summary": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
-          "author": "Jack Nicas, David Ovalle and Diana Karla Hernández"
-        },
-        {
-          "id": "c84d6a66593a4740",
-          "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
-          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-          "published": "2026-12-05T09:51:11.000Z",
-          "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
-          "author": "Abdi Latif Dahir"
-        },
-        {
           "id": "f49ccb83b60c6aa0",
           "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
           "published": "2026-12-04T05:01:15.000Z",
           "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
           "author": "Jason Horowitz"
-        },
-        {
-          "id": "7722051b38a45d48",
-          "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
-          "published": "2026-12-04T17:18:53.000Z",
-          "summary": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
-          "author": "Michael D. Shear"
         },
         {
           "id": "0b3f9be7f4a84200",
@@ -568,60 +600,28 @@
           "author": "Ben Hubbard and Elif Ince"
         },
         {
-          "id": "01f88775c68eb417",
-          "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-          "published": "2026-12-04T18:14:42.000Z",
-          "summary": "The authorities said that the situation was under control.",
-          "author": "Polina Ivanova"
+          "id": "7722051b38a45d48",
+          "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+          "published": "2026-12-04T17:18:53.000Z",
+          "summary": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
+          "author": "Michael D. Shear"
         },
         {
-          "id": "6fe00a7cb121afbc",
-          "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-          "published": "2026-12-04T12:38:52.000Z",
-          "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
-          "author": "Hari Raj and Mike Ives"
+          "id": "f4c00ffc665d0a10",
+          "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+          "published": "2026-12-04T17:47:35.000Z",
+          "summary": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+          "author": "David M. Halbfinger"
         },
         {
-          "id": "91a2166b93ee6489",
-          "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-          "published": "2026-12-04T16:14:24.000Z",
-          "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
-          "author": "Constant Méheut and Olha Konovalova"
-        },
-        {
-          "id": "01a71e1dc4042b41",
-          "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-          "published": "2026-12-05T03:03:13.000Z",
-          "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
-          "author": "Julie Turkewitz"
-        },
-        {
-          "id": "c00843d081e5d253",
-          "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-          "published": "2026-12-03T20:21:11.000Z",
-          "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
-          "author": "Elisabetta Povoledo"
-        },
-        {
-          "id": "b9ad4cfcb829aafe",
-          "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-          "published": "2026-12-03T21:02:45.000Z",
-          "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
-          "author": "Isabel Kershner"
-        },
-        {
-          "id": "2bff6c022d1c0738",
-          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "published": "2026-12-05T12:11:47.000Z",
-          "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-          "author": "Michael Schwirtz and Adam Goldman"
+          "id": "3b9527f1e27b6ada",
+          "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+          "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+          "published": "2026-12-05T15:13:10.000Z",
+          "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
+          "author": "Euan Ward"
         },
         {
           "id": "718372cdb1c7f609",
@@ -640,52 +640,12 @@
           "author": "Ian Austen"
         },
         {
-          "id": "246082c700464c75",
-          "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-          "published": "2026-12-05T11:12:17.000Z",
-          "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-          "author": "Saikou Jammeh and Muhamadou Bittaye"
-        },
-        {
-          "id": "66ec206af1760551",
-          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-          "published": "2026-12-05T09:55:43.000Z",
-          "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-          "author": "Lily Kuo"
-        },
-        {
-          "id": "cc26eed44c564882",
-          "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-          "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-          "published": "2026-12-05T05:01:18.000Z",
-          "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
-          "author": "Declan Walsh"
-        },
-        {
           "id": "ff620d6b583250a9",
           "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
           "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
-          "published": "2026-12-05T05:01:10.000Z",
+          "published": "2026-12-05T15:10:29.000Z",
           "summary": "For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.",
           "author": "Hannah Beech"
-        },
-        {
-          "id": "6d593f0f0026276a",
-          "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-          "published": "2026-12-05T05:01:08.000Z",
-          "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
-          "author": "Jeanna Smialek"
-        },
-        {
-          "id": "c1010f422b3a0d79",
-          "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T10:16:42.000Z",
-          "summary": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
-          "author": "Zia ur-Rehman"
         },
         {
           "id": "1256fc6ca7383382",
@@ -696,12 +656,20 @@
           "author": "Michael Levenson"
         },
         {
-          "id": "f4e848f34bf739b5",
-          "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
-          "published": "2026-12-04T20:17:51.000Z",
-          "summary": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
-          "author": "Tung Ngo and Karla Adam"
+          "id": "c84d6a66593a4740",
+          "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
+          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+          "published": "2026-12-05T09:51:11.000Z",
+          "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+          "author": "Abdi Latif Dahir"
+        },
+        {
+          "id": "01f88775c68eb417",
+          "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+          "published": "2026-12-04T18:14:42.000Z",
+          "summary": "The authorities said that the situation was under control.",
+          "author": "Polina Ivanova"
         },
         {
           "id": "9574885e04cc2b52",
@@ -710,6 +678,14 @@
           "published": "2026-12-05T01:27:50.000Z",
           "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
           "author": "David Gelles"
+        },
+        {
+          "id": "6fe00a7cb121afbc",
+          "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+          "published": "2026-12-04T12:38:52.000Z",
+          "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+          "author": "Hari Raj and Mike Ives"
         },
         {
           "id": "4d159cd476c7dfef",
@@ -736,12 +712,36 @@
           "author": "Katrin Bennhold"
         },
         {
+          "id": "c00843d081e5d253",
+          "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+          "published": "2026-12-03T20:21:11.000Z",
+          "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+          "author": "Elisabetta Povoledo"
+        },
+        {
+          "id": "01a71e1dc4042b41",
+          "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+          "published": "2026-12-05T03:03:13.000Z",
+          "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+          "author": "Julie Turkewitz"
+        },
+        {
           "id": "6b256f511a36047b",
           "title": "Just How Hot Could It Get?",
           "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
           "published": "2026-12-03T18:50:45.000Z",
           "summary": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
           "author": "Claire Brown"
+        },
+        {
+          "id": "f7f255a60e63ae56",
+          "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+          "published": "2026-12-04T06:28:42.000Z",
+          "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+          "author": "Raja Abdulrahim"
         }
       ]
     },
@@ -751,11 +751,19 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-05T09:48:18.734Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-05T15:40:40.514Z",
       "count": 30,
       "items": [
+        {
+          "id": "7266381ff34f5dd5",
+          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+          "url": "https://www.nature.com/articles/d41586-026-03994-0",
+          "published": "2026-12-05T00:00:00.000Z",
+          "summary": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+          "author": "Davide Castelvecchi"
+        },
         {
           "id": "d1a607e04133c510",
           "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
@@ -987,14 +995,6 @@
           "published": "2026-12-02T00:00:00.000Z",
           "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11261-5 Pangenome filtering and Asgard contributions to eukaryotes",
           "author": "James O. McInerney"
-        },
-        {
-          "id": "29ab28c50e5d19c5",
-          "title": "How eggshells both resist and enable fractures",
-          "url": "https://www.nature.com/articles/d41586-026-03612-z",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03612-z A biomechanical analysis of eggshells reveals how they have the strength and weakness needed to ensure that they crack only when a chick is ready to emerge.",
-          "author": "S. N. Patek"
         }
       ]
     },
@@ -1006,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:07.041Z",
+      "fetched": "2026-12-05T15:40:41.050Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:14.521Z",
+      "fetched": "2026-12-05T15:40:45.360Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:15.653Z",
+      "fetched": "2026-12-05T15:40:46.561Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:16.190Z",
+      "fetched": "2026-12-05T15:40:47.078Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:18.605Z",
+      "fetched": "2026-12-05T15:40:50.304Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T12:52:18.910Z",
+      "fetched": "2026-12-05T15:40:50.619Z",
       "count": 10,
       "items": [
         {
