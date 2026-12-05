@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:04:19.132Z",
+  "generated": "2026-12-05T03:54:50.682Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:09.947Z",
+      "fetched": "2026-12-05T03:54:41.137Z",
       "count": 30,
       "items": [
         {
@@ -25,7 +25,7 @@
           "id": "682150d63f632a6b",
           "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:13:36.000Z",
+          "published": "2026-12-05T02:34:15.000Z",
           "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
           "author": ""
         },
@@ -33,7 +33,7 @@
           "id": "cb58767dc8313087",
           "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
           "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T22:26:29.000Z",
+          "published": "2026-12-05T03:48:08.000Z",
           "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
           "author": ""
         },
@@ -137,7 +137,7 @@
           "id": "8feabc33f7fa88a9",
           "title": "Second US judge blocks Trump's plan to build giant arch",
           "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:05:34.000Z",
+          "published": "2026-12-05T01:32:05.000Z",
           "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
           "author": ""
         },
@@ -145,8 +145,8 @@
           "id": "c5baff836f45126f",
           "title": "US Supreme Court will not stop Fort Hood attacker's execution",
           "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T21:00:52.000Z",
-          "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+          "published": "2026-12-05T02:00:24.000Z",
+          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
           "author": ""
         },
         {
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:10.248Z",
+      "fetched": "2026-12-05T03:54:41.432Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,14 @@
           "author": "Rebecca Bailey China correspondent"
         },
         {
+          "id": "b27022ff705957cc",
+          "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+          "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+          "published": "2026-12-05T02:32:25.000Z",
+          "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email, free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideall…",
+          "author": "Nick Visser"
+        },
+        {
           "id": "c1456e61d497e5c4",
           "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
           "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
@@ -417,14 +425,6 @@
           "published": "2026-12-04T05:42:14.000Z",
           "summary": "The supermarket chains have been formally found to have acted unlawfully, but there are troubling tactics still playing out in the aisles Get our breaking news email, free app or daily news podcast Australia’s dominant supermarkets, Coles and Woolworths, have spent years playing …",
           "author": "Jonathan Barrett"
-        },
-        {
-          "id": "15001f74a15532f7",
-          "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-          "published": "2026-12-04T04:11:09.000Z",
-          "summary": "NSW government move welcomed as ‘momentous win for trees, koalas, and people’ despite accusations decision motivated by Greens threat Get our breaking news email, free app or daily news podcast Chris Minns has said his government’s commitment to end native forest logging by 2030 …",
-          "author": "Penry Buckley NSW state reporter"
         },
         {
           "id": "c31c0509203c0fd8",
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:10.540Z",
+      "fetched": "2026-12-05T03:54:41.716Z",
       "count": 30,
       "items": [
         {
           "id": "f4c00ffc665d0a10",
           "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
           "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-          "published": "2026-12-04T17:47:34.000Z",
+          "published": "2026-12-04T17:47:35.000Z",
           "summary": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
           "author": "David M. Halbfinger"
         },
@@ -587,7 +587,7 @@
           "id": "01f88775c68eb417",
           "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-          "published": "2026-12-04T18:14:41.000Z",
+          "published": "2026-12-04T18:14:42.000Z",
           "summary": "The authorities said that the situation was under control.",
           "author": "Polina Ivanova"
         },
@@ -611,7 +611,7 @@
           "id": "01a71e1dc4042b41",
           "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
           "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-          "published": "2026-12-04T07:45:53.000Z",
+          "published": "2026-12-05T03:03:13.000Z",
           "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
           "author": "Julie Turkewitz"
         },
@@ -635,7 +635,7 @@
           "id": "c1010f422b3a0d79",
           "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T00:28:50.000Z",
+          "published": "2026-12-05T00:28:51.000Z",
           "summary": "Security services in Balochistan province launched a rescue operation after the assault, which underscored the security challenges facing companies operating in the mineral-rich province.",
           "author": "Zia ur-Rehman"
         },
@@ -659,7 +659,7 @@
           "id": "9574885e04cc2b52",
           "title": "El Niño Drives Peru’s Anchovies Out of Reach",
           "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-          "published": "2026-12-04T10:02:55.000Z",
+          "published": "2026-12-05T01:27:50.000Z",
           "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
           "author": "David Gelles"
         },
@@ -699,7 +699,7 @@
           "id": "f7f255a60e63ae56",
           "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
           "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-          "published": "2026-12-04T06:28:41.000Z",
+          "published": "2026-12-04T06:28:42.000Z",
           "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
           "author": "Raja Abdulrahim"
         },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:10.839Z",
+      "fetched": "2026-12-05T03:54:42.034Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:11.466Z",
+      "fetched": "2026-12-05T03:54:42.643Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:14.134Z",
+      "fetched": "2026-12-05T03:54:45.593Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:15.991Z",
+      "fetched": "2026-12-05T03:54:47.605Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:16.516Z",
+      "fetched": "2026-12-05T03:54:48.137Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:18.588Z",
+      "fetched": "2026-12-05T03:54:50.116Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T01:04:18.883Z",
+      "fetched": "2026-12-05T03:54:50.432Z",
       "count": 10,
       "items": [
         {
@@ -1464,6 +1464,14 @@
           "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
           "published": "2026-12-04T16:15:00.000Z",
           "summary": "Byline(s) Ryan Quinn NIH Plans to Require Grantees to Publish Preprints of Findings Ryan Quinn Fri, 12/04/2026 - 11:15 AM",
+          "author": "Ryan Quinn"
+        },
+        {
+          "id": "e45e875584d06b2a",
+          "title": "Black Student Priority Removed From Breonna Taylor Scholarships",
+          "url": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/black-student-priority-removed-taylor-scholarships",
+          "published": "2026-12-04T11:16:00.000Z",
+          "summary": "An artist funded the awards by selling a portrait of the woman Louisville police killed in 2020. Her preference for African American recipients was removed as part of the University of Louisville’s efforts to strip racial criteria.",
           "author": "Ryan Quinn"
         },
         {
@@ -1529,14 +1537,6 @@
           "published": "2026-12-04T08:00:00.000Z",
           "summary": "As Connecticut clashes with prediction markets, the state attorney general has called on Yale to disclose and divest from such holdings in any company, amplifying student demands.",
           "author": "Josh Moody"
-        },
-        {
-          "id": "2465c23892cabdb2",
-          "title": "MacKenzie Scott Gives $50M to College Possible",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/mackenzie-scott-gives-50m-college-possible",
-          "published": "2026-12-04T08:00:00.000Z",
-          "summary": "Byline(s) Sara Weissman MacKenzie Scott Gives $50M to College Possible Sara Weissman Fri, 12/04/2026 - 03:00 AM",
-          "author": "Sara Weissman"
         }
       ]
     }
