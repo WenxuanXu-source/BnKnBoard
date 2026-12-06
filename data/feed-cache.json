@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T15:40:10.683Z",
+  "generated": "2026-12-06T18:42:14.561Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:39:59.802Z",
-      "count": 26,
+      "fetched": "2026-12-06T18:42:05.699Z",
+      "count": 30,
       "items": [
         {
           "id": "77601151e7ef9b5e",
@@ -19,6 +19,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T10:51:18.000Z",
           "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+          "author": ""
+        },
+        {
+          "id": "4b73d3d922fe68c1",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T18:02:44.000Z",
+          "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+          "author": ""
+        },
+        {
+          "id": "3099a298d6d5ebd5",
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T16:45:33.000Z",
+          "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
           "author": ""
         },
         {
@@ -30,27 +46,19 @@
           "author": ""
         },
         {
-          "id": "f17926461001943b",
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T21:48:29.000Z",
-          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "id": "2778767db060ec7c",
+          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T16:45:42.000Z",
+          "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
           "author": ""
         },
         {
-          "id": "0a4e3af9df10a8e3",
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T13:24:41.000Z",
-          "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
-          "author": ""
-        },
-        {
-          "id": "acac1fcc5c515f4c",
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T20:46:13.000Z",
-          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+          "id": "2e0000323a01f8c3",
+          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T17:18:09.000Z",
+          "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
           "author": ""
         },
         {
@@ -62,11 +70,35 @@
           "author": ""
         },
         {
-          "id": "7ae2128eaa970f23",
+          "id": "5fbf2c81518cb2cc",
+          "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T17:18:08.000Z",
+          "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+          "author": ""
+        },
+        {
+          "id": "09372cca7f3bbbb7",
+          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T14:08:35.000Z",
+          "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+          "author": ""
+        },
+        {
+          "id": "d281a2ad9e647988",
           "title": "Chicago Med star Marlyne Barrett dies aged 48",
           "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T12:09:52.000Z",
           "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+          "author": ""
+        },
+        {
+          "id": "859410514780a995",
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T13:24:41.000Z",
+          "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
           "author": ""
         },
         {
@@ -75,6 +107,30 @@
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T03:21:21.000Z",
           "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "author": ""
+        },
+        {
+          "id": "410e188e9d1bada4",
+          "title": "British runner 'stable' after Colombia crash",
+          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T10:48:06.000Z",
+          "summary": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+          "author": ""
+        },
+        {
+          "id": "3a7bc38152459746",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T20:46:13.000Z",
+          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+          "author": ""
+        },
+        {
+          "id": "8dd46e2f7a1827f4",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T21:48:29.000Z",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
           "author": ""
         },
         {
@@ -196,30 +252,6 @@
           "published": "2026-12-05T00:11:33.000Z",
           "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
           "author": ""
-        },
-        {
-          "id": "acea5a14a50c9d8c",
-          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T08:54:40.000Z",
-          "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-          "author": ""
-        },
-        {
-          "id": "1d957f99a35a164f",
-          "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-          "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T19:02:19.000Z",
-          "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-          "author": ""
-        },
-        {
-          "id": "ff0a1f6c79b8e51f",
-          "title": "The Pakistani dramas winning fans in India – despite the divide",
-          "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T23:02:49.000Z",
-          "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
-          "author": ""
         }
       ]
     },
@@ -231,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:00.139Z",
+      "fetched": "2026-12-06T18:42:06.106Z",
       "count": 30,
       "items": [
         {
@@ -435,6 +467,14 @@
           "author": "Peter Beaumont in Zaporizhzhia"
         },
         {
+          "id": "f808e4dd687696ca",
+          "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+          "published": "2026-12-06T15:40:50.000Z",
+          "summary": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible Gulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisions in Washington are lifting the pressur…",
+          "author": "Patrick Wintour in Doha"
+        },
+        {
           "id": "c8b427f2ff761a3a",
           "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
           "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
@@ -465,14 +505,6 @@
           "published": "2026-12-05T16:23:16.000Z",
           "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the …",
           "author": "Patrick Wintour in Doha"
-        },
-        {
-          "id": "4cd3f04cdd7804a6",
-          "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
-          "published": "2026-12-04T17:11:00.000Z",
-          "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unn…",
-          "author": "Nadia Khomami Arts and culture correspondent"
         }
       ]
     },
@@ -484,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:00.525Z",
+      "fetched": "2026-12-06T18:42:06.487Z",
       "count": 30,
       "items": [
         {
@@ -603,7 +635,7 @@
           "id": "9147c2a55e944f76",
           "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
           "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-          "published": "2026-12-06T10:02:14.000Z",
+          "published": "2026-12-06T16:46:39.000Z",
           "summary": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
           "author": "Raymond Zhong"
         },
@@ -737,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:00.951Z",
+      "fetched": "2026-12-06T18:42:06.870Z",
       "count": 30,
       "items": [
         {
@@ -990,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:01.641Z",
+      "fetched": "2026-12-06T18:42:07.474Z",
       "count": 15,
       "items": [
         {
@@ -1123,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:05.011Z",
+      "fetched": "2026-12-06T18:42:10.222Z",
       "count": 10,
       "items": [
         {
@@ -1216,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:06.226Z",
+      "fetched": "2026-12-06T18:42:11.349Z",
       "count": 1,
       "items": [
         {
@@ -1237,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:06.728Z",
+      "fetched": "2026-12-06T18:42:11.720Z",
       "count": 10,
       "items": [
         {
@@ -1330,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:10.075Z",
+      "fetched": "2026-12-06T18:42:13.979Z",
       "count": 10,
       "items": [
         {
@@ -1423,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T15:40:10.432Z",
+      "fetched": "2026-12-06T18:42:14.310Z",
       "count": 10,
       "items": [
         {
