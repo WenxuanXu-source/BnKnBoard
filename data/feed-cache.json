@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T21:41:30.291Z",
+  "generated": "2026-12-06T00:53:55.686Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:19.942Z",
-      "count": 24,
+      "fetched": "2026-12-06T00:53:46.645Z",
+      "count": 23,
       "items": [
         {
           "id": "f17926461001943b",
           "title": "US military executes Fort Hood attacker by firing squad",
           "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T21:02:42.000Z",
+          "published": "2026-12-05T21:48:29.000Z",
           "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
           "author": ""
         },
@@ -25,7 +25,7 @@
           "id": "1d08dbcc8da14fc4",
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T20:30:55.000Z",
+          "published": "2026-12-05T23:09:51.000Z",
           "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "author": ""
         },
@@ -39,7 +39,7 @@
         },
         {
           "id": "acac1fcc5c515f4c",
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
           "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T20:46:13.000Z",
           "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
@@ -110,6 +110,14 @@
           "author": ""
         },
         {
+          "id": "1c860485375f20be",
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T22:59:01.000Z",
+          "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+          "author": ""
+        },
+        {
           "id": "81b0f696a0bc64b9",
           "title": "Meet the face behind a viral AI chatbot",
           "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
@@ -131,22 +139,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T23:00:13.000Z",
           "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
-          "author": ""
-        },
-        {
-          "id": "5a8e0d6308b938f0",
-          "title": "How deadly riots in Indonesia's Papua region unfolded",
-          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T16:00:32.000Z",
-          "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-          "author": ""
-        },
-        {
-          "id": "4523265bf2563982",
-          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-03T17:17:29.000Z",
-          "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
           "author": ""
         },
         {
@@ -215,7 +207,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:20.299Z",
+      "fetched": "2026-12-06T00:53:46.956Z",
       "count": 30,
       "items": [
         {
@@ -339,6 +331,22 @@
           "author": "Rebecca Bailey"
         },
         {
+          "id": "699d73c7cd4b95c6",
+          "title": "Search under way for surfer after suspected shark attack on NSW south coast",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+          "published": "2026-12-05T23:41:30.000Z",
+          "summary": "State’s ambulance service responded to call about possible shark attack at Handkerchief beach, south of Narooma, on Sunday morning Surf lifesavers say they have retrieved a surfboard from a remote beach near Narooma on the New South Wales south coast, as they search for a missing…",
+          "author": "Ben Smee"
+        },
+        {
+          "id": "67dd6a0b35093255",
+          "title": "One Australian hostage killed by militants in Pakistan mine attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+          "published": "2026-12-05T21:27:32.000Z",
+          "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-go…",
+          "author": "AAP, Reuters and Ben Smee"
+        },
+        {
           "id": "5f3986c0e3f20012",
           "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
@@ -361,22 +369,6 @@
           "published": "2026-12-05T04:46:18.000Z",
           "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among up to 30 hostages reportedly taken by separatist…",
           "author": "Agence France-Presse and Reuters"
-        },
-        {
-          "id": "d0a17fb2ab62ddec",
-          "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
-          "published": "2026-12-05T04:23:36.000Z",
-          "summary": "US president says he invited as many as 15 world leaders from ‘very important countries’ Get our daily political email, free app or daily news podcast Anthony Albanese will visit Mar-a-Lago this month for the first time after Donald Trump relocated the upcoming G20 summit dinner …",
-          "author": "Caitlin Cassidy"
-        },
-        {
-          "id": "b27022ff705957cc",
-          "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
-          "url": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-          "published": "2026-12-05T02:32:25.000Z",
-          "summary": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email, free app or daily news podcast Lauren’s six-year-old daughter had one gift at the top of her Christmas list this year: a smartwatch, ideall…",
-          "author": "Nick Visser"
         },
         {
           "id": "2b06f1c3775fafd3",
@@ -419,6 +411,14 @@
           "author": "Dan Sabbagh in Kharkiv; photography by Julia Kochetova"
         },
         {
+          "id": "c7f1767e33a73253",
+          "title": "British businessman released after 18 years’ imprisonment in Dubai",
+          "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+          "published": "2026-12-05T23:34:30.000Z",
+          "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion…",
+          "author": "Priya Bharadia"
+        },
+        {
           "id": "0390b98656d741bc",
           "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
           "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
@@ -449,14 +449,6 @@
           "published": "2026-12-03T20:06:58.000Z",
           "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate…",
           "author": "Emma Graham-Harrison in Kiryat Gat"
-        },
-        {
-          "id": "761d5da5b644be63",
-          "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
-          "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-          "published": "2026-12-03T19:22:03.000Z",
-          "summary": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The sol…",
-          "author": "William Christou in Beirut"
         }
       ]
     },
@@ -468,14 +460,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:20.672Z",
+      "fetched": "2026-12-06T00:53:47.254Z",
       "count": 30,
       "items": [
         {
           "id": "2bff6c022d1c0738",
           "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
           "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "published": "2026-12-05T17:13:38.000Z",
+          "published": "2026-12-05T23:31:49.000Z",
           "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
           "author": "Michael Schwirtz and Adam Goldman"
         },
@@ -507,7 +499,7 @@
           "id": "c1010f422b3a0d79",
           "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T20:38:32.000Z",
+          "published": "2026-12-05T22:08:10.000Z",
           "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
           "author": "Zia ur-Rehman"
         },
@@ -721,7 +713,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:21.008Z",
+      "fetched": "2026-12-06T00:53:47.574Z",
       "count": 30,
       "items": [
         {
@@ -974,7 +966,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:21.506Z",
+      "fetched": "2026-12-06T00:53:48.063Z",
       "count": 15,
       "items": [
         {
@@ -1107,7 +1099,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:25.605Z",
+      "fetched": "2026-12-06T00:53:50.954Z",
       "count": 10,
       "items": [
         {
@@ -1200,7 +1192,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:26.615Z",
+      "fetched": "2026-12-06T00:53:52.846Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1213,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:26.969Z",
+      "fetched": "2026-12-06T00:53:53.194Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1306,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:29.714Z",
+      "fetched": "2026-12-06T00:53:55.108Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1399,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-05T21:41:30.041Z",
+      "fetched": "2026-12-06T00:53:55.437Z",
       "count": 10,
       "items": [
         {
