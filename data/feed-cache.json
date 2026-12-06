@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T12:51:14.998Z",
+  "generated": "2026-12-06T15:40:10.683Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:06.363Z",
+      "fetched": "2026-12-06T15:39:59.802Z",
       "count": 26,
       "items": [
         {
@@ -41,8 +41,8 @@
           "id": "0a4e3af9df10a8e3",
           "title": "Surfer dies in shark attack in eastern Australia",
           "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T03:04:45.000Z",
-          "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+          "published": "2026-12-06T13:24:41.000Z",
+          "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
           "author": ""
         },
         {
@@ -142,6 +142,14 @@
           "author": ""
         },
         {
+          "id": "bcaf109420073c60",
+          "title": "One year on from Bondi Beach shooting, Australia remembers",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T13:04:25.000Z",
+          "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+          "author": ""
+        },
+        {
           "id": "1c85eb7e7fd6b677",
           "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
           "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
@@ -171,14 +179,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-04T14:19:25.000Z",
           "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-          "author": ""
-        },
-        {
-          "id": "bd5446200c712f4d",
-          "title": "Why are Cubans scavenging for goods on a beach?",
-          "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T23:00:13.000Z",
-          "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
           "author": ""
         },
         {
@@ -231,7 +231,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:06.635Z",
+      "fetched": "2026-12-06T15:40:00.139Z",
       "count": 30,
       "items": [
         {
@@ -315,6 +315,14 @@
           "author": "Ashifa Kassam European community affairs correspondent"
         },
         {
+          "id": "ad2ae4c62a057c88",
+          "title": "Australia lags behind Asian trading partners in electrification, report finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+          "published": "2026-12-06T14:01:00.000Z",
+          "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are …",
+          "author": "Petra Stock"
+        },
+        {
           "id": "8748d7412442450c",
           "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
           "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
@@ -347,12 +355,28 @@
           "author": "Associated Press"
         },
         {
-          "id": "971e0ab2093e87e9",
-          "title": "China proposes ‘emotions kill switch’ for robot companions",
-          "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-          "published": "2026-12-03T15:37:09.000Z",
-          "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing…",
-          "author": "Rebecca Bailey"
+          "id": "158dc5203a0dd03e",
+          "title": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+          "published": "2026-12-06T14:00:59.000Z",
+          "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email, free app or daily news podcast For a second week running, Sydney’s auctions have recorded their worst resu…",
+          "author": "Luca Ittimani"
+        },
+        {
+          "id": "ea15431e02852dca",
+          "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
+          "published": "2026-12-06T14:00:58.000Z",
+          "summary": "Exclusive: Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’ Get our breaking news email, free app or daily news podcast Environmental regulators have rais…",
+          "author": "Donna Lu Assistant editor, climate, environment and science"
+        },
+        {
+          "id": "8f5a42aed87cb0ce",
+          "title": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
+          "published": "2026-12-06T14:00:58.000Z",
+          "summary": "Migration Institute chief says ‘increasingly harsh’ policies could go too far and deter too many migrants Get our breaking news email, free app or daily news podcast International students are warning the government will lose “genuine talent and research capabilities” in its camp…",
+          "author": "Krishani Dhanji"
         },
         {
           "id": "2b4e7ecf1bc848f7",
@@ -369,30 +393,6 @@
           "published": "2026-12-06T09:43:22.000Z",
           "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by…",
           "author": "Ben Smee with agencies"
-        },
-        {
-          "id": "699d73c7cd4b95c6",
-          "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-          "published": "2026-12-06T07:27:39.000Z",
-          "summary": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email, free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front of o…",
-          "author": "Australian Associated Press"
-        },
-        {
-          "id": "03a29d9b5e659115",
-          "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
-          "published": "2026-12-06T06:33:20.000Z",
-          "summary": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change Get our breaking news email, free app or daily news podcast Australia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool c…",
-          "author": "Luca Ittimani"
-        },
-        {
-          "id": "3acb2aaf19dd5c2d",
-          "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
-          "published": "2026-12-06T06:00:48.000Z",
-          "summary": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigati…",
-          "author": "Sarah Basford Canales"
         },
         {
           "id": "0864c9b9102a990f",
@@ -438,9 +438,9 @@
           "id": "c8b427f2ff761a3a",
           "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
           "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-          "published": "2026-12-06T10:53:08.000Z",
-          "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to …",
-          "author": "William Christou and Jon Henley"
+          "published": "2026-12-06T13:22:16.000Z",
+          "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a …",
+          "author": "William Christou, Emma Graham-Harrison and Jon Henley"
         },
         {
           "id": "c7f1767e33a73253",
@@ -484,7 +484,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:06.904Z",
+      "fetched": "2026-12-06T15:40:00.525Z",
       "count": 30,
       "items": [
         {
@@ -497,10 +497,10 @@
         },
         {
           "id": "1b71793a8e796a4f",
-          "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
           "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-          "published": "2026-12-06T11:02:48.000Z",
-          "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government.",
+          "published": "2026-12-06T15:05:08.000Z",
+          "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
           "author": "Isabel Kershner"
         },
         {
@@ -627,7 +627,7 @@
           "id": "02fed2bacb6df00c",
           "title": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
           "url": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
-          "published": "2026-12-05T11:00:07.000Z",
+          "published": "2026-12-05T11:00:08.000Z",
           "summary": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
           "author": "Ian Austen"
         },
@@ -737,7 +737,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:07.175Z",
+      "fetched": "2026-12-06T15:40:00.951Z",
       "count": 30,
       "items": [
         {
@@ -990,7 +990,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:07.542Z",
+      "fetched": "2026-12-06T15:40:01.641Z",
       "count": 15,
       "items": [
         {
@@ -1123,7 +1123,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:10.457Z",
+      "fetched": "2026-12-06T15:40:05.011Z",
       "count": 10,
       "items": [
         {
@@ -1216,7 +1216,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:11.615Z",
+      "fetched": "2026-12-06T15:40:06.226Z",
       "count": 1,
       "items": [
         {
@@ -1237,7 +1237,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:11.929Z",
+      "fetched": "2026-12-06T15:40:06.728Z",
       "count": 10,
       "items": [
         {
@@ -1330,7 +1330,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:14.473Z",
+      "fetched": "2026-12-06T15:40:10.075Z",
       "count": 10,
       "items": [
         {
@@ -1423,7 +1423,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T12:51:14.749Z",
+      "fetched": "2026-12-06T15:40:10.432Z",
       "count": 10,
       "items": [
         {
