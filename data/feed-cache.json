@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T18:42:14.561Z",
+  "generated": "2026-12-06T21:41:20.456Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:05.699Z",
+      "fetched": "2026-12-06T21:41:11.468Z",
       "count": 30,
       "items": [
         {
@@ -26,7 +26,7 @@
           "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
           "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T18:02:44.000Z",
-          "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
           "author": ""
         },
         {
@@ -62,11 +62,11 @@
           "author": ""
         },
         {
-          "id": "c74ef5c8ecec7e04",
-          "title": "'Cutting contact with my family was devastating, but I found peace'",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T08:58:29.000Z",
-          "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+          "id": "40d5568d79598c47",
+          "title": "Gambian president wins third term in tight election",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T18:53:33.000Z",
+          "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
           "author": ""
         },
         {
@@ -78,19 +78,19 @@
           "author": ""
         },
         {
-          "id": "09372cca7f3bbbb7",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T14:08:35.000Z",
-          "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-          "author": ""
-        },
-        {
           "id": "d281a2ad9e647988",
           "title": "Chicago Med star Marlyne Barrett dies aged 48",
           "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T12:09:52.000Z",
           "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+          "author": ""
+        },
+        {
+          "id": "09372cca7f3bbbb7",
+          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T14:08:35.000Z",
+          "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
           "author": ""
         },
         {
@@ -110,11 +110,19 @@
           "author": ""
         },
         {
+          "id": "646cca6d15df3d45",
+          "title": "'Cutting contact with my family was devastating, but I found peace'",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T08:58:29.000Z",
+          "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+          "author": ""
+        },
+        {
           "id": "410e188e9d1bada4",
-          "title": "British runner 'stable' after Colombia crash",
+          "title": "Runner hurt in Colombia crash improving, say team",
           "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T10:48:06.000Z",
-          "summary": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+          "published": "2026-12-06T19:42:03.000Z",
+          "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
           "author": ""
         },
         {
@@ -198,6 +206,14 @@
           "author": ""
         },
         {
+          "id": "f8bc0ec5a1d8c6c7",
+          "title": "Watch: Destruction as tornadoes hit southern US states",
+          "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T21:27:27.000Z",
+          "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+          "author": ""
+        },
+        {
           "id": "bcaf109420073c60",
           "title": "One year on from Bondi Beach shooting, Australia remembers",
           "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
@@ -230,27 +246,11 @@
           "author": ""
         },
         {
-          "id": "6c108ee368d15516",
-          "title": "What we know about deadly accident at Russian nuclear centre",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T14:19:25.000Z",
-          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-          "author": ""
-        },
-        {
           "id": "6d49f503c5d762db",
           "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
           "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T01:04:36.000Z",
           "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-          "author": ""
-        },
-        {
-          "id": "a51f7cd9ac3e99ec",
-          "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-          "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T00:11:33.000Z",
-          "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
           "author": ""
         }
       ]
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:06.106Z",
+      "fetched": "2026-12-06T21:41:11.850Z",
       "count": 30,
       "items": [
         {
@@ -387,8 +387,16 @@
           "author": "Associated Press"
         },
         {
+          "id": "2b4e7ecf1bc848f7",
+          "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+          "published": "2026-12-06T20:33:49.000Z",
+          "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email, free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Aus…",
+          "author": "Caitlin Cassidy"
+        },
+        {
           "id": "158dc5203a0dd03e",
-          "title": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
+          "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
           "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
           "published": "2026-12-06T14:00:59.000Z",
           "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email, free app or daily news podcast For a second week running, Sydney’s auctions have recorded their worst resu…",
@@ -411,19 +419,11 @@
           "author": "Krishani Dhanji"
         },
         {
-          "id": "2b4e7ecf1bc848f7",
-          "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-          "published": "2026-12-06T11:01:20.000Z",
-          "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email, free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Aus…",
-          "author": "Caitlin Cassidy"
-        },
-        {
           "id": "67dd6a0b35093255",
           "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
           "published": "2026-12-06T09:43:22.000Z",
-          "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by…",
+          "summary": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian army soldier Shane Hudson has been identified …",
           "author": "Ben Smee with agencies"
         },
         {
@@ -467,43 +467,43 @@
           "author": "Peter Beaumont in Zaporizhzhia"
         },
         {
+          "id": "847f0eccb271e7ef",
+          "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
+          "published": "2026-12-06T21:24:38.000Z",
+          "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister He has been called the man who is everything the Israeli prime minister, Benjamin Netanyahu, is not. Gadi Eisenkot, a former general and the frontrunner to be…",
+          "author": "Marina Dunbar (now)"
+        },
+        {
+          "id": "47e387541609a8e2",
+          "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us",
+          "published": "2026-12-06T20:20:17.000Z",
+          "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrate…",
+          "author": "Andrew Roth in Washington"
+        },
+        {
+          "id": "6a81f561abd1b603",
+          "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+          "published": "2026-12-06T19:34:09.000Z",
+          "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long car…",
+          "author": "Julian Borger Senior international correspondent"
+        },
+        {
+          "id": "e71bff6ab4273d0f",
+          "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "published": "2026-12-06T19:22:11.000Z",
+          "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Israel politics live – latest updates Gadi Eisenkot announced late on Sunday that he has forme…",
+          "author": "Emma Graham-Harrison in Jerusalem"
+        },
+        {
           "id": "f808e4dd687696ca",
           "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
           "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
           "published": "2026-12-06T15:40:50.000Z",
           "summary": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible Gulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisions in Washington are lifting the pressur…",
-          "author": "Patrick Wintour in Doha"
-        },
-        {
-          "id": "c8b427f2ff761a3a",
-          "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
-          "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-          "published": "2026-12-06T13:22:16.000Z",
-          "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a …",
-          "author": "William Christou, Emma Graham-Harrison and Jon Henley"
-        },
-        {
-          "id": "c7f1767e33a73253",
-          "title": "British businessman released after 18 years’ imprisonment in Dubai",
-          "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-          "published": "2026-12-06T08:26:16.000Z",
-          "summary": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion…",
-          "author": "Priya Bharadia and Patrick Wintour"
-        },
-        {
-          "id": "d348d41df49c3f76",
-          "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
-          "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
-          "published": "2026-12-06T06:00:46.000Z",
-          "summary": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanct…",
-          "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "0390b98656d741bc",
-          "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-          "published": "2026-12-05T16:23:16.000Z",
-          "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the …",
           "author": "Patrick Wintour in Doha"
         }
       ]
@@ -516,9 +516,25 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:06.487Z",
+      "fetched": "2026-12-06T21:41:12.174Z",
       "count": 30,
       "items": [
+        {
+          "id": "226570455bba3d93",
+          "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+          "published": "2026-12-06T21:38:21.000Z",
+          "summary": "After weeks of negotiations, the center-right opposition leader informed Israel’s president he would bring a new government to a vote in Parliament. If he succeeds, he would replace Benjamin Netanyahu as prime minister.",
+          "author": "The New York Times"
+        },
+        {
+          "id": "0789f54baa6e075b",
+          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "published": "2026-12-06T20:37:49.000Z",
+          "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+          "author": "Vivian Nereim"
+        },
         {
           "id": "8963ddb1293a8c69",
           "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
@@ -528,12 +544,12 @@
           "author": "Isabella Anderson"
         },
         {
-          "id": "1b71793a8e796a4f",
-          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-          "published": "2026-12-06T15:05:08.000Z",
-          "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
-          "author": "Isabel Kershner"
+          "id": "23e64ba085f05f1b",
+          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+          "published": "2026-12-06T21:15:58.000Z",
+          "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+          "author": "Saikou Jammeh"
         },
         {
           "id": "b8b4d9bee7c1327b",
@@ -558,14 +574,6 @@
           "published": "2026-12-05T23:31:49.000Z",
           "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
           "author": "Michael Schwirtz and Adam Goldman"
-        },
-        {
-          "id": "246082c700464c75",
-          "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-          "published": "2026-12-05T13:23:06.000Z",
-          "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-          "author": "Saikou Jammeh and Muhamadou Bittaye"
         },
         {
           "id": "6d593f0f0026276a",
@@ -624,12 +632,44 @@
           "author": "Tung Ngo and Karla Adam"
         },
         {
-          "id": "103be5a13346498b",
-          "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-          "published": "2026-12-04T11:19:33.000Z",
-          "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
-          "author": "Constant Méheut and Somini Sengupta"
+          "id": "37398b35e9356dfb",
+          "title": "Breaking Ukraine’s Will",
+          "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+          "published": "2026-12-06T20:41:31.000Z",
+          "summary": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "5ada4dbc3e66f76d",
+          "title": "Eisenkot still has work to do before he can become prime minister.",
+          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+          "published": "2026-12-06T20:08:19.000Z",
+          "summary": "",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "1d82f8c7bf7ca75b",
+          "title": "Here are 5 things to know about Gadi Eisenkot.",
+          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+          "published": "2026-12-06T19:55:10.000Z",
+          "summary": "",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "3d2355ce2dbbf32e",
+          "title": "Here’s the latest.",
+          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
+          "published": "2026-12-06T21:06:36.000Z",
+          "summary": "",
+          "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner"
+        },
+        {
+          "id": "1b71793a8e796a4f",
+          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+          "published": "2026-12-06T15:05:08.000Z",
+          "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
+          "author": "Isabel Kershner"
         },
         {
           "id": "9147c2a55e944f76",
@@ -662,6 +702,14 @@
           "published": "2026-12-05T11:00:08.000Z",
           "summary": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
           "author": "Ian Austen"
+        },
+        {
+          "id": "246082c700464c75",
+          "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+          "published": "2026-12-05T13:23:06.000Z",
+          "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+          "author": "Saikou Jammeh and Muhamadou Bittaye"
         },
         {
           "id": "1256fc6ca7383382",
@@ -710,54 +758,6 @@
           "published": "2026-12-04T18:14:42.000Z",
           "summary": "The authorities said that the situation was under control.",
           "author": "Polina Ivanova"
-        },
-        {
-          "id": "9574885e04cc2b52",
-          "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-          "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-          "published": "2026-12-05T01:27:50.000Z",
-          "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
-          "author": "David Gelles"
-        },
-        {
-          "id": "6fe00a7cb121afbc",
-          "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
-          "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-          "published": "2026-12-04T12:38:52.000Z",
-          "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
-          "author": "Hari Raj and Mike Ives"
-        },
-        {
-          "id": "f49ccb83b60c6aa0",
-          "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
-          "published": "2026-12-04T05:01:15.000Z",
-          "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
-          "author": "Jason Horowitz"
-        },
-        {
-          "id": "0b3f9be7f4a84200",
-          "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-          "published": "2026-12-04T12:50:15.000Z",
-          "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
-          "author": "Ben Hubbard and Elif Ince"
-        },
-        {
-          "id": "4d159cd476c7dfef",
-          "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-          "published": "2026-12-03T23:31:14.000Z",
-          "summary": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
-          "author": "Eric Nagourney and Paul Sonne"
-        },
-        {
-          "id": "400d2fdab479146c",
-          "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-          "published": "2026-12-04T12:21:51.000Z",
-          "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
-          "author": "John Darnton"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:06.870Z",
+      "fetched": "2026-12-06T21:41:12.576Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:07.474Z",
+      "fetched": "2026-12-06T21:41:12.952Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:10.222Z",
+      "fetched": "2026-12-06T21:41:15.850Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:11.349Z",
+      "fetched": "2026-12-06T21:41:17.253Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:11.720Z",
+      "fetched": "2026-12-06T21:41:17.627Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:13.979Z",
+      "fetched": "2026-12-06T21:41:19.860Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T18:42:14.310Z",
+      "fetched": "2026-12-06T21:41:20.206Z",
       "count": 10,
       "items": [
         {
