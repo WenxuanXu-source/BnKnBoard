@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T09:47:18.040Z",
+  "generated": "2026-12-06T12:51:14.998Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:07.581Z",
+      "fetched": "2026-12-06T12:51:06.363Z",
       "count": 26,
       "items": [
         {
           "id": "77601151e7ef9b5e",
           "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
           "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T09:12:23.000Z",
-          "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+          "published": "2026-12-06T10:51:18.000Z",
+          "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
           "author": ""
         },
         {
           "id": "9daea403772751c8",
-          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "title": "Hamas military chief killed in overnight Gaza strike",
           "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T09:08:08.000Z",
-          "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+          "published": "2026-12-06T12:17:02.000Z",
+          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
           "author": ""
         },
         {
@@ -46,7 +46,31 @@
           "author": ""
         },
         {
-          "id": "1d08dbcc8da14fc4",
+          "id": "acac1fcc5c515f4c",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T20:46:13.000Z",
+          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+          "author": ""
+        },
+        {
+          "id": "c74ef5c8ecec7e04",
+          "title": "'Cutting contact with my family was devastating, but I found peace'",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T08:58:29.000Z",
+          "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+          "author": ""
+        },
+        {
+          "id": "7ae2128eaa970f23",
+          "title": "Chicago Med star Marlyne Barrett dies aged 48",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T12:09:52.000Z",
+          "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+          "author": ""
+        },
+        {
+          "id": "5e48374dc7e70e41",
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T03:21:21.000Z",
@@ -54,19 +78,11 @@
           "author": ""
         },
         {
-          "id": "dd694deb1b187113",
+          "id": "a05f86bd0367414e",
           "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
           "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T10:04:08.000Z",
           "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-          "author": ""
-        },
-        {
-          "id": "acac1fcc5c515f4c",
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T20:46:13.000Z",
-          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
           "author": ""
         },
         {
@@ -166,6 +182,14 @@
           "author": ""
         },
         {
+          "id": "6d49f503c5d762db",
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T01:04:36.000Z",
+          "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+          "author": ""
+        },
+        {
           "id": "a51f7cd9ac3e99ec",
           "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
           "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
@@ -190,35 +214,11 @@
           "author": ""
         },
         {
-          "id": "8e12c0e0cb39a537",
-          "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-          "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T06:02:51.000Z",
-          "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-          "author": ""
-        },
-        {
-          "id": "6567094ac935c344",
-          "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-          "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-04T20:03:12.000Z",
-          "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-          "author": ""
-        },
-        {
-          "id": "77d0a60cf5792a8a",
-          "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-          "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T01:32:28.000Z",
-          "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-          "author": ""
-        },
-        {
-          "id": "89c495d50591666c",
-          "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-          "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T01:42:21.000Z",
-          "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+          "id": "ff0a1f6c79b8e51f",
+          "title": "The Pakistani dramas winning fans in India – despite the divide",
+          "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-05T23:02:49.000Z",
+          "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
           "author": ""
         }
       ]
@@ -231,7 +231,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:07.929Z",
+      "fetched": "2026-12-06T12:51:06.635Z",
       "count": 30,
       "items": [
         {
@@ -356,17 +356,17 @@
         },
         {
           "id": "2b4e7ecf1bc848f7",
-          "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
+          "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-          "published": "2026-12-06T09:33:29.000Z",
-          "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email, free app or daily news podcast Australia’s prime minister, Anthony Albanese, has told a crowd at Sydney’s Bondi beach “you do no…",
+          "published": "2026-12-06T11:01:20.000Z",
+          "summary": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email, free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Aus…",
           "author": "Caitlin Cassidy"
         },
         {
           "id": "67dd6a0b35093255",
           "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-          "published": "2026-12-06T08:54:40.000Z",
+          "published": "2026-12-06T09:43:22.000Z",
           "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by…",
           "author": "Ben Smee with agencies"
         },
@@ -435,6 +435,14 @@
           "author": "Peter Beaumont in Zaporizhzhia"
         },
         {
+          "id": "c8b427f2ff761a3a",
+          "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+          "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+          "published": "2026-12-06T10:53:08.000Z",
+          "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to …",
+          "author": "William Christou and Jon Henley"
+        },
+        {
           "id": "c7f1767e33a73253",
           "title": "British businessman released after 18 years’ imprisonment in Dubai",
           "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
@@ -465,14 +473,6 @@
           "published": "2026-12-04T17:11:00.000Z",
           "summary": "Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unn…",
           "author": "Nadia Khomami Arts and culture correspondent"
-        },
-        {
-          "id": "7046ea5dc16acded",
-          "title": "Israel’s Eisenkot races to form government before Sunday deadline",
-          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
-          "published": "2026-12-04T15:04:53.000Z",
-          "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition g…",
-          "author": "William Christou"
         }
       ]
     },
@@ -484,7 +484,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:08.233Z",
+      "fetched": "2026-12-06T12:51:06.904Z",
       "count": 30,
       "items": [
         {
@@ -494,6 +494,14 @@
           "published": "2026-12-06T05:01:10.000Z",
           "summary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
           "author": "Isabella Anderson"
+        },
+        {
+          "id": "1b71793a8e796a4f",
+          "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+          "published": "2026-12-06T11:02:48.000Z",
+          "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government.",
+          "author": "Isabel Kershner"
         },
         {
           "id": "b8b4d9bee7c1327b",
@@ -592,12 +600,12 @@
           "author": "Constant Méheut and Somini Sengupta"
         },
         {
-          "id": "e4d16c9b5808fbe0",
-          "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-          "published": "2026-12-04T16:33:03.000Z",
-          "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
-          "author": "Paul Sonne and Stephen Castle"
+          "id": "9147c2a55e944f76",
+          "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+          "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+          "published": "2026-12-06T10:02:14.000Z",
+          "summary": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+          "author": "Raymond Zhong"
         },
         {
           "id": "3b9527f1e27b6ada",
@@ -656,6 +664,14 @@
           "author": "Michael D. Shear"
         },
         {
+          "id": "e4d16c9b5808fbe0",
+          "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+          "published": "2026-12-04T16:33:03.000Z",
+          "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+          "author": "Paul Sonne and Stephen Castle"
+        },
+        {
           "id": "01f88775c68eb417",
           "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
           "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
@@ -710,22 +726,6 @@
           "published": "2026-12-04T12:21:51.000Z",
           "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
           "author": "John Darnton"
-        },
-        {
-          "id": "ccd34a6304122eca",
-          "title": "Prepping Goes Mainstream",
-          "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
-          "published": "2026-12-04T05:36:48.000Z",
-          "summary": "It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.",
-          "author": "Katrin Bennhold"
-        },
-        {
-          "id": "c00843d081e5d253",
-          "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-          "published": "2026-12-03T20:21:11.000Z",
-          "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
-          "author": "Elisabetta Povoledo"
         }
       ]
     },
@@ -737,7 +737,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:08.566Z",
+      "fetched": "2026-12-06T12:51:07.175Z",
       "count": 30,
       "items": [
         {
@@ -990,7 +990,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:09.133Z",
+      "fetched": "2026-12-06T12:51:07.542Z",
       "count": 15,
       "items": [
         {
@@ -1123,7 +1123,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:13.032Z",
+      "fetched": "2026-12-06T12:51:10.457Z",
       "count": 10,
       "items": [
         {
@@ -1216,7 +1216,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:14.414Z",
+      "fetched": "2026-12-06T12:51:11.615Z",
       "count": 1,
       "items": [
         {
@@ -1237,7 +1237,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:14.827Z",
+      "fetched": "2026-12-06T12:51:11.929Z",
       "count": 10,
       "items": [
         {
@@ -1330,7 +1330,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:17.415Z",
+      "fetched": "2026-12-06T12:51:14.473Z",
       "count": 10,
       "items": [
         {
@@ -1423,7 +1423,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T09:47:17.791Z",
+      "fetched": "2026-12-06T12:51:14.749Z",
       "count": 10,
       "items": [
         {
