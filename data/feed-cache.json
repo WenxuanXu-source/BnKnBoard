@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T03:51:39.940Z",
+  "generated": "2026-12-06T06:59:12.327Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:28.607Z",
-      "count": 23,
+      "fetched": "2026-12-06T06:59:00.475Z",
+      "count": 24,
       "items": [
         {
           "id": "f17926461001943b",
@@ -19,6 +19,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T21:48:29.000Z",
           "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "author": ""
+        },
+        {
+          "id": "0a4e3af9df10a8e3",
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T03:04:45.000Z",
+          "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
           "author": ""
         },
         {
@@ -55,14 +63,14 @@
         },
         {
           "id": "9107c3eab4d35314",
-          "title": "Hezbollah says it is launching political movement to defend its existence",
+          "title": "Hezbollah says it is launching political campaign to defend its existence",
           "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T18:55:01.000Z",
           "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
           "author": ""
         },
         {
-          "id": "515ba646e0a51835",
+          "id": "ff4ee063f73cdafb",
           "title": "Trump renames California forest after film star John Wayne",
           "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-05T16:59:38.000Z",
@@ -207,7 +215,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:28.897Z",
+      "fetched": "2026-12-06T06:59:00.835Z",
       "count": 30,
       "items": [
         {
@@ -331,6 +339,38 @@
           "author": "Rebecca Bailey"
         },
         {
+          "id": "2b4e7ecf1bc848f7",
+          "title": "Man arrested as crowds begin to gather at Sydney’s Bondi beach to honour victims of terror attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
+          "published": "2026-12-06T06:40:36.000Z",
+          "summary": "Large police presence in area ahead of event expected to draw about 15,000 people Jewish community members are beginning to gather at Sydney’s Bondi beach where there is a major security and police presence to remember the victims of a terror attack last December. About 15,000 pe…",
+          "author": "Caitlin Cassidy"
+        },
+        {
+          "id": "03a29d9b5e659115",
+          "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
+          "published": "2026-12-06T06:33:20.000Z",
+          "summary": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change Get our breaking news email, free app or daily news podcast Australia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool c…",
+          "author": "Luca Ittimani"
+        },
+        {
+          "id": "3acb2aaf19dd5c2d",
+          "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+          "published": "2026-12-06T06:00:48.000Z",
+          "summary": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigati…",
+          "author": "Sarah Basford Canales"
+        },
+        {
+          "id": "ed881288484d03c0",
+          "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+          "published": "2026-12-06T03:55:29.000Z",
+          "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interests Get our daily political email, free app or daily news podcast Victoria’s Coalition government will investigate cancelling Melbourn…",
+          "author": "Luca Ittimani"
+        },
+        {
           "id": "699d73c7cd4b95c6",
           "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
@@ -339,36 +379,12 @@
           "author": "Ben Smee"
         },
         {
-          "id": "a113de2ea21c54fa",
-          "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
-          "published": "2026-12-06T01:39:25.000Z",
-          "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email, free app or daily news podcast Anthony Albanese says he will “definitely” contest the next federal elec…",
-          "author": "Sarah Basford Canales"
-        },
-        {
-          "id": "67dd6a0b35093255",
-          "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-          "published": "2026-12-05T21:27:32.000Z",
-          "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast An Australian hostage is among eight people killed ‌after armed mi…",
-          "author": "Ben Smee with agencies"
-        },
-        {
-          "id": "5f3986c0e3f20012",
-          "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
-          "published": "2026-12-05T19:00:35.000Z",
-          "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our daily political email, free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its o…",
-          "author": "Douglas Smith Indigenous affairs reporter"
-        },
-        {
-          "id": "5388da2a78c3f5d9",
-          "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
-          "published": "2026-12-05T19:00:33.000Z",
-          "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email, free app or daily news podcast When Bob Russell did the maths earlier this mont…",
-          "author": "Catie McLeod Consumer affairs reporter"
+          "id": "655b781f8c91e62e",
+          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+          "published": "2026-12-06T05:15:15.000Z",
+          "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CI…",
+          "author": "Reuters"
         },
         {
           "id": "2b06f1c3775fafd3",
@@ -403,12 +419,12 @@
           "author": "Patrick Wintour in Doha, and Geneva Abdul"
         },
         {
-          "id": "c710bcb83504a98d",
-          "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
-          "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
-          "published": "2026-12-05T10:00:24.000Z",
-          "summary": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes In the east of Kharkiv, 20 miles from the Russian border, the impact of the previous night’s bombing is all too evident. The first snow of the winter is fal…",
-          "author": "Dan Sabbagh in Kharkiv; photography by Julia Kochetova"
+          "id": "d348d41df49c3f76",
+          "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+          "url": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+          "published": "2026-12-06T06:00:46.000Z",
+          "summary": "Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanct…",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "c7f1767e33a73253",
@@ -441,14 +457,6 @@
           "published": "2026-12-04T15:04:53.000Z",
           "summary": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition g…",
           "author": "William Christou"
-        },
-        {
-          "id": "221207fb58438d94",
-          "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-          "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-          "published": "2026-12-03T20:06:58.000Z",
-          "summary": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate…",
-          "author": "Emma Graham-Harrison in Kiryat Gat"
         }
       ]
     },
@@ -460,7 +468,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:29.434Z",
+      "fetched": "2026-12-06T06:59:01.214Z",
       "count": 30,
       "items": [
         {
@@ -499,7 +507,7 @@
           "id": "c1010f422b3a0d79",
           "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
           "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T22:08:10.000Z",
+          "published": "2026-12-05T22:08:11.000Z",
           "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
           "author": "Zia ur-Rehman"
         },
@@ -576,6 +584,22 @@
           "author": "David M. Halbfinger"
         },
         {
+          "id": "04b9f057f1c78adf",
+          "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+          "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+          "published": "2026-12-06T05:01:11.000Z",
+          "summary": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
+          "author": "Hari Kumar"
+        },
+        {
+          "id": "8963ddb1293a8c69",
+          "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+          "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+          "published": "2026-12-06T05:01:10.000Z",
+          "summary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
+          "author": "Isabella Anderson"
+        },
+        {
           "id": "3b9527f1e27b6ada",
           "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
           "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
@@ -619,7 +643,7 @@
           "id": "c84d6a66593a4740",
           "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
           "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-          "published": "2026-12-05T09:51:11.000Z",
+          "published": "2026-12-05T09:51:12.000Z",
           "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
           "author": "Abdi Latif Dahir"
         },
@@ -686,22 +710,6 @@
           "published": "2026-12-05T03:03:13.000Z",
           "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
           "author": "Julie Turkewitz"
-        },
-        {
-          "id": "6b256f511a36047b",
-          "title": "Just How Hot Could It Get?",
-          "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
-          "published": "2026-12-03T18:50:45.000Z",
-          "summary": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
-          "author": "Claire Brown"
-        },
-        {
-          "id": "f7f255a60e63ae56",
-          "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-          "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-          "published": "2026-12-04T06:28:42.000Z",
-          "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
-          "author": "Raja Abdulrahim"
         }
       ]
     },
@@ -713,7 +721,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:29.769Z",
+      "fetched": "2026-12-06T06:59:01.516Z",
       "count": 30,
       "items": [
         {
@@ -966,7 +974,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:30.142Z",
+      "fetched": "2026-12-06T06:59:02.151Z",
       "count": 15,
       "items": [
         {
@@ -1099,7 +1107,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:34.209Z",
+      "fetched": "2026-12-06T06:59:07.146Z",
       "count": 10,
       "items": [
         {
@@ -1192,7 +1200,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:35.314Z",
+      "fetched": "2026-12-06T06:59:08.423Z",
       "count": 1,
       "items": [
         {
@@ -1213,7 +1221,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:35.697Z",
+      "fetched": "2026-12-06T06:59:08.812Z",
       "count": 10,
       "items": [
         {
@@ -1306,7 +1314,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:39.373Z",
+      "fetched": "2026-12-06T06:59:11.728Z",
       "count": 10,
       "items": [
         {
@@ -1399,7 +1407,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T03:51:39.690Z",
+      "fetched": "2026-12-06T06:59:12.078Z",
       "count": 10,
       "items": [
         {
