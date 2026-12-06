@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T00:53:55.686Z",
+  "generated": "2026-12-06T03:51:39.940Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:46.645Z",
+      "fetched": "2026-12-06T03:51:28.607Z",
       "count": 23,
       "items": [
         {
@@ -25,7 +25,7 @@
           "id": "1d08dbcc8da14fc4",
           "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T23:09:51.000Z",
+          "published": "2026-12-06T03:21:21.000Z",
           "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "author": ""
         },
@@ -207,7 +207,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:46.956Z",
+      "fetched": "2026-12-06T03:51:28.897Z",
       "count": 30,
       "items": [
         {
@@ -332,26 +332,34 @@
         },
         {
           "id": "699d73c7cd4b95c6",
-          "title": "Search under way for surfer after suspected shark attack on NSW south coast",
+          "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-          "published": "2026-12-05T23:41:30.000Z",
-          "summary": "State’s ambulance service responded to call about possible shark attack at Handkerchief beach, south of Narooma, on Sunday morning Surf lifesavers say they have retrieved a surfboard from a remote beach near Narooma on the New South Wales south coast, as they search for a missing…",
+          "published": "2026-12-06T02:05:51.000Z",
+          "summary": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email, free app or daily news podcast Police say they have found human remains and part of a surfboard belonging …",
           "author": "Ben Smee"
         },
         {
+          "id": "a113de2ea21c54fa",
+          "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+          "published": "2026-12-06T01:39:25.000Z",
+          "summary": "Prime minister says ‘best to ignore’ leadership commentary, while Jim Chalmers flags 100 ‘different savings’ in Friday’s mid-year economic update Get our daily political email, free app or daily news podcast Anthony Albanese says he will “definitely” contest the next federal elec…",
+          "author": "Sarah Basford Canales"
+        },
+        {
           "id": "67dd6a0b35093255",
-          "title": "One Australian hostage killed by militants in Pakistan mine attack",
+          "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
           "published": "2026-12-05T21:27:32.000Z",
-          "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is among eight people killed ‌after armed militants attacked Canadian miner Barrick’s Reko Diq copper-go…",
-          "author": "AAP, Reuters and Ben Smee"
+          "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast An Australian hostage is among eight people killed ‌after armed mi…",
+          "author": "Ben Smee with agencies"
         },
         {
           "id": "5f3986c0e3f20012",
           "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
           "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
           "published": "2026-12-05T19:00:35.000Z",
-          "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our breaking news email, free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its ope…",
+          "summary": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people Get our daily political email, free app or daily news podcast Victoria’s treaty with its First Nations people would deliver more than double its o…",
           "author": "Douglas Smith Indigenous affairs reporter"
         },
         {
@@ -361,14 +369,6 @@
           "published": "2026-12-05T19:00:33.000Z",
           "summary": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis Get our breaking news email, free app or daily news podcast When Bob Russell did the maths earlier this mont…",
           "author": "Catie McLeod Consumer affairs reporter"
-        },
-        {
-          "id": "bf21887d952d29f6",
-          "title": "At least two Australians among miners taken hostage in Pakistan",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-          "published": "2026-12-05T04:46:18.000Z",
-          "summary": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among up to 30 hostages reportedly taken by separatist…",
-          "author": "Agence France-Presse and Reuters"
         },
         {
           "id": "2b06f1c3775fafd3",
@@ -460,7 +460,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:47.254Z",
+      "fetched": "2026-12-06T03:51:29.434Z",
       "count": 30,
       "items": [
         {
@@ -713,7 +713,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:47.574Z",
+      "fetched": "2026-12-06T03:51:29.769Z",
       "count": 30,
       "items": [
         {
@@ -966,7 +966,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:48.063Z",
+      "fetched": "2026-12-06T03:51:30.142Z",
       "count": 15,
       "items": [
         {
@@ -1099,7 +1099,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:50.954Z",
+      "fetched": "2026-12-06T03:51:34.209Z",
       "count": 10,
       "items": [
         {
@@ -1192,7 +1192,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:52.846Z",
+      "fetched": "2026-12-06T03:51:35.314Z",
       "count": 1,
       "items": [
         {
@@ -1213,7 +1213,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:53.194Z",
+      "fetched": "2026-12-06T03:51:35.697Z",
       "count": 10,
       "items": [
         {
@@ -1306,7 +1306,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:55.108Z",
+      "fetched": "2026-12-06T03:51:39.373Z",
       "count": 10,
       "items": [
         {
@@ -1399,7 +1399,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-06T00:53:55.437Z",
+      "fetched": "2026-12-06T03:51:39.690Z",
       "count": 10,
       "items": [
         {
