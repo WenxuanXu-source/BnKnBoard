@@ -1,0 +1,877 @@
+{
+  "id": "phd-early-china-2028",
+  "title": "問道五校：2028 年秋海外博士申請指南",
+  "subtitle": "Harvard、Princeton、Yale、Cambridge、Oxford 的架構、導師、材料與考核",
+  "summary": "五校六師，兩套制度，一年準備期。本文把 Harvard、Princeton、Yale、Cambridge、Oxford 的院系架構、導師、材料、申請與考核流程拆開對照；2028 入學官方頁尚未公布，所有日期以最近一輪（2027 入學）官方頁作規劃代理，並逐條標明。另附七所延伸學校與導師。",
+  "updated": "2026-12-06",
+  "asOf": "2026-12-06",
+  "reading": "約 35 分鐘",
+  "tags": ["升學", "博士", "早期中國", "漢學"],
+  "note": "2028 入學週期官方頁面尚未公布；本文以 2027 入學週期官方日期作規劃代理，待各校於 2027 年秋季更新後覆核。本文為個人申請研究整理，非各校官方文件。",
+  "blocks": [
+    {
+      "type": "callout",
+      "label": "編者按",
+      "body": [
+        "先把時間說清楚：你要的是 2028 年秋入學，申請季落在 2027 年秋至 2028 年初。截至 2026-12-06，五校官方頁面仍以 2027 入學為準；2028 的截止日尚未公布。本文因此把 2027 入學的官方日期逐條列出，再以「加一年」標成 2028 規劃代理；代理不是承諾，2027 年 9 月各校開放新週期後必須逐項覆核。[[s:harvard-gsas-ealc]] [[s:princeton-eas-grad]] [[s:yale-gsas-eall]] [[s:cam-course]] [[s:oxford-course]]",
+        "五校六師是主線：Harvard 的 Michael Puett 與 Wai-yee Li、Princeton 的 Martin Kern、Yale 的 Mick Hunter、Cambridge 的 Roel Sterckx、Oxford 的 Dirk Meyer。另列七所方向相近、已核對現職的學校與導師，作備選而非湊數。",
+        "本文只採用大學、院系與導師官方頁；所有來源附查閱日期。費用、語言門檻與截止日以遞交前的官方頁為準。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "先說結論"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**五校六師，兩套制度。** 美國博士資助常以五年為基數，實際多超過五年；Harvard 的 HEAL 頁面稱平均約八年，與 EALC 相近。美國以課程、語言、資格考、prospectus、論文為骨幹，入學即多數全額資助；英國博士三至四年，以研究與指導為核心，通常要求碩士，獎學金競爭且截止更早。[[s:harvard-handbook-v]] [[s:harvard-heal]] [[s:princeton-gsas-eas]] [[s:cam-phd]] [[s:oxford-course]]",
+        "**Harvard 有兩個入口。** EALC PhD 與 HEAL PhD（History and East Asian Languages）都可用早期中國題目申請；EALC 偏語言、文學、宗教與思想，HEAL 偏歷史。系頁部分入學資訊未必與 GSAS 同步，截止與材料以 GSAS 為準。[[s:harvard-ealc-grad]] [[s:harvard-gsas-ealc]]",
+        "**Princeton 認的是 EAS，不是比較文學。** Kern 在 East Asian Studies；申請截止 12-01，比 Harvard 早兩週，且資格考明文禁止生成式 AI。[[s:princeton-eas-grad]] [[s:princeton-gsas-eas]]",
+        "**Yale 認的是 EALL。** Hunter 是 EALL 副教授、現任 DGS；EALL 截止 01-02，與 History 的 12-01 不同。以 EALL 為主要申請口，最符合他的職位與課程。[[s:yale-gsas-eall]] [[s:hunter]]",
+        "**劍橋與牛津都已改名。** 劍橋是 PhD in Asian and Middle Eastern Studies（Chinese Studies pathway），牛津是 DPhil in Asian and Middle Eastern Studies；舊名「Oriental Studies」已不適用。[[s:cam-course]] [[s:oxford-course]]",
+        "**2028 規劃代理日**：Princeton 12-01、Harvard 12-15、Yale EALL 01-02、Oxford 01-05（funding）、Cambridge 12-08（funding）與 01-14（課程）。全部是 2027 入學日期加一年，不是官方 2028 日期。",
+        "**語言是硬門檻，不是加分項。** Harvard 要求四年現代漢語、二年文言、三年現代日語；Princeton 要求東亞與歐洲各一語言，前現代方向須文言加現代，中文組另加二年日語；Yale 第二年結束前須通過含現代與前現代形式的專業語言考試；牛津要求 significant language competence；劍橋要求中高級文言。[[s:harvard-handbook-v]] [[s:princeton-gsas-eas]] [[s:yale-catalog]] [[s:oxford-course]] [[s:sterckx]]",
+        "**資助邏輯不同。** 美國多數博士生獲全額學費、醫保與固定津貼；英國要另外競爭 Gates、Cambridge Trust、學院與 Oxford 獎學金，且 funding 截止通常早於課程截止。[[s:harvard-handbook-ii]] [[s:princeton-funding]] [[s:yale-gsas-eall]] [[s:cam-course]] [[s:oxford-course]]"
+      ]
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "主要學校", "v": "Harvard／Princeton／Yale／Cambridge／Oxford" },
+        { "k": "主要導師", "v": "Puett、Li／Kern／Hunter／Sterckx／Meyer" },
+        { "k": "學制", "v": "美 5 年基數、實際更長（Harvard HEAL 平均約 8 年）；英 3–4 年" },
+        { "k": "2028 週期", "v": "官方未公布；本文用 2027 加一年推演" },
+        { "k": "最早死線（代理）", "v": "Princeton 2027-12-01" },
+        { "k": "最晚課程死線（代理）", "v": "Cambridge 2028-01-14" },
+        { "k": "核心材料", "v": "寫作樣本、SOP／proposal、推薦信、語言成績" },
+        { "k": "共同語言", "v": "文言／古漢語；日語（Harvard、Princeton 中文組）" },
+        { "k": "資助", "v": "美全額；英競爭式" },
+        { "k": "決策關鍵", "v": "導師契合、語言準備、制度偏好" }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "一、2028 入學，現在要決定什麼"
+    },
+    {
+      "type": "p",
+      "text": "2028 年秋入學，正式申請發生在 2027 年 9 月至 2028 年 1 月。往後倒推，2027 年春夏要完成寫作樣本與語言考試，2027 年暑假要聯絡導師。也就是說，真正可用的準備期是從現在到 2027 年 6 月，而不是 2028 年。"
+    },
+    {
+      "type": "p",
+      "text": "先決定三件事：第一，走美國還是英國；第二，題目偏文本、思想、文學還是文化史；第三，語言缺口有多大。這三件事決定學校組合，而不是反過來。"
+    },
+    {
+      "type": "table",
+      "head": ["維度", "美國（Harvard／Princeton／Yale）", "英國（Cambridge／Oxford）"],
+      "rows": [
+        ["學制／資助基數", "5 年基數；實際多超過 5 年（Harvard HEAL 平均約 8 年）[[s:harvard-gsas-ealc]] [[s:harvard-heal]] [[s:princeton-funding]]", "3–4 年[[s:cam-phd]] [[s:oxford-course]]"],
+        ["入學起點", "學士可直申；入學後先修課[[s:harvard-handbook-v]] [[s:princeton-gsas-eas]]", "通常須碩士；研究為主[[s:cam-req]] [[s:oxford-course]]"],
+        ["結構", "課程＋語言＋資格考＋prospectus＋論文[[s:harvard-handbook-v]] [[s:princeton-gsas-eas]]", "指導＋進度評核＋論文＋口試[[s:cam-phd]] [[s:oxford-course]]"],
+        ["考核", "筆試／口試／公開答辯（各校不同）[[s:harvard-handbook-vi]] [[s:princeton-gsas-eas]] [[s:yale-catalog]]", "一年級進度評核、PRS／transfer／confirmation、viva[[s:cam-phd]] [[s:oxford-course]]"],
+        ["資助", "多數全額，含津貼與醫保[[s:harvard-handbook-ii]] [[s:princeton-funding]] [[s:yale-gsas-eall]]", "競爭式獎學金；截止早[[s:cam-course]] [[s:oxford-course]]"],
+        ["教學", "多數須承擔教學（各校不同）[[s:harvard-handbook-ii]] [[s:princeton-gsas-eas]] [[s:yale-catalog]]", "視獎學金與學院安排；非統一要求[[s:cam-phd]] [[s:oxford-course]]"],
+        ["申請核心", "SOP＋writing sample＋推薦信＋GRE（Harvard 必考）[[s:harvard-gsas-ealc]]", "proposal＋writing sample＋推薦信＋語言[[s:cam-apply]] [[s:oxford-course]]"],
+        ["決策節奏", "12 月至翌年 3 月面試與錄取", "1 月至 3 月面試與錄取；funding 先截止"]
+      ],
+      "note": "「實際多超過 5 年」是美國計畫的常見情形，非簽證或資助保證；Harvard HEAL 頁面稱平均約八年，與 EALC 相近。"
+    },
+    {
+      "type": "callout",
+      "label": "2028 日期使用規則",
+      "body": [
+        "本文所有標「2028 推演」的日期，都是把 2027 入學的官方日期加一年，用來排行程，不是官方承諾。[[s:harvard-gsas-ealc]] [[s:princeton-eas-grad]] [[s:yale-gsas-eall]] [[s:cam-course]] [[s:oxford-course]]",
+        "2027 年 9 月各校開放 2028 申請後，先覆核四件事：截止日、funding 截止、語言考試接受政策、推薦信數量。任何一項變動，都可能改變你的遞交順序。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "二、五校全景"
+    },
+    {
+      "type": "table",
+      "head": ["學校／項目", "主要導師", "學制", "2027 截止（2028 推演）", "資助要點"],
+      "rows": [
+        ["Harvard EALC／HEAL", "Puett、Li", "EALC 資助 5 年；HEAL 平均約 8 年", "12-15（2027-12-15）[[s:harvard-gsas-ealc]]", "五年全額，津貼約 US$50,000／年；HEAL 實際更長[[s:harvard-handbook-ii]] [[s:harvard-heal]]"],
+        ["Princeton EAS", "Kern", "5 年", "12-01（2027-12-01）[[s:princeton-eas-grad]]", "全額學費、醫保、基本津貼[[s:princeton-funding]]"],
+        ["Yale EALL", "Hunter", "5 年", "01-02（2028-01-02）[[s:yale-gsas-eall]]", "通常全額，含 12 個月津貼、學費、醫保[[s:yale-gsas-eall]]"],
+        ["Cambridge AMES", "Sterckx", "3–4 年", "01-14（2028-01-14）；funding 12-08（2027-12-08）[[s:cam-course]]", "Gates、Cambridge Trust、學院；Louis Cha（St John's）[[s:cam-course]] [[s:sterckx]]"],
+        ["Oxford AMES", "Meyer", "3–4 年", "01-05（2028-01-05）；final 03-02（2028-03-02）[[s:oxford-course]]", "Oxford 獎學金 1,200 多項，1 月截止自動考慮[[s:oxford-course]]"]
+      ],
+      "note": "日期格式為月-日；括號內為 2028 推演。Harvard 的 12-15 是 2027 入學截止；2028 推演為 2027-12-15。"
+    },
+    {
+      "type": "p",
+      "text": "這張表只解決「什麼時候交」。真正決定成敗的是導師契合與語言，下面逐校拆開。"
+    },
+    {
+      "type": "h2",
+      "text": "三、Harvard：EALC 與 HEAL 兩條路"
+    },
+    {
+      "type": "h3",
+      "text": "架構"
+    },
+    {
+      "type": "p",
+      "text": "Harvard 的早期中國主要在 East Asian Languages and Civilizations（EALC）。EALC 博士覆蓋中國、日本、韓國、越南等語言與文化；另有一個跨系博士 History and East Asian Languages（HEAL），由歷史系與 EALC 共同參與，適合以歷史問題為核心的題目。兩者都不設終端碩士；系頁明言博士是唯一的研究學位。[[s:harvard-ealc-grad]]"
+    },
+    {
+      "type": "p",
+      "text": "HEAL 的定位是「語言密集的東亞史博士」，申請經 EALC，於表中選 HEAL 為 area of study。官方頁面稱 HEAL 平均約八年完成，與 EALC 相近；若條件尚未成熟，系方有時會建議先讀 Regional Studies–East Asia AM。這意味著走 HEAL 不能按五年規劃，尤其語言訓練會拉長前期。[[s:harvard-heal]]"
+    },
+    {
+      "type": "p",
+      "text": "申請一律經 Harvard Griffin GSAS。2027 入學的截止是 2026-12-15 下午 5 點（東部時間）；2028 推演為 2027-12-15。EALC 系頁部分入學資訊未必與 GSAS 同步，截止日與材料請以 GSAS 項目頁為準。[[s:harvard-gsas-ealc]] [[s:harvard-ealc-grad]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "系別", "v": "EALC；HEAL 跨歷史系[[s:harvard-ealc-grad]]" },
+        { "k": "學位", "v": "PhD（無終端 MA）[[s:harvard-ealc-grad]]" },
+        { "k": "HEAL", "v": "語言密集的東亞史博士；平均約 8 年；經 EALC 申請[[s:harvard-heal]]" },
+        { "k": "截止", "v": "12-15 17:00 ET（2027 入學）[[s:harvard-gsas-ealc]]" },
+        { "k": "SOP", "v": "1–3 頁[[s:harvard-gsas-ealc]]" },
+        { "k": "寫作樣本", "v": "20–25 頁，上限 25 頁[[s:harvard-gsas-ealc]]" },
+        { "k": "個人陳述", "v": "不接受[[s:harvard-gsas-ealc]]" },
+        { "k": "GRE", "v": "General 必考[[s:harvard-gsas-ealc]]" },
+        { "k": "語言", "v": "四年現代漢語、二年文言、三年現代日語[[s:harvard-handbook-v]]" }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "培養與考核"
+    },
+    {
+      "type": "p",
+      "text": "EALC 博士前兩年以課程為主：16 門課，其中包含兩篇研究 seminar 論文；語言要求依中國方向分別是四年現代漢語、二年文言、三年現代日語。這些是畢業要求，不是入學前的全部門檻，但入學時會被要求補齊。[[s:harvard-handbook-v]]"
+    },
+    {
+      "type": "p",
+      "text": "資格考是兩小時口試，考三個領域，其中一個須在主要領域之外；沒有筆試。通過後在 G3／G4 完成 prospectus，再進入論文。[[s:harvard-handbook-vi]] [[s:harvard-handbook-vii]]"
+    },
+    {
+      "type": "p",
+      "text": "資助名義五年：約 2.5 年 fellowship、1.5 年教學、最後一年 fellowship；津貼近年約 US$50,000／年。GSAS 亦提示多數學生實際超過五年；HEAL 頁面稱平均約八年，與 EALC 相近。[[s:harvard-handbook-ii]] [[s:harvard-gsas-ealc]] [[s:harvard-heal]]"
+    },
+    {
+      "type": "h3",
+      "text": "導師"
+    },
+    {
+      "type": "p",
+      "text": "Michael Puett 是 Walter C. Klein 中國歷史與人類學教授、Harvard College Professor，兼 EALC 與人類學系，現任 Harvard Asia Center 主任。他的研究橫跨宗教、歷史、人類學與哲學，早期中國範圍約公元前 1200 年至公元 755 年，重點包括禮儀、社會與政治理論；曾獲 Everett Mendelsohn 研究所指導獎。若你的題目偏儀式、國家形成、宗教與比較人類學，他比純文獻學者更合適。[[s:puett]]"
+    },
+    {
+      "type": "p",
+      "text": "Wai-yee Li 是 1879 中國文學教授，研究從早期中國思想與敘事延伸到明清文學；她合譯《左傳》，也寫明清文學與物質文化。2026–27 學年休假；2028 入學時應已返校，但應在聯絡時確認。若題目偏《左傳》、早期敘事、思想與文學的交界，她是關鍵讀者。[[s:wai-yee-li]]"
+    },
+    {
+      "type": "callout",
+      "label": "給 Harvard 的建議",
+      "body": [
+        "先選 EALC 還是 HEAL：若題目以歷史事件、制度、考古或社會史為主，HEAL 的歷史訓練更直接；若以文本、思想、宗教、文學為主，EALC 更合適。兩邊都可以請 Puett 或 Li 指導，但申請口不同，推薦信與 SOP 的語氣要跟著換。[[s:harvard-ealc-grad]]",
+        "Harvard 不接受 personal statement，SOP 一到三頁，寫作樣本 20–25 頁；不要用同一份 SOP 投所有學校。[[s:harvard-gsas-ealc]]",
+        "GRE General 必考。若你還沒考，2027 年上半年要安排；不要把 GRE 留到 12 月。[[s:harvard-gsas-ealc]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "四、Princeton：EAS 的文本文化路線"
+    },
+    {
+      "type": "h3",
+      "text": "架構"
+    },
+    {
+      "type": "p",
+      "text": "Princeton 的早期中國在 Department of East Asian Studies（EAS）。博士名義五年，前兩年 12 門研究生 seminar，另加 EAS 500；走歷史方向的另須 HIS 500。[[s:princeton-gsas-eas]]"
+    },
+    {
+      "type": "p",
+      "text": "2027 入學截止是 12-01 晚上 11:59（東部時間），申請費 US$90，GRE 可選；2028 推演為 2027-12-01。這是五校中最早的截止，感恩節前就該定稿。[[s:princeton-eas-grad]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "系別", "v": "East Asian Studies[[s:princeton-eas-grad]]" },
+        { "k": "學制", "v": "5 年[[s:princeton-gsas-eas]]" },
+        { "k": "截止", "v": "12-01 23:59 ET（2027 入學）[[s:princeton-eas-grad]]" },
+        { "k": "申請費", "v": "US$90[[s:princeton-eas-grad]]" },
+        { "k": "GRE", "v": "可選[[s:princeton-eas-grad]]" },
+        { "k": "寫作樣本", "v": "上限 25 頁[[s:princeton-eas-grad]]" },
+        { "k": "語言", "v": "東亞＋歐洲各一；前現代須文言＋現代；中文組加二年日語[[s:princeton-gsas-eas]]" },
+        { "k": "資格考", "v": "三領域，10 天連續筆試＋約 2 小時口試[[s:princeton-gsas-eas]]" },
+        { "k": "AI", "v": "資格考禁止生成式 AI[[s:princeton-gsas-eas]]" },
+        { "k": "資助", "v": "全額學費、醫保、基本津貼[[s:princeton-funding]]" }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "培養與考核"
+    },
+    {
+      "type": "p",
+      "text": "語言要求是兩層：所有學生須有東亞與歐洲各一語言；前現代／早期現代方向須同時具備文言與現代東亞語言；做中國研究者另須兩年現代日語。這對沒有日語背景的申請人是實質缺口，最好在申請前先修到第二年。[[s:princeton-gsas-eas]]"
+    },
+    {
+      "type": "p",
+      "text": "資格考分三個領域：一個主領域、兩個副領域；10 天連續筆試，加約兩小時口試。官方明文禁止使用生成式 AI。通過後寫 10–15 頁 prospectus，並做公開口頭答辯；之後是 FPO（final public oral）。教學至少一次。[[s:princeton-gsas-eas]]"
+    },
+    {
+      "type": "p",
+      "text": "資助模式是 all PhD students 全額學費、醫保與基本津貼；典型完成時間四至五年。[[s:princeton-funding]]"
+    },
+    {
+      "type": "h3",
+      "text": "導師"
+    },
+    {
+      "type": "p",
+      "text": "Martin Kern 是 Joanna and Greg Zeluck ’84 P13 P18 亞洲研究教授。他的研究是公元前第一個千年中國文本文化的製作、傳遞與詮釋，涵蓋詩歌作為文化記憶與儀式表演、作者身份、書寫與口傳、寫本研究方法、早期文學思想、哲學與史學的風格與修辭。他共同主持 Princeton–Venice 古典漢語與古典日語／漢文暑期學校，並在中國人民大學主持古代文本文化國際研究中心。[[s:kern]]"
+    },
+    {
+      "type": "p",
+      "text": "若你的題目是《詩經》、出土寫本、文本形成、早期文學理論或史學修辭，Kern 是五校中最直接的老師。他的方法偏 philology 與文本文化，不是後設理論；寫作樣本最好能展示你處理原始文本與版本／寫本的能力。[[s:kern]]"
+    },
+    {
+      "type": "callout",
+      "label": "給 Princeton 的建議",
+      "body": [
+        "12-01 是硬死線，且早於 Harvard 兩週。若你同時申請兩校，Princeton 版 SOP 與寫作樣本應在 11 月中完成，12 月只做 Harvard 的微調。[[s:princeton-eas-grad]] [[s:harvard-gsas-ealc]]",
+        "資格考禁止 AI，申請材料也應以本人寫作為主；不要把 AI 生成的段落直接放進寫作樣本。[[s:princeton-gsas-eas]]",
+        "日語是很多申請人忽略的缺口；若 Princeton 是首選，現在就查語言課與暑期密集班。[[s:princeton-gsas-eas]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "五、Yale：EALL 的早期思想與文學"
+    },
+    {
+      "type": "h3",
+      "text": "架構"
+    },
+    {
+      "type": "p",
+      "text": "Yale 的早期中國主要在 Department of East Asian Languages and Literatures（EALL）。Hunter 是 EALL 副教授，現任 Director of Graduate Studies（DGS）；這意味著他既教課、也看申請。以 EALL 為申請口，比假設他有歷史系交叉聘任更穩妥。[[s:hunter]] [[s:yale-gsas-eall]]"
+    },
+    {
+      "type": "p",
+      "text": "2027 入學截止是 01-02；GRE 可選，寫作樣本 required；2028 推演為 2028-01-02。這是五校中較晚的美國截止，適合用來補齊前三校來不及完成的材料。[[s:yale-gsas-eall]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "系別", "v": "EALL[[s:yale-gsas-eall]]" },
+        { "k": "學制", "v": "5 年；前三年 14 門課[[s:yale-catalog]]" },
+        { "k": "截止", "v": "01-02（2027 入學）[[s:yale-gsas-eall]]" },
+        { "k": "GRE", "v": "可選[[s:yale-gsas-eall]]" },
+        { "k": "寫作樣本", "v": "必須[[s:yale-gsas-eall]]" },
+        { "k": "語言", "v": "第二年結束前通過專業語言考試（含現代與前現代形式）[[s:yale-catalog]]" },
+        { "k": "資格考", "v": "三領域口試，第六學期第一個月結束前[[s:yale-catalog]]" },
+        { "k": "prospectus", "v": "第六學期 5-15 前[[s:yale-catalog]]" },
+        { "k": "教學", "v": "四學期[[s:yale-catalog]]" },
+        { "k": "資助", "v": "通常全額，含 12 個月津貼、學費、醫保[[s:yale-gsas-eall]]" }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "培養與考核"
+    },
+    {
+      "type": "p",
+      "text": "EALL 博士前三年修 14 門 term course；第二年結束前通過 second language requirement，以及專業語言考試——後者須包含現代與前現代形式。第六學期第一個月結束前通過三領域口試；5 月 15 日前交 prospectus。教學四學期，途中授予 M.Phil。[[s:yale-catalog]]"
+    },
+    {
+      "type": "p",
+      "text": "資助通常是全額：12 個月津貼、學費與醫保。[[s:yale-gsas-eall]]"
+    },
+    {
+      "type": "h3",
+      "text": "導師"
+    },
+    {
+      "type": "p",
+      "text": "Michael（Mick）Hunter 是 Yale EALL 副教授、現任 DGS。Swarthmore 學士（2000）、Sheffield 碩士（2006）、Princeton 博士（2012）。研究聚焦早期中國思想與文學，包括《詩經》、孔子、劉向、智慧文學與說服修辭。[[s:hunter]]"
+    },
+    {
+      "type": "p",
+      "text": "若你的題目偏先秦思想、文學與修辭，或想把出土／傳世文本讀得細，Hunter 是五校中最接近「思想加文學」交界的一位。他是 DGS，聯絡時可直接問他對題目的可行性，但問題要具體，不要只問「收不收學生」。[[s:hunter]] [[s:yale-gsas-eall]]"
+    },
+    {
+      "type": "callout",
+      "label": "給 Yale 的建議",
+      "body": [
+        "01-02 比 Princeton 晚一個月、比 Harvard 晚兩週多，但不要把它當備胎；EALL 的語言與資格考要求同樣硬。[[s:yale-gsas-eall]] [[s:yale-catalog]]",
+        "若考慮 Yale 的 History，必須先確認 Hunter 是否有 History 的指導資格；本文只核實他在 EALL 的職位與 DGS 身份，不把 History 當成既定選項。[[s:hunter]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "六、Cambridge：AMES 的博士"
+    },
+    {
+      "type": "h3",
+      "text": "架構"
+    },
+    {
+      "type": "p",
+      "text": "劍橋沒有「Early China PhD」這個名稱。你要申請的是 PhD in Asian and Middle Eastern Studies，Chinese Studies pathway；由 Faculty of Asian and Middle Eastern Studies（AMES）授予。學制三至四年，論文上限 80,000 字，最後 viva。[[s:cam-course]] [[s:cam-phd]]"
+    },
+    {
+      "type": "p",
+      "text": "2027 入學：申請 2026-09-09 開放，課程截止 2027-01-14，開學 2027-10-01；funding 截止 2026-12-08。2028 推演：funding 2027-12-08、課程截止 2028-01-14。劍橋的 funding 截止比課程截止早五週，這是最容易犯的錯。[[s:cam-course]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "系別", "v": "AMES[[s:cam-course]]" },
+        { "k": "學位", "v": "PhD in AMES（Chinese Studies pathway）[[s:cam-course]]" },
+        { "k": "學制", "v": "3–4 年[[s:cam-phd]]" },
+        { "k": "論文", "v": "上限 80,000 字＋viva[[s:cam-phd]]" },
+        { "k": "截止", "v": "01-14（2027 入學）；funding 12-08[[s:cam-course]]" },
+        { "k": "學歷", "v": "碩士 67%+；學士 67%+[[s:cam-req]]" },
+        { "k": "語言", "v": "IELTS 7.5（各項 7.0）或 TOEFL 110（各項 25）[[s:cam-req]]" },
+        { "k": "導師", "v": "申請前必須聯絡[[s:cam-phd]]" },
+        { "k": "推薦信", "v": "2 封[[s:cam-apply]]" },
+        { "k": "寫作樣本", "v": "3,000 字[[s:cam-apply]]" },
+        { "k": "proposal", "v": "600 字 short＋3,000 字 extended[[s:cam-apply]]" },
+        { "k": "其他", "v": "statement 1,500 字元；supervisors 200 字元；title 250 字元[[s:cam-apply]]" },
+        { "k": "ATAS", "v": "不需要[[s:cam-phd]]" }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "培養與考核"
+    },
+    {
+      "type": "p",
+      "text": "第一年結束的復活節有 progress exam：一篇 critical essay 加一份 statement；通過才繼續。之後以指導與論文為主，最後 viva。[[s:cam-phd]]"
+    },
+    {
+      "type": "p",
+      "text": "申請前必須先聯絡潛在導師；沒有導師初步同意，錄取機會很低。材料包括：2 封推薦信、成績單、CV、英語證明、600 字 short proposal、3,000 字 extended proposal、3,000 字 writing sample、語言能力說明、1,500 字元 statement of interest、200 字元 proposed supervisors、250 字元 project title，以及 widening participation questionnaire。[[s:cam-apply]] [[s:cam-phd]]"
+    },
+    {
+      "type": "p",
+      "text": "Gates 申請另須多一封推薦信與一份 proposal；美國輪 2026-10-14，僅限美國申請人。國際輪與課程 funding 截止同日 2026-12-08。[[s:cam-course]] [[s:cam-apply]]"
+    },
+    {
+      "type": "p",
+      "text": "遞交後一般 12 週內有結果；決策可能是 rolling；多數申請人會被邀請 video interview。[[s:cam-phd]] [[s:cam-course]]"
+    },
+    {
+      "type": "h3",
+      "text": "導師"
+    },
+    {
+      "type": "p",
+      "text": "Roel Sterckx 是 Joseph Needham 中國歷史、科學與文明講席教授，Clare College 院士。頁面明言可指導 MPhil 與 PhD，歡迎周至漢的思想與文化史題目；他教 C.3／C.13 Literary Chinese 與 CM8／CM9 Early China，2026 年仍有博士生畢業。[[s:sterckx]]"
+    },
+    {
+      "type": "p",
+      "text": "他的條件寫得很清楚：攻讀劍橋博士前，須具備古典／文學漢語能力；若訓練不足，先讀 MPhil。若你申請 St John's College，可考慮 Louis Cha Scholarship；獎學金與學院選擇綁定，不是所有學院都適用。[[s:sterckx]]"
+    },
+    {
+      "type": "callout",
+      "label": "給 Cambridge 的建議",
+      "body": [
+        "先寫信給 Sterckx，再談申請。信裡要有：你的題目、兩三個具體問題、你讀過他的哪篇作品、你的古漢語訓練與成績。不要只附 CV 問「有沒有位置」。[[s:sterckx]]",
+        "funding 截止 12-08 早於課程截止 01-14；若你要獎學金，12 月前把所有材料（含推薦信）交齊。[[s:cam-course]]",
+        "劍橋要求碩士學位；若你目前只有學士，需先完成 MPhil 或其他碩士，或確認你的學歷被視為同等。[[s:cam-req]]",
+        "2028 的 Gates 美國輪推演為 2027-10 中旬，但僅限美國申請人；非美國申請人看 12 月的國際輪。[[s:cam-course]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "七、Oxford：DPhil 的哲學與文獻路線"
+    },
+    {
+      "type": "h3",
+      "text": "架構"
+    },
+    {
+      "type": "p",
+      "text": "牛津的早期中國在 Faculty of Asian and Middle Eastern Studies（AMES），學位是 DPhil in Asian and Middle Eastern Studies（課程代碼 RD_OS2）。舊名 DPhil in Oriental Studies 已不適用；申請時不要用舊名搜。[[s:oxford-course]]"
+    },
+    {
+      "type": "p",
+      "text": "學制三至四年，論文 80,000–100,000 字。流程是 PRS（probationary research student）→ 第二年開始前 transfer → 第三年 confirmation → viva；指導至少每學期兩次。[[s:oxford-course]]"
+    },
+    {
+      "type": "p",
+      "text": "2027-28 入學：funding 截止 2027-01-05 中午 12:00（英國時間），final 截止 2027-03-02，開學 2027-10-03。2028 推演：funding 2028-01-05、final 2028-03-02。[[s:oxford-course]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "系別", "v": "AMES[[s:oxford-course]]" },
+        { "k": "學位", "v": "DPhil in AMES（RD_OS2）[[s:oxford-course]]" },
+        { "k": "學制", "v": "3–4 年[[s:oxford-course]]" },
+        { "k": "論文", "v": "80,000–100,000 字＋viva[[s:oxford-course]]" },
+        { "k": "funding 截止", "v": "01-05 12:00（2027 入學）[[s:oxford-course]]" },
+        { "k": "final 截止", "v": "03-02（2027 入學）[[s:oxford-course]]" },
+        { "k": "學歷", "v": "碩士 67%+；學士 first／upper second；US GPA 3.6[[s:oxford-course]]" },
+        { "k": "GRE／GMAT", "v": "不需要[[s:oxford-course]]" },
+        { "k": "語言", "v": "IELTS 7.5（各項 7.0）或 TOEFL 110（L22 R24 S25 W24）[[s:oxford-course]]" },
+        { "k": "推薦信", "v": "3 封[[s:oxford-course]]" },
+        { "k": "proposal", "v": "2,500 字[[s:oxford-course]]" },
+        { "k": "短文", "v": "兩篇各 2,000 字[[s:oxford-course]]" },
+        { "k": "面試", "v": "與擬任導師＋一位同事[[s:oxford-course]]" },
+        { "k": "費用", "v": "2027-28 Home £15,030／Overseas £39,300[[s:oxford-course]]" },
+        { "k": "學額", "v": "約 33 人／約 160 申請[[s:oxford-course]]" }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "培養與考核"
+    },
+    {
+      "type": "p",
+      "text": "牛津的考核是階段式的：先做 PRS，第二年開始前 transfer，第三年 confirmation，最後 viva。這種設計意味著你入學時不必已有完整論文，但每個階段都要交出可評估的章節與計劃。[[s:oxford-course]]"
+    },
+    {
+      "type": "p",
+      "text": "申請材料：3 封推薦信、2,500 字 proposal、兩篇各 2,000 字 essays；CV 在表格內填，不另上傳；面試由擬任導師與一位同事進行。出版物不是必要條件。[[s:oxford-course]]"
+    },
+    {
+      "type": "p",
+      "text": "語言要求：IELTS 7.5（各項 7.0）或 TOEFL 110（L22 R24 S25 W24）。注意：2026-01-21 起考的 TOEFL 目前不被接受，待校方審核；若你考托福，先確認最新政策，或直接考 IELTS。[[s:oxford-course]]"
+    },
+    {
+      "type": "p",
+      "text": "2027-28 學費：Home £15,030、Overseas £39,300。Oxford 獎學金 1,200 多項，主要在 1 月截止前自動考慮；約 33 個學額、160 份申請，競爭激烈。[[s:oxford-course]]"
+    },
+    {
+      "type": "h3",
+      "text": "導師"
+    },
+    {
+      "type": "p",
+      "text": "Dirk Meyer 是牛津中國哲學教授、The Queen's College 院士。研究包括中國哲學、語文學、論證結構、寫本與文本文化；他是 CMTC（China Manuscript and Text Cultures）的創始主任，也是 MTC 期刊主編。現有八名 DPhil 學生，畢業生去向良好。[[s:meyer]]"
+    },
+    {
+      "type": "p",
+      "text": "若你的題目偏思想論證、文本結構、寫本與哲學方法，Meyer 是五校中最直接的一位；他對早期文本的「如何論證」比「說了什麼」更感興趣。寫作樣本應展示你如何拆解文本結構，而不只是思想史綜述。[[s:meyer]]"
+    },
+    {
+      "type": "callout",
+      "label": "給 Oxford 的建議",
+      "body": [
+        "兩篇 2,000 字 essays 不是 proposal 的拆分，而是獨立的寫作樣本；最好一篇偏文本細讀、一篇偏哲學論證。[[s:oxford-course]]",
+        "1 月 5 日是獎學金截止，3 月 2 日是最終截止；不要等到 3 月才交，那時獎學金已結束。[[s:oxford-course]]",
+        "托福新制目前不被接受；若你已考新制托福，先問系方，或改考 IELTS。[[s:oxford-course]]",
+        "面試是與擬任導師加一位同事，問題會圍繞 proposal 的可行性與你的語言能力；準備好解釋每一個文本例子。[[s:oxford-course]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "八、六位導師怎麼選"
+    },
+    {
+      "type": "p",
+      "text": "把六位導師放在同一張表，不是為了排名，而是為了看清「題目—方法—讀者」的匹配。"
+    },
+    {
+      "type": "table",
+      "head": ["導師", "學校", "方法與領域", "適合的題目", "要注意"],
+      "rows": [
+        ["Michael Puett", "Harvard", "宗教、歷史、人類學、禮儀、社會政治理論；早期中國約 1200 BCE–755 CE[[s:puett]]", "儀式與國家形成、宗教與自我修養、比較人類學", "跨系指導；EALC／HEAL 入口不同"],
+        ["Wai-yee Li", "Harvard", "早期思想與敘事、明清文學、文學與物質文化；《左傳》翻譯[[s:wai-yee-li]]", "《左傳》與早期敘事、思想與文學交界、性別與文本", "2026–27 休假；2028 入學前確認"],
+        ["Martin Kern", "Princeton", "文本文化、製作與傳遞、詩歌與儀式、寫本研究、早期文學思想[[s:kern]]", "《詩經》、出土寫本、文本形成、史學修辭", "偏 philology；寫作樣本須見原始文本功夫"],
+        ["Mick Hunter", "Yale", "早期思想與文學、《詩經》、孔子、劉向、智慧文學、修辭[[s:hunter]]", "先秦思想、說服修辭、文學與哲學交界", "以 EALL 申請；他是 DGS"],
+        ["Roel Sterckx", "Cambridge", "早期中國文化史、禮儀、動物、食物、農業、科學與文明[[s:sterckx]]", "儀式與日常生活、動物與環境、技術與知識", "須具古典漢語；訓練不足先讀 MPhil"],
+        ["Dirk Meyer", "Oxford", "中國哲學、語文學、論證結構、寫本與文本文化[[s:meyer]]", "文本論證、寫本結構、哲學方法", "重視論證拆解；現有八名 DPhil"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "匹配的基本原則是：不要只看導師的名氣，要看他最近五年是否還在寫你這個題目。讀他最近三篇文章，勝過讀十年前的成名作。"
+    },
+    {
+      "type": "p",
+      "text": "聯絡導師時，一封 300–500 字的信即可：你是誰、題目是什麼、為什麼是他、你讀過他哪篇作品、你的語言與文本訓練。附一頁 CV 與兩頁 proposal。不要群發，不要問「收不收學生」而不給題目。"
+    },
+    {
+      "type": "h2",
+      "text": "九、延伸名單：七所方向相近的學校"
+    },
+    {
+      "type": "p",
+      "text": "以下七所均已核對現職與研究方向，作備選；不是每所都每年招生，也不代表一定有資助。申請前仍須看該校當年的項目頁。"
+    },
+    {
+      "type": "table",
+      "head": ["學校", "導師", "方向", "備註"],
+      "rows": [
+        ["Columbia", "Li Feng（李峰）", "早期中國歷史與考古、青銅器銘文、早期帝國、識字史[[s:columbia-li]]", "EALAC；偏考古與銘文"],
+        ["UC Berkeley", "Mark Csikszentmihalyi", "出土與傳世文本、早期中國宗教與哲學；《Early China》主編[[s:berkeley-mark]]", "2026 年出版《Confucius: A New Tradition》"],
+        ["Chicago", "Edward L. Shaughnessy（夏含夷）", "周代、出土寫本、《周易》《尚書》《詩經》[[s:chicago-shaughnessy]]", "2027 冬季與春季休假；避開這段聯絡"],
+        ["Penn", "Paul R. Goldin（金鵬程）", "中國古典思想史、早期中國歷史與哲學[[s:penn-goldin]]", "現任系主任（interim）"],
+        ["UCLA", "David C. Schaberg（史嘉柏）", "先秦史學與思想、中國詩歌、比較文學；《A Patterned Past》[[s:ucla-schaberg]]", "偏史學與文學比較"],
+        ["Leiden", "Paul van Els（葉波）", "中國哲學、早期文本；可指導博士生[[s:leiden-vanels]]", "歐洲制度；資助另行競爭"],
+        ["Zurich", "Wolfgang Behr（貝爾）", "上古漢語音韻、形態、詞源、古文字；先秦考古與歷史[[s:zurich-behr]]", "歐洲漢學重鎮；語言學取向"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "這七所不是「保底」。博士申請沒有真正的保底，只有契合度與資助的差異。若你的題目偏語言學，Zurich 可能比五校更合適；偏考古與銘文，Columbia 或 Chicago 更直接；偏思想與文本，Penn、Leiden 都值得投。"
+    },
+    {
+      "type": "h2",
+      "text": "十、2027–2028 時間表"
+    },
+    {
+      "type": "p",
+      "text": "以下按「2028 年秋入學」倒推；所有 2028 日期都是推演，2027 年 9 月後須以官方頁覆核。"
+    },
+    {
+      "type": "timeline",
+      "items": [
+        { "date": "2026-12 至 2027-02", "title": "定題與讀書", "text": "讀六位導師近五年作品；寫一頁題目說明；檢查語言缺口（文言、日語、英語）。" },
+        { "date": "2027-03 至 2027-04", "title": "寫作樣本初稿", "text": "選一章最成熟的文本分析，擴成 20–25 頁；同時準備 GRE（Harvard 必考）。[[s:harvard-gsas-ealc]]" },
+        { "date": "2027-05 至 2027-06", "title": "推薦信與語言考試", "text": "向 2–3 位推薦人說明時間表；安排 IELTS／TOEFL；若考新制托福，先查牛津接受度。[[s:oxford-course]]" },
+        { "date": "2027-07 至 2027-08", "title": "聯絡導師", "text": "給每校一位主導師寫信；附 CV、兩頁 proposal；問 2028 是否招生、是否可指導。" },
+        { "date": "2027-09", "title": "申請開放", "text": "劍橋通常 9 月上旬開放；建立各校帳戶；下載 2028 最新要求。[[s:cam-course]]" },
+        { "date": "2027-10", "title": "Gates 美國輪（如適用）", "text": "僅美國申請人；其他人跳過，準備 12 月國際輪。[[s:cam-course]]" },
+        { "date": "2027-11", "title": "Princeton 定稿", "text": "11 月中完成 Princeton 版 SOP 與寫作樣本；確認推薦信已上傳。[[s:princeton-eas-grad]]" },
+        { "date": "2027-12-01", "title": "Princeton 截止", "text": "2027 入學為 12-01；2028 推演同日。[[s:princeton-eas-grad]]" },
+        { "date": "2027-12-08", "title": "Cambridge funding 截止", "text": "Gates 國際輪、Cambridge Trust、學院獎學金；推薦信須已上傳。[[s:cam-course]]" },
+        { "date": "2027-12-15", "title": "Harvard 截止", "text": "17:00 ET；GRE、寫作樣本、SOP 一次交齊。[[s:harvard-gsas-ealc]]" },
+        { "date": "2028-01-02", "title": "Yale EALL 截止", "text": "寫作樣本 required；GRE 可選。[[s:yale-gsas-eall]]" },
+        { "date": "2028-01-05", "title": "Oxford funding 截止", "text": "12:00 英國時間；獎學金自動考慮。[[s:oxford-course]]" },
+        { "date": "2028-01-14", "title": "Cambridge 課程截止", "text": "若只求錄取、不爭獎學金，這是最後期限。[[s:cam-course]]" },
+        { "date": "2028-02 至 2028-03", "title": "面試與結果", "text": "劍橋 video interview；牛津與擬任導師加同事面試；美國校也可能面試。[[s:cam-phd]] [[s:oxford-course]]" },
+        { "date": "2028-03-02", "title": "Oxford final 截止", "text": "2028 推演；此後原則上關閉。[[s:oxford-course]]" },
+        { "date": "2028-04 至 2028-08", "title": "決定與行前", "text": "比較資助與導師；確認簽證、住宿、語言課與開學文件。" }
+      ]
+    },
+    {
+      "type": "callout",
+      "label": "時間表的使用方式",
+      "body": [
+        "把 2027 年 9 月當成「重新開始」的月份。各校 2028 頁面上線後，重做一次日期表；不要沿用本文的推演日期。",
+        "如果你同時申請五校，最擁擠的是 2027 年 12 月：Princeton 12-01、Cambridge funding 12-08、Harvard 12-15。這三週不要安排其他大型任務。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "十一、材料母版：一份底稿，五種切法"
+    },
+    {
+      "type": "p",
+      "text": "五校要的不是五套完全不同的材料，而是一份扎實的底稿，按學校切換。"
+    },
+    {
+      "type": "table",
+      "head": ["材料", "用途", "規格（已核對）", "建議"],
+      "rows": [
+        ["寫作樣本", "證明文本與論證能力", "Harvard 20–25 頁；Princeton 上限 25 頁；Cambridge 3,000 字；Oxford 兩篇各 2,000 字[[s:harvard-gsas-ealc]] [[s:princeton-eas-grad]] [[s:cam-apply]] [[s:oxford-course]]", "選一章最成熟的分析；同一章切成不同長度"],
+        ["SOP", "說明題目、準備與契合", "Harvard 1–3 頁；其他校依頁面[[s:harvard-gsas-ealc]]", "每校重寫「為什麼是這裡」，不要只換校名"],
+        ["Proposal", "說明研究問題與方法", "Cambridge 600＋3,000 字；Oxford 2,500 字[[s:cam-apply]] [[s:oxford-course]]", "一份長版，切出 600 字摘要與 2,500 字版"],
+        ["推薦信", "第三方評價", "Cambridge 2 封；Oxford 3 封[[s:cam-apply]] [[s:oxford-course]]", "提早兩個月；給推薦人一頁摘要與截止表"],
+        ["語言成績", "證明可讀原始文本", "IELTS 7.5／TOEFL 110（劍橋、牛津）[[s:cam-req]] [[s:oxford-course]]", "先考 IELTS；新制托福先查接受度"],
+        ["CV", "學歷、語言、發表、會議", "2 頁以內", "語言與文本訓練放前面；出版物不是必要"],
+        ["個人陳述", "部分學校要求", "Harvard 不接受[[s:harvard-gsas-ealc]]", "不要把 SOP 當 personal statement"]
+      ],
+      "note": "「已核對」只指本文查閱的 2027 入學頁面；2028 可能調整。"
+    },
+    {
+      "type": "p",
+      "text": "模組化做法：先寫一份 25 頁的核心章，再切出 3,000 字劍橋樣本、兩篇 2,000 字牛津短文、20 頁哈佛樣本。Proposal 先寫 3,000 字長版，再壓成 600 字與 2,500 字。SOP 則每個學校重寫開頭與結尾，中間的學術經歷可以共用。"
+    },
+    {
+      "type": "p",
+      "text": "不要用 AI 生成申請材料。Princeton 的資格考明文禁止生成式 AI；其他學校即使沒有明文，錄取委員會也在看你的真實寫作能力。AI 可以用來檢查語法、整理書目，但不能代替你的論證。[[s:princeton-gsas-eas]]"
+    },
+    {
+      "type": "h2",
+      "text": "十二、常見誤區"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**以為劍橋有「Early China PhD」。** 正名是 PhD in Asian and Middle Eastern Studies（Chinese Studies pathway）；申請表和 SOP 都要用正名。[[s:cam-course]]",
+        "**以為牛津還是「Oriental Studies」。** 現在是 DPhil in Asian and Middle Eastern Studies（RD_OS2）。[[s:oxford-course]]",
+        "**把 Harvard EALC 與 HEAL 混為一談。** 兩者入口不同；EALC 系頁入學資訊未必與 GSAS 同步，截止與材料以 GSAS 為準。[[s:harvard-ealc-grad]] [[s:harvard-gsas-ealc]]",
+        "**把 Yale 的 Hunter 當成 History 教授。** 本文只核實他是 EALL 副教授與 DGS；以 EALL 申請最穩妥。[[s:hunter]]",
+        "**忽略英國的碩士要求。** 劍橋要求碩士 67%+；牛津要求碩士 67%+ 或 US GPA 3.6。若你只有學士，先補碩士或確認同等學歷。[[s:cam-req]] [[s:oxford-course]]",
+        "**把 Cambridge 的課程截止當成 funding 截止。** funding 12-08 早於課程 01-14；獎學金申請人必須 12 月交齊。[[s:cam-course]]",
+        "**用新制托福申請牛津。** 2026-01-21 起考的 TOEFL 目前不被接受，待校方審核；改考 IELTS 最穩。[[s:oxford-course]]",
+        "**忽略 GRE。** Harvard 必考；Princeton、Yale 可選；Oxford 不需要。不要把「可選」當成「不用準備」。[[s:harvard-gsas-ealc]] [[s:princeton-eas-grad]] [[s:yale-gsas-eall]] [[s:oxford-course]]",
+        "**忽略日語。** Harvard 要求三年現代日語；Princeton 中文組要求二年。若沒有日語，現在就開始補。[[s:harvard-handbook-v]] [[s:princeton-gsas-eas]]",
+        "**把 Wai-yee Li 的休假當成永久離開。** 她 2026–27 休假；2028 入學應已返校，但聯絡時要確認。[[s:wai-yee-li]]",
+        "**以為出版物越多越好。** 牛津明言出版物不是必要；寫作樣本與語言能力更重要。[[s:oxford-course]]",
+        "**用「保底校」心態投博士。** 博士沒有保底，只有契合與資助；與其投十所不對口的學校，不如投六所真正讀過你題目的。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "十三、給你的建議"
+    },
+    {
+      "type": "p",
+      "text": "如果把你的五校名單當成主線，我會這樣排優先級——不是排名，而是準備順序："
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**先鎖定三位核心讀者：Kern、Hunter、Meyer。** 三人都以早期文本與思想為核心，與你的五校名單重疊最高；先讀他們近五年的文章，確認你的題目能不能和他們對話。[[s:kern]] [[s:hunter]] [[s:meyer]]",
+        "**Puett 當成「方法轉向」的選項。** 若你願意把題目往儀式、宗教、人類學或比較文明推，Puett 會讓你的問題變大；若你只想做文本細讀，他可能不是最直接的老師。[[s:puett]]",
+        "**Li 當成「文學與思想交界」的選項。** 若你的材料是《左傳》、敘事、思想與文學的交叉，Li 是五校中最合適的讀者；但要先確認她 2028 的教學與指導安排。[[s:wai-yee-li]]",
+        "**Sterckx 當成「文化史與物質生活」的選項。** 若你對禮儀、動物、食物、農業、技術與日常知識有興趣，Sterckx 的題目範圍最廣；但古漢語必須過關，否則先讀 MPhil。[[s:sterckx]]",
+        "**申請 6–8 所，不要只投五所。** 五校之外，Columbia（銘文與考古）、Chicago（寫本與經典）、Berkeley（思想與宗教）、Penn（思想史）、UCLA（史學與文學）、Leiden、Zurich 都可按題目加投；但每加一所，就要多讀一位導師的書。[[s:columbia-li]] [[s:chicago-shaughnessy]] [[s:berkeley-mark]] [[s:penn-goldin]] [[s:ucla-schaberg]] [[s:leiden-vanels]] [[s:zurich-behr]]",
+        "**語言現在就補。** 文言是共同門檻；日語是 Harvard 與 Princeton 的差異點；英語考試不要拖到 2027 年底。若你需要補日語，2027 年暑假前至少完成第二年。[[s:harvard-handbook-v]] [[s:princeton-gsas-eas]]",
+        "**把資金當成選校變量，不是事後問題。** 美國全額資助較穩；英國要提前一年規劃 Gates、Cambridge Trust、Oxford 獎學金與學院獎學金。劍橋的 Louis Cha 只適用 St John's。[[s:harvard-handbook-ii]] [[s:princeton-funding]] [[s:cam-course]] [[s:oxford-course]] [[s:sterckx]]",
+        "**準備一個 Plan B。** 若 2028 全軍覆沒，最自然的下一步是：先讀一個研究型碩士（劍橋 MPhil、Oxford MSc、歐陸 MA），或做一年 predoc／研究助理，或補語言。這不是失敗，是把申請週期拉長。",
+        "**最後，不要為了「聽起來熱門」改題目。** 六位導師的共通點是：他們都讀原始文本。你的題目只要能在文本上站住，制度差異是可以設計的；反過來，題目空洞，再好的 SOP 也救不了。"
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "申請不是把自己包裝成另一個人，而是讓已經做過的事，找到最合適的讀者。",
+      "cite": "編者"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "h2",
+      "text": "資料來源與說明"
+    },
+    {
+      "type": "small",
+      "text": "以下均為大學、院系或導師官方頁，查閱日期 2026-12-06。2028 入學的日期、費用與語言政策可能變動；本文的「2028 推演」不是官方資訊。若你要引用本文，請同時引用原始官方頁。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "harvard-ealc-grad",
+      "title": "Graduate Program",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/graduate",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "harvard-heal",
+      "title": "PhD in History and East Asian Languages",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/phd-history-and-east-asian-languages",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "harvard-gsas-ealc",
+      "title": "East Asian Languages and Civilizations",
+      "publisher": "Harvard Griffin Graduate School of Arts and Sciences",
+      "url": "https://gsas.harvard.edu/program/east-asian-languages-and-civilizations",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "harvard-req",
+      "title": "Requirements and deadlines",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/requirements-and-deadlines",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "harvard-handbook-v",
+      "title": "V. Coursework and language requirements",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/v-coursework-and-language-requirements",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "harvard-handbook-vi",
+      "title": "VI. General examinations",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/vi-general-examinations",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "harvard-handbook-vii",
+      "title": "VII. Dissertation prospectus",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/vii-dissertation-prospectus",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "harvard-handbook-ii",
+      "title": "II. Financial aid",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/ii-financial-aid",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "puett",
+      "title": "Michael Puett",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/people/michael-puett",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "wai-yee-li",
+      "title": "Wai-yee Li",
+      "publisher": "Department of East Asian Languages and Civilizations, Harvard University",
+      "url": "https://ealc.fas.harvard.edu/people/wai-yee-li",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "princeton-eas-grad",
+      "title": "Graduate",
+      "publisher": "Department of East Asian Studies, Princeton University",
+      "url": "https://eas.princeton.edu/graduate",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "princeton-gsas-eas",
+      "title": "East Asian Studies",
+      "publisher": "Princeton University Graduate School",
+      "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/east-asian-studies",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "princeton-funding",
+      "title": "Financial support model",
+      "publisher": "Princeton University Graduate School",
+      "url": "https://gradschool.princeton.edu/financial-support/financial-support-model",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "kern",
+      "title": "Martin Kern",
+      "publisher": "Department of East Asian Studies, Princeton University",
+      "url": "https://eas.princeton.edu/people/martin-kern",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "yale-gsas-eall",
+      "title": "East Asian Languages & Literatures",
+      "publisher": "Yale Graduate School of Arts and Sciences",
+      "url": "https://gsas.yale.edu/programs-of-study/east-asian-languages-literatures",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "yale-catalog",
+      "title": "East Asian Languages and Literatures",
+      "publisher": "Yale Graduate School of Arts and Sciences 2026–27 Catalog",
+      "url": "https://catalog.yale.edu/gsas/degree-granting-departments-programs/east-asian-languages-literatures/",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "hunter",
+      "title": "Mick Hunter",
+      "publisher": "Department of East Asian Languages and Literatures, Yale University",
+      "url": "https://eall.yale.edu/people/mick-hunter",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "cam-phd",
+      "title": "PhD in Asian and Middle Eastern Studies",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/study-with-us/postgraduate-study/phd",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "cam-course",
+      "title": "PhD in Asian and Middle Eastern Studies",
+      "publisher": "Postgraduate Study, University of Cambridge",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amampdpam",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "cam-req",
+      "title": "PhD in Asian and Middle Eastern Studies — Requirements",
+      "publisher": "Postgraduate Study, University of Cambridge",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amampdpam/requirements",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "cam-apply",
+      "title": "PhD in Asian and Middle Eastern Studies — How to apply",
+      "publisher": "Postgraduate Study, University of Cambridge",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amampdpam/apply",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "sterckx",
+      "title": "Roel Sterckx FBA",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Cambridge",
+      "url": "https://www.ames.cam.ac.uk/people/roel-sterckx-fba",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "oxford-course",
+      "title": "DPhil in Asian and Middle Eastern Studies",
+      "publisher": "University of Oxford",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-asian-and-middle-eastern-studies",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "meyer",
+      "title": "Dirk Meyer",
+      "publisher": "Faculty of Asian and Middle Eastern Studies, University of Oxford",
+      "url": "https://www.orinst.ox.ac.uk/people/dirk-meyer",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "columbia-li",
+      "title": "Li Feng",
+      "publisher": "Department of East Asian Languages and Cultures, Columbia University",
+      "url": "https://ealac.columbia.edu/feng-li/",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "berkeley-mark",
+      "title": "Mark Csikszentmihalyi",
+      "publisher": "Department of East Asian Languages and Cultures, University of California, Berkeley",
+      "url": "https://ealc.berkeley.edu/people/csikszentmihalyi-mark",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "chicago-shaughnessy",
+      "title": "Edward L. Shaughnessy",
+      "publisher": "Department of East Asian Languages and Civilizations, University of Chicago",
+      "url": "https://ealc.uchicago.edu/people/edward-l-shaughnessy-phd",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "penn-goldin",
+      "title": "Paul R. Goldin",
+      "publisher": "Department of East Asian Languages and Civilizations, University of Pennsylvania",
+      "url": "https://ealc.sas.upenn.edu/people/paul-r-goldin",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "ucla-schaberg",
+      "title": "David C. Schaberg",
+      "publisher": "Department of Asian Languages and Cultures, University of California, Los Angeles",
+      "url": "https://alc.ucla.edu/person/david-c-schaberg/",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "leiden-vanels",
+      "title": "Paul van Els",
+      "publisher": "Leiden University",
+      "url": "https://www.universiteitleiden.nl/en/staffmembers/paul-van-els",
+      "accessed": "2026-12-06"
+    },
+    {
+      "id": "zurich-behr",
+      "title": "Wolfgang Behr",
+      "publisher": "Institute of Asian and Oriental Studies, University of Zurich",
+      "url": "https://www.aoi.uzh.ch/en/sinologie/persons/professoren/behr.html",
+      "accessed": "2026-12-06"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-06",
+      "note": "建立子欄目，核對五校架構、六位導師、2027 入學截止與材料。"
+    },
+    {
+      "date": "2026-12-06",
+      "note": "補入七所延伸學校、2027–2028 時間表、材料母版與常見誤區；2028 日期全數標為推演。"
+    }
+  ]
+}

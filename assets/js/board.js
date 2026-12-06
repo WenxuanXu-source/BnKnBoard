@@ -550,7 +550,8 @@ async function renderArticle() {
           const note = b.note
             ? `<p class="table-note">${inline(b.note, ctx)}</p>`
             : '';
-          return `<table>${head ? `<thead><tr>${head}</tr></thead>` : ''}<tbody>${rows}</tbody></table>${note}`;
+          const wide = (b.head || []).length >= 4 ? ' table-wrap--wide' : '';
+          return `<div class="table-wrap${wide}"><table>${head ? `<thead><tr>${head}</tr></thead>` : ''}<tbody>${rows}</tbody></table></div>${note}`;
         }
         case 'facts': {
           const rows = (b.rows || [])

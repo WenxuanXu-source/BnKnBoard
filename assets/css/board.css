@@ -1194,11 +1194,28 @@ main {
   margin-bottom: 0;
 }
 
+.table-wrap {
+  margin: 20px 0 26px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-wrap > table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
 .prose table {
   width: 100%;
   margin: 20px 0 26px;
   border-collapse: collapse;
   font-size: 13.5px;
+}
+
+.prose .table-wrap > table {
+  margin: 0;
 }
 
 .prose th {
@@ -1795,6 +1812,10 @@ main {
 @media (max-width: 680px) {
   .wrap {
     width: calc(100% - 36px);
+  }
+
+  .prose .table-wrap--wide > table {
+    min-width: 680px;
   }
 
   body {

@@ -1,6 +1,25 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "columns": [
+    {
+      "id": "phd-early-china-2028",
+      "title": "問道五校",
+      "subtitle": "2028 年秋海外博士申請：五校早期中國指南",
+      "summary": "五校六師，兩套制度，一年準備期。Harvard、Princeton、Yale、Cambridge、Oxford 的院系架構、導師、材料、申請與考核流程逐一對照；2028 入學官方頁尚未公布，所有日期以 2027 入學官方頁作規劃代理。另附 Columbia、Berkeley、Chicago、Penn、UCLA、Leiden、Zurich 七所延伸學校與導師。",
+      "updated": "2026-12-06",
+      "asOf": "2026-12-06",
+      "status": "已核對 · 2026-12-06（2028 為推演）",
+      "tags": ["升學", "博士", "早期中國", "漢學"],
+      "page": "phd-early-china-2028.html",
+      "featured": true,
+      "highlights": [
+        "五校六師：Harvard、Princeton、Yale、Cambridge、Oxford",
+        "美英兩套制度：學制、考核、資助與截止差異",
+        "2027–2028 時間表：12-01、12-08、12-15 三連死線",
+        "材料母版：一份寫作樣本切成五校規格",
+        "七所延伸學校：Columbia、Berkeley、Chicago、Penn、UCLA、Leiden、Zurich"
+      ]
+    },
     {
       "id": "cambridge-early-china",
       "title": "負笈劍橋",
@@ -11,7 +30,7 @@
       "status": "已核對 · 2026-12-04",
       "tags": ["升學", "漢學", "早期中國"],
       "page": "cambridge-early-china.html",
-      "featured": true,
+      "featured": false,
       "highlights": [
         "沒有獨立 Early China MPhil：正名與 paper 組合",
         "2027 入學：2026-12-08 funding 截止",
