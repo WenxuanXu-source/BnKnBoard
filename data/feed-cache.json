@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T13:02:47.140Z",
+  "generated": "2026-12-07T15:59:06.834Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:36.023Z",
+      "fetched": "2026-12-07T15:58:53.448Z",
       "count": 30,
       "items": [
         {
           "id": "2225a4a5b6bd2330",
           "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
           "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T12:48:42.000Z",
+          "published": "2026-12-07T15:21:07.000Z",
           "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+          "author": ""
+        },
+        {
+          "id": "4743dcc855cb3a9e",
+          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T13:10:26.000Z",
+          "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
           "author": ""
         },
         {
@@ -46,15 +54,23 @@
           "author": ""
         },
         {
-          "id": "3b4bbd50b29d357a",
+          "id": "27bb327d658fcd6d",
+          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T13:43:25.000Z",
+          "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+          "author": ""
+        },
+        {
+          "id": "ffb18cf3fd401446",
           "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
           "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T13:00:48.000Z",
+          "published": "2026-12-07T14:50:45.000Z",
           "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
           "author": ""
         },
         {
-          "id": "fc9c8a3b76ddd428",
+          "id": "e05d8bac4aae120c",
           "title": "One of last WW2 Navajo Code Talkers dies",
           "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T11:16:10.000Z",
@@ -236,22 +252,6 @@
           "published": "2026-12-07T09:09:20.000Z",
           "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
           "author": ""
-        },
-        {
-          "id": "2f26b2b9c4810dee",
-          "title": "I let an AI agent organise my life and it became weirdly protective of me",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T00:28:18.000Z",
-          "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
-          "author": ""
-        },
-        {
-          "id": "e001346580dae866",
-          "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T01:20:04.000Z",
-          "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:36.420Z",
+      "fetched": "2026-12-07T15:58:53.787Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,22 @@
           "author": "Agence France-Presse in Jakarta"
         },
         {
+          "id": "2b3d305b4ba6f6b9",
+          "title": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
+          "published": "2026-12-07T14:00:27.000Z",
+          "summary": "Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email, free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “l…",
+          "author": "Krishani Dhanji"
+        },
+        {
+          "id": "6307147b7554fb8e",
+          "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FOI reveals",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
+          "published": "2026-12-07T14:00:27.000Z",
+          "summary": "Documents show greenhouse gas footprint of Gorgon gas project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in …",
+          "author": "Wil Crisp"
+        },
+        {
           "id": "f4717066ca69def5",
           "title": "Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies",
           "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
@@ -409,22 +425,6 @@
           "published": "2026-12-07T08:01:07.000Z",
           "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has been warned …",
           "author": "Petra Stock"
-        },
-        {
-          "id": "669a12f27d603d17",
-          "title": "Man charged with murdering partner, 23, in Brisbane CBD was subject to domestic violence order",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-          "published": "2026-12-07T07:20:56.000Z",
-          "summary": "Queensland police allege man, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email, free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday was subject to a domes…",
-          "author": "Andrew Messenger"
-        },
-        {
-          "id": "9e3d3b3ab1bfc988",
-          "title": "Wilson government pledges law change after death of woman and unborn child in Melbourne car crash",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/jess-wilson-pledge-unborn-children-killed-melbourne-car-crash-pregnant-woman-ntwnfb",
-          "published": "2026-12-07T06:05:10.000Z",
-          "summary": "Coalition promises to recognise deaths of unborn children after fatal crash involving Sayera Zaki on Friday Booth-by-booth results map: where the election was won and lost Full Victorian election results: live votes tracker and seat counts Get our daily political email, free app …",
-          "author": "Benita Kolovos Victorian state correspondent"
         },
         {
           "id": "7660fe34bd2f2356",
@@ -468,11 +468,19 @@
         },
         {
           "id": "1bd76730d8ccf4c5",
-          "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+          "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
           "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "published": "2026-12-07T12:51:17.000Z",
-          "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationships The Bank of Israel governor, Amir Yaron, has urged the incoming government to maintain relationsh…",
+          "published": "2026-12-07T15:37:36.000Z",
+          "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coal…",
           "author": "Yohannes Lowe"
+        },
+        {
+          "id": "0bb7e6209f667e32",
+          "title": "Israel extends detention of Palestinian Hebrew University student",
+          "url": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
+          "published": "2026-12-07T14:50:17.000Z",
+          "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown An Israeli court has approved a six-month administrative detention order against the Palestinian student activist Mahdi Tounsi, allowing him to remain…",
+          "author": "William Christou"
         },
         {
           "id": "626203c998919019",
@@ -497,14 +505,6 @@
           "published": "2026-12-06T23:04:10.000Z",
           "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement: “Earlier today, Gadi Eisenkot …",
           "author": "Marina Dunbar (now) and Taz Ali"
-        },
-        {
-          "id": "328a85fc2aecece9",
-          "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-          "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-          "published": "2026-12-06T22:00:09.000Z",
-          "summary": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7 December • NAZA is in cinemas worldwide and will screen for free on the Guardian’s website at 2pm o…",
-          "author": "Guardian staff"
         }
       ]
     },
@@ -516,15 +516,15 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:36.786Z",
+      "fetched": "2026-12-07T15:58:54.117Z",
       "count": 30,
       "items": [
         {
           "id": "e944eb47d2e981dd",
-          "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+          "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
           "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-          "published": "2026-12-07T12:31:20.000Z",
-          "summary": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
+          "published": "2026-12-07T14:27:55.000Z",
+          "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament within the next week while facing potential unrest from within his own coalition.",
           "author": "Aaron Boxerman"
         },
         {
@@ -537,19 +537,27 @@
         },
         {
           "id": "98d64e416e235440",
-          "title": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
+          "title": "The Hottest Destination Wedding of 2027: Stonehenge",
           "url": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-          "published": "2026-12-07T12:14:32.000Z",
-          "summary": "The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.",
+          "published": "2026-12-07T14:40:07.000Z",
+          "summary": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.",
           "author": "Megan Specia"
         },
         {
           "id": "3ad6473a714938f1",
           "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
           "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-          "published": "2026-12-07T12:39:15.000Z",
+          "published": "2026-12-07T15:15:09.000Z",
           "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
           "author": "Damien Cave and Tung Ngo"
+        },
+        {
+          "id": "456db8d109fdb787",
+          "title": "‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds",
+          "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+          "published": "2026-12-07T15:44:57.000Z",
+          "summary": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.",
+          "author": "Zane Irwin"
         },
         {
           "id": "f1a7473efca3335a",
@@ -624,19 +632,11 @@
           "author": "Saikou Jammeh"
         },
         {
-          "id": "b8b4d9bee7c1327b",
-          "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-          "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-          "published": "2026-12-06T08:05:31.000Z",
-          "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
-          "author": "Lily Kuo and Pei-Lin Wu"
-        },
-        {
           "id": "6cf0cb46aff8c2a4",
           "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
           "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
-          "published": "2026-12-07T11:34:26.000Z",
-          "summary": "As Gadi Eisenkot faces a crucial vote in Parliament, the so-called “dirty trick” by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.",
+          "published": "2026-12-07T14:52:34.000Z",
+          "summary": "As Gadi Eisenkot faces a crucial vote in Parliament, a last-minute betrayal by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.",
           "author": "David M. Halbfinger"
         },
         {
@@ -665,10 +665,10 @@
         },
         {
           "id": "c34b8584735fe058",
-          "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+          "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
           "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-          "published": "2026-12-07T11:47:50.000Z",
-          "summary": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
+          "published": "2026-12-07T14:01:59.000Z",
+          "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
           "author": "Anatoly Kurmanaev and Tyler Pager"
         },
         {
@@ -712,6 +712,14 @@
           "author": "Raymond Zhong"
         },
         {
+          "id": "b8b4d9bee7c1327b",
+          "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+          "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+          "published": "2026-12-06T08:05:31.000Z",
+          "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
+          "author": "Lily Kuo and Pei-Lin Wu"
+        },
+        {
           "id": "04b9f057f1c78adf",
           "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
           "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
@@ -750,14 +758,6 @@
           "published": "2026-12-05T11:00:08.000Z",
           "summary": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
           "author": "Ian Austen"
-        },
-        {
-          "id": "246082c700464c75",
-          "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-          "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-          "published": "2026-12-05T13:23:06.000Z",
-          "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-          "author": "Saikou Jammeh and Muhamadou Bittaye"
         }
       ]
     },
@@ -767,8 +767,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-07T13:02:37.166Z",
       "count": 30,
       "items": [
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:37.731Z",
+      "fetched": "2026-12-07T15:58:55.893Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:41.709Z",
+      "fetched": "2026-12-07T15:59:01.718Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:42.810Z",
+      "fetched": "2026-12-07T15:59:02.793Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:43.367Z",
+      "fetched": "2026-12-07T15:59:03.279Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:46.575Z",
+      "fetched": "2026-12-07T15:59:06.250Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T13:02:46.891Z",
+      "fetched": "2026-12-07T15:59:06.585Z",
       "count": 10,
       "items": [
         {
