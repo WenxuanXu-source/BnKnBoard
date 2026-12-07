@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T15:59:06.834Z",
+  "generated": "2026-12-07T18:59:38.804Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:58:53.448Z",
+      "fetched": "2026-12-07T18:59:28.526Z",
       "count": 30,
       "items": [
         {
@@ -30,27 +30,27 @@
           "author": ""
         },
         {
-          "id": "94536a7560089605",
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T10:49:32.000Z",
-          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+          "id": "98f02fe37b00fab7",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T17:49:22.000Z",
+          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
           "author": ""
         },
         {
-          "id": "850cee114efff666",
-          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T10:47:52.000Z",
-          "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+          "id": "bf1e1aa4b89350be",
+          "title": "Belgian murderer swaps clothes with daughter to escape prison",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T17:08:23.000Z",
+          "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
           "author": ""
         },
         {
-          "id": "fc242a77ab2768c5",
-          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:28:46.000Z",
-          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "id": "84c1dbd2dfb231e0",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T16:30:23.000Z",
+          "summary": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
           "author": ""
         },
         {
@@ -59,6 +59,30 @@
           "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T13:43:25.000Z",
           "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+          "author": ""
+        },
+        {
+          "id": "721d5663c942ea1b",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T17:38:53.000Z",
+          "summary": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it.",
+          "author": ""
+        },
+        {
+          "id": "58de32340aea590a",
+          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T11:28:46.000Z",
+          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "author": ""
+        },
+        {
+          "id": "c41b1856b1e1ad27",
+          "title": "Former South African football star found murdered in Johannesburg",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T17:16:57.000Z",
+          "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
           "author": ""
         },
         {
@@ -78,19 +102,27 @@
           "author": ""
         },
         {
-          "id": "4f29192bd247d8ac",
-          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T09:27:38.000Z",
-          "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-          "author": ""
-        },
-        {
           "id": "5cefb1ec72e8a27e",
           "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
           "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T11:52:38.000Z",
           "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
+          "author": ""
+        },
+        {
+          "id": "d4765239c55d1b22",
+          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T10:47:52.000Z",
+          "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+          "author": ""
+        },
+        {
+          "id": "e81665b7de635aa2",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T10:49:32.000Z",
+          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
           "author": ""
         },
         {
@@ -166,38 +198,6 @@
           "author": ""
         },
         {
-          "id": "5fbf2c81518cb2cc",
-          "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T17:18:08.000Z",
-          "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-          "author": ""
-        },
-        {
-          "id": "859410514780a995",
-          "title": "Surfer dies in shark attack in eastern Australia",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T13:24:41.000Z",
-          "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
-          "author": ""
-        },
-        {
-          "id": "09372cca7f3bbbb7",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T14:08:35.000Z",
-          "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-          "author": ""
-        },
-        {
-          "id": "5e48374dc7e70e41",
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T03:21:21.000Z",
-          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-          "author": ""
-        },
-        {
           "id": "0ee5eea3491908a4",
           "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
           "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:58:53.787Z",
+      "fetched": "2026-12-07T18:59:28.978Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,14 @@
           "author": "Patrick Wintour"
         },
         {
+          "id": "98494ba8c4c308ef",
+          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+          "published": "2026-12-07T17:22:04.000Z",
+          "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglad…",
+          "author": "Edward Helmore"
+        },
+        {
           "id": "c4f7d2ecc1fadfe1",
           "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
           "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
@@ -337,14 +345,6 @@
           "published": "2026-12-04T14:14:50.000Z",
           "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country afte…",
           "author": "Tom Phillips Latin America correspondent"
-        },
-        {
-          "id": "80c850c1b71bc354",
-          "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-          "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-          "published": "2026-12-04T14:00:55.000Z",
-          "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of…",
-          "author": "Natricia Duncan in Bridgetown"
         },
         {
           "id": "df811cc8ebd77949",
@@ -427,6 +427,30 @@
           "author": "Petra Stock"
         },
         {
+          "id": "9b4fe995bd73158e",
+          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+          "published": "2026-12-07T18:30:23.000Z",
+          "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter. Jessi…",
+          "author": "Jennifer Rankin in Brussels"
+        },
+        {
+          "id": "5b0e5731cca303bc",
+          "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+          "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+          "published": "2026-12-07T17:33:27.000Z",
+          "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish …",
+          "author": "Agence France-Presse"
+        },
+        {
+          "id": "5a54334783c548b2",
+          "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+          "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
+          "published": "2026-12-07T16:30:23.000Z",
+          "summary": "Mainstream parties scrambling to find candidate to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a last-minute candidate capab…",
+          "author": "Kate Connolly in Berlin"
+        },
+        {
           "id": "7660fe34bd2f2356",
           "title": "Gloom deepens in German car industry as orders slump",
           "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
@@ -443,36 +467,28 @@
           "author": "Kim Willsher in Paris"
         },
         {
-          "id": "1534886761d435de",
-          "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-          "url": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
-          "published": "2026-12-06T22:00:06.000Z",
-          "summary": "Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say o…",
-          "author": "Kiran Stacey Policy editor"
-        },
-        {
-          "id": "0864c9b9102a990f",
-          "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-          "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-          "published": "2026-12-06T09:00:50.000Z",
-          "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya, and whose elegant salons fizzed with the ideas, debates…",
-          "author": "Sam Jones in Madrid"
-        },
-        {
-          "id": "f0f4f692dd5d37cc",
-          "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-          "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-          "published": "2026-12-06T08:00:50.000Z",
-          "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their…",
-          "author": "Nicola Davis and Zoe Wood"
+          "id": "163dfbf289a4bf13",
+          "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
+          "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
+          "published": "2026-12-07T18:07:21.000Z",
+          "summary": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians. Local a…",
+          "author": "Seham Tantesh in Gaza, Jason Burke and Patrick Wintour"
         },
         {
           "id": "1bd76730d8ccf4c5",
-          "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
+          "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "published": "2026-12-07T15:37:36.000Z",
+          "published": "2026-12-07T17:50:13.000Z",
           "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coal…",
-          "author": "Yohannes Lowe"
+          "author": "Tom Ambrose (now) and Yohannes Lowe (earlier)"
+        },
+        {
+          "id": "df63fb40ff29c5c0",
+          "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+          "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+          "published": "2026-12-07T16:17:37.000Z",
+          "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new Israeli government, he admitted he did not know exactly who would b…",
+          "author": "Emma Graham-Harrison"
         },
         {
           "id": "0bb7e6209f667e32",
@@ -489,22 +505,6 @@
           "published": "2026-12-07T01:05:11.000Z",
           "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials sa…",
           "author": "Guardian staff and agencies"
-        },
-        {
-          "id": "cb3be383667b63d1",
-          "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
-          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-          "published": "2026-12-06T23:12:36.000Z",
-          "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forces US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft. US Central Command (Centcom)…",
-          "author": "Coral Murphy Marcos and agencies"
-        },
-        {
-          "id": "847f0eccb271e7ef",
-          "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-          "published": "2026-12-06T23:04:10.000Z",
-          "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement: “Earlier today, Gadi Eisenkot …",
-          "author": "Marina Dunbar (now) and Taz Ali"
         }
       ]
     },
@@ -516,22 +516,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:58:54.117Z",
+      "fetched": "2026-12-07T18:59:29.337Z",
       "count": 30,
       "items": [
         {
           "id": "e944eb47d2e981dd",
           "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
           "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-          "published": "2026-12-07T14:27:55.000Z",
-          "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament within the next week while facing potential unrest from within his own coalition.",
+          "published": "2026-12-07T16:01:51.000Z",
+          "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.",
           "author": "Aaron Boxerman"
         },
         {
           "id": "5780e39beb46f86b",
           "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
           "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-          "published": "2026-12-07T11:57:37.000Z",
+          "published": "2026-12-07T16:31:24.000Z",
           "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
           "author": "Aaron Boxerman"
         },
@@ -553,9 +553,9 @@
         },
         {
           "id": "456db8d109fdb787",
-          "title": "‘To This Day, I Sleep Very Poorly’: Migrants Deported to Third Countries Report Trauma, Study Finds",
+          "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
           "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
-          "published": "2026-12-07T15:44:57.000Z",
+          "published": "2026-12-07T17:57:12.000Z",
           "summary": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.",
           "author": "Zane Irwin"
         },
@@ -611,7 +611,7 @@
           "id": "0789f54baa6e075b",
           "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
           "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-          "published": "2026-12-06T23:01:32.000Z",
+          "published": "2026-12-06T23:01:33.000Z",
           "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
           "author": "Vivian Nereim"
         },
@@ -675,7 +675,7 @@
           "id": "37398b35e9356dfb",
           "title": "Breaking Ukraine’s Will",
           "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-          "published": "2026-12-07T05:46:06.000Z",
+          "published": "2026-12-07T05:46:07.000Z",
           "summary": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
           "author": "Katrin Bennhold"
         },
@@ -767,9 +767,9 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-07T13:02:37.166Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-07T18:59:29.785Z",
       "count": 30,
       "items": [
         {
@@ -781,12 +781,84 @@
           "author": ""
         },
         {
+          "id": "dd8a69d01a2539ce",
+          "title": "Nature ’s 10: Ten people who helped to shape science in 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03739-z",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mar…",
+          "author": ""
+        },
+        {
+          "id": "3fda9acd8b871b78",
+          "title": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+          "url": "https://www.nature.com/articles/d41586-026-04002-1",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1 Andrew Robinson reviews five of the best science picks.",
+          "author": "Andrew Robinson"
+        },
+        {
+          "id": "eb7ffea1e23dbc6e",
+          "title": "Photochemical deconstruction of alkenes into alkylating reagents",
+          "url": "https://www.nature.com/articles/s41586-026-11502-7",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents",
+          "author": "Xiaohua Luo"
+        },
+        {
+          "id": "6cbdc49b838139c4",
+          "title": "Cracked — researchers solve the paradox of egg shells",
+          "url": "https://www.nature.com/articles/d41586-026-03990-4",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4 Strong but breakable bird eggs give up their secrets.",
+          "author": ""
+        },
+        {
+          "id": "0c81f6acc416353d",
+          "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+          "url": "https://www.nature.com/articles/s41586-026-11515-2",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2 Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+          "author": "Ke Wang"
+        },
+        {
           "id": "48eedbafa2e05d1c",
           "title": "Will vibe-coded software help your research?",
           "url": "https://www.nature.com/articles/d41586-026-03814-5",
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
           "author": "Dhruv Shenai"
+        },
+        {
+          "id": "820d1000d4b69716",
+          "title": "Beyond big pharma: these innovative routes can transform drug development",
+          "url": "https://www.nature.com/articles/d41586-026-03960-w",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03960-w Alternative models provide more reliable ways to develop medicines so that they are available around the world.",
+          "author": "Suerie Moon"
+        },
+        {
+          "id": "6ddc26bb483c1288",
+          "title": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
+          "url": "https://www.nature.com/articles/d41586-026-03734-4",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03734-4 Brian Wolpin is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Heidi Ledford"
+        },
+        {
+          "id": "3fb718112df1583e",
+          "title": "The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society",
+          "url": "https://www.nature.com/articles/d41586-026-03737-1",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03737-1 Mohammed Khallaf is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Jacob Smith"
+        },
+        {
+          "id": "034f1f0d2aab3848",
+          "title": "This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt",
+          "url": "https://www.nature.com/articles/d41586-026-03732-6",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03732-6 Yanping Huang is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Mohana Basu"
         },
         {
           "id": "728bf50a554dbaa9",
@@ -797,6 +869,30 @@
           "author": "Jean J. Ryoo"
         },
         {
+          "id": "1d49d5a39012f4c8",
+          "title": "Modular, portable, high-end microscopy inside and outside the lab",
+          "url": "https://www.nature.com/articles/s41586-026-11504-5",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11504-5 Modular, portable, high-end microscopy inside and outside the lab",
+          "author": "Michael Weber"
+        },
+        {
+          "id": "9a40d8b9b70aaa24",
+          "title": "Nature ’s 10 is a celebration of science for humanity",
+          "url": "https://www.nature.com/articles/d41586-026-03978-0",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03978-0 In 2026, Nature recognizes people who informed and inspired, who persevered with difficult problems and who didn’t flinch when faced with danger.",
+          "author": ""
+        },
+        {
+          "id": "37a67c07b83b5167",
+          "title": "This doctor is fighting the deadliest Ebola outbreak on record",
+          "url": "https://www.nature.com/articles/d41586-026-03735-3",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03735-3 Marie-Roseline Darnycka Bélizaire is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Abdullahi Tsanni"
+        },
+        {
           "id": "df6e3f4581a07efd",
           "title": "Cancer vaccines: how to achieve access for all",
           "url": "https://www.nature.com/articles/d41586-026-03966-4",
@@ -805,12 +901,84 @@
           "author": "Vinod P. Balachandran"
         },
         {
+          "id": "9b50119a3367d703",
+          "title": "The mathematician at the centre of the AI storm",
+          "url": "https://www.nature.com/articles/d41586-026-03730-8",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03730-8 Tristan Buckmaster is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Davide Castelvecchi"
+        },
+        {
+          "id": "8cc0de182624ae7f",
+          "title": "The vaccine champion who filled a science void left by the US government",
+          "url": "https://www.nature.com/articles/d41586-026-03738-0",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03738-0 Michael Osterholm is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Mariana Lenharo"
+        },
+        {
+          "id": "c60909b72bf86efb",
+          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+          "url": "https://www.nature.com/articles/d41586-026-03733-5",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03733-5 Kelsey Young is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Alexandra Witze"
+        },
+        {
+          "id": "bce0a94358949b70",
+          "title": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
+          "url": "https://www.nature.com/articles/d41586-026-03964-6",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03964-6 Reviewer extraordinaire Andrew Robinson highlights ten great reads from this year’s Books in brief column.",
+          "author": ""
+        },
+        {
+          "id": "281ecf291f60c6a5",
+          "title": "The science sleuth who made a fortune by flagging thousands of errors",
+          "url": "https://www.nature.com/articles/d41586-026-03740-6",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03740-6 Sholto David is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Holly Else"
+        },
+        {
+          "id": "d3c59dd71e89b1c4",
+          "title": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
+          "url": "https://www.nature.com/articles/d41586-026-03736-2",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03736-2 Mohan Bahadur Chand is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "Subhra Priyadarshini"
+        },
+        {
+          "id": "998ecf335eb153c1",
+          "title": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+          "url": "https://www.nature.com/articles/d41586-026-03764-y",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03764-y Annette Sohn explains how being open to opportunities led her to switch from a focus in paediatrics.",
+          "author": "Sima Barmania"
+        },
+        {
           "id": "5c37c2e325b86cff",
           "title": "Five joys and four frustrations of a life in science",
           "url": "https://www.nature.com/articles/d41586-026-03967-3",
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03967-3 From the thrill of discovery to being asked whether they ‘have a second’, scientists around the world explain what makes their work days better — or worse.",
           "author": "Linda Nordling"
+        },
+        {
+          "id": "ddbd273b2992b50d",
+          "title": "Nine books to help shape your science career in 2027",
+          "url": "https://www.nature.com/articles/d41586-026-04003-0",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04003-0 Must-reads for busy researchers who want to pace themselves, understand the barriers faced by female scientists or learn how to mentor first-generation students.",
+          "author": "Elliot Yates"
+        },
+        {
+          "id": "14c6b05345135711",
+          "title": "This climate scientist provided cool guidance amid record heat",
+          "url": "https://www.nature.com/articles/d41586-026-03731-7",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03731-7 Samantha Burgess is part of Nature’s 10, a list of people who shaped science in 2026.",
+          "author": "James Dinneen"
         },
         {
           "id": "7266381ff34f5dd5",
@@ -843,174 +1011,6 @@
           "published": "2026-12-04T00:00:00.000Z",
           "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
           "author": ""
-        },
-        {
-          "id": "0a7a9d7912cdd611",
-          "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-          "url": "https://www.nature.com/articles/d41586-026-03930-2",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03930-2 Race to develop engineered tissue for damaged hearts heats up.",
-          "author": "Rachel Fieldhouse"
-        },
-        {
-          "id": "5e4d6b36081dd558",
-          "title": "Why AI alone can’t end language inequality in science",
-          "url": "https://www.nature.com/articles/d41586-026-03959-3",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
-          "author": "Tatsuya Amano"
-        },
-        {
-          "id": "cf17250ab05fbd13",
-          "title": "What the world’s biggest AI research conference reveals about the future of the field",
-          "url": "https://www.nature.com/articles/d41586-026-02726-8",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
-          "author": "Elizabeth Gibney"
-        },
-        {
-          "id": "797cb3a77457084a",
-          "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
-          "url": "https://www.nature.com/articles/d41586-026-03759-9",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9 Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
-          "author": "Xiaoying You"
-        },
-        {
-          "id": "1ad032e9c4452eec",
-          "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
-          "url": "https://www.nature.com/articles/d41586-026-03976-2",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03976-2 The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
-          "author": "James Dinneen"
-        },
-        {
-          "id": "ce37c8c8a989a81e",
-          "title": "The suns of Jupiter",
-          "url": "https://www.nature.com/articles/d41586-026-03526-w",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-w Gas pressure.",
-          "author": "J. L. Rifkin"
-        },
-        {
-          "id": "e11a8ae27f32e4fb",
-          "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-          "url": "https://www.nature.com/articles/s41586-026-11476-6",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6 Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
-          "author": "Paola Zacchi"
-        },
-        {
-          "id": "9c41ae155e2b134a",
-          "title": "A drug to help keep common breast tumours at bay",
-          "url": "https://www.nature.com/articles/d41586-026-03902-6",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6 The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
-          "author": ""
-        },
-        {
-          "id": "a4c8d6eff25d5f05",
-          "title": "Photochemical isomerization of alkyl pyridines",
-          "url": "https://www.nature.com/articles/s41586-026-11500-9",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines",
-          "author": "Colin C. Regli"
-        },
-        {
-          "id": "89968ae22e179626",
-          "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-          "url": "https://www.nature.com/articles/d41586-026-03876-5",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5 The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
-          "author": "Kaia Glickman"
-        },
-        {
-          "id": "52e2efebcb96dc8c",
-          "title": "Jon Clardy obituary: virtuosic detective of natural molecules",
-          "url": "https://www.nature.com/articles/d41586-026-03893-4",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4 He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.",
-          "author": "Ramnik Xavier"
-        },
-        {
-          "id": "6bc1595e1e7ab8f7",
-          "title": "Meet the moth with a magnificent moustache — November’s best science images",
-          "url": "https://www.nature.com/articles/d41586-026-03794-6",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03794-6 The month’s sharpest science shots, selected by Nature’s photo team.",
-          "author": "Miryam Naddaf"
-        },
-        {
-          "id": "f506018a6c43d897",
-          "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
-          "url": "https://www.nature.com/articles/d41586-026-03969-1",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03969-1 US biomedical funder wants scientists to share manuscripts online as soon as they submit them to journals.",
-          "author": "Max Kozlov"
-        },
-        {
-          "id": "6a6abcb990caf740",
-          "title": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
-          "url": "https://www.nature.com/articles/d41586-026-03971-7",
-          "published": "2026-12-03T00:00:00.000Z",
-          "summary": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03971-7 Researchers have spent decades preparing for quantum threats. Now governments and tech firms are urging the migration to post-quantum cryptography.",
-          "author": "Davide Castelvecchi"
-        },
-        {
-          "id": "3273a104eceeaee1",
-          "title": "Cracked: researchers solve the paradox of eggshells’ strength",
-          "url": "https://www.nature.com/articles/d41586-026-03931-1",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1 A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.",
-          "author": "Nick Petrić Howe"
-        },
-        {
-          "id": "2691bf1b6d2ea640",
-          "title": "‘Ghost’ ships revealed by microphone-toting seabirds",
-          "url": "https://www.nature.com/articles/d41586-026-03903-5",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5 Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
-          "author": ""
-        },
-        {
-          "id": "919340a5a67a449f",
-          "title": "Second light",
-          "url": "https://www.nature.com/articles/d41586-026-03524-y",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-y Another round?",
-          "author": "John Gilbey"
-        },
-        {
-          "id": "621c40648768c888",
-          "title": "Inverted shock waves turn gas physics upside down",
-          "url": "https://www.nature.com/articles/d41586-026-03616-9",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03616-9 In a conventional compression shock wave, the pressure of a gas increases suddenly. The inverse effect — a rarefaction shock wave — has been observed for the first time.",
-          "author": "Stefan aus der Wiesche"
-        },
-        {
-          "id": "03eef7c5fca0eab7",
-          "title": "Ice-age France witnessed various population influxes",
-          "url": "https://www.nature.com/articles/d41586-026-03289-4",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4 Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region. This indicates that po…",
-          "author": ""
-        },
-        {
-          "id": "0dd292bab080038f",
-          "title": "Author Correction: Virus reactivation in acute and long COVID-19",
-          "url": "https://www.nature.com/articles/s41586-026-11447-x",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11447-x Author Correction: Virus reactivation in acute and long COVID-19",
-          "author": "Cole Maguire"
-        },
-        {
-          "id": "0ac3b9a7cbbcd774",
-          "title": "How rainforest swallows savannah",
-          "url": "https://www.nature.com/articles/d41586-026-03614-x",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03614-x In central Africa, rainforest has been found to advance into savannah as scattered thickets in which trees shield one another from fire. How general is this route?",
-          "author": "Nicolas Barbier"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:58:55.893Z",
+      "fetched": "2026-12-07T18:59:30.394Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:59:01.718Z",
+      "fetched": "2026-12-07T18:59:33.837Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:59:02.793Z",
+      "fetched": "2026-12-07T18:59:34.930Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:59:03.279Z",
+      "fetched": "2026-12-07T18:59:35.358Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:59:06.250Z",
+      "fetched": "2026-12-07T18:59:38.164Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T15:59:06.585Z",
+      "fetched": "2026-12-07T18:59:38.555Z",
       "count": 10,
       "items": [
         {
