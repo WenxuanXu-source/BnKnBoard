@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T18:59:38.804Z",
+  "generated": "2026-12-07T21:53:02.835Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:28.526Z",
+      "fetched": "2026-12-07T21:52:51.851Z",
       "count": 30,
       "items": [
         {
@@ -33,8 +33,8 @@
           "id": "98f02fe37b00fab7",
           "title": "Nvidia shares fall further as Huang's affair delays financial filing",
           "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T17:49:22.000Z",
-          "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+          "published": "2026-12-07T21:16:30.000Z",
+          "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
           "author": ""
         },
         {
@@ -49,8 +49,8 @@
           "id": "84c1dbd2dfb231e0",
           "title": "What we know about New York subway killing of chef Liang Jie Cai",
           "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T16:30:23.000Z",
-          "summary": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+          "published": "2026-12-07T20:04:54.000Z",
+          "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
           "author": ""
         },
         {
@@ -63,10 +63,10 @@
         },
         {
           "id": "721d5663c942ea1b",
-          "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
           "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T17:38:53.000Z",
-          "summary": "The White House says the funding strategy was 'thoroughly vetted' by the justice department but some experts are questioning it.",
+          "published": "2026-12-07T20:59:09.000Z",
+          "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
           "author": ""
         },
         {
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:28.978Z",
+      "fetched": "2026-12-07T21:52:52.179Z",
       "count": 30,
       "items": [
         {
@@ -387,19 +387,35 @@
           "author": "Agence France-Presse in Jakarta"
         },
         {
+          "id": "08f2b1c64c91e31f",
+          "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
+          "published": "2026-12-07T21:16:52.000Z",
+          "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email, free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a wo…",
+          "author": "Josh Taylor"
+        },
+        {
+          "id": "1ccd4c3779db6303",
+          "title": "NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
+          "published": "2026-12-07T20:41:34.000Z",
+          "summary": "Health authorities say the man tested positive for malaria and is receiving care Get our breaking news email, free app or daily news podcast Health authorities have confirmed a New South Wales man has malaria, not Ebola, after returning from the Democratic Republic of Congo with …",
+          "author": "Guardian staff"
+        },
+        {
           "id": "2b3d305b4ba6f6b9",
-          "title": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say",
+          "title": "Labor MPs warn Woodside gas project decision a test of nature laws amid fears of damage to Scott Reef",
           "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
           "published": "2026-12-07T14:00:27.000Z",
-          "summary": "Murray Watt expected to make a decision on Woodside’s Browse gas development, off WA’s Kimberley coast, next year Get our daily political email, free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “l…",
+          "summary": "Murray Watt expected to make a judgment on Browse gas development, off WA’s Kimberley coast, next year Get our daily political email, free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test”…",
           "author": "Krishani Dhanji"
         },
         {
           "id": "6307147b7554fb8e",
-          "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FOI reveals",
+          "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FoI reveals",
           "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
           "published": "2026-12-07T14:00:27.000Z",
-          "summary": "Documents show greenhouse gas footprint of Gorgon gas project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in …",
+          "summary": "Documents show greenhouse gas footprint of Gorgon project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in West…",
           "author": "Wil Crisp"
         },
         {
@@ -411,20 +427,20 @@
           "author": "Jordyn Beazley"
         },
         {
-          "id": "9459e3aefa4d852e",
-          "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
-          "published": "2026-12-07T08:02:43.000Z",
-          "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email, free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in da…",
-          "author": "Australian Associated Press"
+          "id": "77246b447967f7a1",
+          "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
+          "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
+          "published": "2026-12-07T19:22:27.000Z",
+          "summary": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabri…",
+          "author": "Damien Gayle Environment correspondent"
         },
         {
-          "id": "fc691027817c7fe2",
-          "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
-          "url": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
-          "published": "2026-12-07T08:01:07.000Z",
-          "summary": "Even 25% cut to rebate could reduce uptake by 123,000 homes over next 10 years, reducing their opportunity to lower energy bills, renewable groups warn Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has been warned …",
-          "author": "Petra Stock"
+          "id": "e513d296e965722f",
+          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+          "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+          "published": "2026-12-07T19:16:38.000Z",
+          "summary": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies Andy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said. Speaking after a visit by V…",
+          "author": "Ben Quinn Political correspondent"
         },
         {
           "id": "9b4fe995bd73158e",
@@ -449,22 +465,6 @@
           "published": "2026-12-07T16:30:23.000Z",
           "summary": "Mainstream parties scrambling to find candidate to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a last-minute candidate capab…",
           "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "7660fe34bd2f2356",
-          "title": "Gloom deepens in German car industry as orders slump",
-          "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
-          "published": "2026-12-07T12:41:43.000Z",
-          "summary": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week Why are Europe’s carmakers scrambling to scale back their operations? Business live – latest updates Germany’s car manufacturers suffered a steep slump in orders in October, i…",
-          "author": "Alex Daniel"
-        },
-        {
-          "id": "5a9a73595e6895b2",
-          "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
-          "url": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
-          "published": "2026-12-07T06:00:19.000Z",
-          "summary": "Worn during the pivotal battle of Marengo in 1800, the iconic blade is being auctioned for only the second time The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les grognards ” (the grumbl…",
-          "author": "Kim Willsher in Paris"
         },
         {
           "id": "163dfbf289a4bf13",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:29.337Z",
+      "fetched": "2026-12-07T21:52:52.596Z",
       "count": 30,
       "items": [
         {
@@ -632,6 +632,22 @@
           "author": "Saikou Jammeh"
         },
         {
+          "id": "3931a4c7e050d76f",
+          "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+          "published": "2026-12-07T21:10:20.000Z",
+          "summary": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.",
+          "author": "Amanda Holpuch"
+        },
+        {
+          "id": "78c42d56dbbc057e",
+          "title": "A New Israeli Government?",
+          "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+          "published": "2026-12-07T20:45:12.000Z",
+          "summary": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
+          "author": "Katrin Bennhold"
+        },
+        {
           "id": "6cf0cb46aff8c2a4",
           "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
           "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
@@ -667,7 +683,7 @@
           "id": "c34b8584735fe058",
           "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
           "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-          "published": "2026-12-07T14:01:59.000Z",
+          "published": "2026-12-07T19:48:55.000Z",
           "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
           "author": "Anatoly Kurmanaev and Tyler Pager"
         },
@@ -742,22 +758,6 @@
           "published": "2026-12-05T23:31:49.000Z",
           "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
           "author": "Michael Schwirtz and Adam Goldman"
-        },
-        {
-          "id": "718372cdb1c7f609",
-          "title": "Annual Review",
-          "url": "https://www.nytimes.com/2026/12/05/briefing/annual-review.html",
-          "published": "2026-12-05T11:46:18.000Z",
-          "summary": "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?",
-          "author": "Melissa Kirsch"
-        },
-        {
-          "id": "02fed2bacb6df00c",
-          "title": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
-          "url": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
-          "published": "2026-12-05T11:00:08.000Z",
-          "summary": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
-          "author": "Ian Austen"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:29.785Z",
+      "fetched": "2026-12-07T21:52:52.907Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:30.394Z",
+      "fetched": "2026-12-07T21:52:53.420Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:33.837Z",
+      "fetched": "2026-12-07T21:52:57.402Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:34.930Z",
+      "fetched": "2026-12-07T21:52:58.465Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:35.358Z",
+      "fetched": "2026-12-07T21:52:58.861Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:38.164Z",
+      "fetched": "2026-12-07T21:53:02.158Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T18:59:38.555Z",
+      "fetched": "2026-12-07T21:53:02.585Z",
       "count": 10,
       "items": [
         {
