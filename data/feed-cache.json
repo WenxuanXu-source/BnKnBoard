@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T10:10:15.959Z",
+  "generated": "2026-12-07T13:02:47.140Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,43 +10,59 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:05.310Z",
+      "fetched": "2026-12-07T13:02:36.023Z",
       "count": 30,
       "items": [
         {
-          "id": "13dd92c1b3779294",
-          "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T09:34:52.000Z",
-          "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-          "author": ""
-        },
-        {
-          "id": "0e303956df7d070a",
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T07:41:57.000Z",
-          "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+          "id": "2225a4a5b6bd2330",
+          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T12:48:42.000Z",
+          "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
           "author": ""
         },
         {
           "id": "94536a7560089605",
           "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
           "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T00:45:21.000Z",
+          "published": "2026-12-07T10:49:32.000Z",
           "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
           "author": ""
         },
         {
-          "id": "4e49a3f3477b07ce",
-          "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T04:25:00.000Z",
-          "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+          "id": "850cee114efff666",
+          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T10:47:52.000Z",
+          "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
           "author": ""
         },
         {
-          "id": "3099a298d6d5ebd5",
+          "id": "fc242a77ab2768c5",
+          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T11:28:46.000Z",
+          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "author": ""
+        },
+        {
+          "id": "3b4bbd50b29d357a",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T13:00:48.000Z",
+          "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+          "author": ""
+        },
+        {
+          "id": "fc9c8a3b76ddd428",
+          "title": "One of last WW2 Navajo Code Talkers dies",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T11:16:10.000Z",
+          "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+          "author": ""
+        },
+        {
+          "id": "4f29192bd247d8ac",
           "title": "New Yorkers march to honour immigrant chef killed in subway attack",
           "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T09:27:38.000Z",
@@ -54,19 +70,27 @@
           "author": ""
         },
         {
-          "id": "2778767db060ec7c",
-          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T16:45:42.000Z",
-          "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+          "id": "5cefb1ec72e8a27e",
+          "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T11:52:38.000Z",
+          "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
           "author": ""
         },
         {
-          "id": "fc242a77ab2768c5",
-          "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T07:39:15.000Z",
-          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "id": "b11b2deec3be1bda",
+          "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T11:52:50.000Z",
+          "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+          "author": ""
+        },
+        {
+          "id": "a51e98f54eb8c76d",
+          "title": "New 23-hour-a-day Wall Street trading kicks off",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T11:56:44.000Z",
+          "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
           "author": ""
         },
         {
@@ -78,10 +102,18 @@
           "author": ""
         },
         {
+          "id": "ab79fc764d6e25e2",
+          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T16:45:42.000Z",
+          "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+          "author": ""
+        },
+        {
           "id": "719a134122d44067",
           "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
           "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T07:27:16.000Z",
+          "published": "2026-12-07T11:11:22.000Z",
           "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
           "author": ""
         },
@@ -150,75 +182,11 @@
           "author": ""
         },
         {
-          "id": "63e2b1cba6243ace",
-          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T10:51:18.000Z",
-          "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-          "author": ""
-        },
-        {
-          "id": "646cca6d15df3d45",
-          "title": "'Cutting contact with my family was devastating, but I found peace'",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T08:58:29.000Z",
-          "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-          "author": ""
-        },
-        {
-          "id": "410e188e9d1bada4",
-          "title": "Runner hurt in Colombia crash improving, say team",
-          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T19:42:03.000Z",
-          "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
-          "author": ""
-        },
-        {
-          "id": "3a7bc38152459746",
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T20:46:13.000Z",
-          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-          "author": ""
-        },
-        {
-          "id": "8dd46e2f7a1827f4",
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T21:48:29.000Z",
-          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-          "author": ""
-        },
-        {
-          "id": "a05f86bd0367414e",
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T10:04:08.000Z",
-          "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-          "author": ""
-        },
-        {
-          "id": "ce225108a643dcc2",
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T19:04:15.000Z",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "author": ""
-        },
-        {
           "id": "0ee5eea3491908a4",
           "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
           "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T22:51:59.000Z",
           "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-          "author": ""
-        },
-        {
-          "id": "bcaf109420073c60",
-          "title": "One year on from Bondi Beach shooting, Australia remembers",
-          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T13:04:25.000Z",
-          "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
           "author": ""
         },
         {
@@ -230,6 +198,14 @@
           "author": ""
         },
         {
+          "id": "53e1b07e07a8bc89",
+          "title": "What do Australian teenagers think of the social media ban one year on?",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T11:51:28.000Z",
+          "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+          "author": ""
+        },
+        {
           "id": "1c85eb7e7fd6b677",
           "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
           "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
@@ -238,11 +214,11 @@
           "author": ""
         },
         {
-          "id": "1c860485375f20be",
-          "title": "Watch: What we know about attack on Pakistan mine",
-          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T22:59:01.000Z",
-          "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+          "id": "bcaf109420073c60",
+          "title": "One year on from Bondi Beach shooting, Australia remembers",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T13:04:25.000Z",
+          "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
           "author": ""
         },
         {
@@ -251,6 +227,30 @@
           "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T00:28:13.000Z",
           "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+          "author": ""
+        },
+        {
+          "id": "dafc0a1c75f175fc",
+          "title": "Warning ticket prices will rise if more budget airlines collapse",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T09:09:20.000Z",
+          "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+          "author": ""
+        },
+        {
+          "id": "2f26b2b9c4810dee",
+          "title": "I let an AI agent organise my life and it became weirdly protective of me",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T00:28:18.000Z",
+          "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+          "author": ""
+        },
+        {
+          "id": "e001346580dae866",
+          "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T01:20:04.000Z",
+          "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
           "author": ""
         }
       ]
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:05.590Z",
+      "fetched": "2026-12-07T13:02:36.420Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,14 @@
           "author": "Patrick Wintour"
         },
         {
+          "id": "c4f7d2ecc1fadfe1",
+          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+          "published": "2026-12-07T11:00:24.000Z",
+          "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive a…",
+          "author": "Tiago Rogero in Rio de Janeiro"
+        },
+        {
           "id": "6630969ea4080be9",
           "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
           "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
@@ -337,14 +345,6 @@
           "published": "2026-12-04T14:00:55.000Z",
           "summary": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of…",
           "author": "Natricia Duncan in Bridgetown"
-        },
-        {
-          "id": "9708cef64ce4b2cf",
-          "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-          "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-          "published": "2026-12-04T13:55:17.000Z",
-          "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron …",
-          "author": "Ashifa Kassam European community affairs correspondent"
         },
         {
           "id": "df811cc8ebd77949",
@@ -427,11 +427,19 @@
           "author": "Benita Kolovos Victorian state correspondent"
         },
         {
+          "id": "7660fe34bd2f2356",
+          "title": "Gloom deepens in German car industry as orders slump",
+          "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+          "published": "2026-12-07T12:41:43.000Z",
+          "summary": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week Why are Europe’s carmakers scrambling to scale back their operations? Business live – latest updates Germany’s car manufacturers suffered a steep slump in orders in October, i…",
+          "author": "Alex Daniel"
+        },
+        {
           "id": "5a9a73595e6895b2",
           "title": "‘Witness to French history’: Napoleon’s sword goes under the hammer in Paris",
           "url": "https://www.theguardian.com/world/2026/dec/07/napoleon-bonaparte-sword-auction-sothebys-paris-france",
           "published": "2026-12-07T06:00:19.000Z",
-          "summary": "Worn during the pivotal battle of Marengo in 1800, it is only the second time the iconic blade will be auctioned The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les grognards ” (the grumb…",
+          "summary": "Worn during the pivotal battle of Marengo in 1800, the iconic blade is being auctioned for only the second time The sabre with its curved and gold-encrusted blade was carried by Napoleon Bonaparte as he galvanised his veteran soldiers, later known as “ les grognards ” (the grumbl…",
           "author": "Kim Willsher in Paris"
         },
         {
@@ -459,19 +467,11 @@
           "author": "Nicola Davis and Zoe Wood"
         },
         {
-          "id": "655b781f8c91e62e",
-          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-          "published": "2026-12-06T05:15:15.000Z",
-          "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CI…",
-          "author": "Reuters"
-        },
-        {
           "id": "1bd76730d8ccf4c5",
-          "title": "Eisenkot government would be a chance for US to ‘readjust’ relationship with Israel, says Schumer – live",
+          "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
           "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "published": "2026-12-07T09:44:51.000Z",
-          "summary": "Incoming US Senate majority leader says Netanyahu has ‘hurt Israel’ as Knesset confidence vote on Eisenkot government looms Rightwing settlers and the Jewish Israeli centre-left put aside ideological differences to back Gadi Eisenkot in the “change bloc” of Jewish opposition part…",
+          "published": "2026-12-07T12:51:17.000Z",
+          "summary": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationships The Bank of Israel governor, Amir Yaron, has urged the incoming government to maintain relationsh…",
           "author": "Yohannes Lowe"
         },
         {
@@ -496,7 +496,7 @@
           "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
           "published": "2026-12-06T23:04:10.000Z",
           "summary": "Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a statement: “Earlier today, Gadi Eisenkot …",
-          "author": "Marina Dunbar (now)"
+          "author": "Marina Dunbar (now) and Taz Ali"
         },
         {
           "id": "328a85fc2aecece9",
@@ -516,9 +516,41 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:05.897Z",
+      "fetched": "2026-12-07T13:02:36.786Z",
       "count": 30,
       "items": [
+        {
+          "id": "e944eb47d2e981dd",
+          "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+          "published": "2026-12-07T12:31:20.000Z",
+          "summary": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "5780e39beb46f86b",
+          "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+          "published": "2026-12-07T11:57:37.000Z",
+          "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "98d64e416e235440",
+          "title": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+          "published": "2026-12-07T12:14:32.000Z",
+          "summary": "The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027.",
+          "author": "Megan Specia"
+        },
+        {
+          "id": "3ad6473a714938f1",
+          "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+          "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+          "published": "2026-12-07T12:39:15.000Z",
+          "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
+          "author": "Damien Cave and Tung Ngo"
+        },
         {
           "id": "f1a7473efca3335a",
           "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
@@ -536,10 +568,10 @@
           "author": "Jeremy W. Peters"
         },
         {
-          "id": "6a17dba1f1f4e271",
+          "id": "eb9e53eab4640bb5",
           "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
-          "published": "2026-12-07T05:01:07.000Z",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
+          "published": "2026-12-07T05:01:08.000Z",
           "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
           "author": "Michael D. Shear"
         },
@@ -600,36 +632,20 @@
           "author": "Lily Kuo and Pei-Lin Wu"
         },
         {
-          "id": "04b9f057f1c78adf",
-          "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
-          "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
-          "published": "2026-12-06T05:01:11.000Z",
-          "summary": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
-          "author": "Hari Kumar"
+          "id": "6cf0cb46aff8c2a4",
+          "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
+          "published": "2026-12-07T11:34:26.000Z",
+          "summary": "As Gadi Eisenkot faces a crucial vote in Parliament, the so-called “dirty trick” by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.",
+          "author": "David M. Halbfinger"
         },
         {
-          "id": "2bff6c022d1c0738",
-          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "published": "2026-12-05T23:31:49.000Z",
-          "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-          "author": "Michael Schwirtz and Adam Goldman"
-        },
-        {
-          "id": "6d593f0f0026276a",
-          "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-          "published": "2026-12-05T05:01:09.000Z",
-          "summary": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
-          "author": "Jeanna Smialek"
-        },
-        {
-          "id": "66ec206af1760551",
-          "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-          "published": "2026-12-05T09:55:43.000Z",
-          "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-          "author": "Lily Kuo"
+          "id": "a50d4b91fd07223a",
+          "title": "El Niño Is Here, and It’s Brutal",
+          "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
+          "published": "2026-12-07T11:00:11.000Z",
+          "summary": "The weather phenomenon is having far-reaching impacts on areas as varied as clothing sales and the seafood industry.",
+          "author": "Michael Barbaro, David Gelles, Alex Stern, Asthaa Chaturvedi, Lexie Diao, Olivia Natt, Chris Haxel, Devon Taylor, Dan Powell and Alyssa Moxley"
         },
         {
           "id": "b4109f8232ce54e5",
@@ -643,15 +659,15 @@
           "id": "1799d316674b35f2",
           "title": "The Deadly Business of Fishing in Yemen",
           "url": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-          "published": "2026-12-07T09:55:10.000Z",
-          "summary": "Since Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip to sea has become a gamble for fishermen in the port city of Aden. Even if they return without being shot at, there’s no guarantee anyone can afford their catch.",
+          "published": "2026-12-07T12:34:12.000Z",
+          "summary": "Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living on the water for generations. Even if they return without being shot, most locals cannot afford what they catch.",
           "author": "Michael Anthony Adams, Alessandro Pavone, Ahmed Baider, Danielle Miller and Jon Hazell"
         },
         {
           "id": "c34b8584735fe058",
           "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
           "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-          "published": "2026-12-07T01:44:22.000Z",
+          "published": "2026-12-07T11:47:50.000Z",
           "summary": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
           "author": "Anatoly Kurmanaev and Tyler Pager"
         },
@@ -664,19 +680,11 @@
           "author": "Katrin Bennhold"
         },
         {
-          "id": "5ada4dbc3e66f76d",
-          "title": "Eisenkot still has work to do before he can become prime minister.",
-          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
-          "published": "2026-12-06T21:53:22.000Z",
-          "summary": "",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "1d82f8c7bf7ca75b",
-          "title": "Here are 5 things to know about Gadi Eisenkot.",
-          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
-          "published": "2026-12-06T19:55:10.000Z",
-          "summary": "",
+          "id": "118a1ff5b89b5f64",
+          "title": "5 Things to Know About Gadi Eisenkot",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+          "published": "2026-12-07T11:28:14.000Z",
+          "summary": "The center-right former military chief of staff differs sharply from Prime Minister Benjamin Netanyahu, whom he is striving to replace.",
           "author": "David M. Halbfinger"
         },
         {
@@ -704,12 +712,28 @@
           "author": "Raymond Zhong"
         },
         {
+          "id": "04b9f057f1c78adf",
+          "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+          "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+          "published": "2026-12-06T05:01:11.000Z",
+          "summary": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
+          "author": "Hari Kumar"
+        },
+        {
           "id": "3b9527f1e27b6ada",
           "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
           "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
           "published": "2026-12-05T15:13:11.000Z",
           "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
           "author": "Euan Ward"
+        },
+        {
+          "id": "2bff6c022d1c0738",
+          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "published": "2026-12-05T23:31:49.000Z",
+          "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+          "author": "Michael Schwirtz and Adam Goldman"
         },
         {
           "id": "718372cdb1c7f609",
@@ -734,30 +758,6 @@
           "published": "2026-12-05T13:23:06.000Z",
           "summary": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
           "author": "Saikou Jammeh and Muhamadou Bittaye"
-        },
-        {
-          "id": "cc26eed44c564882",
-          "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-          "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-          "published": "2026-12-05T05:01:19.000Z",
-          "summary": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
-          "author": "Declan Walsh"
-        },
-        {
-          "id": "ff620d6b583250a9",
-          "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
-          "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
-          "published": "2026-12-05T15:10:29.000Z",
-          "summary": "For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.",
-          "author": "Hannah Beech"
-        },
-        {
-          "id": "c1010f422b3a0d79",
-          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "published": "2026-12-05T22:08:11.000Z",
-          "summary": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
-          "author": "Zia ur-Rehman"
         }
       ]
     },
@@ -769,9 +769,49 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:06.221Z",
+      "fetched": "2026-12-07T13:02:37.166Z",
       "count": 30,
       "items": [
+        {
+          "id": "547cfcff9c56f896",
+          "title": "Versatile antibody defangs two types of snake-venom toxins",
+          "url": "https://www.nature.com/articles/d41586-026-03901-7",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+          "author": ""
+        },
+        {
+          "id": "48eedbafa2e05d1c",
+          "title": "Will vibe-coded software help your research?",
+          "url": "https://www.nature.com/articles/d41586-026-03814-5",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+          "author": "Dhruv Shenai"
+        },
+        {
+          "id": "728bf50a554dbaa9",
+          "title": "How secret work by female programmers laid the foundations for computing",
+          "url": "https://www.nature.com/articles/d41586-026-03963-7",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7 Stories of women at the US National Security Agency raise questions about who controls technology today.",
+          "author": "Jean J. Ryoo"
+        },
+        {
+          "id": "df6e3f4581a07efd",
+          "title": "Cancer vaccines: how to achieve access for all",
+          "url": "https://www.nature.com/articles/d41586-026-03966-4",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4 Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those …",
+          "author": "Vinod P. Balachandran"
+        },
+        {
+          "id": "5c37c2e325b86cff",
+          "title": "Five joys and four frustrations of a life in science",
+          "url": "https://www.nature.com/articles/d41586-026-03967-3",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03967-3 From the thrill of discovery to being asked whether they ‘have a second’, scientists around the world explain what makes their work days better — or worse.",
+          "author": "Linda Nordling"
+        },
         {
           "id": "7266381ff34f5dd5",
           "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
@@ -971,46 +1011,6 @@
           "published": "2026-12-02T00:00:00.000Z",
           "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03614-x In central Africa, rainforest has been found to advance into savannah as scattered thickets in which trees shield one another from fire. How general is this route?",
           "author": "Nicolas Barbier"
-        },
-        {
-          "id": "8d96a29b65efccc5",
-          "title": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
-          "url": "https://www.nature.com/articles/d41586-026-03892-5",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03892-5 A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institutions, too.",
-          "author": ""
-        },
-        {
-          "id": "70d40c2ed43b42eb",
-          "title": "The hack that super-tough tardigrades use to survive total dehydration",
-          "url": "https://www.nature.com/articles/d41586-026-03916-0",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03916-0 Wee ‘water bears’ bounce back after years of desiccation by turning cells’ interiors into what might be a glass-like state.",
-          "author": "Gemma Conroy"
-        },
-        {
-          "id": "9490b64edc969df5",
-          "title": "Microbes remain stable in a changing Arctic",
-          "url": "https://www.nature.com/articles/d41586-026-03685-w",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03685-w Permafrost is melting, but microbial communities in thawed soils are remaining stable as temperatures rise, with consequences for greenhouse-gas emissions.",
-          "author": "Steven D. Allison"
-        },
-        {
-          "id": "9d03a90d4320df29",
-          "title": "A molecular ‘Archimedes screw’ that facilitates the flow of electrons",
-          "url": "https://www.nature.com/articles/d41586-026-03433-0",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03433-0 Rotation of a machine known as an Archimedes screw can cause fluid to flow; conversely, a fluid stream can induce its rotation. When an electric current is applied to a molecular version of an Archimedes s…",
-          "author": ""
-        },
-        {
-          "id": "ed26c2a0f1b73f6b",
-          "title": "Pangenome filtering and Asgard contributions to eukaryotes",
-          "url": "https://www.nature.com/articles/s41586-026-11261-5",
-          "published": "2026-12-02T00:00:00.000Z",
-          "summary": "Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11261-5 Pangenome filtering and Asgard contributions to eukaryotes",
-          "author": "James O. McInerney"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:06.756Z",
+      "fetched": "2026-12-07T13:02:37.731Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:10.327Z",
+      "fetched": "2026-12-07T13:02:41.709Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:11.255Z",
+      "fetched": "2026-12-07T13:02:42.810Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:11.607Z",
+      "fetched": "2026-12-07T13:02:43.367Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:15.393Z",
+      "fetched": "2026-12-07T13:02:46.575Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T10:10:15.710Z",
+      "fetched": "2026-12-07T13:02:46.891Z",
       "count": 10,
       "items": [
         {
