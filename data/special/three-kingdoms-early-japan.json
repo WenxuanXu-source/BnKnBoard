@@ -1,0 +1,1089 @@
+{
+  "id": "three-kingdoms-early-japan",
+  "title": "王統之辨：朝鮮三國王表與日本早期天皇世系",
+  "subtitle": "各國學者的研究傳統、方法與政治",
+  "summary": "從《三國史記》的建國紀年到《日本書紀》的 660 BCE，從好太王碑到稻荷山鐵劍，本文按日本、韓國、朝鮮、中國、西方五個研究傳統，梳理各國學者如何處理朝鮮三國王表與日本早期天皇世系：哪些年代是傳統、哪些已有當代證據、哪些仍是政治與學術的戰場。",
+  "updated": "2026-12-07",
+  "asOf": "2026-12-07",
+  "reading": "約 40 分鐘",
+  "tags": ["古史", "朝鮮三國", "日本", "史學史"],
+  "note": "本文為研究綜述，不是主權裁決。「傳統紀年」指《三國史記》《日本書紀》所載，與當代學術重建的「可信年代」分開處理；涉及當代政治爭議時，只描述學術立場，不替任何一方作結論。",
+  "blocks": [
+    {
+      "type": "callout",
+      "label": "編者按",
+      "body": [
+        "這不是一篇朝鮮三國史或日本古代史，而是一篇「關於那些王表與世系，各國學者怎麼研究」的學術史綜述。對象有兩個：一是朝鮮半島高句麗、百濟、新羅（兼及伽倻）的王表與紀年；二是日本從神武到持統的早期天皇世系。",
+        "全文守三個原則。第一，區分「傳統紀年」與「當代史實」：前者是《三國史記》《日本書紀》所載，後者是文獻、金石、考古與中國正史交叉後仍站得住的年代。第二，區分「文獻記載」與「當代證據」：十二世紀的史書不是十二世紀前的檔案。第三，把學術判斷與國族政治分開看：同一批材料，在東京、首爾、平壤、北京與歐美會被讀出不同的重點。",
+        "本文不裁決主權歸屬，也不把任何一國的民族敘事當作學術結論。所有日期除特別說明外均為公元；「前」即 BCE。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "先說結論"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**三國建國年代是「傳統紀年」，不是當代記錄。** 高句麗 37 BCE、百濟 18 BCE、新羅 57 BCE 皆見於十二世紀的《三國史記》；三國可靠的信史大致從四世紀開始。[[s:sgs-ebsco]]",
+        "**《三國史記》1145 年成書，距早期事件逾千年。** 它所依據的半島史料多已亡佚，早期王表有明顯的追述與整齊化痕跡；金富軾團隊的取捨，本身就是史學研究對象。[[s:sgs-ebsco]] [[s:sgs-ctext]]",
+        "**百濟前七王共 252 年，平均一王 36 年，且與中國記錄對不上。** Best 論證百濟本紀像《日本書紀》一樣，被按 60 年干支的倍數整體提前。[[s:arch-baekje]] [[s:best-paekche]]",
+        "**高句麗的 37 BCE 與好太王碑「十七世孫」、北韓的 277 BCE 形成三角爭議。** 主流仍用 37 BCE，但把它當作「傳統建國年」，不是已證實的史實。[[s:koreaherald-goguryeo]] [[s:stele-wiki]]",
+        "**新羅早期三姓輪替與長在位年數，是後世譜系整理的產物。** 奈勿王（356–402）與智證王（503 改王號）是兩個制度性節點，比「建國年」更能說明國家形成的時間。[[s:naemul-wiki]] [[s:jijeung-wiki]]",
+        "**《日本書紀》把神武即位定在 660 BCE，恰為 601 年的 1260 年（21 個干支）前。** 這是一個政治神學的構造，不是曆法計算的結果。[[s:ns-wiki]]",
+        "**欠史八代與倭五王是兩個關鍵斷點。** 前者暴露世系的填空，後者提供第一個能與中國正史對照的王名窗口；武＝雄略最確定，讃與珍仍有爭議。[[s:wa5-wiki]] [[s:wa5-kotobank]]",
+        "**日本早期紀年還有一個 120 年（兩個干支）的系統偏移。** 應神十六年記為 285，實際應是 405；那珂通世早已指出，至今仍是理解記紀的基礎。[[s:oji-ja]] [[s:jingu-ebsco]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "一、問題的形狀：王表、世系與紀年"
+    },
+    {
+      "type": "p",
+      "text": "王表與世系不是同一件事。王表要回答「誰在什麼時候統治」，依賴紀年；世系要回答「誰是誰的父祖」，依賴譜系。兩者都可以被政治需要改造，也都可以被後世編纂者整理成看起來連續的線。三國與日本的分別在於：三國有中國正史的外部對照，日本有中國正史與金石文字的雙重對照；但兩邊的內部記錄，都是後世編纂的。[[s:sgs-ebsco]] [[s:ns-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "有三個容易混淆的時間層次：事件發生時、記錄形成時、現存版本編成時。《三國史記》1145 年、《三國遺事》1281 年、《日本書紀》720 年，都不是事件同時代的文本。把「文本中的日期」當成「事件發生的日期」，是早期研究最大的方法錯誤。[[s:sgs-ebsco]] [[s:sy-wiki]] [[s:ns-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "因此，各國學者的分歧往往不是「誰讀錯了字」，而是「什麼樣的證據才算證據」：文獻主義者相信正史與古記的傳承，金石學者相信當代銘文，考古學者相信層位與年代測定，民族主義史學則相信民族連續性。四種信念交織，才有今天這張研究地圖。[[s:best-paekche]] [[s:pai-book]]"
+    },
+    {
+      "type": "facts",
+      "rows": [
+        { "k": "朝鮮三國傳統建國", "v": "高句麗 37 BCE／百濟 18 BCE／新羅 57 BCE／伽倻 42 CE" },
+        { "k": "日本傳統起點", "v": "神武即位 660 BCE" },
+        { "k": "三國主要文本", "v": "《三國史記》1145、《三國遺事》1281" },
+        { "k": "日本主要文本", "v": "《古事記》712、《日本書紀》720" },
+        { "k": "三國外部錨點", "v": "中國正史（3 世紀起）＋金石（4 世紀起）" },
+        { "k": "日本外部錨點", "v": "中國正史（5 世紀倭五王）＋金石（5 世紀起）" }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "二、材料的底盤"
+    },
+    {
+      "type": "h3",
+      "text": "1. 半島：從《三國史記》到金石"
+    },
+    {
+      "type": "p",
+      "text": "《三國史記》五十卷，二十八卷本紀（新羅十二、高句麗十、百濟六）、三卷年表、九卷志、十卷列傳；金富軾（1075–1151）奉仁宗之命編纂，1145 年成書。它保存了已佚的《舊三國史》《新羅古記》《百濟古記》等材料的片段，但也把三國的王統整理成整齊的系譜。[[s:sgs-ebsco]] [[s:sgs-ctext]]"
+    },
+    {
+      "type": "p",
+      "text": "《三國遺事》1281 年由一然編成，性質偏佛教故事與傳說，但保留了《三國史記》刪去的建國神話（檀君、赫居世、脫解等），是校勘早期王表的重要旁證。[[s:sy-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "金石與中國正史是兩把外部尺子：好太王碑（414）、牟頭婁墓誌、德興里古墓（408）、安岳三號墳（357）、七支刀（369）、武寧王陵誌（525）、真興王巡狩碑（6 世紀）；中國方面則有《三國志·東夷傳》（3 世紀）、《宋書·倭國傳》（5 世紀）、《梁書》等。[[s:stele-wiki]] [[s:sword7-wiki]] [[s:muryeong-wiki]] [[s:ctext-sgz]] [[s:ctext-songshu]]"
+    },
+    {
+      "type": "table",
+      "head": ["材料", "年代", "性質", "對王表的用處"],
+      "rows": [
+        ["《三國史記》", "1145", "官修紀傳體，追述", "提供完整王表，但早期需外部驗證"],
+        ["《三國遺事》", "1281", "佛教傳說集", "保存建國神話與異說"],
+        ["好太王碑", "414", "當代金石", "證實廣開土王與世系、戰爭"],
+        ["七支刀", "369", "百濟贈倭王", "證實百濟與倭的外交"],
+        ["武寧王陵誌", "525", "當代墓誌", "證實百濟王名與中國官號"],
+        ["中國正史", "3–7 世紀", "他者記錄", "提供絕對年代錨點"],
+        ["《日本書紀》", "720", "日本官修", "保存半島記事，但紀年有偏移"]
+      ],
+      "note": "「年代」指文本成書或器物製作年代，不是所記事件的年代。"
+    },
+    {
+      "type": "h3",
+      "text": "2. 日本：記紀與金石"
+    },
+    {
+      "type": "p",
+      "text": "《古事記》712 年、《日本書紀》720 年，皆為律令國家成立期由天皇家主導的歷史編纂。《日本書紀》用漢文編年，三十卷，從神代到持統；它把天皇世系寫成不間斷的直系（或近親）繼承，並把對外關係編入天皇紀年。[[s:ns-wiki]] [[s:kojiki-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "五世紀的金石文字提供了第一個當代窗口：稻荷山鐵劍（辛亥年，471）刻「獲加多支鹵大王」，一般釋為雄略；江田船山鐵刀同見「ワカタケル大王」；隅田八幡神社人物畫像鏡的癸未年（443 或 503）則有爭議。這些銘文證明五世紀的大和王權已能用文字自稱「大王」，但不能直接證明四世紀以前的天皇世系。[[s:inariyama-wiki]] [[s:wa5-wiki]]"
+    },
+    {
+      "type": "table",
+      "head": ["材料", "年代", "性質", "對世系的用處"],
+      "rows": [
+        ["《古事記》", "712", "神話與譜系", "保存異說，紀年極簡"],
+        ["《日本書紀》", "720", "漢文編年", "完整世系，但早期有構造"],
+        ["稻荷山鐵劍", "471", "當代銘文", "證實雄略＝獲加多支鹵"],
+        ["江田船山鐵刀", "5 世紀", "當代銘文", "證實ワカタケル大王"],
+        ["《宋書·倭國傳》", "5 世紀", "中國正史", "倭五王的外部記錄"],
+        ["真興王巡狩碑", "6 世紀", "當代金石", "半島情勢的旁證"]
+      ],
+      "note": "《宋書》成書於五世紀末，記事涵蓋 413–478 年的倭國遣使。"
+    },
+    {
+      "type": "callout",
+      "label": "史料層累",
+      "body": [
+        "三國與日本都經歷了「口傳—古記—官修」的層累；現存文本是最後一層，不是第一層。",
+        "金石文字之所以重要，不是因為它「不會說謊」，而是因為它與文本的層累不同步：它能把某個名字釘在一個較窄的年代裡。",
+        "因此，本文的「可信」不是「文本說了」，而是「文本＋金石＋考古＋中國記錄」四者交叉後仍站得住。"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "三、朝鮮三國王表的難題"
+    },
+    {
+      "type": "h3",
+      "text": "高句麗：37 BCE 與十七世"
+    },
+    {
+      "type": "p",
+      "text": "傳統王表從東明王（朱蒙）37 BCE 開始，經琉璃、大武神、閔中、慕本、太祖……到廣開土王（391–412）、長壽王（413–491）。問題有三：其一，早期諸王在位年數過長，太祖王 53–146 年在位九十餘年；其二，好太王碑自稱「十七世孫」，而《三國史記》按王表計為十九世；其三，建國神話的「天帝之子」敘事，是典型的建國神話結構。[[s:stele-wiki]] [[s:sgs-ctext]]"
+    },
+    {
+      "type": "p",
+      "text": "北韓史學從 1960 年代起把高句麗建國定在 277 BCE，並據此稱高句麗有九百餘年歷史（「千年高句麗」）；其論據之一是《三國史記》壓縮或漏掉了早期世系。韓國主流與國際學界仍用 37 BCE，但多把它視為傳統紀年；真正的國家形態，考古與文獻都指向三至四世紀。[[s:koreaherald-goguryeo]]"
+    },
+    {
+      "type": "p",
+      "text": "中國學者的立場更進一步：高句麗起源於西漢玄菟郡高句麗縣，37 BCE 建政權，是中國東北的地方民族政權；這一立場在 2002 年「東北工程」與 2004 年集安申遺後，成為中韓爭議的核心。[[s:nep-baike]] [[s:ji-an-unesco]] [[s:geng-book]] [[s:yang-book]]"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**414 年好太王碑**：當代金石，證實廣開土王、長壽王與四世紀末至五世紀初的對外戰爭。[[s:stele-wiki]]",
+        "**牟頭婁墓誌、德興里古墓（408）、安岳三號墳（357）**：四至五世紀高句麗官僚與壁畫墓，證明國家機器已成熟。[[s:stele-wiki]]",
+        "**313 年樂浪郡陷落**：高句麗取得平壤，此後才有半島中北部的直接統治。[[s:sgs-ebsco]]",
+        "**342 年慕容皝攻丸都、371 年百濟攻平壤**：中國與半島記錄交叉，使四世紀的年表較可靠。[[s:sgs-ctext]]",
+        "**427 年長壽王遷平壤、475 年攻陷百濟漢城**：五世紀的高句麗擴張有金石與中國正史互證。[[s:stele-wiki]]"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "百濟：前七王與六十年週期"
+    },
+    {
+      "type": "p",
+      "text": "傳統王表從溫祚 18 BCE 開始，前七王（溫祚、多婁、己婁、蓋婁、肖古、仇首、沙伴）到 234 年，共 252 年；第八王古爾王（234–286）以後，王表才逐漸與中國記錄對得上。Archontology 直言：前七王的年代「相當不可信」，接下來五王雖較合理，仍未被中國記錄印證；中國最早提到「伯濟國」是在三世紀的《三國志》。[[s:arch-baekje]] [[s:ctext-sgz]]"
+    },
+    {
+      "type": "p",
+      "text": "Jonathan Best 在《A History of the Early Korean Kingdom of Paekche》（2006）中提出關鍵論證：百濟本紀的記事，像《日本書紀》一樣，被按 60 年干支的倍數整體提前，以配合三國建國的傳說年代。這一方法論把「百濟早期王表」從「不可信」推進到「可校正」：先承認它是後世整理的產物，再逐條還原。[[s:best-paekche]]"
+    },
+    {
+      "type": "p",
+      "text": "百濟的信史從近肖古王（346–375）開始變得堅實：369 年七支刀、372 年遣使東晉受封、371 年攻平壤；此後武寧王陵（525 葬）的墓誌與中國官號，更把王名與年代釘死。[[s:sword7-wiki]] [[s:muryeong-wiki]]"
+    },
+    {
+      "type": "table",
+      "head": ["王", "傳統在位", "問題", "外部證據"],
+      "rows": [
+        ["溫祚", "18 BCE–28 CE", "建國神話；在位 46 年", "無"],
+        ["多婁", "28–77", "49 年", "無"],
+        ["己婁", "77–128", "51 年", "無"],
+        ["蓋婁", "128–166", "38 年", "無"],
+        ["肖古", "166–214", "48 年", "無"],
+        ["仇首", "214–234", "20 年", "無"],
+        ["沙伴", "234", "數月", "無"],
+        ["古爾", "234–286", "52 年；王表開始合理", "中國記錄仍未印證"],
+        ["近肖古", "346–375", "可信", "七支刀 369、東晉冊封 372"]
+      ],
+      "note": "古爾與近肖古之間的責稽、汾西、比流、契四王從略；傳統紀年依據《三國史記》。"
+    },
+    {
+      "type": "h3",
+      "text": "新羅：三姓輪替與王號"
+    },
+    {
+      "type": "p",
+      "text": "傳統王表從赫居世 57 BCE 開始，早期由朴、昔、金三姓輪替；前十六王中，朴氏、昔氏交替，金氏從味鄒（262–284）開始插入，奈勿（356–402）以後才確立金氏世襲。這種「三姓輪替」很可能是後世為調和不同來源的譜系而做的整理，不是當時的制度。[[s:sgs-ebsco]] [[s:naemul-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "兩個制度性節點比「建國年」更有意義：一是奈勿王（356–402）以「麻立干」稱號出現，標誌金氏王權的確立；二是智證王（500–514）在 503 年正式採用「新羅國王」王號，此前只有「麻立干」等首領稱號。王號的變化，比王表的起源更能說明國家形成的時間。[[s:jijeung-wiki]] [[s:silla-monarchs]]"
+    },
+    {
+      "type": "p",
+      "text": "新羅的早期記事也充滿長在位與神異故事（赫居世在位 60 年、脫解卵生），但六世紀的真興王巡狩碑、七世紀的統一戰爭記錄，使六世紀以後的年表相當可靠。[[s:jijeung-wiki]] [[s:silla-monarchs]]"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**《三國志·東夷傳》辰韓條已見「斯盧國」**，是三世紀的外部提及。[[s:ctext-sgz]]",
+        "**356 年奈勿王即位**，金氏王權確立；402 年實聖、417 年訥祇，王位繼承進入穩定期。[[s:naemul-wiki]]",
+        "**503 年智證王改王號**；520 年頒律令；527 年佛教公認；536 年建元。[[s:jijeung-wiki]]",
+        "**六世紀真興王巡狩碑**（北漢山、黃草嶺等）證明新羅已控制漢江與東海岸。[[s:silla-monarchs]]",
+        "**532 年金官伽倻、562 年大伽倻被新羅吞併**，伽倻王表由此斷絕。[[s:gaya-wiki]]"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "伽倻：被《三國史記》略去的一角"
+    },
+    {
+      "type": "p",
+      "text": "伽倻（加耶）沒有獨立本紀，只散見於《三國史記》與《三國遺事》；傳統以金首露 42 CE 建金官伽倻。五至六世紀的伽倻聯盟（金官、大伽倻、阿羅、星山等）在半島南部，介於百濟、新羅與倭之間，是「任那日本府」爭議的核心。[[s:gaya-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "日本殖民史學曾主張「任那日本府」對伽倻的統治；戰後井上秀雄等日本學者與韓國學者共同拆解此說，認為《日本書紀》的任那記事與其說是統治，不如說是外交與軍事介入。伽倻的考古（金海大成洞、高靈池山洞、咸安末伊山）顯示其為獨立的政治體，而非日本的郡縣。[[s:inoueh-ja]] [[s:gaya-wiki]]"
+    },
+    {
+      "type": "h2",
+      "text": "四、日本早期天皇世系的構造"
+    },
+    {
+      "type": "h3",
+      "text": "660 BCE：一個整齊得可疑的起點"
+    },
+    {
+      "type": "p",
+      "text": "《日本書紀》把神武即位定在「辛酉年」，即傳統的 660 BCE。這個年份的祕密在於：601 年（推古九年）也是辛酉年，而 660 BCE 到 601 年恰好是 1260 年，也就是 21 個干支。換句話說，編纂者用「辛酉革命」的讖緯邏輯，把神武即位設計成 601 年聖德太子新政的「一個完整宇宙週期之前」。[[s:ns-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "神武以下，綏靖到開化（2–9 代）幾乎只有名字與父子關係，沒有具體事跡，史學界稱為「欠史八代」。這八代的功能是填空：把神武與崇神之間的空白補齊，讓世系看起來連續。[[s:ns-wiki]] [[s:inoue-ja]]"
+    },
+    {
+      "type": "callout",
+      "label": "兩個週期不要混淆",
+      "body": [
+        "1260 年＝21 × 60：神武 660 BCE 到 601 年，解決「王朝起點」的正當性問題。",
+        "120 年＝2 × 60：四至五世紀半島相關記事整體提前，解決「對外關係」的編年問題。",
+        "兩者都是干支週期的運用，但層次不同：前者是王朝神學，後者是史料校正。"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "闕史八代與崇神"
+    },
+    {
+      "type": "p",
+      "text": "崇神（10 代）被稱為「御肇國天皇」，與神武的「始馭天下天皇」同訓；有些學者因此主張崇神才是真正的「初代」、神武是投射。上田正昭等主張大和王權在四世紀前後形成，崇神是其中可記憶的創始者。[[s:ueda-ja]]"
+    },
+    {
+      "type": "p",
+      "text": "考古學給了這個問題一個側面答案：箸墓古墳（奈良櫻井，全長約 280 公尺）的放射性碳年代約在 240–260 年，與《魏志倭人傳》的卑彌呼（239 年遣魏）時代吻合；而箸墓被比定為崇神的曾祖姑倭迹迹日百襲姬之墓。若此比定成立，崇神的歷史舞台在三世紀中葉，而非傳統紀年的一世紀末。[[s:hashihaka-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "但這不是「證明崇神存在」。它只說明：記紀把三世紀的記憶壓縮、改名、鑲嵌進了更早的世系；考古能給出「有這麼一個強大的王權」，不能給出「這位王就叫崇神」。[[s:hashihaka-wiki]] [[s:inoue-ja]]"
+    },
+    {
+      "type": "h3",
+      "text": "倭五王：第一個可對照的窗口"
+    },
+    {
+      "type": "p",
+      "text": "《宋書·倭國傳》記五世紀倭國五王：讃、珍、濟、興、武；413 年讃遣使東晉，421 年受劉宋冊封，438 年珍、443 與 451 年濟、462 年興、478 年武相繼遣使。武在 478 年的上表請求「都督倭、新羅、任那、加羅、秦韓、慕韓六國諸軍事」，宋廷只授「安東大將軍、倭國王」，未全允。[[s:ctext-songshu]] [[s:wa5-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "五王與記紀天皇的比定，是日本古代史最著名的拼圖：讃＝應神／仁德／履中，珍＝仁德／反正，濟＝允恭，興＝安康，武＝雄略。其中武＝雄略最確定，因為稻荷山鐵劍的「獲加多支鹵大王」與《宋書》的「武」在年代與王名上都能對上。[[s:wa5-kotobank]] [[s:inariyama-wiki]]"
+    },
+    {
+      "type": "table",
+      "head": ["中國記錄", "遣使年", "記紀比定", "說明"],
+      "rows": [
+        ["讃", "413、421、425", "應神或仁德或履中", "最早受冊封；比定最不確定"],
+        ["珍", "438", "仁德或反正", "《梁書》作「彌」，反映傳承混亂"],
+        ["濟", "443、451", "允恭", "多數同意"],
+        ["興", "462", "安康", "多數同意"],
+        ["武", "478", "雄略", "最確定；稻荷山鐵劍互證"]
+      ],
+      "note": "遣使年依《宋書》《梁書》；五王之間的王位繼承，中國記錄與記紀並不完全一致。"
+    },
+    {
+      "type": "p",
+      "text": "Kotobank 的坂本義種條直言：這些比定的「年時與系譜都有問題」，仍需慎重；也就是說，五王拼圖不是已解決的答案，而是一個把中國記錄與記紀放在同一張桌上的方法。[[s:wa5-kotobank]]"
+    },
+    {
+      "type": "h3",
+      "text": "120 年：記紀紀年的系統性偏移"
+    },
+    {
+      "type": "p",
+      "text": "記紀把四至五世紀與半島有關的記事整體提前了約 120 年（兩個干支）。最清楚的例子是應神十六年：記紀係年為 285 年，但對應的百濟記事實際發生在 405 年；那珂通世在《上世年紀考》中早已指出這個「干支二巡」現象。[[s:oji-ja]] [[s:naka-ja]]"
+    },
+    {
+      "type": "p",
+      "text": "另一個例子是神功皇后：記紀把《魏志倭人傳》239–243 年卑彌呼遣魏的記事，整段編入神功紀（傳統 201–269 年），造成「卑彌呼＝神功」的錯位；EBSCO 的條目直言，若神功真有其人，她的時代應比傳統紀年晚約 120 年。[[s:jingu-ebsco]]"
+    },
+    {
+      "type": "p",
+      "text": "這個偏移不是「日本人算錯曆法」，而是編纂者為了把半島記事納入以天皇紀年為框架的敘事，所做的系統性調整。Best 在百濟本紀看到的是同一種手法，只是倍數與方向不同：一個把事件提前，一個把事件往更早的建國年拉。[[s:best-paekche]] [[s:oji-ja]]"
+    },
+    {
+      "type": "h3",
+      "text": "從繼體到天武：天皇號的成立"
+    },
+    {
+      "type": "p",
+      "text": "繼體天皇（507–531）是記紀世系的一個斷點：他出自越前，與前代王統的關係較遠，水野祐因此提出「王朝交替」說，把崇神、應神、繼體視為三個王朝的起點。這個假說不能說已被證明，但它正確指出：記紀的「萬世一系」是七至八世紀整理出來的，不是五世紀的政治現實。[[s:mizuno-ja]]"
+    },
+    {
+      "type": "p",
+      "text": "「天皇」號的確立在七世紀：在此之前，大王用「治天下大王」等稱號；飛鳥池遺址木簡與《法隆寺藥師像光背銘》（607，偽作說仍有爭議）顯示七世紀前期已出現「天皇」用語。天武、持統時期，天皇號與律令國家一起定型，記紀的編纂也在這個背景下展開。[[s:ns-wiki]] [[s:piggott-book]]"
+    },
+    {
+      "type": "p",
+      "text": "換句話說，日本早期世系不是「一直存在、後來被記錄」，而是「在國家形成的過程中，被整理成一直存在」。Piggott 的《The Emergence of Japanese Kingship》把重點放在七世紀王權的形成，而不是追溯一條從神武到持統的不斷線。[[s:piggott-book]]"
+    },
+    {
+      "type": "h3",
+      "text": "考古學能證明什麼"
+    },
+    {
+      "type": "p",
+      "text": "古墳編年提供了另一條時間軸：三世紀中葉出現前方後圓墳（箸墓），五世紀中期出現最大規模的仁德陵（大仙陵，現屬百舌鳥古墳群），六世紀以後群集墳與橫穴墓增多。這條物質文化的序列，與記紀的「王統」可以對照，但不能一對一綁定。[[s:hashihaka-wiki]] [[s:mozu-unesco]]"
+    },
+    {
+      "type": "p",
+      "text": "放射性碳與年輪年代學把箸墓釘在 240–260 年，把古墳時代的起點釘在三世紀中葉；這正好是《魏志倭人傳》所記的邪馬台國時代。這也是為什麼「崇神在三世紀」比「神武在 660 BCE」更符合考古學。[[s:hashihaka-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "但考古學不能告訴你「這座墳裡的人是誰」。墓主比定仍依賴記紀的傳說與宮內廳的治定，而治定本身有政治性。這是日本早期王陵研究的根本限制。[[s:hashihaka-wiki]]"
+    },
+    {
+      "type": "h2",
+      "text": "五、各國學者的研究傳統"
+    },
+    {
+      "type": "h3",
+      "text": "日本：從那珂通世到河內春人"
+    },
+    {
+      "type": "p",
+      "text": "日本的研究傳統可以分成四代：明治的史料批判、戰前的國體論、戰後的實證史學、1990 年代以後的東亞比較與考古學。每一代都在回答同一個問題：記紀的早期部分，哪些是歷史，哪些是神話？[[s:naka-ja]] [[s:tsuda-ja]]"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**那珂通世（1851–1908）**：《上世年紀考》（1897）主張神武紀年應縮短六百年，開創以曆法與干支檢驗記紀的方法。[[s:naka-ja]] [[s:shao-cssn]]",
+        "**津田左右吉（1873–1961）**：把記紀的早期敘事視為政治神話，主張區分「文獻的形成」與「事件的發生」；1940 年因著作被控不敬，戰後成為日本古代史方法論的基石。[[s:tsuda-ja]]",
+        "**井上光貞（1917–1983）**：《神話から歴史へ》（1965）把問題從「哪一位天皇真實」轉向「大和王權何時形成」，主張四世紀。[[s:inoue-ja]]",
+        "**上田正昭（1927–2016）**：主張崇神天皇是實際的建國君主，神武是後世投射；重視渡來人與東亞交流。[[s:ueda-ja]]",
+        "**直木孝次郎（1919–2019）**：系統批判記紀紀年與氏族譜系，強調王權與氏族聯合的關係。[[s:naoki-ja]]",
+        "**水野祐（1918–2000）**：提出「王朝交替說」，把崇神、應神、繼體視為三個王朝的創始者。[[s:mizuno-ja]]",
+        "**江上波夫（1906–2002）**：1949 年提出「騎馬民族征服王朝說」，主張四世紀有北方騎馬民族集團征服日本、建立大和王權；此說因古墳馬具而轟動，但主流學界不接受。[[s:egami-ja]]",
+        "**岡田英弘（1931–2017）**：《日本史の誕生》等書以極端文獻批判重寫記紀，主張現存「日本史」是八世紀的創造；影響大，爭議也大。[[s:okada-ja]]",
+        "**河內春人（1970– ）**：《倭五王》以中國正史為主軸，重構五世紀倭國的外交與王權，對五王比定持謹慎態度。[[s:kawauchi-ja]] [[s:kawauchi-book]]",
+        "**坂本義種**：《倭の五王——空白の五世紀》（1981）確立了五王研究的史料學框架，並提醒比定的年時與系譜問題。[[s:wa5-kotobank]]"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "此外，戰後日本學界對「任那日本府」的清算，也是研究傳統的一部分：末松保和的《任那興亡史》（1949）代表戰前殖民史學的延長；井上秀雄的《古代朝鮮》（1972）則從朝鮮半島的主體性重寫，否定日本對任那的常設統治。[[s:suematsu-ja]] [[s:inoueh-ja]]"
+    },
+    {
+      "type": "p",
+      "text": "廣開土王碑的「改竄」爭議，則把日本學界內部的張力暴露得最徹底：在日韓國人學者李進熙 1972 年主張日本參謀本部在 1883–84 年篡改碑文；武田幸男等以早期拓本反駁，主流不接受大規模篡改，但爭議至今仍是韓日民族主義的象徵。[[s:yichinhi-ja]] [[s:takeda-ja]]"
+    },
+    {
+      "type": "h3",
+      "text": "韓國：民族史學與實證史學之間"
+    },
+    {
+      "type": "p",
+      "text": "韓國的研究傳統有兩條主線：一條是近代民族史學，從申采浩到北韓，強調半島歷史的自主性與更早的起源；另一條是戰後的實證史學，以李丙焘、李基白為代表，接受文獻批判，但仍在民族國家的框架內書寫。[[s:sin-ko]] [[s:yi-ko]] [[s:leek-ko]]"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**申采浩（1880–1936）**：《朝鮮上古史》以民族主義重寫上古史，否定箕子朝鮮，主張檀君與更早的建國紀年；他的「南北國時代」概念後來成為韓國教科書的架構。[[s:sin-ko]]",
+        "**李丙焘（1896–1989）**：韓國現代史學的奠基者，整理《三國史記》與古代史資料，建立大學中的韓國古代史學科；他的實證方法與民族立場並存。[[s:yi-ko]]",
+        "**李基白（1924–2004）**：《韓國史新論》是韓國最通行的通史，承認三國建國傳說的性質，但以新羅統一為敘事主軸。[[s:leek-ko]]",
+        "**千寬宇**：以《新羅建國考》等研究拆解新羅早期王表，主張國家形成應下移至三至四世紀。[[s:cheon-ko]]",
+        "**國史編纂委員會**：戰後主導韓國史教科書與史料整理，其敘事在實證與民族主義之間擺盪。[[s:leek-ko]]"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "2004 年高句麗爭議爆發後，韓國學界與民間團體（如東北亞歷史財團、高句麗研究會）投入大量資源，反駁中國「東北工程」的地方政權說。這使韓國的高句麗研究在 2000 年代快速成長，但也讓學術與政治更難分開。[[s:nep-baike]] [[s:ji-an-unesco]]"
+    },
+    {
+      "type": "h3",
+      "text": "朝鮮：277 BCE 與「千年高句麗」"
+    },
+    {
+      "type": "p",
+      "text": "北韓史學把高句麗建國定在 277 BCE，比《三國史記》早 240 年，並據此構造「千年高句麗」；檀君朝鮮則定在 2333 BCE。這套紀年服務於主體史學：半島歷史越早、越自主，就越能對抗中國與日本的敘事。[[s:koreaherald-goguryeo]]"
+    },
+    {
+      "type": "p",
+      "text": "北韓的考古學（平壤東明王陵、安岳三號墳、德興里古墓）確實證明了高句麗在四至五世紀的平壤統治，但這些證據不能證明 277 BCE 的建國。北韓學者的方法，是把文獻中的「早期」與考古中的「成熟」壓縮成一條連續線；這是政治需求驅動的歷史編纂，不是單純的學術結論。[[s:koreaherald-goguryeo]] [[s:stele-wiki]]"
+    },
+    {
+      "type": "h3",
+      "text": "中國：正史傳統與東北工程"
+    },
+    {
+      "type": "p",
+      "text": "中國的傳統是正史與邊疆史：從《三國志·東夷傳》到《明史·朝鮮傳》，中國記錄東北亞的重點是朝貢、冊封、邊界與戰爭，而非三國內部的王表。這些記錄提供了外部年代錨點，但也帶有「以中國為中心」的視角。[[s:ctext-sgz]] [[s:ctext-songshu]]"
+    },
+    {
+      "type": "p",
+      "text": "現代中國學者多把高句麗視為中國東北的地方民族政權：起源於西漢玄菟郡高句麗縣，37 BCE 建政權，668 年為唐所滅。2002 年中國社會科學院啟動「東北邊疆歷史與現狀系列研究工程」（東北工程），把高句麗、渤海等納入中國邊疆史；2004 年集安高句麗王城、王陵與貴族墓葬列入世界遺產，引爆韓國抗議。[[s:nep-baike]] [[s:ji-an-unesco]]"
+    },
+    {
+      "type": "p",
+      "text": "中國學者的代表著作包括耿鐵華《中國高句麗史》（2025 第二版）、楊軍《高句麗民族與國家的形成和演變》（2006）；兩書都強調高句麗從漢代郡縣體制中成長，是中國東北古代民族政權。這種立場與韓國的民族史學正面衝突，因為它把「高句麗」從朝鮮民族國家敘事中拿走了。[[s:geng-book]] [[s:yang-book]]"
+    },
+    {
+      "type": "p",
+      "text": "中國學界對日本早期天皇世系的直接研究較少，多集中在倭五王、遣隋使、中日關係史；對記紀的早期部分，一般採「神話傳說」的態度，不把它當作信史。這種「對外關係熱、王表冷」的格局，與中國的史料傳統相符。[[s:ctext-songshu]] [[s:wa5-wiki]]"
+    },
+    {
+      "type": "h3",
+      "text": "西方：從翻譯到批判史學"
+    },
+    {
+      "type": "p",
+      "text": "西方學界的第一代是翻譯者：Chamberlain 1882 年譯《古事記》，Aston 1896 年譯《日本書紀》；他們在導論中已指出記紀早期紀年的不可靠，但主要貢獻是把文本帶進比較史學。[[s:aston-archive]] [[s:chamberlain-archive]]"
+    },
+    {
+      "type": "p",
+      "text": "第二代是戰後區域研究：Sansom、Gardiner 等人把朝鮮與日本放入東亞國際關係；Best 2006 年的百濟研究是第三代的高峰：他不只翻譯《百濟本紀》，還用 60 年週期重建其紀年，成為此後所有百濟早期史研究的起點。[[s:best-paekche]] [[s:gardiner-book]]"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Jonathan W. Best**：《A History of the Early Korean Kingdom of Paekche》（2006）以《百濟本紀》譯註與紀年重建，證明百濟早期記事被系統性提前。[[s:best-paekche]]",
+        "**Joan R. Piggott**：《The Emergence of Japanese Kingship》（1997）把日本王權的形成放在七世紀，而非追溯神武以來的連續性。[[s:piggott-book]]",
+        "**Gina L. Barnes**：《State Formation in Japan》（2007）以考古學重建四世紀的統治精英與古墳網絡。[[s:barnes-book]]",
+        "**Hyung Il Pai**：《Constructing Korean Origins》（2000）批判韓國起源論中的殖民考古學與種族神話，主張把「韓國人從哪裡來」當作史學史問題。[[s:pai-book]]",
+        "**Michael J. Seth**：《A Concise History of Korea》提供英文通史中的平衡敘事，承認早期王表的傳說性。[[s:seth-book]]",
+        "**Sem Vermeersch**：EBSCO 的《三國史記》條目簡明扼要地總結了其結構、史料與偏見。[[s:sgs-ebsco]]",
+        "**Mark E. Byington／Richard D. McBride II**：哈佛「Early Korea Project」與新羅佛教研究，把半島早期史納入考古與宗教史。[[s:earlykorea-harvard]] [[s:mcbride-book]]"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "西方學界的共識可以概括為：早期王表是「文學譜系」，不是當代人口登記；國家形成在三至四世紀（朝鮮）與三至五世紀（日本）；任何單一文本都不足以支撐「千年連續」的主張。方法上，他們更願意把文獻、金石、考古與中國記錄放在同一個證據等級上。[[s:pai-book]] [[s:barnes-book]]"
+    },
+    {
+      "type": "h2",
+      "text": "六、方法：學者怎樣把年代一寸寸摳出來"
+    },
+    {
+      "type": "h3",
+      "text": "文獻批判"
+    },
+    {
+      "type": "p",
+      "text": "第一步是拆層：把現存文本拆成「口傳層」「古記層」「官修層」。例如《三國史記》的百濟本紀，可能有《百濟古記》的基礎，但金富軾團隊對年代做了統一；《日本書紀》則把《古事記》的譜系與中國式編年縫合。[[s:sgs-ebsco]] [[s:ns-wiki]]"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**校勘**：不同版本、引用、佚文互校。",
+        "**他校**：用中國正史校正半島與日本紀年。",
+        "**內部矛盾**：同一文本中的重複、雙重記載、年代斷裂。",
+        "**追述標記**：「初」「始」「於是」等敘事標記，往往是後世補寫。",
+        "**神話類型學**：建國神話的跨文化比較，辨識哪些是「史實的變形」，哪些是「純粹的構造」。"
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "金石與墓誌"
+    },
+    {
+      "type": "p",
+      "text": "金石文字是「當代證人」：好太王碑（414）把廣開土王的功業釘在五世紀初；七支刀（369）把百濟與倭的外交釘在四世紀後半；武寧王陵誌（525）把百濟王名與中國官號釘在六世紀初；稻荷山鐵劍（471）把雄略＝獲加多支鹵釘在五世紀後半。這些證據不能重建整張王表，但能校正關鍵節點。[[s:stele-wiki]] [[s:sword7-wiki]] [[s:muryeong-wiki]] [[s:inariyama-wiki]]"
+    },
+    {
+      "type": "p",
+      "text": "金石的局限也很明顯：銘文是政治宣傳，會誇大、省略、篡改；碑石的風化與後世修補，會製造「改竄」爭議。李進熙與武田幸男的爭論，就是最好的例子。[[s:yichinhi-ja]] [[s:takeda-ja]]"
+    },
+    {
+      "type": "h3",
+      "text": "曆法與天文"
+    },
+    {
+      "type": "p",
+      "text": "干支是東亞共同的時間框架，也是最好的「校正工具」：同一個事件在兩本書中相差 60 或 120 年，往往不是抄錯，而是編纂者刻意套用週期。那珂通世的 600 年、記紀的 120 年、百濟的 60 年，都是從干支週期看出來的。[[s:naka-ja]] [[s:oji-ja]] [[s:best-paekche]]"
+    },
+    {
+      "type": "p",
+      "text": "曆法還能檢驗具體日期：閏月、朔日、日食、月食。如果一個記載的日期在當時的曆法中不存在（例如閏月錯置），它就是後世追述的痕跡。這類工作在日本記紀與中國正史的研究中最成熟，近年也用在《三國史記》的校勘上。[[s:ns-wiki]] [[s:sgs-ebsco]]"
+    },
+    {
+      "type": "h3",
+      "text": "考古與放射性碳"
+    },
+    {
+      "type": "p",
+      "text": "考古學提供「物質文化的時間軸」：陶器、古墳、城址、壁畫墓。箸墓的 240–260 年、大仙陵的五世紀、風納土城的三至四世紀，都是這條時間軸上的釘子。[[s:hashihaka-wiki]] [[s:mozu-unesco]]"
+    },
+    {
+      "type": "p",
+      "text": "放射性碳與年輪年代學把「相對年代」變成「絕對年代」，但仍有誤差（±10–20 年）與校正曲線的問題。考古學能告訴你「這個社會在什麼時候達到什麼規模」，不能告訴你「這位王叫什麼名字」。[[s:hashihaka-wiki]]"
+    },
+    {
+      "type": "h3",
+      "text": "比較史學"
+    },
+    {
+      "type": "p",
+      "text": "三國與日本的研究，最後都匯入比較史學：把《三國史記》與《日本書紀》放在一起，看兩個 8–12 世紀的宮廷如何各自整理「起源」。Best 的 60 年週期與記紀的 120 年偏移，是同一種政治算術的兩種解法；Pai 的批判則提醒我們，連「起源」這個問題本身，都是近代民族國家的產物。[[s:best-paekche]] [[s:pai-book]]"
+    },
+    {
+      "type": "h2",
+      "text": "七、一張表看完"
+    },
+    {
+      "type": "table",
+      "head": ["政權", "傳統紀年", "學界可信起點", "關鍵當代證據", "主要爭議"],
+      "rows": [
+        ["高句麗", "37 BCE", "四世紀（313 樂浪陷落後）", "好太王碑 414、牟頭婁墓誌、中國正史", "277 BCE（北韓）、十七世對十九王"],
+        ["百濟", "18 BCE", "346 近肖古王", "七支刀 369、東晉冊封 372、武寧王陵 525", "前七王 252 年、60 年週期"],
+        ["新羅", "57 BCE", "356 奈勿王（或 503 智證王）", "《三國志》斯盧國、真興王巡狩碑", "三姓輪替、長在位"],
+        ["伽倻", "42 CE", "五世紀", "廣開土王碑任那、伽倻古墳", "任那日本府、被《三國史記》略去"],
+        ["日本", "660 BCE 神武", "三世紀崇神（？）或五世紀雄略", "稻荷山鐵劍 471、宋書倭五王", "1260 年、欠史八代、120 年偏移"]
+      ],
+      "note": "「學界可信起點」不是說此前沒有國家，而是說此前的王表缺乏可交叉驗證的當代證據。"
+    },
+    {
+      "type": "h2",
+      "text": "八、年表"
+    },
+    {
+      "type": "timeline",
+      "items": [
+        { "date": "108 BCE", "title": "漢四郡", "text": "漢武帝置樂浪、玄菟等郡，半島北部進入中國郡縣體系。[[s:sgs-ebsco]]" },
+        { "date": "57–18 BCE", "title": "三國傳統建國", "text": "新羅 57 BCE、百濟 18 BCE、高句麗 37 BCE；皆為《三國史記》的傳統紀年。[[s:sgs-ctext]]" },
+        { "date": "42 CE", "title": "伽倻傳統建國", "text": "金首露建金官伽倻，見《三國遺事》。[[s:gaya-wiki]]" },
+        { "date": "239", "title": "卑彌呼遣魏", "text": "《魏志倭人傳》記邪馬台國女王遣使；記紀把它編入神功皇后紀。[[s:jingu-ebsco]]" },
+        { "date": "313", "title": "樂浪陷落", "text": "高句麗取得樂浪郡，半島中北部的統治格局改變。[[s:sgs-ebsco]]" },
+        { "date": "346", "title": "近肖古王即位", "text": "百濟信史的重要起點；此後有七支刀與東晉冊封。[[s:sword7-wiki]]" },
+        { "date": "356", "title": "奈勿王即位", "text": "新羅金氏王權確立，以「麻立干」稱號出現。[[s:naemul-wiki]]" },
+        { "date": "369", "title": "七支刀", "text": "百濟贈倭王，銘文「泰和四年」，證實四世紀的百濟—倭外交。[[s:sword7-wiki]]" },
+        { "date": "391", "title": "廣開土王即位", "text": "高句麗進入擴張期；其功業見於 414 年好太王碑。[[s:stele-wiki]]" },
+        { "date": "414", "title": "好太王碑", "text": "長壽王為父立碑，自稱「十七世孫」，是研究高句麗王系的核心金石。[[s:stele-wiki]]" },
+        { "date": "421–478", "title": "倭五王遣宋", "text": "讃、珍、濟、興、武相繼遣使，見《宋書·倭國傳》。[[s:ctext-songshu]]" },
+        { "date": "471", "title": "稻荷山鐵劍", "text": "銘文「獲加多支鹵大王」，一般釋為雄略天皇。[[s:inariyama-wiki]]" },
+        { "date": "503", "title": "智證王改王號", "text": "新羅正式採用「新羅國王」稱號，此前為「麻立干」。[[s:jijeung-wiki]]" },
+        { "date": "507", "title": "繼體天皇即位", "text": "記紀世系的斷點；水野祐以此提出王朝交替說。[[s:mizuno-ja]]" },
+        { "date": "527", "title": "新羅佛教公認", "text": "法興王時期，佛教成為國家宗教。[[s:jijeung-wiki]]" },
+        { "date": "538/552", "title": "佛教傳日", "text": "百濟聖王遣使贈佛像、經論，記紀有 538 與 552 兩說。[[s:ns-wiki]]" },
+        { "date": "562", "title": "大伽倻滅", "text": "新羅吞併大伽倻，伽倻聯盟終結。[[s:gaya-wiki]]" },
+        { "date": "600", "title": "遣隋使", "text": "《隋書·倭國傳》記倭王遣使，是七世紀對外關係的開端。[[s:ns-wiki]]" },
+        { "date": "645", "title": "大化改新", "text": "律令國家改革啟動，天皇號與中央集權逐步定型。[[s:ns-wiki]]" },
+        { "date": "663", "title": "白村江", "text": "倭與百濟聯軍敗於唐新羅聯軍，半島格局定局。[[s:ns-wiki]]" },
+        { "date": "668", "title": "高句麗滅", "text": "唐滅高句麗；此後半島進入統一新羅時代。[[s:sgs-ctext]]" },
+        { "date": "701", "title": "大寶律令", "text": "日本律令國家成立，記紀編纂的時代背景。[[s:ns-wiki]]" },
+        { "date": "712", "title": "古事記", "text": "太安萬侶編成，保存神話與譜系。[[s:kojiki-wiki]]" },
+        { "date": "720", "title": "日本書紀", "text": "舍人親王等編成，三十卷漢文編年。[[s:ns-wiki]]" },
+        { "date": "1145", "title": "三國史記", "text": "金富軾奉仁宗之命編成，三國王表的現存最早完整文本。[[s:sgs-ctext]]" },
+        { "date": "1281", "title": "三國遺事", "text": "一然編成，保存《三國史記》刪去的建國神話。[[s:sy-wiki]]" }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "九、未決的問題"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "高句麗 37 BCE 是「建國」還是「建政權」？277 BCE 說有無文獻基礎，還是純粹的政治選擇？",
+        "好太王碑的「十七世孫」與《三國史記》的十九世，哪個更接近原始譜系？中間兩代是省略還是插入？",
+        "百濟前七王是「插入」還是「壓縮」？Best 的 60 年週期能否逐王驗證，還是只能校正整體框架？",
+        "新羅三姓輪替是制度還是後世譜系？奈勿王之前的王表有多少可信？",
+        "伽倻的「任那」是政治體、聯盟，還是日本府的據點？《日本書紀》的任那記事有多少是外交修辭？",
+        "日本欠史八代是「缺失」還是「構造」？崇神是否為初代，神武是否為投射？",
+        "倭五王的讃與珍到底對應誰？120 年偏移能否精確到年，還是只能給出區間？",
+        "天皇號何時成立？七世紀說與更早說的分歧，除了文字證據，還涉及什麼制度判斷？",
+        "考古學的絕對年代能否解決王表？放射性碳的誤差與墓主比定的政治性如何處理？",
+        "民族主義與學術如何分開？東北工程、北韓主體史學、日本殖民史學的遺產，是否已被充分反省？"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "十、閱讀建議"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**入門**：Seth《A Concise History of Korea》；李基白《韓國史新論》；Aston 譯《日本書紀》。[[s:seth-book]] [[s:leek-ko]] [[s:aston-archive]]",
+        "**百濟**：Best《A History of the Early Korean Kingdom of Paekche》；Archontology 的百濟筆記。[[s:best-paekche]] [[s:arch-baekje]]",
+        "**高句麗**：耿鐵華《中國高句麗史》；楊軍《高句麗民族與國家的形成和演變》；好太王碑拓本與研究。[[s:geng-book]] [[s:yang-book]] [[s:stele-wiki]]",
+        "**日本**：Piggott《The Emergence of Japanese Kingship》；Barnes《State Formation in Japan》；河內春人《倭五王》；井上光貞《神話から歴史へ》。[[s:piggott-book]] [[s:barnes-book]] [[s:kawauchi-book]] [[s:inoue-ja]]",
+        "**方法**：那珂通世《上世年紀考》；津田左右吉；Pai《Constructing Korean Origins》。[[s:naka-ja]] [[s:tsuda-ja]] [[s:pai-book]]",
+        "**史料**：ctext 的《三國史記》《三國志》《宋書》；《三國遺事》；《古事記》《日本書紀》。[[s:sgs-ctext]] [[s:ctext-sgz]] [[s:ctext-songshu]] [[s:sy-wiki]] [[s:ns-wiki]]"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "十一、常見問題"
+    },
+    {
+      "type": "h3",
+      "text": "《三國史記》的建國年代可信嗎？"
+    },
+    {
+      "type": "p",
+      "text": "作為「傳統紀年」可信：它告訴你十二世紀的高麗人相信什麼。作為「史實」則要分層：三國早期（四世紀以前）的王表多為追述，四世紀以後才逐漸有外部證據。[[s:sgs-ebsco]] [[s:arch-baekje]]"
+    },
+    {
+      "type": "h3",
+      "text": "為什麼日本早期天皇的在位年數那麼長？"
+    },
+    {
+      "type": "p",
+      "text": "記紀用長壽與長在位來填充從神武到崇神的時間差；欠史八代、120 年偏移、1260 年週期，都是這個構造的一部分。這不是「古代人長壽」，而是「後世需要一個很長的過去」。[[s:ns-wiki]] [[s:inoue-ja]]"
+    },
+    {
+      "type": "h3",
+      "text": "好太王碑被篡改過嗎？"
+    },
+    {
+      "type": "p",
+      "text": "李進熙 1972 年提出日本軍方篡改說；武田幸男等以早期拓本反駁，主流學界不接受大規模篡改。但碑文的解讀、拓本的先後、石灰修補的範圍，仍有爭議；在韓國與北韓，這個爭議常被當作殖民史的象徵。[[s:yichinhi-ja]] [[s:takeda-ja]] [[s:stele-wiki]]"
+    },
+    {
+      "type": "h3",
+      "text": "倭五王到底是誰？"
+    },
+    {
+      "type": "p",
+      "text": "武＝雄略最確定；濟＝允恭、興＝安康多數同意；讃與珍則有應神、仁德、履中、反正等多種比定。比定的方法包括音韻、字形、譜系與年代，但每一種都有局限。[[s:wa5-kotobank]] [[s:wa5-wiki]]"
+    },
+    {
+      "type": "h3",
+      "text": "為什麼韓國和朝鮮的說法不同？"
+    },
+    {
+      "type": "p",
+      "text": "韓國主流用 37 BCE，但在民族敘事上強調自主；北韓用 277 BCE 與檀君 2333 BCE，把歷史拉得更早、更自主。兩者都是近代民族主義的產物，只是政治體制與史料選擇不同。[[s:koreaherald-goguryeo]] [[s:sin-ko]]"
+    },
+    {
+      "type": "h3",
+      "text": "中國的東北工程在爭什麼？"
+    },
+    {
+      "type": "p",
+      "text": "爭的是高句麗、渤海等古代政權的歸屬：中國視之為東北地方民族政權，韓國視之為朝鮮民族史的一部分。2004 年集安申遺是導火索；此後雙方試圖把學術與政治分開，但民間與教科書層面的衝突仍在。[[s:nep-baike]] [[s:ji-an-unesco]]"
+    },
+    {
+      "type": "h3",
+      "text": "考古學能解決王表嗎？"
+    },
+    {
+      "type": "p",
+      "text": "能解決「國家何時形成、社會規模多大、對外交流到哪裡」，不能直接解決「這位王叫什麼、那一代是誰」。王表的最終校正，仍要靠文字（金石、中國正史）與考古的交叉。[[s:hashihaka-wiki]] [[s:stele-wiki]]"
+    },
+    {
+      "type": "quote",
+      "text": "王表是權力的記憶，不是權力的流水帳。",
+      "cite": "編者"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "h2",
+      "text": "資料來源與說明"
+    },
+    {
+      "type": "small",
+      "text": "本文為研究綜述，不是三國或日本古代史的原始研究；所有「傳統紀年」均指《三國史記》《日本書紀》所載，所有「學界」均指 2026 年以前的主要英文、中文、日文、韓文研究。書目以出版社、圖書館或百科條目為入口；報刊與百科僅用於定位爭議，不作為最終學術依據。查閱日期 2026-12-07。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sgs-ctext",
+      "title": "三國史記",
+      "publisher": "中國哲學書電子化計劃",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=777507",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "sgs-ebsco",
+      "title": "Samguk Sagi",
+      "publisher": "EBSCO Research Starters（Sem Vermeersch）",
+      "url": "https://www.ebsco.com/research-starters/literature-and-writing/samguk-sagi/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "ctext-sgz",
+      "title": "三國志",
+      "publisher": "中國哲學書電子化計劃",
+      "url": "https://ctext.org/sanguozhi/zh",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "ctext-songshu",
+      "title": "宋書",
+      "publisher": "中國哲學書電子化計劃",
+      "url": "https://ctext.org/songshu/zh",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "arch-baekje",
+      "title": "Baekje: Notes",
+      "publisher": "Archontology",
+      "url": "https://www.archontology.org/nations/korea/baekje/01_note.php",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "koreaherald-goguryeo",
+      "title": "Goguryeo — The greatest chronological discrepancy in Korean historiography",
+      "publisher": "The Korea Herald, 2026-07-08",
+      "url": "https://www.koreaherald.com/article/10802204",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "best-paekche",
+      "title": "A History of the Early Korean Kingdom of Paekche, together with an annotated translation of the Paekche Annals of the Samguk sagi",
+      "publisher": "Harvard University Asia Center（Jonathan W. Best）",
+      "url": "https://korea.fas.harvard.edu/publications-early-korea",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "sy-wiki",
+      "title": "Samguk Yusa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Samguk_Yusa",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "stele-wiki",
+      "title": "Gwanggaeto Stele",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gwanggaeto_Stele",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "sword7-wiki",
+      "title": "Seven-Branched Sword",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Seven-Branched_Sword",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "muryeong-wiki",
+      "title": "Tomb of King Muryeong",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tomb_of_King_Muryeong",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "jijeung-wiki",
+      "title": "Jijeung of Silla",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jijeung_of_Silla",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "naemul-wiki",
+      "title": "Naemul of Silla",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naemul_of_Silla",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "gaya-wiki",
+      "title": "Gaya confederacy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gaya_confederacy",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "silla-monarchs",
+      "title": "List of monarchs of Korea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Korea",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "ns-wiki",
+      "title": "Nihon Shoki",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nihon_Shoki",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "kojiki-wiki",
+      "title": "Kojiki",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kojiki",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "wa5-wiki",
+      "title": "Five kings of Wa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Five_kings_of_Wa",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "wa5-kotobank",
+      "title": "倭の五王",
+      "publisher": "Kotobank（坂本義種）",
+      "url": "https://kotobank.jp/word/%E5%80%AD%E3%81%AE%E4%BA%94%E7%8E%8B-154280",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "jingu-ebsco",
+      "title": "Jingū",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/biography/jingu",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "hashihaka-wiki",
+      "title": "Hashihaka Kofun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hashihaka_Kofun",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "inariyama-wiki",
+      "title": "Inariyama Kofun",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inariyama_Kofun",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "mozu-unesco",
+      "title": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1593/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "naka-ja",
+      "title": "那珂通世",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/那珂通世",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "tsuda-ja",
+      "title": "津田左右吉",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/津田左右吉",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "inoue-ja",
+      "title": "井上光貞",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/井上光貞",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "ueda-ja",
+      "title": "上田正昭",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/上田正昭",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "naoki-ja",
+      "title": "直木孝次郎",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/直木孝次郎",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "mizuno-ja",
+      "title": "水野祐",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/水野祐",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "egami-ja",
+      "title": "江上波夫",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/江上波夫",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "okada-ja",
+      "title": "岡田英弘",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/岡田英弘",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "kawauchi-ja",
+      "title": "河内春人",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/河内春人",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "kawauchi-book",
+      "title": "倭五王：日本的王位繼承與五世紀的東亞",
+      "publisher": "社會科學文獻出版社（河内春人著，梁适雨譯）",
+      "url": "https://search.worldcat.org/search?q=9787520184311",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "takeda-ja",
+      "title": "武田幸男",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/武田幸男",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "inoueh-ja",
+      "title": "井上秀雄",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/井上秀雄",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "suematsu-ja",
+      "title": "末松保和",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/末松保和",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "yichinhi-ja",
+      "title": "李進熙",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/李進熙",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "shao-cssn",
+      "title": "日本文献里的中国——邵毅平在上图讲座·章培恒讲座的讲演",
+      "publisher": "中国社会科学网",
+      "url": "http://jds.cssn.cn/newzxdt/202101/t20210128_5303659.shtml",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "oji-ja",
+      "title": "応神天皇",
+      "publisher": "Wikipedia（日本語版）",
+      "url": "https://ja.wikipedia.org/wiki/応神天皇",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "sin-ko",
+      "title": "신채호",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/신채호",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "yi-ko",
+      "title": "이병도",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/이병도",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "leek-ko",
+      "title": "이기백",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/이기백",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "cheon-ko",
+      "title": "천관우",
+      "publisher": "위키백과",
+      "url": "https://ko.wikipedia.org/wiki/천관우",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "nep-baike",
+      "title": "东北工程",
+      "publisher": "維基百科（中文版）",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E5%B7%A5%E7%A8%8B",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "ji-an-unesco",
+      "title": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1135/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "geng-book",
+      "title": "中国高句丽史（第二版）",
+      "publisher": "科学出版社（耿铁华）",
+      "url": "https://webpac.tongji.edu.cn/opac/item.php?list=1&marc_no=7a2b46505a7356312f7a6d5773684f503976623952513d3d",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "yang-book",
+      "title": "高句丽民族与国家的形成和演变",
+      "publisher": "中国社会科学出版社（杨军）",
+      "url": "http://lib.swpu.edu.cn/1857.8080/opac/book/191807",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "pai-book",
+      "title": "Constructing Korean Origins: A Critical Review of Archaeology, Historiography, and Racial Myth in Korean State-Formation Theories",
+      "publisher": "Harvard University Asia Center（Hyung Il Pai）",
+      "url": "https://search.worldcat.org/search?q=Constructing+Korean+Origins",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "piggott-book",
+      "title": "The Emergence of Japanese Kingship",
+      "publisher": "Stanford University Press（Joan R. Piggott）",
+      "url": "https://search.worldcat.org/search?q=The+Emergence+of+Japanese+Kingship",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "barnes-book",
+      "title": "State Formation in Japan: Emergence of a 4th-Century Ruling Elite",
+      "publisher": "Routledge（Gina L. Barnes）",
+      "url": "https://search.worldcat.org/search?q=State+Formation+in+Japan+Barnes",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "seth-book",
+      "title": "A Concise History of Korea: From Antiquity to the Present",
+      "publisher": "Rowman & Littlefield（Michael J. Seth）",
+      "url": "https://search.worldcat.org/search?q=A+Concise+History+of+Korea+Seth",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "earlykorea-harvard",
+      "title": "Early Korea Project",
+      "publisher": "Harvard University, Korea Institute",
+      "url": "https://korea.fas.harvard.edu/early-korea-project",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "mcbride-book",
+      "title": "Domesticating the Dharma: Buddhist Cults and the Hwaŏm Synthesis in Silla Korea",
+      "publisher": "University of Hawai'i Press（Richard D. McBride II）",
+      "url": "https://search.worldcat.org/search?q=Domesticating+the+Dharma+McBride",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "gardiner-book",
+      "title": "The Early History of Korea: The Historical Development of the Peninsula up to the Introduction of Buddhism in the Fourth Century A.D.",
+      "publisher": "University of Hawai'i Press（Kenneth J. H. Gardiner）",
+      "url": "https://search.worldcat.org/search?q=The+Early+History+of+Korea+Gardiner",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "aston-archive",
+      "title": "Nihongi: Chronicles of Japan from the Earliest Times to A.D. 697",
+      "publisher": "Internet Archive（W. G. Aston 譯）",
+      "url": "https://archive.org/search?query=Nihongi+Aston",
+      "accessed": "2026-12-07"
+    },
+    {
+      "id": "chamberlain-archive",
+      "title": "The Kojiki: Records of Ancient Matters",
+      "publisher": "Internet Archive（Basil Hall Chamberlain 譯）",
+      "url": "https://archive.org/search?query=Kojiki+Chamberlain",
+      "accessed": "2026-12-07"
+    }
+  ]
+}
