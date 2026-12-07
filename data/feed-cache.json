@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T00:54:18.315Z",
+  "generated": "2026-12-07T04:00:39.805Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:09.365Z",
+      "fetched": "2026-12-07T04:00:27.106Z",
       "count": 30,
       "items": [
         {
           "id": "13dd92c1b3779294",
           "title": "Eisenkot says he's ready to form Israeli government",
           "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T22:43:46.000Z",
+          "published": "2026-12-07T01:32:32.000Z",
           "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+          "author": ""
+        },
+        {
+          "id": "94536a7560089605",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T00:45:21.000Z",
+          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
           "author": ""
         },
         {
@@ -30,11 +38,11 @@
           "author": ""
         },
         {
-          "id": "4b73d3d922fe68c1",
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T18:02:44.000Z",
-          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+          "id": "4e49a3f3477b07ce",
+          "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T03:47:59.000Z",
+          "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
           "author": ""
         },
         {
@@ -46,14 +54,6 @@
           "author": ""
         },
         {
-          "id": "9daea403772751c8",
-          "title": "Hamas military chief killed in overnight Gaza strike",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T12:17:02.000Z",
-          "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-          "author": ""
-        },
-        {
           "id": "2778767db060ec7c",
           "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
           "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
@@ -62,11 +62,27 @@
           "author": ""
         },
         {
+          "id": "fc242a77ab2768c5",
+          "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T01:35:32.000Z",
+          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+          "author": ""
+        },
+        {
           "id": "2e0000323a01f8c3",
           "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
           "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T17:18:09.000Z",
           "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+          "author": ""
+        },
+        {
+          "id": "de692d466054af5e",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-06T18:02:44.000Z",
+          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
           "author": ""
         },
         {
@@ -83,14 +99,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T17:18:08.000Z",
           "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-          "author": ""
-        },
-        {
-          "id": "d281a2ad9e647988",
-          "title": "Chicago Med star Marlyne Barrett dies aged 48",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T12:09:52.000Z",
-          "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
           "author": ""
         },
         {
@@ -214,16 +222,8 @@
           "author": ""
         },
         {
-          "id": "6ddcaa63df471ca8",
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-05T03:48:08.000Z",
-          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-          "author": ""
-        },
-        {
           "id": "0ee5eea3491908a4",
-          "title": "Watch: What hurdles remain before a new Israeli government forms?",
+          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
           "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-06T22:51:59.000Z",
           "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:09.798Z",
+      "fetched": "2026-12-07T04:00:27.477Z",
       "count": 30,
       "items": [
         {
@@ -387,8 +387,24 @@
           "author": "Associated Press"
         },
         {
+          "id": "918fa0c5d2c6f6a5",
+          "title": "Fatal shark bite on NSW south coast believed to be from juvenile great white",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/fatal-shark-bite-on-nsw-south-coast-believed-to-be-from-juvenile-great-white",
+          "published": "2026-12-07T03:37:37.000Z",
+          "summary": "It’s the sixth fatal shark attack in Australia this year but the first serious bite ever recorded in the Narooma area Get our breaking news email, free app or daily news podcast The family of a 22-year-old man who died after a fatal shark bite off Australia’s south-east coast say…",
+          "author": "Kat Wong"
+        },
+        {
+          "id": "9459e3aefa4d852e",
+          "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+          "published": "2026-12-07T00:47:03.000Z",
+          "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our daily political email, free app or daily news podcast The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in da…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "2088fde5478edb16",
-          "title": "NSW man with possible Ebola to be transported to biocontainment facility for testing",
+          "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
           "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
           "published": "2026-12-06T23:53:31.000Z",
           "summary": "Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say Get our breaking news email, free app or daily news podcast A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment faci…",
@@ -409,22 +425,6 @@
           "published": "2026-12-06T14:00:59.000Z",
           "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email, free app or daily news podcast For a second week running, Sydney’s auctions have recorded their worst resu…",
           "author": "Luca Ittimani"
-        },
-        {
-          "id": "ea15431e02852dca",
-          "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
-          "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
-          "published": "2026-12-06T14:00:58.000Z",
-          "summary": "Exclusive: Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’ Get our breaking news email, free app or daily news podcast Environmental regulators have rais…",
-          "author": "Donna Lu Assistant editor, climate, environment and science"
-        },
-        {
-          "id": "8f5a42aed87cb0ce",
-          "title": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
-          "published": "2026-12-06T14:00:58.000Z",
-          "summary": "Migration Institute chief says ‘increasingly harsh’ policies could go too far and deter too many migrants Get our breaking news email, free app or daily news podcast International students are warning the government will lose “genuine talent and research capabilities” in its camp…",
-          "author": "Krishani Dhanji"
         },
         {
           "id": "1534886761d435de",
@@ -467,6 +467,14 @@
           "author": "Priya Bharadia"
         },
         {
+          "id": "626203c998919019",
+          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "published": "2026-12-07T01:05:11.000Z",
+          "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials sa…",
+          "author": "Guardian staff and agencies"
+        },
+        {
           "id": "cb3be383667b63d1",
           "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
           "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
@@ -497,14 +505,6 @@
           "published": "2026-12-06T20:20:17.000Z",
           "summary": "Likely new Israeli PM will try to distance himself from Netanyahu’s toxic legacy but there is a ‘lot of scepticism’ in Washington The Israeli opposition leader, Gadi Eisenkot, looks likely to have ousted Benjamin Netanyahu, the prime minister who has both captivated and frustrate…",
           "author": "Andrew Roth in Washington"
-        },
-        {
-          "id": "6a81f561abd1b603",
-          "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-          "published": "2026-12-06T19:34:09.000Z",
-          "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary …",
-          "author": "Julian Borger Senior international correspondent"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:10.110Z",
+      "fetched": "2026-12-07T04:00:27.859Z",
       "count": 30,
       "items": [
         {
@@ -563,7 +563,7 @@
           "id": "b8b4d9bee7c1327b",
           "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
           "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-          "published": "2026-12-06T08:05:30.000Z",
+          "published": "2026-12-06T08:05:31.000Z",
           "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
           "author": "Lily Kuo and Pei-Lin Wu"
         },
@@ -632,6 +632,14 @@
           "author": "Jack Nicas, David Ovalle and Diana Karla Hernández"
         },
         {
+          "id": "c34b8584735fe058",
+          "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+          "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+          "published": "2026-12-07T01:44:22.000Z",
+          "summary": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
+          "author": "Anatoly Kurmanaev and Tyler Pager"
+        },
+        {
           "id": "37398b35e9356dfb",
           "title": "Breaking Ukraine’s Will",
           "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
@@ -675,7 +683,7 @@
           "id": "9147c2a55e944f76",
           "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
           "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-          "published": "2026-12-06T16:46:39.000Z",
+          "published": "2026-12-06T16:46:40.000Z",
           "summary": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
           "author": "Raymond Zhong"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-04T17:18:53.000Z",
           "summary": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
           "author": "Michael D. Shear"
-        },
-        {
-          "id": "e4d16c9b5808fbe0",
-          "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-          "published": "2026-12-04T16:33:03.000Z",
-          "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
-          "author": "Paul Sonne and Stephen Castle"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:10.467Z",
+      "fetched": "2026-12-07T04:00:28.234Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:11.234Z",
+      "fetched": "2026-12-07T04:00:28.821Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:14.022Z",
+      "fetched": "2026-12-07T04:00:32.208Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:15.209Z",
+      "fetched": "2026-12-07T04:00:35.673Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:15.608Z",
+      "fetched": "2026-12-07T04:00:36.209Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:17.708Z",
+      "fetched": "2026-12-07T04:00:39.196Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T00:54:18.065Z",
+      "fetched": "2026-12-07T04:00:39.555Z",
       "count": 10,
       "items": [
         {
