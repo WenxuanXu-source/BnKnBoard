@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:54:00.145Z",
+  "generated": "2026-12-08T21:51:05.670Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:46.959Z",
+      "fetched": "2026-12-08T21:50:56.107Z",
       "count": 30,
       "items": [
         {
@@ -31,9 +31,9 @@
         },
         {
           "id": "43fabd5322b9a29a",
-          "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
           "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T17:54:28.000Z",
+          "published": "2026-12-08T18:58:15.000Z",
           "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
           "author": ""
         },
@@ -41,8 +41,8 @@
           "id": "84b4ebe6de93a7c0",
           "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
           "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T18:23:44.000Z",
-          "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "published": "2026-12-08T19:15:56.000Z",
+          "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
           "author": ""
         },
         {
@@ -65,7 +65,7 @@
           "id": "951a0d42c4d061fd",
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T15:59:24.000Z",
+          "published": "2026-12-08T19:31:06.000Z",
           "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
           "author": ""
         },
@@ -249,7 +249,7 @@
           "id": "3a4d0796e67fd967",
           "title": "What we know about New York subway killing of chef Liang Jie Cai",
           "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T20:04:54.000Z",
+          "published": "2026-12-08T21:42:10.000Z",
           "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
           "author": ""
         }
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:47.244Z",
+      "fetched": "2026-12-08T21:50:56.412Z",
       "count": 30,
       "items": [
         {
@@ -350,7 +350,7 @@
           "id": "fe0eda0e09d7762e",
           "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
           "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-          "published": "2026-12-08T18:22:05.000Z",
+          "published": "2026-12-08T20:05:39.000Z",
           "summary": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring to illegally divert computer servers to China that featured N…",
           "author": "Nick Robins-Early"
         },
@@ -427,6 +427,14 @@
           "author": "Cait Kelly"
         },
         {
+          "id": "27fde88211bb9a45",
+          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+          "published": "2026-12-08T20:24:44.000Z",
+          "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from Europe, arguing that they are a deterrent against further…",
+          "author": "Jennifer Rankin in Brussels and Chris Stein in Washington"
+        },
+        {
           "id": "c0f3e78c14235e5b",
           "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
           "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
@@ -457,14 +465,6 @@
           "published": "2026-12-08T15:45:55.000Z",
           "summary": "Chancellor Friedrich Merz calls election of AfD’s Ulrich Siegmund in Saxony-Anhalt a ‘profound turning point’ The far right is to head a German state for the first time since the second world war, after MPs in the eastern state of Saxony-Anhalt voted for the Alternative für Deuts…",
           "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "65482e75dd14dd34",
-          "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
-          "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
-          "published": "2026-12-08T14:43:44.000Z",
-          "summary": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as he struggles to free it from a swamp wher…",
-          "author": "Associated Press in Warsaw"
         },
         {
           "id": "75e636f618bdcc43",
@@ -516,16 +516,24 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:47.539Z",
+      "fetched": "2026-12-08T21:50:56.699Z",
       "count": 30,
       "items": [
         {
           "id": "71f4dee9c063a168",
           "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
           "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-          "published": "2026-12-08T18:37:29.000Z",
+          "published": "2026-12-08T20:22:01.000Z",
           "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
           "author": "The New York Times"
+        },
+        {
+          "id": "b919db727ff63f23",
+          "title": "Kenyan High Court Voids Health Deal With U.S.",
+          "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+          "published": "2026-12-08T21:25:44.000Z",
+          "summary": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+          "author": "Matthew Mpoke Bigg"
         },
         {
           "id": "38a6589ebb1b9e6c",
@@ -539,7 +547,7 @@
           "id": "2d9cdeb86d59ae4a",
           "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
           "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-          "published": "2026-12-08T18:10:02.000Z",
+          "published": "2026-12-08T19:04:59.000Z",
           "summary": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
           "author": "David M. Halbfinger and Isabel Kershner"
         },
@@ -547,15 +555,15 @@
           "id": "460da5369d6d01dc",
           "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
           "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-          "published": "2026-12-08T14:12:05.000Z",
-          "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+          "published": "2026-12-08T20:59:21.000Z",
+          "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
           "author": "Isabel Kershner"
         },
         {
           "id": "3374ad839326491d",
           "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
           "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-          "published": "2026-12-08T13:19:17.000Z",
+          "published": "2026-12-08T19:36:06.000Z",
           "summary": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
           "author": "David Pierson and Berry Wang"
         },
@@ -563,7 +571,7 @@
           "id": "4a53cc210597446b",
           "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
           "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
-          "published": "2026-12-08T15:46:18.000Z",
+          "published": "2026-12-08T20:23:37.000Z",
           "summary": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
           "author": "Jin Yu Young and Sarah Hurtes"
         },
@@ -624,12 +632,28 @@
           "author": "Aaron Boxerman"
         },
         {
-          "id": "3ad6473a714938f1",
-          "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-          "published": "2026-12-07T15:15:10.000Z",
-          "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
-          "author": "Damien Cave and Tung Ngo"
+          "id": "5bdd2928b21472a2",
+          "title": "A.I. Encryption Alarm Bells",
+          "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+          "published": "2026-12-08T20:36:58.000Z",
+          "summary": "It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "5f4e16bd4d187ae6",
+          "title": "Sustainable Shopping Tips",
+          "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+          "published": "2026-12-08T19:54:36.000Z",
+          "summary": "How to buy greener without breaking your budget.",
+          "author": "Rachel Cernansky"
+        },
+        {
+          "id": "4ecd8fef61975333",
+          "title": "One Family’s Story, Reported 2,000 Miles Apart",
+          "url": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
+          "published": "2026-12-08T20:40:23.000Z",
+          "summary": "A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.",
+          "author": "Ana Ley, Luis Ferré-Sadurní, Todd Heisler and Lexi Parra"
         },
         {
           "id": "0838e82054b5fa17",
@@ -643,8 +667,8 @@
           "id": "dbed22003dc8d3f1",
           "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
           "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "published": "2026-12-08T18:10:40.000Z",
-          "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+          "published": "2026-12-08T20:36:10.000Z",
+          "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
           "author": "Devlin Barrett"
         },
         {
@@ -734,30 +758,6 @@
           "published": "2026-12-08T18:45:08.000Z",
           "summary": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties.",
           "author": "Zane Irwin"
-        },
-        {
-          "id": "6cf0cb46aff8c2a4",
-          "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
-          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
-          "published": "2026-12-07T14:52:34.000Z",
-          "summary": "As Gadi Eisenkot faces a crucial vote in Parliament, a last-minute betrayal by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.",
-          "author": "David M. Halbfinger"
-        },
-        {
-          "id": "a50d4b91fd07223a",
-          "title": "El Niño Is Here, and It’s Brutal",
-          "url": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
-          "published": "2026-12-07T11:00:11.000Z",
-          "summary": "The weather phenomenon is having far-reaching impacts on areas as varied as clothing sales and the seafood industry.",
-          "author": "Michael Barbaro, David Gelles, Alex Stern, Asthaa Chaturvedi, Lexie Diao, Olivia Natt, Chris Haxel, Devon Taylor, Dan Powell and Alyssa Moxley"
-        },
-        {
-          "id": "b4109f8232ce54e5",
-          "title": "Is There Life Beyond Earth?",
-          "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-          "published": "2026-12-08T17:43:56.000Z",
-          "summary": "Probably, but keep your hopes in check. Here’s a guide to what to expect, and not expect, from it.",
-          "author": "Olivia Judson"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:47.847Z",
+      "fetched": "2026-12-08T21:50:56.994Z",
       "count": 30,
       "items": [
         {
@@ -859,6 +859,22 @@
           "published": "2026-12-08T00:00:00.000Z",
           "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03965-5 Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.",
           "author": "Fabian Moser"
+        },
+        {
+          "id": "3c253141b8b8d947",
+          "title": "Fast-warming Arctic sets record for greenness in 2026",
+          "url": "https://www.nature.com/articles/d41586-026-04018-7",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04018-7 The Arctic Report Card, which lost US government support this year, also describes the first acidified ocean basin.",
+          "author": "James Dinneen"
+        },
+        {
+          "id": "0dab59da66c2f0e0",
+          "title": "The NSF has never gone this long without a permanent leader — and there’s no end in sight",
+          "url": "https://www.nature.com/articles/d41586-026-03970-8",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03970-8 National Science Foundation staff members told Nature that the agency will appoint another temporary director when the current one leaves at the end of the year.",
+          "author": "Dan Garisto"
         },
         {
           "id": "30aad8278fc60af8",
@@ -995,22 +1011,6 @@
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04011-0 A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the last open question of the Poincaré conjecture.",
           "author": "Flora Graham"
-        },
-        {
-          "id": "1d49d5a39012f4c8",
-          "title": "Modular, portable, high-end microscopy inside and outside the lab",
-          "url": "https://www.nature.com/articles/s41586-026-11504-5",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11504-5 Modular, portable, high-end microscopy inside and outside the lab",
-          "author": "Michael Weber"
-        },
-        {
-          "id": "9a40d8b9b70aaa24",
-          "title": "Nature ’s 10 is a celebration of science for humanity",
-          "url": "https://www.nature.com/articles/d41586-026-03978-0",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03978-0 In 2026, Nature recognizes people who informed and inspired, who persevered with difficult problems and who didn’t flinch when faced with danger.",
-          "author": ""
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:50.001Z",
+      "fetched": "2026-12-08T21:50:57.784Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:54.853Z",
+      "fetched": "2026-12-08T21:51:00.928Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:56.030Z",
+      "fetched": "2026-12-08T21:51:02.700Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:56.517Z",
+      "fetched": "2026-12-08T21:51:03.072Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:59.576Z",
+      "fetched": "2026-12-08T21:51:05.060Z",
       "count": 10,
       "items": [
         {
@@ -1455,9 +1455,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T18:53:59.896Z",
+      "fetched": "2026-12-08T21:51:05.420Z",
       "count": 10,
       "items": [
+        {
+          "id": "ff8872a3c3e2b5d9",
+          "title": "Just Another Tuesday: AI and the Never-Ending Battle for Our Attention",
+          "url": "https://www.insidehighered.com/opinion/views/2026/12/08/ai-and-never-ending-battle-our-attention-opinion",
+          "published": "2026-12-08T19:02:00.000Z",
+          "summary": "From every direction, faculty are being pushed and pulled by AI.",
+          "author": "Elizabeth Redden"
+        },
         {
           "id": "5816213b2ce3dac5",
           "title": "Zero-Interest Student Loan Programs Expand",
@@ -1529,14 +1537,6 @@
           "published": "2026-12-08T08:00:00.000Z",
           "summary": "Have institutions become so dependent on acting as risk-averse corporations succumbing to political and financial pressures that they no longer serve all those in need?",
           "author": "kjohnsonbowles@gmail.com"
-        },
-        {
-          "id": "2aa2e37084fef698",
-          "title": "Rating Agencies Forecast Gloomy Outlook",
-          "url": "https://www.insidehighered.com/news/business/financial-health/2026/12/08/rating-agencies-forecast-gloomy-outlook",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "Three ratings agencies project a difficult year ahead for higher education due to enrollment declines, rising costs, federal policy challenges and more.",
-          "author": "Josh Moody"
         }
       ]
     }
