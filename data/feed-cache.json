@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T13:07:41.732Z",
+  "generated": "2026-12-08T15:57:40.526Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:26.992Z",
-      "count": 25,
+      "fetched": "2026-12-08T15:57:26.857Z",
+      "count": 27,
       "items": [
         {
           "id": "da7164be7378dbbf",
           "title": "Far right takes power in German state for first time since World War Two",
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T12:47:17.000Z",
-          "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+          "published": "2026-12-08T15:00:06.000Z",
+          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
           "author": ""
         },
         {
@@ -38,11 +38,19 @@
           "author": ""
         },
         {
-          "id": "9730d1e808819ad5",
-          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T10:17:17.000Z",
-          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+          "id": "f2da0ef067d36fda",
+          "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T15:16:32.000Z",
+          "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+          "author": ""
+        },
+        {
+          "id": "951a0d42c4d061fd",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T15:54:07.000Z",
+          "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
           "author": ""
         },
         {
@@ -62,7 +70,15 @@
           "author": ""
         },
         {
-          "id": "81591bb62e994b57",
+          "id": "a6f2cc344188696c",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T10:17:17.000Z",
+          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+          "author": ""
+        },
+        {
+          "id": "132d40a224e39c4a",
           "title": "Nasa publishes first images of the Universe from new space telescope",
           "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T21:42:06.000Z",
@@ -223,7 +239,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:27.321Z",
+      "fetched": "2026-12-08T15:57:27.219Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +323,14 @@
           "author": "Reuters"
         },
         {
+          "id": "2be1b792e1b05969",
+          "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+          "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+          "published": "2026-12-08T15:27:35.000Z",
+          "summary": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 layoffs being made by Volkswagen as it attempts to …",
+          "author": "Lisa O’Carroll Senior correspondent"
+        },
+        {
           "id": "28b7526fa8b91ef4",
           "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
           "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
@@ -339,12 +363,20 @@
           "author": "Petra Stock"
         },
         {
-          "id": "8748d7412442450c",
-          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-          "published": "2026-12-05T13:01:34.000Z",
-          "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported. “A heavy duty semi-…",
-          "author": "Donna Ferguson and agencies"
+          "id": "021e0e784075dbb6",
+          "title": "‘Renting is impossible’: retirees feel the squeeze as super lags behind rent hikes",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
+          "published": "2026-12-08T14:07:36.000Z",
+          "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email, free app or daily news podcast A single mum with two kids, doing casual teaching for most of her career, Sharon Dyso…",
+          "author": "Cait Kelly Inequality reporter"
+        },
+        {
+          "id": "d3e98b0f526de4f3",
+          "title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report reveals",
+          "url": "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals",
+          "published": "2026-12-08T13:01:39.000Z",
+          "summary": "Landmark report on sexual and reproductive health shows half of Australian women aged 18 to 54 struggle with daily tasks during painful menstruation Get our breaking news email, free app or daily news podcast Heavy menstrual bleeding was the primary reason for almost 35,000 hospi…",
+          "author": "Sarah Basford Canales"
         },
         {
           "id": "7ad16b626c165999",
@@ -371,28 +403,28 @@
           "author": "Cait Kelly"
         },
         {
-          "id": "3adf7de0727096c7",
-          "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
-          "published": "2026-12-08T08:05:41.000Z",
-          "summary": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email, free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural eng…",
-          "author": "Narelle Towie"
-        },
-        {
-          "id": "f4922d6b89fff14a",
-          "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
-          "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
-          "published": "2026-12-08T07:44:51.000Z",
-          "summary": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website h…",
-          "author": "Petra Stock"
-        },
-        {
           "id": "1977ce9d8163a4e9",
-          "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-          "published": "2026-12-08T12:47:11.000Z",
-          "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliam…",
-          "author": "Jakub Krupa"
+          "published": "2026-12-08T15:39:08.000Z",
+          "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament …",
+          "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
+        },
+        {
+          "id": "65482e75dd14dd34",
+          "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
+          "url": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
+          "published": "2026-12-08T14:43:44.000Z",
+          "summary": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as he struggles to free it from a swamp wher…",
+          "author": "Associated Press in Warsaw"
+        },
+        {
+          "id": "35e7ee8a55748dde",
+          "title": "Catalan writers up in arms over Barcelona bursary for authors using Spanish",
+          "url": "https://www.theguardian.com/world/2026/dec/08/catalan-writers-up-in-arms-over-barcelona-bursary-for-authors-using-spanish",
+          "published": "2026-12-08T14:39:37.000Z",
+          "summary": "Literary union accuses council leaders of ‘excluding authors who write in the city’s own language’ Catalan writers are protesting against a council bursary that supports Latin American authors writing about Barcelona in Spanish. Piedad Bonnett, a Colombian poet and novelist, was …",
+          "author": "Stephen Burgen in Barcelona"
         },
         {
           "id": "ce2a9ed76d42d740",
@@ -408,23 +440,7 @@
           "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
           "published": "2026-12-08T11:58:56.000Z",
           "summary": "AfD’s Ulrich Siegmund wins 44 votes in second round in Saxony-Anhalt, meaning several MPs from other parties backed him Europe live – latest updates A far-right politician has been elected premier of a German state for the first time since the second world war. In a tense vote on…",
-          "author": "Guardian staff"
-        },
-        {
-          "id": "387fca8fb90f01ec",
-          "title": "More than half of EU residents now face curbs on speech and protest, report finds",
-          "url": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
-          "published": "2026-12-08T05:00:50.000Z",
-          "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely …",
-          "author": "Jon Henley Europe corrsepondent"
-        },
-        {
-          "id": "77246b447967f7a1",
-          "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
-          "url": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
-          "published": "2026-12-07T19:22:27.000Z",
-          "summary": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabri…",
-          "author": "Damien Gayle Environment correspondent"
+          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "626203c998919019",
@@ -476,32 +492,48 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:27.706Z",
+      "fetched": "2026-12-08T15:57:27.607Z",
       "count": 30,
       "items": [
         {
           "id": "71f4dee9c063a168",
-          "title": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+          "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
           "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-          "published": "2026-12-08T13:03:15.000Z",
+          "published": "2026-12-08T15:47:12.000Z",
           "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
           "author": "The New York Times"
+        },
+        {
+          "id": "2d9cdeb86d59ae4a",
+          "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+          "published": "2026-12-08T15:44:58.000Z",
+          "summary": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+          "author": "David M. Halbfinger and Isabel Kershner"
         },
         {
           "id": "460da5369d6d01dc",
           "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
           "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-          "published": "2026-12-08T10:58:27.000Z",
-          "summary": "As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+          "published": "2026-12-08T14:12:05.000Z",
+          "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
           "author": "Isabel Kershner"
         },
         {
           "id": "3374ad839326491d",
           "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
           "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-          "published": "2026-12-08T11:12:05.000Z",
+          "published": "2026-12-08T13:19:17.000Z",
           "summary": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
           "author": "David Pierson and Berry Wang"
+        },
+        {
+          "id": "4a53cc210597446b",
+          "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+          "published": "2026-12-08T15:46:17.000Z",
+          "summary": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
+          "author": "Jin Yu Young and Sarah Hurtes"
         },
         {
           "id": "09e356a70cb4685e",
@@ -537,10 +569,10 @@
         },
         {
           "id": "d53f4c52e5e19484",
-          "title": "Far Right Could Take Power in a German State Today for First Time Since 1945: What to Know",
+          "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-          "published": "2026-12-08T05:01:07.000Z",
-          "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
+          "published": "2026-12-08T13:30:01.000Z",
+          "summary": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era.",
           "author": "Jim Tankersley"
         },
         {
@@ -576,26 +608,26 @@
           "author": "Zane Irwin"
         },
         {
-          "id": "f1a7473efca3335a",
-          "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-          "published": "2026-12-07T05:01:16.000Z",
-          "summary": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
-          "author": "Sarah Chatta"
+          "id": "b017e801e9f1fcde",
+          "title": "Far-Right Party Takes Power in a German State, a First Since World War II",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "published": "2026-12-08T15:11:12.000Z",
+          "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+          "author": "Jim Tankersley and Christopher F. Schuetze"
         },
         {
-          "id": "776eb1af3cc4f91d",
-          "title": "India’s Quota for Women in Parliament to Test History of Inequality",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
-          "published": "2026-12-07T05:44:18.000Z",
-          "summary": "A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges.",
-          "author": "Jeremy W. Peters"
+          "id": "27187da4c58ae42f",
+          "title": "Why Israel’s Emerging Government Appears Fragile",
+          "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+          "published": "2026-12-08T13:41:17.000Z",
+          "summary": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.",
+          "author": "Aaron Boxerman, Nour Idriss, Jon Hazell, Leila Medina, Rebecca Suner, Joey Sendaydiego and Rafaela Balster"
         },
         {
           "id": "56df87dc4da38478",
           "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-          "published": "2026-12-08T12:41:13.000Z",
+          "published": "2026-12-08T15:32:11.000Z",
           "summary": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
           "author": "Jim Tankersley and Christopher F. Schuetze"
         },
@@ -611,7 +643,7 @@
           "id": "72cfd86b3d9e754f",
           "title": "Here’s the latest.",
           "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-          "published": "2026-12-08T12:13:44.000Z",
+          "published": "2026-12-08T13:40:50.000Z",
           "summary": "",
           "author": "Jim Tankersley, Christopher F. Schuetze and Tatiana Firsova"
         },
@@ -627,7 +659,7 @@
           "id": "6d331191af96f52a",
           "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
           "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-          "published": "2026-12-08T02:57:18.000Z",
+          "published": "2026-12-08T14:57:25.000Z",
           "summary": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
           "author": "Matina Stevis-Gridneff and Jane Bradley"
         },
@@ -696,28 +728,12 @@
           "author": "Berry Wang and Tiffany May"
         },
         {
-          "id": "eb9e53eab4640bb5",
-          "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
-          "published": "2026-12-08T03:39:22.000Z",
-          "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "c34b8584735fe058",
-          "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
-          "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-          "published": "2026-12-07T23:10:10.000Z",
-          "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
-          "author": "Anatoly Kurmanaev and Tyler Pager"
-        },
-        {
-          "id": "3e66abe23f05ba95",
-          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-          "published": "2026-12-06T23:34:57.000Z",
-          "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-          "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner"
+          "id": "f1a7473efca3335a",
+          "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+          "published": "2026-12-07T05:01:16.000Z",
+          "summary": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
+          "author": "Sarah Chatta"
         }
       ]
     },
@@ -729,9 +745,17 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:28.036Z",
+      "fetched": "2026-12-08T15:57:27.911Z",
       "count": 30,
       "items": [
+        {
+          "id": "c982191bad92cebf",
+          "title": "Festive wishes from Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03727-3",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03727-3 A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.",
+          "author": ""
+        },
         {
           "id": "8b325f80b4a345ba",
           "title": "Research careers should extend beyond university walls",
@@ -749,6 +773,14 @@
           "author": "Morten Overgaard"
         },
         {
+          "id": "c9a5a0fd885129e0",
+          "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+          "url": "https://www.nature.com/articles/d41586-026-03923-1",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03923-1 Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.",
+          "author": ""
+        },
+        {
           "id": "e52dfbfcbbb9c2f6",
           "title": "Clinical guidelines should flag pivotal trials",
           "url": "https://www.nature.com/articles/d41586-026-04007-w",
@@ -763,6 +795,14 @@
           "published": "2026-12-08T00:00:00.000Z",
           "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04005-y AI should free workers, not overburden them",
           "author": "Yaqi Hu"
+        },
+        {
+          "id": "95346464e8130e5d",
+          "title": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+          "url": "https://www.nature.com/articles/d41586-026-03977-1",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03977-1 In the first of a three-part series on artificial intelligence and science, Nature explains why the world must mitigate the dangers of AI.",
+          "author": ""
         },
         {
           "id": "72d60dc8fc298195",
@@ -947,30 +987,6 @@
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03730-8 Tristan Buckmaster is part of Nature’s 10, a list of people who shaped science in 2026.",
           "author": "Davide Castelvecchi"
-        },
-        {
-          "id": "8cc0de182624ae7f",
-          "title": "The vaccine champion who filled a science void left by the US government",
-          "url": "https://www.nature.com/articles/d41586-026-03738-0",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03738-0 Michael Osterholm is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "Mariana Lenharo"
-        },
-        {
-          "id": "c60909b72bf86efb",
-          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
-          "url": "https://www.nature.com/articles/d41586-026-03733-5",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03733-5 Kelsey Young is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "Alexandra Witze"
-        },
-        {
-          "id": "bce0a94358949b70",
-          "title": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
-          "url": "https://www.nature.com/articles/d41586-026-03964-6",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03964-6 Reviewer extraordinaire Andrew Robinson highlights ten great reads from this year’s Books in brief column.",
-          "author": ""
         }
       ]
     },
@@ -982,7 +998,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:28.900Z",
+      "fetched": "2026-12-08T15:57:28.604Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1131,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:35.232Z",
+      "fetched": "2026-12-08T15:57:35.674Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1224,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:37.384Z",
+      "fetched": "2026-12-08T15:57:36.712Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1245,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:37.778Z",
+      "fetched": "2026-12-08T15:57:37.149Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1338,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:41.091Z",
+      "fetched": "2026-12-08T15:57:39.940Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1431,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T13:07:41.481Z",
+      "fetched": "2026-12-08T15:57:40.276Z",
       "count": 10,
       "items": [
         {
