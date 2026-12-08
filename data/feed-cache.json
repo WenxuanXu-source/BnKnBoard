@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T00:58:22.865Z",
+  "generated": "2026-12-08T03:56:04.350Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:11.913Z",
+      "fetched": "2026-12-08T03:55:51.362Z",
       "count": 30,
       "items": [
         {
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:12.308Z",
+      "fetched": "2026-12-08T03:55:51.778Z",
       "count": 30,
       "items": [
         {
@@ -347,6 +347,14 @@
           "author": "Tom Phillips Latin America correspondent"
         },
         {
+          "id": "7add1715e2f03f35",
+          "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+          "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+          "published": "2026-12-08T01:19:54.000Z",
+          "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital…",
+          "author": "Agence France-Presse"
+        },
+        {
           "id": "df811cc8ebd77949",
           "title": "North Korea calls on its citizens to crowdfund warship construction",
           "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
@@ -379,52 +387,44 @@
           "author": "Jasper Jolly and Alex Daniel"
         },
         {
-          "id": "3d7f28a1392b585f",
-          "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "published": "2026-12-04T14:46:45.000Z",
-          "summary": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police h…",
-          "author": "Agence France-Presse in Jakarta"
+          "id": "37858b2e85fa4185",
+          "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Acma finds",
+          "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
+          "published": "2026-12-08T03:29:31.000Z",
+          "summary": "September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email, free app or daily news podcast An anti-Islam diatribe by a guest wearing bacon rashers on a Sky After Dark program has breached a tele…",
+          "author": "Kat Wong"
         },
         {
           "id": "7ad16b626c165999",
-          "title": "Australian suspected of spying for China arrested in Sydney",
+          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
           "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-          "published": "2026-12-08T00:33:51.000Z",
-          "summary": "Man, 40, expected to face foreign interference offences after being arrested in joint operation on Tuesday An Australian suspected of spying for China’s Ministry of State Security has been arrested in Sydney’s CBD, with police expecting to charge the man with foreign interference…",
+          "published": "2026-12-08T03:01:40.000Z",
+          "summary": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email, free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Aust…",
           "author": "Guardian staff"
         },
         {
-          "id": "f4717066ca69def5",
-          "title": "‘A national shame’: number of Indigenous deaths in custody reaches record level",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
-          "published": "2026-12-07T23:22:08.000Z",
-          "summary": "The number of people who died in Australian prisons or police custody was at a record high in 2025-26, amid concerns over tough-on-crime policies Get our breaking news email, free app or daily news podcast The number of Indigenous people dying in Australian prisons is at the high…",
-          "author": "Jordyn Beazley"
+          "id": "669a12f27d603d17",
+          "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
+          "published": "2026-12-08T02:47:30.000Z",
+          "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email, free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday will rema…",
+          "author": "Andrew Messenger"
+        },
+        {
+          "id": "061f18f0bd1f224f",
+          "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
+          "published": "2026-12-08T02:25:18.000Z",
+          "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email, free app or daily news podcast Police suspected Dezi Freeman sexually abused a child and was attempting to involve …",
+          "author": "Nino Bucci Justice and courts reporter"
         },
         {
           "id": "08f2b1c64c91e31f",
           "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
           "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-          "published": "2026-12-07T21:16:52.000Z",
+          "published": "2026-12-08T00:43:15.000Z",
           "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email, free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a wo…",
           "author": "Josh Taylor"
-        },
-        {
-          "id": "1ccd4c3779db6303",
-          "title": "NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms",
-          "published": "2026-12-07T20:41:34.000Z",
-          "summary": "Health authorities say the man tested positive for malaria and is receiving care Get our breaking news email, free app or daily news podcast Health authorities have confirmed a New South Wales man has malaria, not Ebola, after returning from the Democratic Republic of Congo with …",
-          "author": "Guardian staff"
-        },
-        {
-          "id": "2b3d305b4ba6f6b9",
-          "title": "Labor MPs warn Woodside gas project decision a test of nature laws amid fears of damage to Scott Reef",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
-          "published": "2026-12-07T14:00:27.000Z",
-          "summary": "Murray Watt expected to make a judgment on Browse gas development, off WA’s Kimberley coast, next year Get our daily political email, free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test”…",
-          "author": "Krishani Dhanji"
         },
         {
           "id": "77246b447967f7a1",
@@ -470,8 +470,8 @@
           "id": "626203c998919019",
           "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
           "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-          "published": "2026-12-07T22:06:31.000Z",
-          "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said,…",
+          "published": "2026-12-08T02:59:17.000Z",
+          "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials sai…",
           "author": "Guardian staff and agencies"
         },
         {
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:12.653Z",
+      "fetched": "2026-12-08T03:55:52.120Z",
       "count": 30,
       "items": [
         {
@@ -547,7 +547,7 @@
           "id": "3ad6473a714938f1",
           "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
           "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-          "published": "2026-12-07T15:15:09.000Z",
+          "published": "2026-12-07T15:15:10.000Z",
           "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course.",
           "author": "Damien Cave and Tung Ngo"
         },
@@ -579,7 +579,7 @@
           "id": "eb9e53eab4640bb5",
           "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
           "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
-          "published": "2026-12-07T05:01:08.000Z",
+          "published": "2026-12-08T03:39:22.000Z",
           "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
           "author": "Michael D. Shear"
         },
@@ -632,6 +632,22 @@
           "author": "Saikou Jammeh"
         },
         {
+          "id": "ec815caf9c772a24",
+          "title": "Australian Arrested on Suspicion of Collecting Information for China",
+          "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+          "published": "2026-12-08T02:36:29.000Z",
+          "summary": "The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+          "author": "Victoria Kim"
+        },
+        {
+          "id": "6d331191af96f52a",
+          "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+          "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+          "published": "2026-12-08T02:57:18.000Z",
+          "summary": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
+          "author": "Matina Stevis-Gridneff and Jane Bradley"
+        },
+        {
           "id": "14e585651f3ea943",
           "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
           "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
@@ -643,7 +659,7 @@
           "id": "3931a4c7e050d76f",
           "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
           "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
-          "published": "2026-12-07T21:10:20.000Z",
+          "published": "2026-12-07T21:10:21.000Z",
           "summary": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.",
           "author": "Amanda Holpuch"
         },
@@ -691,7 +707,7 @@
           "id": "c34b8584735fe058",
           "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
           "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-          "published": "2026-12-07T23:10:09.000Z",
+          "published": "2026-12-07T23:10:10.000Z",
           "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
           "author": "Anatoly Kurmanaev and Tyler Pager"
         },
@@ -742,22 +758,6 @@
           "published": "2026-12-06T08:05:31.000Z",
           "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
           "author": "Lily Kuo and Pei-Lin Wu"
-        },
-        {
-          "id": "04b9f057f1c78adf",
-          "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
-          "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
-          "published": "2026-12-06T05:01:11.000Z",
-          "summary": "The semiautomatic rifle, which he fired on police duty and as part of family celebrations, is locked away, seemingly forever. Guns like it are no longer a common sight.",
-          "author": "Hari Kumar"
-        },
-        {
-          "id": "3b9527f1e27b6ada",
-          "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-          "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-          "published": "2026-12-05T15:13:11.000Z",
-          "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
-          "author": "Euan Ward"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:13.079Z",
+      "fetched": "2026-12-08T03:55:52.484Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:13.896Z",
+      "fetched": "2026-12-08T03:55:53.295Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:18.159Z",
+      "fetched": "2026-12-08T03:55:58.987Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:19.356Z",
+      "fetched": "2026-12-08T03:56:00.522Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:19.862Z",
+      "fetched": "2026-12-08T03:56:01.040Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:22.277Z",
+      "fetched": "2026-12-08T03:56:03.747Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T00:58:22.614Z",
+      "fetched": "2026-12-08T03:56:04.100Z",
       "count": 10,
       "items": [
         {
