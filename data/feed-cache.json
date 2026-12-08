@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T03:56:04.350Z",
+  "generated": "2026-12-08T07:05:52.019Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:55:51.362Z",
+      "fetched": "2026-12-08T07:05:41.804Z",
       "count": 30,
       "items": [
         {
-          "id": "2225a4a5b6bd2330",
-          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T15:21:07.000Z",
-          "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+          "id": "8adb3b98489ce31b",
+          "title": "Two years after Assad, optimism gives way to realism in Syria",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T05:53:15.000Z",
+          "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+          "author": ""
+        },
+        {
+          "id": "d4812838691065dc",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T03:23:34.000Z",
+          "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+          "author": ""
+        },
+        {
+          "id": "f2feefafb86009b2",
+          "title": "North Koreans told to use app to donate for warships",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T04:19:33.000Z",
+          "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
           "author": ""
         },
         {
@@ -43,22 +59,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T17:08:23.000Z",
           "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-          "author": ""
-        },
-        {
-          "id": "84c1dbd2dfb231e0",
-          "title": "What we know about New York subway killing of chef Liang Jie Cai",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T20:04:54.000Z",
-          "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-          "author": ""
-        },
-        {
-          "id": "27bb327d658fcd6d",
-          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T13:43:25.000Z",
-          "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
           "author": ""
         },
         {
@@ -91,6 +91,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T14:50:45.000Z",
           "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+          "author": ""
+        },
+        {
+          "id": "59fd489828eea81c",
+          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T13:43:25.000Z",
+          "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
           "author": ""
         },
         {
@@ -238,19 +246,11 @@
           "author": ""
         },
         {
-          "id": "12cc6443935d5805",
-          "title": "India wants to be a chip powerhouse. What's standing in its way?",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T00:28:13.000Z",
-          "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-          "author": ""
-        },
-        {
-          "id": "dafc0a1c75f175fc",
-          "title": "Warning ticket prices will rise if more budget airlines collapse",
-          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T09:09:20.000Z",
-          "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+          "id": "3a4d0796e67fd967",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T20:04:54.000Z",
+          "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
           "author": ""
         }
       ]
@@ -263,9 +263,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:55:51.778Z",
+      "fetched": "2026-12-08T07:05:42.146Z",
       "count": 30,
       "items": [
+        {
+          "id": "79e2555b64408f69",
+          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+          "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+          "published": "2026-12-08T05:00:51.000Z",
+          "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah gov…",
+          "author": "A reporter in southern Yemen and William Christou in Beirut"
+        },
         {
           "id": "4a68d6bcd9295ad4",
           "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
@@ -297,14 +305,6 @@
           "published": "2026-12-03T00:01:35.000Z",
           "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine…",
           "author": "Nadia Khomami Arts and culture correspondent"
-        },
-        {
-          "id": "7cbcc47b8d68ebe4",
-          "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-          "published": "2026-12-02T16:56:00.000Z",
-          "summary": "Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The …",
-          "author": "Patrick Wintour"
         },
         {
           "id": "98494ba8c4c308ef",
@@ -347,6 +347,14 @@
           "author": "Tom Phillips Latin America correspondent"
         },
         {
+          "id": "28b7526fa8b91ef4",
+          "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+          "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+          "published": "2026-12-08T04:47:01.000Z",
+          "summary": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe wi…",
+          "author": "Raphael Rashid in Seoul"
+        },
+        {
           "id": "7add1715e2f03f35",
           "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
           "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
@@ -379,52 +387,52 @@
           "author": "Donna Ferguson and agencies"
         },
         {
-          "id": "0bdd67eb90ca1968",
-          "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-          "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-          "published": "2026-12-05T11:00:24.000Z",
-          "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, ac…",
-          "author": "Jasper Jolly and Alex Daniel"
+          "id": "20e30d2d305d1383",
+          "title": "Woolworths online shopping shut down after second cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+          "published": "2026-12-08T06:53:47.000Z",
+          "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email, free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to acc…",
+          "author": "Cait Kelly"
         },
         {
-          "id": "37858b2e85fa4185",
-          "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Acma finds",
-          "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
-          "published": "2026-12-08T03:29:31.000Z",
-          "summary": "September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email, free app or daily news podcast An anti-Islam diatribe by a guest wearing bacon rashers on a Sky After Dark program has breached a tele…",
-          "author": "Kat Wong"
+          "id": "c6e69c446a4a6f5f",
+          "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "published": "2026-12-08T06:48:59.000Z",
+          "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email, free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bulloc…",
+          "author": "Patrick Commins Economics editor"
         },
         {
           "id": "7ad16b626c165999",
           "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
           "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-          "published": "2026-12-08T03:01:40.000Z",
-          "summary": "Man, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email, free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Aust…",
-          "author": "Guardian staff"
+          "published": "2026-12-08T05:08:56.000Z",
+          "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email, free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling informatio…",
+          "author": "Kat Wong"
         },
         {
-          "id": "669a12f27d603d17",
-          "title": "Man charged with domestic violence murder of partner, 23, in Brisbane CBD to remain behind bars",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/23-year-old-woman-allegedly-beaten-to-death-by-partner-brisbane-cbd-ntwnfb",
-          "published": "2026-12-08T02:47:30.000Z",
-          "summary": "Queensland police allege Lim Pedro Molita, 22, fled scene before crashing car and injuring a second woman on Sunday morning Get our breaking news email, free app or daily news podcast A 22-year-old man charged with murdering his 23-year-old partner in Brisbane on Sunday will rema…",
-          "author": "Andrew Messenger"
+          "id": "7f4dba5c1c3f4f2d",
+          "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+          "published": "2026-12-08T04:59:41.000Z",
+          "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial Get our breaking news email, free app or daily news podcast Alan Jones sponsored a yo…",
+          "author": "Amanda Meade"
         },
         {
-          "id": "061f18f0bd1f224f",
-          "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
-          "published": "2026-12-08T02:25:18.000Z",
-          "summary": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email, free app or daily news podcast Police suspected Dezi Freeman sexually abused a child and was attempting to involve …",
-          "author": "Nino Bucci Justice and courts reporter"
+          "id": "55731e02a84d2c6e",
+          "title": "Jacinta Allan’s knowledge of CFMEU stand-off on Victorian worksite probed at Big Build royal commission",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
+          "published": "2026-12-08T04:32:39.000Z",
+          "summary": "Former premier’s staffer says the then transport minister was briefed on Sunbury level crossing removal where work was halted by union Get our breaking news email, free app or daily news podcast Future Victorian premier and then transport minister Jacinta Allan was briefed about …",
+          "author": "Australian Associated Press"
         },
         {
-          "id": "08f2b1c64c91e31f",
-          "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
-          "published": "2026-12-08T00:43:15.000Z",
-          "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospital Get our breaking news email, free app or daily news podcast A nine-year-old boy has died while another three children were injured – one critically – and a wo…",
-          "author": "Josh Taylor"
+          "id": "387fca8fb90f01ec",
+          "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+          "url": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+          "published": "2026-12-08T05:00:50.000Z",
+          "summary": "France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely …",
+          "author": "Jon Henley Europe corrsepondent"
         },
         {
           "id": "77246b447967f7a1",
@@ -457,14 +465,6 @@
           "published": "2026-12-07T17:33:27.000Z",
           "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish …",
           "author": "Agence France-Presse"
-        },
-        {
-          "id": "5a54334783c548b2",
-          "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
-          "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
-          "published": "2026-12-07T16:30:23.000Z",
-          "summary": "Mainstream parties scrambling to find candidate to stop Ulrich Siegmund winning Saxony-Anhalt ballot The far-right Alternative für Deutschland is on the brink of taking power in a German state for the first time as mainstream parties scramble to find a last-minute candidate capab…",
-          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "626203c998919019",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:55:52.120Z",
+      "fetched": "2026-12-08T07:05:42.457Z",
       "count": 30,
       "items": [
         {
@@ -632,11 +632,35 @@
           "author": "Saikou Jammeh"
         },
         {
+          "id": "09eeb26cddbe7137",
+          "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+          "published": "2026-12-08T06:54:28.000Z",
+          "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+          "author": "Zia ur-Rehman"
+        },
+        {
+          "id": "d53f4c52e5e19484",
+          "title": "The Far Right Could Take Power in a German State Today: What to Know",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+          "published": "2026-12-08T05:01:07.000Z",
+          "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
+          "author": "Jim Tankersley"
+        },
+        {
+          "id": "05670c738d071ae4",
+          "title": "How A.I. Is Transforming Schools in China",
+          "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+          "published": "2026-12-08T05:00:00.000Z",
+          "summary": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
+          "author": "Jiawei Wang, Caroline Kim and Rafaela Balster"
+        },
+        {
           "id": "ec815caf9c772a24",
           "title": "Australian Arrested on Suspicion of Collecting Information for China",
           "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-          "published": "2026-12-08T02:36:29.000Z",
-          "summary": "The police said the 40-year-old man assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+          "published": "2026-12-08T04:44:52.000Z",
+          "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
           "author": "Victoria Kim"
         },
         {
@@ -667,7 +691,7 @@
           "id": "78c42d56dbbc057e",
           "title": "A New Israeli Government?",
           "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
-          "published": "2026-12-07T20:45:12.000Z",
+          "published": "2026-12-08T05:43:52.000Z",
           "summary": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
           "author": "Katrin Bennhold"
         },
@@ -734,30 +758,6 @@
           "published": "2026-12-06T21:06:36.000Z",
           "summary": "",
           "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner"
-        },
-        {
-          "id": "1b71793a8e796a4f",
-          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-          "published": "2026-12-06T15:05:08.000Z",
-          "summary": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government. However, he may request more time from the president.",
-          "author": "Isabel Kershner"
-        },
-        {
-          "id": "9147c2a55e944f76",
-          "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-          "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-          "published": "2026-12-06T16:46:40.000Z",
-          "summary": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
-          "author": "Raymond Zhong"
-        },
-        {
-          "id": "b8b4d9bee7c1327b",
-          "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-          "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-          "published": "2026-12-06T08:05:31.000Z",
-          "summary": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
-          "author": "Lily Kuo and Pei-Lin Wu"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:55:52.484Z",
+      "fetched": "2026-12-08T07:05:42.833Z",
       "count": 30,
       "items": [
         {
@@ -1022,9 +1022,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:55:53.295Z",
+      "fetched": "2026-12-08T07:05:43.308Z",
       "count": 15,
       "items": [
+        {
+          "id": "3f5ca52c0d9aa400",
+          "title": "Black hole signal is real but not from the ‘point of no return’, study suggests",
+          "url": "https://www.cam.ac.uk/research/news/black-hole-signal-is-real-but-not-from-the-point-of-no-return-study-suggests",
+          "published": "2026-12-08T05:00:00.000Z",
+          "summary": "The event horizon is the boundary beyond which nothing, not even light, can escape. It cannot be observed directly, so astronomers are searching for new ways to study it. When two black holes collide and merge, the new, larger black hole doesn't settle down quietly. It ‘rings’, w…",
+          "author": "Sarah Collins"
+        },
         {
           "id": "62a665c5617ad57f",
           "title": "Extreme cold traps low-income households in a ‘vicious cycle’ of heating emissions",
@@ -1136,14 +1144,6 @@
           "published": "2026-11-13T15:51:36.000Z",
           "summary": "As world leaders, negotiators, scientists and civil society organisations gather in Turkey for COP31, attention is once again focused on one of the defining challenges of our time: how to respond to accelerating environmental change while building a more sustainable and equitable…",
           "author": "Paul Casciato"
-        },
-        {
-          "id": "740087372b67a188",
-          "title": "Heatwaves are threatening Europe’s power supplies, researchers warn",
-          "url": "https://www.cam.ac.uk/research/news/heatwaves-are-threatening-europes-power-supplies-researchers-warn",
-          "published": "2026-11-13T15:59:37.000Z",
-          "summary": "An international team of researchers have shown how heatwaves impact European countries’ ability to generate and supply power, and how they pose an increasing threat to vital national infrastructure. The team, from the University of Cambridge, City University of Hong Kong, and Th…",
-          "author": "rg580"
         }
       ]
     },
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:55:58.987Z",
+      "fetched": "2026-12-08T07:05:47.131Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:56:00.522Z",
+      "fetched": "2026-12-08T07:05:48.333Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:56:01.040Z",
+      "fetched": "2026-12-08T07:05:48.732Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:56:03.747Z",
+      "fetched": "2026-12-08T07:05:51.412Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T03:56:04.100Z",
+      "fetched": "2026-12-08T07:05:51.770Z",
       "count": 10,
       "items": [
         {
