@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T10:02:49.853Z",
+  "generated": "2026-12-08T13:07:41.732Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:40.444Z",
+      "fetched": "2026-12-08T13:07:26.992Z",
       "count": 25,
       "items": [
         {
           "id": "da7164be7378dbbf",
-          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "title": "Far right takes power in German state for first time since World War Two",
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T09:33:08.000Z",
-          "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+          "published": "2026-12-08T12:47:17.000Z",
+          "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
           "author": ""
         },
         {
@@ -33,16 +33,16 @@
           "id": "d4812838691065dc",
           "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
           "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T08:04:14.000Z",
+          "published": "2026-12-08T12:18:11.000Z",
           "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
           "author": ""
         },
         {
           "id": "9730d1e808819ad5",
-          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
           "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T01:09:29.000Z",
-          "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+          "published": "2026-12-08T10:17:17.000Z",
+          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
           "author": ""
         },
         {
@@ -55,9 +55,9 @@
         },
         {
           "id": "f2d0eed5067e3121",
-          "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
           "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T09:05:02.000Z",
+          "published": "2026-12-08T11:15:45.000Z",
           "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
           "author": ""
         },
@@ -95,10 +95,10 @@
         },
         {
           "id": "6d6e9cdea4fb3af6",
-          "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
           "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T06:52:29.000Z",
-          "summary": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
+          "published": "2026-12-08T11:35:44.000Z",
+          "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
           "author": ""
         },
         {
@@ -113,7 +113,7 @@
           "id": "10853557d95c0b4b",
           "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
           "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T23:00:49.000Z",
+          "published": "2026-12-08T12:34:08.000Z",
           "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
           "author": ""
         },
@@ -223,9 +223,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:40.733Z",
+      "fetched": "2026-12-08T13:07:27.321Z",
       "count": 30,
       "items": [
+        {
+          "id": "364a3f1c7f7447dd",
+          "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+          "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+          "published": "2026-12-08T12:40:52.000Z",
+          "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplech…",
+          "author": "Rachel Savage in Johannesburg and Sean Ingle"
+        },
         {
           "id": "79e2555b64408f69",
           "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
@@ -259,12 +267,12 @@
           "author": "Eromo Egbejule in Abidjan"
         },
         {
-          "id": "05e423b95faa53b1",
-          "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-          "published": "2026-12-03T00:01:35.000Z",
-          "summary": "Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine…",
-          "author": "Nadia Khomami Arts and culture correspondent"
+          "id": "53dd0487de6038c5",
+          "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+          "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+          "published": "2026-12-08T10:24:55.000Z",
+          "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montr…",
+          "author": "Agence France-Press in Toronto"
         },
         {
           "id": "98494ba8c4c308ef",
@@ -297,14 +305,6 @@
           "published": "2026-12-04T18:38:47.000Z",
           "summary": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and…",
           "author": "Reuters"
-        },
-        {
-          "id": "1d0ab31c2deb1738",
-          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
-          "published": "2026-12-04T14:14:50.000Z",
-          "summary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country afte…",
-          "author": "Tom Phillips Latin America correspondent"
         },
         {
           "id": "28b7526fa8b91ef4",
@@ -347,6 +347,14 @@
           "author": "Donna Ferguson and agencies"
         },
         {
+          "id": "7ad16b626c165999",
+          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+          "published": "2026-12-08T12:06:25.000Z",
+          "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email, free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling informatio…",
+          "author": "Kat Wong"
+        },
+        {
           "id": "c6e69c446a4a6f5f",
           "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
           "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
@@ -379,20 +387,28 @@
           "author": "Petra Stock"
         },
         {
-          "id": "7ad16b626c165999",
-          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-          "published": "2026-12-08T05:08:56.000Z",
-          "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email, free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling informatio…",
-          "author": "Kat Wong"
+          "id": "1977ce9d8163a4e9",
+          "title": "AfD to lead Germany’s first far-right state government since second world war – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "published": "2026-12-08T12:47:11.000Z",
+          "summary": "Ulrich Siegmund elected state premier in Saxony-Anhalt after winning support from members of other parties in secret ballot Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliam…",
+          "author": "Jakub Krupa"
         },
         {
-          "id": "1977ce9d8163a4e9",
-          "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-          "published": "2026-12-08T09:33:02.000Z",
-          "summary": "AfD’s Ulrich Siegmund narrowly misses required majority in first vote for new state premier Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, the…",
-          "author": "Jakub Krupa"
+          "id": "ce2a9ed76d42d740",
+          "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+          "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+          "published": "2026-12-08T12:00:31.000Z",
+          "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the bigges…",
+          "author": "Lauren Almeida"
+        },
+        {
+          "id": "47b2e2c66af2694a",
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "published": "2026-12-08T11:58:56.000Z",
+          "summary": "AfD’s Ulrich Siegmund wins 44 votes in second round in Saxony-Anhalt, meaning several MPs from other parties backed him Europe live – latest updates A far-right politician has been elected premier of a German state for the first time since the second world war. In a tense vote on…",
+          "author": "Guardian staff"
         },
         {
           "id": "387fca8fb90f01ec",
@@ -409,22 +425,6 @@
           "published": "2026-12-07T19:22:27.000Z",
           "summary": "Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabri…",
           "author": "Damien Gayle Environment correspondent"
-        },
-        {
-          "id": "e513d296e965722f",
-          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-          "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
-          "published": "2026-12-07T19:16:38.000Z",
-          "summary": "Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies Andy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said. Speaking after a visit by V…",
-          "author": "Ben Quinn Political correspondent"
-        },
-        {
-          "id": "9b4fe995bd73158e",
-          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-          "published": "2026-12-07T18:30:23.000Z",
-          "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter. Jessi…",
-          "author": "Jennifer Rankin in Brussels"
         },
         {
           "id": "626203c998919019",
@@ -476,22 +476,46 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:41.044Z",
+      "fetched": "2026-12-08T13:07:27.706Z",
       "count": 30,
       "items": [
         {
           "id": "71f4dee9c063a168",
-          "title": "Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany",
+          "title": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
           "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-          "published": "2026-12-08T09:59:59.000Z",
-          "summary": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.",
+          "published": "2026-12-08T13:03:15.000Z",
+          "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
           "author": "The New York Times"
+        },
+        {
+          "id": "460da5369d6d01dc",
+          "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+          "published": "2026-12-08T10:58:27.000Z",
+          "summary": "As Gadi Eisenkot works to become Israel’s next leader, has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+          "author": "Isabel Kershner"
+        },
+        {
+          "id": "3374ad839326491d",
+          "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+          "published": "2026-12-08T11:12:05.000Z",
+          "summary": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+          "author": "David Pierson and Berry Wang"
+        },
+        {
+          "id": "09e356a70cb4685e",
+          "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+          "published": "2026-12-08T10:02:32.000Z",
+          "summary": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
+          "author": "Muktita Suhartono"
         },
         {
           "id": "09eeb26cddbe7137",
           "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
           "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-          "published": "2026-12-08T10:00:36.000Z",
+          "published": "2026-12-08T11:24:11.000Z",
           "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
           "author": "Zia ur-Rehman"
         },
@@ -513,7 +537,7 @@
         },
         {
           "id": "d53f4c52e5e19484",
-          "title": "The Far Right Could Take Power in a German State Today: What to Know",
+          "title": "Far Right Could Take Power in a German State Today for First Time Since 1945: What to Know",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
           "published": "2026-12-08T05:01:07.000Z",
           "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
@@ -568,28 +592,12 @@
           "author": "Jeremy W. Peters"
         },
         {
-          "id": "eb9e53eab4640bb5",
-          "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
-          "published": "2026-12-08T03:39:22.000Z",
-          "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "c52f543d2568d4b1",
-          "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-          "published": "2026-12-07T05:04:36.000Z",
-          "summary": "Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.",
-          "author": "Berry Wang and Tiffany May"
-        },
-        {
-          "id": "3e66abe23f05ba95",
-          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-          "published": "2026-12-06T23:34:57.000Z",
-          "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-          "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner"
+          "id": "56df87dc4da38478",
+          "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+          "published": "2026-12-08T12:41:13.000Z",
+          "summary": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+          "author": "Jim Tankersley and Christopher F. Schuetze"
         },
         {
           "id": "9ed37339d683086c",
@@ -603,7 +611,7 @@
           "id": "72cfd86b3d9e754f",
           "title": "Here’s the latest.",
           "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-          "published": "2026-12-08T09:50:57.000Z",
+          "published": "2026-12-08T12:13:44.000Z",
           "summary": "",
           "author": "Jim Tankersley, Christopher F. Schuetze and Tatiana Firsova"
         },
@@ -611,7 +619,7 @@
           "id": "05670c738d071ae4",
           "title": "How A.I. Is Transforming Schools in China",
           "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
-          "published": "2026-12-08T05:00:00.000Z",
+          "published": "2026-12-08T11:26:16.000Z",
           "summary": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
           "author": "Jiawei Wang, Caroline Kim and Rafaela Balster"
         },
@@ -680,6 +688,22 @@
           "author": "Michael Anthony Adams, Alessandro Pavone, Ahmed Baider, Danielle Miller and Jon Hazell"
         },
         {
+          "id": "c52f543d2568d4b1",
+          "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
+          "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+          "published": "2026-12-07T05:04:36.000Z",
+          "summary": "Locked out of pet ownership by low incomes and small homes, young people are paying for the chance to walk a stranger’s dog, cat-sit or even tend to a pony.",
+          "author": "Berry Wang and Tiffany May"
+        },
+        {
+          "id": "eb9e53eab4640bb5",
+          "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+          "url": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html",
+          "published": "2026-12-08T03:39:22.000Z",
+          "summary": "Entrepreneurs and companies say they are ready to invest in Britain’s defense industry, but that regulations are getting in the way.",
+          "author": "Michael D. Shear"
+        },
+        {
           "id": "c34b8584735fe058",
           "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
           "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
@@ -688,36 +712,12 @@
           "author": "Anatoly Kurmanaev and Tyler Pager"
         },
         {
-          "id": "099ee497d624a8a0",
-          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-          "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-          "published": "2026-12-06T23:09:18.000Z",
-          "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
-          "author": "Carlotta Gall"
-        },
-        {
-          "id": "0789f54baa6e075b",
-          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-          "published": "2026-12-06T23:01:33.000Z",
-          "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
-          "author": "Vivian Nereim"
-        },
-        {
-          "id": "37398b35e9356dfb",
-          "title": "Breaking Ukraine’s Will",
-          "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
-          "published": "2026-12-07T05:46:07.000Z",
-          "summary": "Once relatively safe, Kyiv and other big cities are being hammered as stalled Russian forces try to break civilian morale and shatter the country’s economy.",
-          "author": "Katrin Bennhold"
-        },
-        {
-          "id": "23e64ba085f05f1b",
-          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-          "published": "2026-12-06T21:15:58.000Z",
-          "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
-          "author": "Saikou Jammeh"
+          "id": "3e66abe23f05ba95",
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "published": "2026-12-06T23:34:57.000Z",
+          "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+          "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner"
         }
       ]
     },
@@ -729,9 +729,73 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:41.334Z",
+      "fetched": "2026-12-08T13:07:28.036Z",
       "count": 30,
       "items": [
+        {
+          "id": "8b325f80b4a345ba",
+          "title": "Research careers should extend beyond university walls",
+          "url": "https://www.nature.com/articles/d41586-026-04008-9",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04008-9 Research careers should extend beyond university walls",
+          "author": "Muhammed Burak Yücel"
+        },
+        {
+          "id": "0a3fa7d8592bfa99",
+          "title": "We should plan for the possibility of AI suffering",
+          "url": "https://www.nature.com/articles/d41586-026-04006-x",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering",
+          "author": "Morten Overgaard"
+        },
+        {
+          "id": "e52dfbfcbbb9c2f6",
+          "title": "Clinical guidelines should flag pivotal trials",
+          "url": "https://www.nature.com/articles/d41586-026-04007-w",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04007-w Clinical guidelines should flag pivotal trials",
+          "author": "Ruoquan Zheng"
+        },
+        {
+          "id": "67fb0be9911d9265",
+          "title": "AI should free workers, not overburden them",
+          "url": "https://www.nature.com/articles/d41586-026-04005-y",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04005-y AI should free workers, not overburden them",
+          "author": "Yaqi Hu"
+        },
+        {
+          "id": "72d60dc8fc298195",
+          "title": "How to advance universal health coverage in the poorest countries",
+          "url": "https://www.nature.com/articles/d41586-026-03965-5",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03965-5 Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.",
+          "author": "Fabian Moser"
+        },
+        {
+          "id": "30aad8278fc60af8",
+          "title": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
+          "url": "https://www.nature.com/articles/d41586-026-03961-9",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03961-9 Bioengineers are developing specialized microbes to extract key metals from ore leftover from mining.",
+          "author": "James Dinneen"
+        },
+        {
+          "id": "307efafe55148e45",
+          "title": "Accelerating extinction risk for reef-building corals",
+          "url": "https://www.nature.com/articles/d41586-026-03618-7",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03618-7 One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels.",
+          "author": "Helen F. Yan"
+        },
+        {
+          "id": "4a74c44391ef1048",
+          "title": "Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
+          "url": "https://www.nature.com/articles/s41586-026-11508-1",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11508-1 Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
+          "author": "Pierrick Wainschtein"
+        },
         {
           "id": "547cfcff9c56f896",
           "title": "Versatile antibody defangs two types of snake-venom toxins",
@@ -837,6 +901,14 @@
           "author": "Jean J. Ryoo"
         },
         {
+          "id": "ad6b728f59c07a37",
+          "title": "Daily briefing: How to create an unpoppable bubble",
+          "url": "https://www.nature.com/articles/d41586-026-04011-0",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04011-0 A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the last open question of the Poincaré conjecture.",
+          "author": "Flora Graham"
+        },
+        {
           "id": "1d49d5a39012f4c8",
           "title": "Modular, portable, high-end microscopy inside and outside the lab",
           "url": "https://www.nature.com/articles/s41586-026-11504-5",
@@ -899,78 +971,6 @@
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03964-6 Reviewer extraordinaire Andrew Robinson highlights ten great reads from this year’s Books in brief column.",
           "author": ""
-        },
-        {
-          "id": "281ecf291f60c6a5",
-          "title": "The science sleuth who made a fortune by flagging thousands of errors",
-          "url": "https://www.nature.com/articles/d41586-026-03740-6",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03740-6 Sholto David is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "Holly Else"
-        },
-        {
-          "id": "d3c59dd71e89b1c4",
-          "title": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
-          "url": "https://www.nature.com/articles/d41586-026-03736-2",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03736-2 Mohan Bahadur Chand is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "Subhra Priyadarshini"
-        },
-        {
-          "id": "998ecf335eb153c1",
-          "title": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
-          "url": "https://www.nature.com/articles/d41586-026-03764-y",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03764-y Annette Sohn explains how being open to opportunities led her to switch from a focus in paediatrics.",
-          "author": "Sima Barmania"
-        },
-        {
-          "id": "5c37c2e325b86cff",
-          "title": "Five joys and four frustrations of a life in science",
-          "url": "https://www.nature.com/articles/d41586-026-03967-3",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03967-3 From the thrill of discovery to being asked whether they ‘have a second’, scientists around the world explain what makes their work days better — or worse.",
-          "author": "Linda Nordling"
-        },
-        {
-          "id": "ddbd273b2992b50d",
-          "title": "Nine books to help shape your science career in 2027",
-          "url": "https://www.nature.com/articles/d41586-026-04003-0",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04003-0 Must-reads for busy researchers who want to pace themselves, understand the barriers faced by female scientists or learn how to mentor first-generation students.",
-          "author": "Elliot Yates"
-        },
-        {
-          "id": "14c6b05345135711",
-          "title": "This climate scientist provided cool guidance amid record heat",
-          "url": "https://www.nature.com/articles/d41586-026-03731-7",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03731-7 Samantha Burgess is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "James Dinneen"
-        },
-        {
-          "id": "7266381ff34f5dd5",
-          "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-          "url": "https://www.nature.com/articles/d41586-026-03994-0",
-          "published": "2026-12-05T00:00:00.000Z",
-          "summary": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0 OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
-          "author": "Davide Castelvecchi"
-        },
-        {
-          "id": "d1a607e04133c510",
-          "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-          "url": "https://www.nature.com/articles/s41586-026-11503-6",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-          "author": "Marcello Righetto"
-        },
-        {
-          "id": "061089b71d47ca76",
-          "title": "What’s going on with AI and Internet encryption?",
-          "url": "https://www.nature.com/articles/d41586-026-03989-x",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
-          "author": "Benjamin Thompson"
         }
       ]
     },
@@ -982,9 +982,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:42.181Z",
+      "fetched": "2026-12-08T13:07:28.900Z",
       "count": 15,
       "items": [
+        {
+          "id": "09cb7fa54754056c",
+          "title": "Global collections to drive new research on health and wellbeing",
+          "url": "https://www.cam.ac.uk/research/news/global-collections-to-drive-new-research-on-health-and-wellbeing",
+          "published": "2026-12-08T10:45:00.000Z",
+          "summary": "It was announced today that the University of Cambridge’s Collections-Connections-Communities Strategic Research Initiative (CCC) has been selected by the Wellcome Trust to host the Collections Research Consortium for Life, Health and Wellbeing, a major six-year international pro…",
+          "author": "Tom Almeroth-Williams"
+        },
         {
           "id": "3f5ca52c0d9aa400",
           "title": "Black hole signal is real but not from the ‘point of no return’, study suggests",
@@ -1096,14 +1104,6 @@
           "published": "2026-11-17T15:22:48.000Z",
           "summary": "The year has been defined by global debates on what it means to be human when AI is blurring the boundaries between people and machines. 'Human' is defined in the Cambridge Dictionary as ‘having the qualities, faults, and feelings that people have, as opposed to gods, animals, or…",
           "author": "Hilary Fletcher"
-        },
-        {
-          "id": "69c994207075c1d0",
-          "title": "From awareness to action: launching Embers of Hope: Science Behind the Series as COP31 begins",
-          "url": "https://www.cam.ac.uk/news/from-awareness-to-action-launching-embers-of-hope-science-behind-the-series-as-cop31-begins",
-          "published": "2026-11-13T15:51:36.000Z",
-          "summary": "As world leaders, negotiators, scientists and civil society organisations gather in Turkey for COP31, attention is once again focused on one of the defining challenges of our time: how to respond to accelerating environmental change while building a more sustainable and equitable…",
-          "author": "Paul Casciato"
         }
       ]
     },
@@ -1115,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:45.157Z",
+      "fetched": "2026-12-08T13:07:35.232Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:46.967Z",
+      "fetched": "2026-12-08T13:07:37.384Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:47.317Z",
+      "fetched": "2026-12-08T13:07:37.778Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:49.312Z",
+      "fetched": "2026-12-08T13:07:41.091Z",
       "count": 10,
       "items": [
         {
@@ -1415,88 +1415,88 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T10:02:49.604Z",
+      "fetched": "2026-12-08T13:07:41.481Z",
       "count": 10,
       "items": [
         {
-          "id": "81f14089721eab71",
-          "title": "Beyond the Transactional",
-          "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/07/beyond-transactional",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "Do you believe in your work?",
-          "author": "Sara Brady"
+          "id": "5816213b2ce3dac5",
+          "title": "Zero-Interest Student Loan Programs Expand",
+          "url": "https://www.insidehighered.com/news/students/financial-aid/2026/12/08/zero-interest-student-loan-programs-expand",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "The nonprofit backing the project says outcomes-based loans can help low-income students afford training for well-paying careers.",
+          "author": "jessica.blake@insidehighered.com"
         },
         {
-          "id": "c35686bbac918afa",
-          "title": "End of an Era",
-          "url": "https://www.insidehighered.com/opinion/columns/tough-love/2026/12/07/few-thoughts-sale-chronicle-column",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "The sale of The Chronicle of Higher Education ends 60 years of independent publishing. Give it a minute before declaring the end of the world.",
-          "author": "Doug Lederman"
+          "id": "dd2411ca988f386d",
+          "title": "Student Aid Fraud Crackdown Leads to Arrests in Kenya",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/08/student-aid-fraud-crackdown-leads-arrests-kenya",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "Byline(s) Jessica Blake Student Aid Fraud Crackdown Leads to Arrests in Kenya jessica.blake@… Tue, 12/08/2026 - 03:00 AM",
+          "author": "jessica.blake@insidehighered.com"
         },
         {
-          "id": "d67a5d404d2b35a3",
-          "title": "How ‘Nimble’ SNHU Disrupted Higher Ed",
-          "url": "https://www.insidehighered.com/news/tech-innovation/teaching-learning/2026/12/07/how-nimble-snhu-disrupted-higher-ed",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "Once a small college bound by its location, Southern New Hampshire University has grown into an online behemoth. We interviewed the author of a new book about how it happened.",
-          "author": "kathryn.palmer@insidehighered.com"
+          "id": "166406a1e53e81e1",
+          "title": "The Commission Approves New Standards",
+          "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/08/commission-approves-new-standards",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "The Commission on Colleges and Universities approved new standards at its annual meeting, despite criticism from faculty who argue the changes undercut academic freedom.",
+          "author": "Josh Moody"
         },
         {
-          "id": "68a94f34ac3e92ff",
-          "title": "Preparing Students for Life in the Age of AI",
-          "url": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/07/preparing-students-life-age-ai",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "At ExcelinEd’s National Summit on Education, speakers examined the implications of artificial intelligence for students’ social development and career readiness.",
-          "author": "Joshua.Bay"
-        },
-        {
-          "id": "655c1822369a627c",
-          "title": "Faculty Push Back Against Wisconsin Transfer Policy",
-          "url": "https://www.insidehighered.com/news/faculty/curriculum/2026/12/07/faculty-push-back-against-wisconsin-transfer-policy",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "Universities of Wisconsin professors continue to worry that new standardized general education requirements are overly broad and may create unintended challenges for students.",
-          "author": "Olivia.sanchez"
-        },
-        {
-          "id": "a300695617f6065a",
-          "title": "Princeton Ph.D. Released From ICE Detention",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/07/princeton-phd-released-ice-detention",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "Byline(s) Johanna Alonso",
+          "id": "e51b954145145db9",
+          "title": "Despite Wins in Court, International Ed Experts Say Battle Not Over",
+          "url": "https://www.insidehighered.com/news/global/international-students-us/2026/12/08/where-international-education-stands-going-2027",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "Two college leaders said recovery from Trump’s campaign against international students will not come easily.",
           "author": "Johanna Alonso"
         },
         {
-          "id": "3534fbab8d1e9861",
-          "title": "Auburn Board Lands ‘3 Big Blows’ on Faculty, Professors Say",
-          "url": "https://www.insidehighered.com/news/faculty/tenure/2026/12/07/auburn-lands-3-big-blows-faculty-professors-say",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "Auburn faculty members say they are feeling disrespected and disempowered by new policies that increase administrative surveillance of their work and make it easy for university officials to fire them.",
-          "author": "Emma Whitford"
+          "id": "9e4acdbfedfe0197",
+          "title": "4 Ways to Help Students Navigate Transitions",
+          "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/08/4-ways-help-students-navigate-transitions",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "Recent research and campus initiatives highlight how colleges can better anticipate students’ needs at critical junctures in their academic journeys.",
+          "author": "Joshua.Bay"
         },
         {
-          "id": "19e7da4aec8de574",
-          "title": "North Carolina Central University Rescinds Commencement Speaker Pick",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/07/nccu-rescinds-controversial-commencement-speaker-pick",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "Byline(s) Sara Weissman",
+          "id": "57294fc3fa06b1dc",
+          "title": "Assault Leaves Utah Tech’s Turning Point President With 2 Broken Teeth",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/08/utah-tech-turning-point-president-injured-assault",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "Byline(s) Kathryn Palmer Assault Leaves Utah Tech’s Turning Point President With 2 Broken Teeth kathryn.palmer… Tue, 12/08/2026 - 03:00 AM",
+          "author": "kathryn.palmer@insidehighered.com"
+        },
+        {
+          "id": "45eeaaad6c143be3",
+          "title": "Ousted Football Coach Sues Colorado State University",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/08/ousted-football-coach-sues-colorado-state-university",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "Byline(s) Sara Weissman Ousted Football Coach Sues Colorado State University Sara Weissman Tue, 12/08/2026 - 03:00 AM",
           "author": "Sara Weissman"
         },
         {
-          "id": "490c083d9ac26da6",
-          "title": "The Humanities Have a Barista Problem",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/07/humanities-have-barista-problem-opinion",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "We’re losing the feed, not the argument, while first-generation students scroll TikTok for answers.",
-          "author": "Elizabeth Redden"
+          "id": "64d486b45a1134e6",
+          "title": "What the Fight Over General Education Says About Our Democracy",
+          "url": "https://www.insidehighered.com/opinion/columns/echoes-quad/2026/12/08/what-fight-over-gen-ed-says-about-our-democracy",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "A conversation with professor of higher education Heather McCambly.",
+          "author": "sara.custer@insidehighered.com"
         },
         {
-          "id": "f2172290f3ed632f",
-          "title": "Slept My Way to the Top",
-          "url": "https://www.insidehighered.com/opinion/columns/resident-scholar/2026/12/07/slept-my-way-top",
-          "published": "2026-12-07T08:00:00.000Z",
-          "summary": "I sleep nine hours most nights, take 90-minute naps and mostly chill on weekends. How do I get anything done?",
-          "author": "Sara Brady"
+          "id": "17e09feb6756b477",
+          "title": "Part 3: Why We Cannot Walk Away From Individuals in Need",
+          "url": "https://www.insidehighered.com/opinion/columns/just-explain-it-me/2026/12/08/why-we-cannot-walk-away-individuals-need",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "Have institutions become so dependent on acting as risk-averse corporations succumbing to political and financial pressures that they no longer serve all those in need?",
+          "author": "kjohnsonbowles@gmail.com"
+        },
+        {
+          "id": "2aa2e37084fef698",
+          "title": "Rating Agencies Forecast Gloomy Outlook",
+          "url": "https://www.insidehighered.com/news/business/financial-health/2026/12/08/rating-agencies-forecast-gloomy-outlook",
+          "published": "2026-12-08T08:00:00.000Z",
+          "summary": "Three ratings agencies project a difficult year ahead for higher education due to enrollment declines, rising costs, federal policy challenges and more.",
+          "author": "Josh Moody"
         }
       ]
     }
