@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T21:53:02.835Z",
+  "generated": "2026-12-08T00:58:22.865Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:51.851Z",
+      "fetched": "2026-12-08T00:58:11.913Z",
       "count": 30,
       "items": [
         {
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:52.179Z",
+      "fetched": "2026-12-08T00:58:12.308Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,22 @@
           "author": "Agence France-Presse in Jakarta"
         },
         {
+          "id": "7ad16b626c165999",
+          "title": "Australian suspected of spying for China arrested in Sydney",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+          "published": "2026-12-08T00:33:51.000Z",
+          "summary": "Man, 40, expected to face foreign interference offences after being arrested in joint operation on Tuesday An Australian suspected of spying for China’s Ministry of State Security has been arrested in Sydney’s CBD, with police expecting to charge the man with foreign interference…",
+          "author": "Guardian staff"
+        },
+        {
+          "id": "f4717066ca69def5",
+          "title": "‘A national shame’: number of Indigenous deaths in custody reaches record level",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
+          "published": "2026-12-07T23:22:08.000Z",
+          "summary": "The number of people who died in Australian prisons or police custody was at a record high in 2025-26, amid concerns over tough-on-crime policies Get our breaking news email, free app or daily news podcast The number of Indigenous people dying in Australian prisons is at the high…",
+          "author": "Jordyn Beazley"
+        },
+        {
           "id": "08f2b1c64c91e31f",
           "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
           "url": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
@@ -409,22 +425,6 @@
           "published": "2026-12-07T14:00:27.000Z",
           "summary": "Murray Watt expected to make a judgment on Browse gas development, off WA’s Kimberley coast, next year Get our daily political email, free app or daily news podcast Labor MPs are warning a looming decision on a contentious Woodside offshore gas development will be a “litmus test”…",
           "author": "Krishani Dhanji"
-        },
-        {
-          "id": "6307147b7554fb8e",
-          "title": "Chevron’s LNG plant in WA burned off six times more gas than expected, FoI reveals",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/chevron-lng-pilbara-greenhouse-gas-footprint-methane-flaring-six-times-higher",
-          "published": "2026-12-07T14:00:27.000Z",
-          "summary": "Documents show greenhouse gas footprint of Gorgon project off Pilbara coast significantly larger than estimated, while also releasing unburned methane Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A giant Chevron fossil fuel plant in West…",
-          "author": "Wil Crisp"
-        },
-        {
-          "id": "f4717066ca69def5",
-          "title": "Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb",
-          "published": "2026-12-07T09:00:19.000Z",
-          "summary": "New data finds record 122 people died in prisons in 2025-26, surpassing last year’s number by 30% Get our breaking news email, free app or daily news podcast The number of people dying in prisons across Australia has reached a record high for the second year in a row, new data sh…",
-          "author": "Jordyn Beazley"
         },
         {
           "id": "77246b447967f7a1",
@@ -467,6 +467,14 @@
           "author": "Kate Connolly in Berlin"
         },
         {
+          "id": "626203c998919019",
+          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "published": "2026-12-07T22:06:31.000Z",
+          "summary": "Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said,…",
+          "author": "Guardian staff and agencies"
+        },
+        {
           "id": "163dfbf289a4bf13",
           "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
           "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
@@ -497,14 +505,6 @@
           "published": "2026-12-07T14:50:17.000Z",
           "summary": "Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown An Israeli court has approved a six-month administrative detention order against the Palestinian student activist Mahdi Tounsi, allowing him to remain…",
           "author": "William Christou"
-        },
-        {
-          "id": "626203c998919019",
-          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-          "published": "2026-12-07T01:05:11.000Z",
-          "summary": "Iran-backed militia have launched repeated attacks on the Gulf kingdom in recent weeks, shattering its image of security Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials sa…",
-          "author": "Guardian staff and agencies"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:52.596Z",
+      "fetched": "2026-12-08T00:58:12.653Z",
       "count": 30,
       "items": [
         {
@@ -632,6 +632,14 @@
           "author": "Saikou Jammeh"
         },
         {
+          "id": "14e585651f3ea943",
+          "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+          "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+          "published": "2026-12-08T00:52:05.000Z",
+          "summary": "An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.",
+          "author": "Genevieve Glatsky"
+        },
+        {
           "id": "3931a4c7e050d76f",
           "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
           "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
@@ -683,7 +691,7 @@
           "id": "c34b8584735fe058",
           "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
           "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-          "published": "2026-12-07T19:48:55.000Z",
+          "published": "2026-12-07T23:10:09.000Z",
           "summary": "Delcy Rodríguez, the interim president, said in an interview with The Times that the capture of President Nicolás Maduro was important in her country’s history.",
           "author": "Anatoly Kurmanaev and Tyler Pager"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-05T15:13:11.000Z",
           "summary": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
           "author": "Euan Ward"
-        },
-        {
-          "id": "2bff6c022d1c0738",
-          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "published": "2026-12-05T23:31:49.000Z",
-          "summary": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-          "author": "Michael Schwirtz and Adam Goldman"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:52.907Z",
+      "fetched": "2026-12-08T00:58:13.079Z",
       "count": 30,
       "items": [
         {
@@ -851,6 +851,14 @@
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03737-1 Mohammed Khallaf is part of Nature’s 10, a list of people who shaped science in 2026.",
           "author": "Jacob Smith"
+        },
+        {
+          "id": "88144246418f8586",
+          "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
+          "url": "https://www.nature.com/articles/d41586-026-03928-w",
+          "published": "2026-12-07T00:00:00.000Z",
+          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03928-w The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets and mapping the Universe to better understand dark matter.",
+          "author": "Jenna Ahart"
         },
         {
           "id": "034f1f0d2aab3848",
@@ -1003,14 +1011,6 @@
           "published": "2026-12-04T00:00:00.000Z",
           "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03989-x We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
           "author": "Benjamin Thompson"
-        },
-        {
-          "id": "f22385f75e0797d1",
-          "title": "A rare runaway pulsar hurtles away from home",
-          "url": "https://www.nature.com/articles/d41586-026-03915-1",
-          "published": "2026-12-04T00:00:00.000Z",
-          "summary": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
-          "author": ""
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:53.420Z",
+      "fetched": "2026-12-08T00:58:13.896Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:57.402Z",
+      "fetched": "2026-12-08T00:58:18.159Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:58.465Z",
+      "fetched": "2026-12-08T00:58:19.356Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:52:58.861Z",
+      "fetched": "2026-12-08T00:58:19.862Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:53:02.158Z",
+      "fetched": "2026-12-08T00:58:22.277Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-07T21:53:02.585Z",
+      "fetched": "2026-12-08T00:58:22.614Z",
       "count": 10,
       "items": [
         {
