@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T07:05:52.019Z",
+  "generated": "2026-12-08T10:02:49.853Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:41.804Z",
-      "count": 30,
+      "fetched": "2026-12-08T10:02:40.444Z",
+      "count": 25,
       "items": [
+        {
+          "id": "da7164be7378dbbf",
+          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T09:33:08.000Z",
+          "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+          "author": ""
+        },
         {
           "id": "8adb3b98489ce31b",
           "title": "Two years after Assad, optimism gives way to realism in Syria",
@@ -25,8 +33,16 @@
           "id": "d4812838691065dc",
           "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
           "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T03:23:34.000Z",
+          "published": "2026-12-08T08:04:14.000Z",
           "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+          "author": ""
+        },
+        {
+          "id": "9730d1e808819ad5",
+          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T01:09:29.000Z",
+          "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
           "author": ""
         },
         {
@@ -38,27 +54,75 @@
           "author": ""
         },
         {
-          "id": "4743dcc855cb3a9e",
-          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T13:10:26.000Z",
-          "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+          "id": "f2d0eed5067e3121",
+          "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T09:05:02.000Z",
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
           "author": ""
         },
         {
-          "id": "98f02fe37b00fab7",
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T21:16:30.000Z",
-          "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+          "id": "81591bb62e994b57",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T21:42:06.000Z",
+          "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
           "author": ""
         },
         {
-          "id": "bf1e1aa4b89350be",
+          "id": "8bc9dbb5c7978d44",
+          "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T08:09:19.000Z",
+          "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+          "author": ""
+        },
+        {
+          "id": "e696d222be080ad1",
+          "title": "Indigenous deaths in custody jump to record level in Australia",
+          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T02:28:45.000Z",
+          "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+          "author": ""
+        },
+        {
+          "id": "36eb9f594a912b79",
+          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T09:21:13.000Z",
+          "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+          "author": ""
+        },
+        {
+          "id": "6d6e9cdea4fb3af6",
+          "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T06:52:29.000Z",
+          "summary": "The incident comes days after the Australian firm said a database with the information of 14m customers was breached.",
+          "author": ""
+        },
+        {
+          "id": "a0ebd0619e342cd1",
           "title": "Belgian murderer swaps clothes with daughter to escape prison",
           "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T17:08:23.000Z",
           "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+          "author": ""
+        },
+        {
+          "id": "10853557d95c0b4b",
+          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T23:00:49.000Z",
+          "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+          "author": ""
+        },
+        {
+          "id": "881743636e93f455",
+          "title": "Snubs and surprises from this year's Golden Globe nominations",
+          "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T21:19:41.000Z",
+          "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
           "author": ""
         },
         {
@@ -67,142 +131,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T20:59:09.000Z",
           "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-          "author": ""
-        },
-        {
-          "id": "58de32340aea590a",
-          "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:28:46.000Z",
-          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-          "author": ""
-        },
-        {
-          "id": "c41b1856b1e1ad27",
-          "title": "Former South African football star found murdered in Johannesburg",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T17:16:57.000Z",
-          "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
-          "author": ""
-        },
-        {
-          "id": "ffb18cf3fd401446",
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T14:50:45.000Z",
-          "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-          "author": ""
-        },
-        {
-          "id": "59fd489828eea81c",
-          "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-          "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T13:43:25.000Z",
-          "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-          "author": ""
-        },
-        {
-          "id": "e05d8bac4aae120c",
-          "title": "One of last WW2 Navajo Code Talkers dies",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:16:10.000Z",
-          "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
-          "author": ""
-        },
-        {
-          "id": "5cefb1ec72e8a27e",
-          "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
-          "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:52:38.000Z",
-          "summary": "The defendant was accused of multiple crimes online, including coercing a 13-year-old to take his own life while live-streaming.",
-          "author": ""
-        },
-        {
-          "id": "d4765239c55d1b22",
-          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T10:47:52.000Z",
-          "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-          "author": ""
-        },
-        {
-          "id": "e81665b7de635aa2",
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T10:49:32.000Z",
-          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-          "author": ""
-        },
-        {
-          "id": "b11b2deec3be1bda",
-          "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:52:50.000Z",
-          "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-          "author": ""
-        },
-        {
-          "id": "a51e98f54eb8c76d",
-          "title": "New 23-hour-a-day Wall Street trading kicks off",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:56:44.000Z",
-          "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-          "author": ""
-        },
-        {
-          "id": "a637e3cb069c8e5c",
-          "title": "South Africa's ports face fresh disruption after cyber threat",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T08:37:10.000Z",
-          "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
-          "author": ""
-        },
-        {
-          "id": "ab79fc764d6e25e2",
-          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T16:45:42.000Z",
-          "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-          "author": ""
-        },
-        {
-          "id": "719a134122d44067",
-          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:11:22.000Z",
-          "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-          "author": ""
-        },
-        {
-          "id": "1d4e33fbb08e00bc",
-          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T17:18:09.000Z",
-          "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-          "author": ""
-        },
-        {
-          "id": "de692d466054af5e",
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T18:02:44.000Z",
-          "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-          "author": ""
-        },
-        {
-          "id": "12cc64eaa973e071",
-          "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-          "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T07:11:13.000Z",
-          "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
-          "author": ""
-        },
-        {
-          "id": "40d5568d79598c47",
-          "title": "Gambian president wins third term in tight election",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T18:53:33.000Z",
-          "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
           "author": ""
         },
         {
@@ -246,11 +174,43 @@
           "author": ""
         },
         {
+          "id": "e16284ee7c741206",
+          "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+          "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T08:53:27.000Z",
+          "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+          "author": ""
+        },
+        {
+          "id": "bd4536c7e7c053fb",
+          "title": "Israel is on the verge of a new government. What next?",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T19:41:02.000Z",
+          "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+          "author": ""
+        },
+        {
+          "id": "a9903c7758db0474",
+          "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+          "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T02:51:57.000Z",
+          "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
+          "author": ""
+        },
+        {
           "id": "3a4d0796e67fd967",
           "title": "What we know about New York subway killing of chef Liang Jie Cai",
           "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-07T20:04:54.000Z",
           "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+          "author": ""
+        },
+        {
+          "id": "12cc6443935d5805",
+          "title": "India wants to be a chip powerhouse. What's standing in its way?",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-07T00:28:13.000Z",
+          "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
           "author": ""
         }
       ]
@@ -263,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:42.146Z",
+      "fetched": "2026-12-08T10:02:40.733Z",
       "count": 30,
       "items": [
         {
@@ -387,20 +347,36 @@
           "author": "Donna Ferguson and agencies"
         },
         {
+          "id": "c6e69c446a4a6f5f",
+          "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "published": "2026-12-08T09:26:48.000Z",
+          "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email, free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bulloc…",
+          "author": "Patrick Commins and Luca Ittimani"
+        },
+        {
           "id": "20e30d2d305d1383",
-          "title": "Woolworths online shopping shut down after second cyber-attack",
+          "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
           "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-          "published": "2026-12-08T06:53:47.000Z",
-          "summary": "Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards Get our breaking news email, free app or daily news podcast Woolworths has shut down its online shopping services, with customers unable to acc…",
+          "published": "2026-12-08T08:38:37.000Z",
+          "summary": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email, free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the…",
           "author": "Cait Kelly"
         },
         {
-          "id": "c6e69c446a4a6f5f",
-          "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-          "published": "2026-12-08T06:48:59.000Z",
-          "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email, free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bulloc…",
-          "author": "Patrick Commins Economics editor"
+          "id": "3adf7de0727096c7",
+          "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+          "published": "2026-12-08T08:05:41.000Z",
+          "summary": "Beloved 36-metre jarrah tree may need to be felled if experts deem structural damage from chainsaw attack too extensive Get our breaking news email, free app or daily news podcast The life of the vandalised 500-year-old King Jarrah remains hanging in the balance as structural eng…",
+          "author": "Narelle Towie"
+        },
+        {
+          "id": "f4922d6b89fff14a",
+          "title": "Visits to BoM website halve since contentious redesign that cost $96.5m",
+          "url": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+          "published": "2026-12-08T07:44:51.000Z",
+          "summary": "Drop reflects people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Visits to the Bureau of Meteorology’s website h…",
+          "author": "Petra Stock"
         },
         {
           "id": "7ad16b626c165999",
@@ -411,20 +387,12 @@
           "author": "Kat Wong"
         },
         {
-          "id": "7f4dba5c1c3f4f2d",
-          "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
-          "published": "2026-12-08T04:59:41.000Z",
-          "summary": "Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching Listen to the podcast Alan Jones on Trial Get our breaking news email, free app or daily news podcast Alan Jones sponsored a yo…",
-          "author": "Amanda Meade"
-        },
-        {
-          "id": "55731e02a84d2c6e",
-          "title": "Jacinta Allan’s knowledge of CFMEU stand-off on Victorian worksite probed at Big Build royal commission",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb",
-          "published": "2026-12-08T04:32:39.000Z",
-          "summary": "Former premier’s staffer says the then transport minister was briefed on Sunbury level crossing removal where work was halted by union Get our breaking news email, free app or daily news podcast Future Victorian premier and then transport minister Jacinta Allan was briefed about …",
-          "author": "Australian Associated Press"
+          "id": "1977ce9d8163a4e9",
+          "title": "No decision in first round of voting in Saxony-Anhalt as Germany’s far-right AfD bids for state government – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "published": "2026-12-08T09:33:02.000Z",
+          "summary": "AfD’s Ulrich Siegmund narrowly misses required majority in first vote for new state premier Far-right AfD on verge of governing first German state as vote for premier looms Berlin correspondent As well as the protests taking place outside the parliament building in Magdeburg, the…",
+          "author": "Jakub Krupa"
         },
         {
           "id": "387fca8fb90f01ec",
@@ -457,14 +425,6 @@
           "published": "2026-12-07T18:30:23.000Z",
           "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter. Jessi…",
           "author": "Jennifer Rankin in Brussels"
-        },
-        {
-          "id": "5b0e5731cca303bc",
-          "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
-          "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
-          "published": "2026-12-07T17:33:27.000Z",
-          "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish …",
-          "author": "Agence France-Presse"
         },
         {
           "id": "626203c998919019",
@@ -516,9 +476,33 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:42.457Z",
+      "fetched": "2026-12-08T10:02:41.044Z",
       "count": 30,
       "items": [
+        {
+          "id": "71f4dee9c063a168",
+          "title": "Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+          "published": "2026-12-08T09:59:59.000Z",
+          "summary": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.",
+          "author": "The New York Times"
+        },
+        {
+          "id": "09eeb26cddbe7137",
+          "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+          "published": "2026-12-08T10:00:36.000Z",
+          "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+          "author": "Zia ur-Rehman"
+        },
+        {
+          "id": "ec815caf9c772a24",
+          "title": "Australian Arrested on Suspicion of Collecting Information for China",
+          "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+          "published": "2026-12-08T08:37:19.000Z",
+          "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+          "author": "Victoria Kim"
+        },
         {
           "id": "e944eb47d2e981dd",
           "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
@@ -528,12 +512,12 @@
           "author": "Aaron Boxerman"
         },
         {
-          "id": "5780e39beb46f86b",
-          "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-          "published": "2026-12-07T16:31:24.000Z",
-          "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
-          "author": "Aaron Boxerman"
+          "id": "d53f4c52e5e19484",
+          "title": "The Far Right Could Take Power in a German State Today: What to Know",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+          "published": "2026-12-08T05:01:07.000Z",
+          "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
+          "author": "Jim Tankersley"
         },
         {
           "id": "98d64e416e235440",
@@ -542,6 +526,14 @@
           "published": "2026-12-07T14:40:07.000Z",
           "summary": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.",
           "author": "Megan Specia"
+        },
+        {
+          "id": "5780e39beb46f86b",
+          "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+          "published": "2026-12-07T16:31:24.000Z",
+          "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+          "author": "Aaron Boxerman"
         },
         {
           "id": "3ad6473a714938f1",
@@ -600,52 +592,20 @@
           "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner"
         },
         {
-          "id": "099ee497d624a8a0",
-          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-          "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-          "published": "2026-12-06T23:09:18.000Z",
-          "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
-          "author": "Carlotta Gall"
+          "id": "9ed37339d683086c",
+          "title": "Who is Ulrich Siegmund?",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+          "published": "2026-12-08T08:29:38.000Z",
+          "summary": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
+          "author": "Christopher F. Schuetze"
         },
         {
-          "id": "0789f54baa6e075b",
-          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-          "published": "2026-12-06T23:01:33.000Z",
-          "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
-          "author": "Vivian Nereim"
-        },
-        {
-          "id": "8963ddb1293a8c69",
-          "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
-          "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-          "published": "2026-12-06T05:01:10.000Z",
-          "summary": "A bar in Stockholm that admits only older customers as an antidote to loneliness has grown so popular there are often lines out the door.",
-          "author": "Isabella Anderson"
-        },
-        {
-          "id": "23e64ba085f05f1b",
-          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
-          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
-          "published": "2026-12-06T21:15:58.000Z",
-          "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
-          "author": "Saikou Jammeh"
-        },
-        {
-          "id": "09eeb26cddbe7137",
-          "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-          "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-          "published": "2026-12-08T06:54:28.000Z",
-          "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
-          "author": "Zia ur-Rehman"
-        },
-        {
-          "id": "d53f4c52e5e19484",
-          "title": "The Far Right Could Take Power in a German State Today: What to Know",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-          "published": "2026-12-08T05:01:07.000Z",
-          "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
-          "author": "Jim Tankersley"
+          "id": "72cfd86b3d9e754f",
+          "title": "Here’s the latest.",
+          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
+          "published": "2026-12-08T09:50:57.000Z",
+          "summary": "",
+          "author": "Jim Tankersley, Christopher F. Schuetze and Tatiana Firsova"
         },
         {
           "id": "05670c738d071ae4",
@@ -654,14 +614,6 @@
           "published": "2026-12-08T05:00:00.000Z",
           "summary": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
           "author": "Jiawei Wang, Caroline Kim and Rafaela Balster"
-        },
-        {
-          "id": "ec815caf9c772a24",
-          "title": "Australian Arrested on Suspicion of Collecting Information for China",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-          "published": "2026-12-08T04:44:52.000Z",
-          "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
-          "author": "Victoria Kim"
         },
         {
           "id": "6d331191af96f52a",
@@ -736,6 +688,22 @@
           "author": "Anatoly Kurmanaev and Tyler Pager"
         },
         {
+          "id": "099ee497d624a8a0",
+          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+          "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+          "published": "2026-12-06T23:09:18.000Z",
+          "summary": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+          "author": "Carlotta Gall"
+        },
+        {
+          "id": "0789f54baa6e075b",
+          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+          "published": "2026-12-06T23:01:33.000Z",
+          "summary": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+          "author": "Vivian Nereim"
+        },
+        {
           "id": "37398b35e9356dfb",
           "title": "Breaking Ukraine’s Will",
           "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
@@ -744,20 +712,12 @@
           "author": "Katrin Bennhold"
         },
         {
-          "id": "118a1ff5b89b5f64",
-          "title": "5 Things to Know About Gadi Eisenkot",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
-          "published": "2026-12-07T11:28:14.000Z",
-          "summary": "The center-right former military chief of staff differs sharply from Prime Minister Benjamin Netanyahu, whom he is striving to replace.",
-          "author": "David M. Halbfinger"
-        },
-        {
-          "id": "3d2355ce2dbbf32e",
-          "title": "Here’s the latest.",
-          "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-          "published": "2026-12-06T21:06:36.000Z",
-          "summary": "",
-          "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner"
+          "id": "23e64ba085f05f1b",
+          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+          "published": "2026-12-06T21:15:58.000Z",
+          "summary": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.",
+          "author": "Saikou Jammeh"
         }
       ]
     },
@@ -769,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:42.833Z",
+      "fetched": "2026-12-08T10:02:41.334Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:43.308Z",
+      "fetched": "2026-12-08T10:02:42.181Z",
       "count": 15,
       "items": [
         {
@@ -1046,7 +1006,7 @@
           "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
           "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
           "published": "2026-12-04T10:00:00.000Z",
-          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost nine in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early …",
+          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost 9 in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early det…",
           "author": "Craig Brierley"
         },
         {
@@ -1155,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:47.131Z",
+      "fetched": "2026-12-08T10:02:45.157Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:48.333Z",
+      "fetched": "2026-12-08T10:02:46.967Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:48.732Z",
+      "fetched": "2026-12-08T10:02:47.317Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:51.412Z",
+      "fetched": "2026-12-08T10:02:49.312Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-08T07:05:51.770Z",
+      "fetched": "2026-12-08T10:02:49.604Z",
       "count": 10,
       "items": [
         {
