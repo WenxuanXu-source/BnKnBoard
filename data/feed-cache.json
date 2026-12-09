@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T10:39:58.841Z",
+  "generated": "2026-12-09T13:22:58.884Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:47.105Z",
+      "fetched": "2026-12-09T13:22:45.766Z",
       "count": 30,
       "items": [
         {
           "id": "20623820a42f42fe",
           "title": "Iran in public shutdown over flu outbreak and gas shortages",
           "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T07:55:55.000Z",
+          "published": "2026-12-09T12:49:43.000Z",
           "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
           "author": ""
         },
@@ -30,11 +30,19 @@
           "author": ""
         },
         {
-          "id": "79e366aa5177469a",
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T17:47:05.000Z",
-          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "id": "d5c970529f5a1dc8",
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T10:23:58.000Z",
+          "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+          "author": ""
+        },
+        {
+          "id": "e4ac1f1007b47385",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T13:08:04.000Z",
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
           "author": ""
         },
         {
@@ -62,11 +70,27 @@
           "author": ""
         },
         {
+          "id": "fe16b823b8839a45",
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T11:01:36.000Z",
+          "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+          "author": ""
+        },
+        {
           "id": "7deb3a881796b83a",
           "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
           "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T19:15:56.000Z",
           "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "author": ""
+        },
+        {
+          "id": "b1ca389ea6293b45",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T17:47:05.000Z",
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
           "author": ""
         },
         {
@@ -228,30 +252,6 @@
           "published": "2026-12-08T02:05:35.000Z",
           "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
           "author": ""
-        },
-        {
-          "id": "a03f58371d240da3",
-          "title": "What AOC's Senate run could mean for her political future",
-          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T21:24:03.000Z",
-          "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-          "author": ""
-        },
-        {
-          "id": "0c0b4f6185dbf8d2",
-          "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-          "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T22:09:55.000Z",
-          "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-          "author": ""
-        },
-        {
-          "id": "e16284ee7c741206",
-          "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-          "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T08:53:27.000Z",
-          "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-          "author": ""
         }
       ]
     },
@@ -263,9 +263,25 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:47.492Z",
+      "fetched": "2026-12-09T13:22:46.087Z",
       "count": 30,
       "items": [
+        {
+          "id": "87f532b541fb24ba",
+          "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
+          "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+          "published": "2026-12-09T11:00:38.000Z",
+          "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center. Harvard University has for years been warned by experts tha…",
+          "author": "Michela Wrong in London and James Okong’o in Nairobi"
+        },
+        {
+          "id": "7426187a7d7473d8",
+          "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+          "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+          "published": "2026-12-09T11:00:37.000Z",
+          "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in th…",
+          "author": "Tracy McVeigh"
+        },
         {
           "id": "b6515bd50889f0f0",
           "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
@@ -289,22 +305,6 @@
           "published": "2026-12-08T05:00:51.000Z",
           "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah gov…",
           "author": "A reporter in southern Yemen and William Christou in Beirut"
-        },
-        {
-          "id": "4a68d6bcd9295ad4",
-          "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-          "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-          "published": "2026-12-04T07:00:39.000Z",
-          "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife tr…",
-          "author": "Peter Muiruri in Nairobi"
-        },
-        {
-          "id": "95529749bbdda10e",
-          "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-          "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-          "published": "2026-12-03T16:13:15.000Z",
-          "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage…",
-          "author": "Eromo Egbejule in Abidjan"
         },
         {
           "id": "378781ca60a168c9",
@@ -404,11 +404,11 @@
         },
         {
           "id": "275415ebcd8d14af",
-          "title": "NAB internet banking partially restored after customers locked out of online accounts",
+          "title": "NAB internet banking access being restored after customers locked out of online accounts",
           "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
           "published": "2026-12-09T07:13:24.000Z",
-          "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email, free app or daily news podcast National Australia Bank (NAB) online banking services appear to have been at least partially res…",
-          "author": "Achol Arok"
+          "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email, free app or daily news podcast National Australia Bank (NAB) online banking and app services are being gradually restored after…",
+          "author": "Achol Arok and Josh Taylor"
         },
         {
           "id": "3443b09b54303a43",
@@ -430,9 +430,9 @@
           "id": "a1d7a1ebf86f5723",
           "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-          "published": "2026-12-09T10:08:26.000Z",
-          "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat Jennifer Rankin in Brussels and Chris Stein in Washington Back to Ukraine, president Zelenskyy has also urged the US…",
-          "author": "Jakub Krupa"
+          "published": "2026-12-09T13:04:01.000Z",
+          "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, whic…",
+          "author": "Taz Ali (now) and Jakub Krupa (earlier)"
         },
         {
           "id": "79d68f10280972cb",
@@ -468,11 +468,19 @@
         },
         {
           "id": "c64baff9a8d6e4f0",
-          "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
+          "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
           "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-          "published": "2026-12-09T08:59:19.000Z",
-          "summary": "Despite being a main gas producer officials have warned of natural gas shortfalls in sanctions-hit Iran Government offices and public facilities were closed across Iran on Wednesday after authorities declared a public holiday to conserve fuel amid energy shortages exacerbated by …",
-          "author": "AFP"
+          "published": "2026-12-09T12:32:30.000Z",
+          "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that…",
+          "author": "Patrick Wintour Diplomatic editor"
+        },
+        {
+          "id": "972db9278eac4aff",
+          "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+          "published": "2026-12-09T11:45:11.000Z",
+          "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live – latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industri…",
+          "author": "Dan Milmo Global technology editor"
         },
         {
           "id": "9d5e46ea9fe112ed",
@@ -497,14 +505,6 @@
           "published": "2026-12-08T17:51:35.000Z",
           "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyahu to back an opposition coalition led by Gadi Eisenkot, clea…",
           "author": "Emma Graham-Harrison Chief Middle East correspondent"
-        },
-        {
-          "id": "626203c998919019",
-          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-          "published": "2026-12-08T02:59:17.000Z",
-          "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials sai…",
-          "author": "Guardian staff and agencies"
         }
       ]
     },
@@ -516,24 +516,48 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:47.806Z",
+      "fetched": "2026-12-09T13:22:46.425Z",
       "count": 30,
       "items": [
+        {
+          "id": "f0602347ba0ef8d8",
+          "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+          "published": "2026-12-09T11:47:25.000Z",
+          "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
+          "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman"
+        },
+        {
+          "id": "9991e2d853389d7c",
+          "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "published": "2026-12-09T10:09:29.000Z",
+          "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+          "author": "Jim Tankersley"
+        },
         {
           "id": "1c64d94894a97305",
           "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
           "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-          "published": "2026-12-09T09:47:27.000Z",
+          "published": "2026-12-09T12:17:18.000Z",
           "summary": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
           "author": "Michael D. Shear, Jim Tankersley and Jeanna Smialek"
         },
         {
-          "id": "b919db727ff63f23",
-          "title": "Kenyan High Court Voids Health Deal With U.S.",
-          "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
-          "published": "2026-12-08T22:09:15.000Z",
-          "summary": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
-          "author": "Matthew Mpoke Bigg"
+          "id": "9e2701a9796a47c6",
+          "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+          "published": "2026-12-09T11:22:54.000Z",
+          "summary": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "2b42af705f2df2cf",
+          "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+          "published": "2026-12-09T11:45:43.000Z",
+          "summary": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
+          "author": "Abdi Latif Dahir"
         },
         {
           "id": "aa81be4b89681d0c",
@@ -544,6 +568,14 @@
           "author": "Tiffany May"
         },
         {
+          "id": "e86b6e279ee2d19b",
+          "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+          "published": "2026-12-09T12:11:26.000Z",
+          "summary": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
+          "author": "Yeganeh Torbati and Sanam Mahoozi"
+        },
+        {
           "id": "38a6589ebb1b9e6c",
           "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
@@ -552,28 +584,20 @@
           "author": "Keith Bradsher and Andrew Higgins"
         },
         {
-          "id": "2d9cdeb86d59ae4a",
-          "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-          "published": "2026-12-08T19:04:59.000Z",
-          "summary": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
-          "author": "David M. Halbfinger and Isabel Kershner"
-        },
-        {
-          "id": "3374ad839326491d",
-          "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-          "published": "2026-12-08T19:36:07.000Z",
-          "summary": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
-          "author": "David Pierson and Berry Wang"
-        },
-        {
           "id": "540aca043a2c0ff5",
           "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
           "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-          "published": "2026-12-09T09:04:33.000Z",
+          "published": "2026-12-09T11:46:56.000Z",
           "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
           "author": "Zane Irwin and Vivian Nereim"
+        },
+        {
+          "id": "b919db727ff63f23",
+          "title": "Kenyan High Court Voids Health Deal With U.S.",
+          "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+          "published": "2026-12-08T22:09:15.000Z",
+          "summary": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+          "author": "Matthew Mpoke Bigg"
         },
         {
           "id": "4a53cc210597446b",
@@ -600,14 +624,6 @@
           "author": "Zia ur-Rehman"
         },
         {
-          "id": "e944eb47d2e981dd",
-          "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-          "published": "2026-12-07T16:01:51.000Z",
-          "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.",
-          "author": "Aaron Boxerman"
-        },
-        {
           "id": "d53f4c52e5e19484",
           "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
@@ -616,44 +632,12 @@
           "author": "Jim Tankersley"
         },
         {
-          "id": "98d64e416e235440",
-          "title": "The Hottest Destination Wedding of 2027: Stonehenge",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-          "published": "2026-12-07T14:40:07.000Z",
-          "summary": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.",
-          "author": "Megan Specia"
-        },
-        {
-          "id": "5780e39beb46f86b",
-          "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-          "published": "2026-12-07T16:31:24.000Z",
-          "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "9e2701a9796a47c6",
-          "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-          "published": "2026-12-09T10:34:33.000Z",
-          "summary": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
-          "author": "David M. Halbfinger"
-        },
-        {
           "id": "ad937307b7cd15ba",
           "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
           "url": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
           "published": "2026-12-09T10:05:18.000Z",
           "summary": "More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.",
           "author": "Mark Colley"
-        },
-        {
-          "id": "9991e2d853389d7c",
-          "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
-          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-          "published": "2026-12-09T10:09:29.000Z",
-          "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
-          "author": "Jim Tankersley"
         },
         {
           "id": "1191435b1894625b",
@@ -688,10 +672,10 @@
           "author": "Ana Ley, Luis Ferré-Sadurní, Todd Heisler and Lexi Parra"
         },
         {
-          "id": "0838e82054b5fa17",
+          "id": "334e961eb63a6f33",
           "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
-          "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
-          "published": "2026-12-09T03:01:38.000Z",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
+          "published": "2026-12-09T11:42:49.000Z",
           "summary": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
           "author": "Adam Nossiter"
         },
@@ -718,6 +702,22 @@
           "published": "2026-12-08T16:04:26.000Z",
           "summary": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.",
           "author": "Aaron Boxerman, Nour Idriss, Jon Hazell, Leila Medina, Rebecca Suner, Joey Sendaydiego and Rafaela Balster"
+        },
+        {
+          "id": "2d9cdeb86d59ae4a",
+          "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+          "published": "2026-12-08T19:04:59.000Z",
+          "summary": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+          "author": "David M. Halbfinger and Isabel Kershner"
+        },
+        {
+          "id": "3374ad839326491d",
+          "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+          "published": "2026-12-08T19:36:07.000Z",
+          "summary": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+          "author": "David Pierson and Berry Wang"
         },
         {
           "id": "56df87dc4da38478",
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:48.178Z",
+      "fetched": "2026-12-09T13:22:46.846Z",
       "count": 30,
       "items": [
         {
@@ -875,6 +875,14 @@
           "published": "2026-12-08T00:00:00.000Z",
           "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03965-5 Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.",
           "author": "Fabian Moser"
+        },
+        {
+          "id": "eb80f87f4c6d76b7",
+          "title": "Daily briefing: Meet the people who shaped science in 2026",
+          "url": "https://www.nature.com/articles/d41586-026-04027-6",
+          "published": "2026-12-08T00:00:00.000Z",
+          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04027-6 Nature’s 10 celebrates the individuals who informed and inspired us this year. Plus, the first images from the Nancy Grace Roman Space Telescope and how to advance universal health coverage in the poorest …",
+          "author": "Flora Graham"
         },
         {
           "id": "3c253141b8b8d947",
@@ -1003,14 +1011,6 @@
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03928-w The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets and mapping the Universe to better understand dark matter.",
           "author": "Jenna Ahart"
-        },
-        {
-          "id": "034f1f0d2aab3848",
-          "title": "This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt",
-          "url": "https://www.nature.com/articles/d41586-026-03732-6",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03732-6 Yanping Huang is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "Mohana Basu"
         }
       ]
     },
@@ -1022,9 +1022,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:48.774Z",
+      "fetched": "2026-12-09T13:22:47.422Z",
       "count": 15,
       "items": [
+        {
+          "id": "143dc5ea697a82e9",
+          "title": "Update from Nazir Afzal OBE on part one of independent review following the death of Professor Jason Arday",
+          "url": "https://www.cam.ac.uk/news/update-from-nazir-afzal-obe-on-part-one-of-independent-review-following-the-death-of-professor-jason",
+          "published": "2026-12-09T12:00:59.000Z",
+          "summary": "\"Hello, my name is Nazir Afzal. I wanted to take this opportunity to update everybody on my Independent Review into Cambridge University, following the tragic death of Professor Jason Arday. As you may know, I'm leading Part One, which looks at the support, the interventions, and…",
+          "author": "Anonymous"
+        },
         {
           "id": "d78aa9c7c57518a3",
           "title": "AI in 2027: expert analysis from Professor Neil Lawrence",
@@ -1136,14 +1144,6 @@
           "published": "2026-11-24T00:01:00.000Z",
           "summary": "Researchers at the University of Cambridge found one in five primary cancers and one in four metastatic cancers contained changes to their DNA associated with targeted therapies already approved for use in at least one cancer type – but many of these changes occur in cancers wher…",
           "author": "Craig Brierley"
-        },
-        {
-          "id": "42c0a7eaea2b8d99",
-          "title": "Cambridge co-leading world’s largest trial to use AI to help detect breast cancers earlier",
-          "url": "https://www.cam.ac.uk/research/news/cambridge-co-leading-worlds-largest-trial-to-use-ai-to-help-detect-breast-cancers-earlier",
-          "published": "2026-11-23T08:24:11.000Z",
-          "summary": "The £10 million NIHR-funded trial is the largest in the world to use an artificial intelligence-assisted tool in breast cancer screening. Cambridgeshire is the first location to launch the trial, which will soon be running at 30 breast screening sites across the UK. All women age…",
-          "author": "Craig Brierley"
         }
       ]
     },
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:53.909Z",
+      "fetched": "2026-12-09T13:22:53.607Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:55.272Z",
+      "fetched": "2026-12-09T13:22:54.694Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:55.645Z",
+      "fetched": "2026-12-09T13:22:55.196Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:58.277Z",
+      "fetched": "2026-12-09T13:22:58.266Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T10:39:58.590Z",
+      "fetched": "2026-12-09T13:22:58.633Z",
       "count": 10,
       "items": [
         {
