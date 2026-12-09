@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T13:22:58.884Z",
+  "generated": "2026-12-09T16:38:09.318Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:45.766Z",
+      "fetched": "2026-12-09T16:37:56.709Z",
       "count": 30,
       "items": [
+        {
+          "id": "3af9c95fe40f3dc1",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T15:39:22.000Z",
+          "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "author": ""
+        },
         {
           "id": "20623820a42f42fe",
           "title": "Iran in public shutdown over flu outbreak and gas shortages",
           "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-09T12:49:43.000Z",
           "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "author": ""
+        },
+        {
+          "id": "335eb50118613755",
+          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T15:45:58.000Z",
+          "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
           "author": ""
         },
         {
@@ -33,8 +49,8 @@
           "id": "d5c970529f5a1dc8",
           "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
           "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T10:23:58.000Z",
-          "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+          "published": "2026-12-09T14:14:29.000Z",
+          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
           "author": ""
         },
         {
@@ -46,35 +62,19 @@
           "author": ""
         },
         {
-          "id": "2ebade050fe65ff4",
-          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T05:54:58.000Z",
-          "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-          "author": ""
-        },
-        {
-          "id": "da7164be7378dbbf",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T16:56:50.000Z",
-          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-          "author": ""
-        },
-        {
-          "id": "43fabd5322b9a29a",
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T18:58:15.000Z",
-          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-          "author": ""
-        },
-        {
           "id": "fe16b823b8839a45",
           "title": "TikTok first company to be fined under Australia's social media ban",
           "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-09T11:01:36.000Z",
           "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+          "author": ""
+        },
+        {
+          "id": "7b4ee22b4eee0d89",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T18:58:15.000Z",
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
           "author": ""
         },
         {
@@ -222,11 +222,19 @@
           "author": ""
         },
         {
-          "id": "721d5663c942ea1b",
-          "title": "White House uses $300m in settlement funds for Trump's DC projects",
-          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T20:59:09.000Z",
-          "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+          "id": "9b2338303aaa9357",
+          "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+          "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T13:41:24.000Z",
+          "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+          "author": ""
+        },
+        {
+          "id": "414a6d8fc0baa0e5",
+          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T05:54:58.000Z",
+          "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
           "author": ""
         },
         {
@@ -238,19 +246,11 @@
           "author": ""
         },
         {
-          "id": "4097196e40f675a3",
-          "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-          "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T16:34:44.000Z",
-          "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
-          "author": ""
-        },
-        {
-          "id": "ec2cac7c226c7341",
-          "title": "Moment French billionaire is slapped in the face as he arrives at court",
-          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T02:05:35.000Z",
-          "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+          "id": "a03f58371d240da3",
+          "title": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T21:24:03.000Z",
+          "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
           "author": ""
         }
       ]
@@ -263,15 +263,23 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:46.087Z",
+      "fetched": "2026-12-09T16:37:57.147Z",
       "count": 30,
       "items": [
         {
+          "id": "fd46cf35ac46a088",
+          "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
+          "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+          "published": "2026-12-09T16:00:02.000Z",
+          "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery…",
+          "author": "Nicola Davis Science correspondent"
+        },
+        {
           "id": "87f532b541fb24ba",
-          "title": "Harvard says manager accused of producing ‘propaganda’ for rebel group no longer at university",
+          "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
           "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
           "published": "2026-12-09T11:00:38.000Z",
-          "summary": "Human rights experts raised alarms over Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo This story was supported by the Pulitzer Center. Harvard University has for years been warned by experts tha…",
+          "summary": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center. Harvard University has for years…",
           "author": "Michela Wrong in London and James Okong’o in Nairobi"
         },
         {
@@ -297,14 +305,6 @@
           "published": "2026-12-08T12:40:52.000Z",
           "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplech…",
           "author": "Rachel Savage in Johannesburg and Sean Ingle"
-        },
-        {
-          "id": "79e2555b64408f69",
-          "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-          "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-          "published": "2026-12-08T05:00:51.000Z",
-          "summary": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah gov…",
-          "author": "A reporter in southern Yemen and William Christou in Beirut"
         },
         {
           "id": "378781ca60a168c9",
@@ -387,6 +387,14 @@
           "author": "Raphael Rashid in Seoul"
         },
         {
+          "id": "ef5d4761e55ab532",
+          "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+          "published": "2026-12-09T14:01:40.000Z",
+          "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nomina…",
+          "author": "Emma Joyce"
+        },
+        {
           "id": "9f47d1eed528771c",
           "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
           "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
@@ -419,52 +427,44 @@
           "author": "Nick Visser and Josh Taylor"
         },
         {
-          "id": "c1dece11a9c020e4",
-          "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026",
-          "published": "2026-12-09T05:37:43.000Z",
-          "summary": "Tech giant’s annual round-up paints a picture of a sports-mad nation with a thing for news – and rooftop restaurants with a view Get our breaking news email, free app or daily news podcast From international wars to Grand Theft Auto VI to niche browser games, Australians’ 2026 Go…",
-          "author": "Achol Arok"
-        },
-        {
           "id": "a1d7a1ebf86f5723",
-          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-          "published": "2026-12-09T13:04:01.000Z",
-          "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, whic…",
-          "author": "Taz Ali (now) and Jakub Krupa (earlier)"
+          "published": "2026-12-09T16:13:56.000Z",
+          "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europ…",
+          "author": "Jakub Krupa (now and earlier) and Taz Ali (earlier)"
         },
         {
-          "id": "79d68f10280972cb",
-          "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
-          "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-          "published": "2026-12-09T06:00:02.000Z",
-          "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minis…",
-          "author": "Ajit Niranjan Europe environment correspondent"
+          "id": "f1fbd07792234d86",
+          "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
+          "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
+          "published": "2026-12-09T15:35:10.000Z",
+          "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting voters who felt the…",
+          "author": "Ben Quinn Political correspondent"
         },
         {
-          "id": "27fde88211bb9a45",
-          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
-          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
-          "published": "2026-12-08T20:24:44.000Z",
-          "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out The Ukrainian president, Volodymyr Zelenskyy, has urged the US not to withdraw its troops from Europe, arguing that they are a deterrent against further…",
-          "author": "Jennifer Rankin in Brussels and Chris Stein in Washington"
+          "id": "f21c8727bef02623",
+          "title": "​The AfD’s victory in Germany has sent shockwaves across the continent",
+          "url": "https://www.theguardian.com/world/2026/dec/09/the-afds-victory-in-germany-has-sent-shockwaves-across-the-continent",
+          "published": "2026-12-09T15:30:42.000Z",
+          "summary": "​The election of Germany’s first far-right state premier since the second world war has repercussions far beyond its borders • Don’t get This Is Europe delivered to your inbox? Sign up here In April 1932, Germany elected its first Nazi-led state government after a breakthrough in…",
+          "author": "Katherine Butler, associate editor, Europe"
         },
         {
-          "id": "c0f3e78c14235e5b",
-          "title": "Rome opens ruins of gladiator training school to the public after €3.5m restoration",
-          "url": "https://www.theguardian.com/world/2026/dec/08/rome-opens-ancient-gladiator-training-school-public-restoration-ludus-magnus",
-          "published": "2026-12-08T16:56:29.000Z",
-          "summary": "Visitors can explore ruins of Ludus Magnus, where fighters trained before entering nearby Colosseum Visitors to Rome will be able to explore where ancient gladiators prepared for battle after the remains of a training school near the Colosseum opened fully to the public after res…",
+          "id": "4e3e2a81e911df84",
+          "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+          "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+          "published": "2026-12-09T14:30:21.000Z",
+          "summary": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies Business live – latest updates The European Commission has revealed a set of rapid-action measures to protect the bloc in a trade war, including a “kill switch” to …",
+          "author": "Jennifer Rankin in Brussels"
+        },
+        {
+          "id": "74799405f648c81f",
+          "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+          "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+          "published": "2026-12-09T13:56:16.000Z",
+          "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. Th…",
           "author": "Angela Giuffrida in Rome"
-        },
-        {
-          "id": "1977ce9d8163a4e9",
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-          "published": "2026-12-08T16:27:37.000Z",
-          "summary": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt Far-right politician elected as German state premier for first time since 1945 Berlin correspondent As well as the protests taking place outside the parliament …",
-          "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
         },
         {
           "id": "c64baff9a8d6e4f0",
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:46.425Z",
+      "fetched": "2026-12-09T16:37:57.627Z",
       "count": 30,
       "items": [
         {
           "id": "f0602347ba0ef8d8",
           "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-          "published": "2026-12-09T11:47:25.000Z",
+          "published": "2026-12-09T11:47:26.000Z",
           "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
           "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman"
         },
@@ -547,9 +547,25 @@
           "id": "9e2701a9796a47c6",
           "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-          "published": "2026-12-09T11:22:54.000Z",
-          "summary": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
+          "published": "2026-12-09T13:38:03.000Z",
+          "summary": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
           "author": "David M. Halbfinger"
+        },
+        {
+          "id": "e7f39cd4e88d6a2a",
+          "title": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+          "published": "2026-12-09T15:45:06.000Z",
+          "summary": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
+          "author": "Ivan Nechepurenko"
+        },
+        {
+          "id": "5893a849c2449b73",
+          "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+          "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+          "published": "2026-12-09T14:54:21.000Z",
+          "summary": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
+          "author": "Zia ur-Rehman"
         },
         {
           "id": "2b42af705f2df2cf",
@@ -563,7 +579,7 @@
           "id": "aa81be4b89681d0c",
           "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
           "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-          "published": "2026-12-09T08:11:57.000Z",
+          "published": "2026-12-09T08:11:58.000Z",
           "summary": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
           "author": "Tiffany May"
         },
@@ -571,7 +587,7 @@
           "id": "e86b6e279ee2d19b",
           "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-          "published": "2026-12-09T12:11:26.000Z",
+          "published": "2026-12-09T12:11:27.000Z",
           "summary": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
           "author": "Yeganeh Torbati and Sanam Mahoozi"
         },
@@ -587,7 +603,7 @@
           "id": "540aca043a2c0ff5",
           "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
           "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-          "published": "2026-12-09T11:46:56.000Z",
+          "published": "2026-12-09T15:40:42.000Z",
           "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
           "author": "Zane Irwin and Vivian Nereim"
         },
@@ -616,20 +632,20 @@
           "author": "Muktita Suhartono"
         },
         {
-          "id": "09eeb26cddbe7137",
-          "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-          "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-          "published": "2026-12-08T11:24:12.000Z",
-          "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
-          "author": "Zia ur-Rehman"
+          "id": "cb19687d563d4fad",
+          "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
+          "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
+          "published": "2026-12-09T16:00:05.000Z",
+          "summary": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
+          "author": "Franz Lidz"
         },
         {
-          "id": "d53f4c52e5e19484",
-          "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-          "published": "2026-12-08T16:11:22.000Z",
-          "summary": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era.",
-          "author": "Jim Tankersley"
+          "id": "658cedba021aa857",
+          "title": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
+          "url": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
+          "published": "2026-12-09T15:56:47.000Z",
+          "summary": "The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.",
+          "author": "Genevieve Glatsky"
         },
         {
           "id": "ad937307b7cd15ba",
@@ -683,7 +699,7 @@
           "id": "dbed22003dc8d3f1",
           "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
           "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "published": "2026-12-08T22:41:31.000Z",
+          "published": "2026-12-09T13:54:25.000Z",
           "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
           "author": "Devlin Barrett"
         },
@@ -742,22 +758,6 @@
           "published": "2026-12-08T08:29:38.000Z",
           "summary": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
           "author": "Christopher F. Schuetze"
-        },
-        {
-          "id": "72cfd86b3d9e754f",
-          "title": "Here’s the latest.",
-          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-          "published": "2026-12-08T13:40:50.000Z",
-          "summary": "",
-          "author": "Jim Tankersley, Christopher F. Schuetze and Tatiana Firsova"
-        },
-        {
-          "id": "05670c738d071ae4",
-          "title": "How A.I. Is Transforming Schools in China",
-          "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
-          "published": "2026-12-08T11:26:16.000Z",
-          "summary": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
-          "author": "Jiawei Wang, Caroline Kim and Rafaela Balster"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:46.846Z",
+      "fetched": "2026-12-09T16:37:58.003Z",
       "count": 30,
       "items": [
         {
@@ -781,6 +781,94 @@
           "author": "Katherine Bourzac"
         },
         {
+          "id": "2fcfe743b78ec063",
+          "title": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+          "url": "https://www.nature.com/articles/d41586-026-03918-y",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-y Although most new medicines developed last year came from North America, China is catching up.",
+          "author": "Mohana Basu"
+        },
+        {
+          "id": "1ae31e0ab4670c20",
+          "title": "Humanoid robots have achieved a surgical first — what comes next?",
+          "url": "https://www.nature.com/articles/d41586-026-03786-6",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03786-6 With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.",
+          "author": "Virginia Gewin"
+        },
+        {
+          "id": "530ccf3cc1809ffb",
+          "title": "Ancient DNA traces the origins of European dog breeds",
+          "url": "https://www.nature.com/articles/d41586-026-03619-6",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03619-6 An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds.",
+          "author": "Nancy Bird"
+        },
+        {
+          "id": "1b32a1b72f191b01",
+          "title": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
+          "url": "https://www.nature.com/articles/d41586-026-03956-6",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03956-6 Educators are testing ways to upskill students as new technology rattles the job market.",
+          "author": "Laurie Udesky"
+        },
+        {
+          "id": "3737d9be22c19460",
+          "title": "Global warming will weaken ocean currents — could this make Europe colder?",
+          "url": "https://www.nature.com/articles/d41586-026-03617-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
+          "author": "Oliver Mehling"
+        },
+        {
+          "id": "2140701701896906",
+          "title": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
+          "url": "https://www.nature.com/articles/d41586-026-04004-z",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04004-z A newfound enzyme snips open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.",
+          "author": "Max Kozlov"
+        },
+        {
+          "id": "137747586b301ce1",
+          "title": "Breakthrough in self-assembly process could usher in next-generation displays",
+          "url": "https://www.nature.com/articles/d41586-026-03688-7",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03688-7 The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
+          "author": "Massimo Mastrangeli"
+        },
+        {
+          "id": "5c4db9ef403b3e43",
+          "title": "Quantum-photonic circuits made at chip size by combining materials",
+          "url": "https://www.nature.com/articles/d41586-026-03933-z",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03933-z Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these building blocks could pro…",
+          "author": ""
+        },
+        {
+          "id": "69408a8c0ebe392f",
+          "title": "The Patch Man",
+          "url": "https://www.nature.com/articles/d41586-026-03528-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03528-8 No escape?",
+          "author": "Andrew Spielberg"
+        },
+        {
+          "id": "e9377167e6d88937",
+          "title": "Elephant carcass sheds light on early human tool-making and diet",
+          "url": "https://www.nature.com/articles/d41586-026-03698-5",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03698-5 A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large animals in landscapes they shared with carnivores and other competitors. The discovery provides …",
+          "author": ""
+        },
+        {
+          "id": "a39142fddbf8d7a9",
+          "title": "Why some scientists leave the lab for finance",
+          "url": "https://www.nature.com/articles/d41586-026-03460-x",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03460-x Three people who made the move explain the benefits of a career change and how their scientific training carried over.",
+          "author": "Oscar Allan"
+        },
+        {
           "id": "b6ec1c29c0cd5d23",
           "title": "AI’s water use is colossal — scientists are now revealing just how big",
           "url": "https://www.nature.com/articles/d41586-026-04017-8",
@@ -789,228 +877,140 @@
           "author": "Miryam Naddaf"
         },
         {
-          "id": "c982191bad92cebf",
-          "title": "Festive wishes from Nature",
-          "url": "https://www.nature.com/articles/d41586-026-03727-3",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03727-3 A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.",
-          "author": ""
+          "id": "eda3f6925928d748",
+          "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+          "url": "https://www.nature.com/articles/s41586-026-11364-z",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11364-z A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.",
+          "author": "Tao Wang"
         },
         {
-          "id": "8b325f80b4a345ba",
-          "title": "Research careers should extend beyond university walls",
-          "url": "https://www.nature.com/articles/d41586-026-04008-9",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04008-9 Research careers should extend beyond university walls",
-          "author": "Muhammed Burak Yücel"
+          "id": "af56c10eb557306f",
+          "title": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+          "url": "https://www.nature.com/articles/s41586-026-11383-w",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11383-w A palaeogenomic analysis of 51 ancient dog genomes uncovers the genetic history leading to modern dog breeds in Europe, and reveals that some were already well established hundreds of years before the bree…",
+          "author": "Laura Botigué"
         },
         {
-          "id": "0a3fa7d8592bfa99",
-          "title": "We should plan for the possibility of AI suffering",
-          "url": "https://www.nature.com/articles/d41586-026-04006-x",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering",
-          "author": "Morten Overgaard"
+          "id": "0a1450278c0be533",
+          "title": "Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity",
+          "url": "https://www.nature.com/articles/s41586-026-11404-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11404-8 Multiplexed CRISPR screens of paralogue gene pairs identify the E3 ubiquitin ligases RNF19A and RNF19B as functionally redundant tumour suppressors of antitumour immunity.",
+          "author": "Aiping Jiang"
         },
         {
-          "id": "c9a5a0fd885129e0",
-          "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
-          "url": "https://www.nature.com/articles/d41586-026-03923-1",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03923-1 Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.",
-          "author": ""
+          "id": "d3b4bc0dd1e2235c",
+          "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+          "url": "https://www.nature.com/articles/s41586-026-11131-0",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11131-0 Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function.",
+          "author": "Jingcheng Zhu"
         },
         {
-          "id": "36b4532faf033aa9",
-          "title": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
-          "url": "https://www.nature.com/articles/s41586-026-11516-1",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11516-1 One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
-          "author": "Yu-Kun Lin"
+          "id": "dc317c551aefb320",
+          "title": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
+          "url": "https://www.nature.com/articles/s41586-026-11362-1",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11362-1 A cGAS–STING–MEF2C regulatory axis links ageing-associated innate immune signalling to impaired clearance of microglial amyloid-β, and targeting cGAS–STING restores protective microglial function in models…",
+          "author": "Seoyeon Lee"
         },
         {
-          "id": "e52dfbfcbbb9c2f6",
-          "title": "Clinical guidelines should flag pivotal trials",
-          "url": "https://www.nature.com/articles/d41586-026-04007-w",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04007-w Clinical guidelines should flag pivotal trials",
-          "author": "Ruoquan Zheng"
+          "id": "048cb3a2f89a5a39",
+          "title": "Rapid global growth and intensification of dengue since 1990",
+          "url": "https://www.nature.com/articles/s41586-026-11419-1",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11419-1 A reconstructed global dengue record shows a 33.9-fold rise in reported cases since 1990, with faster expansion in recently affected regions and increasingly synchronized epidemic cycles worldwide.",
+          "author": "Ahyoung Lim"
         },
         {
-          "id": "a2612df4553ac44e",
-          "title": "Found: supervolcano’s secret magma stash",
-          "url": "https://www.nature.com/articles/d41586-026-03983-3",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03983-3 Scientists estimate that the reservoir beneath the Toba supervolcano holds roughly 180 cubic kilometres of molten rock, which could fuel future eruptions.",
-          "author": ""
+          "id": "cef4150666c30948",
+          "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11296-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11296-8 A positional-selective molecular enrichment strategy is used to stabilize wide-bandgap perovskites for high-performance perovskite/silicon tandem solar modules, supporting standard-compliant tandem vehicle…",
+          "author": "Zhoucheng Xu"
         },
         {
-          "id": "67fb0be9911d9265",
-          "title": "AI should free workers, not overburden them",
-          "url": "https://www.nature.com/articles/d41586-026-04005-y",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04005-y AI should free workers, not overburden them",
-          "author": "Yaqi Hu"
+          "id": "24511a8daabcfbef",
+          "title": "Microscopic light-emitting diode integration by fluidic self-assembly",
+          "url": "https://www.nature.com/articles/s41586-026-11402-w",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11402-w The use of fluidic self-assembly is described for the manufacture of microscopic light-emitting diodes on molten-solder-based receptor arrays, achieving record-high yields and demonstrating massively paral…",
+          "author": "Alper K. Soydan"
         },
         {
-          "id": "95346464e8130e5d",
-          "title": "AI’s dangers were exposed in 2026 — but they are not inevitable",
-          "url": "https://www.nature.com/articles/d41586-026-03977-1",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03977-1 In the first of a three-part series on artificial intelligence and science, Nature explains why the world must mitigate the dangers of AI.",
-          "author": ""
+          "id": "b74c59e4a832db1a",
+          "title": "Collateral mutagenesis funnels varied DNA damage types into signature SBS5",
+          "url": "https://www.nature.com/articles/s41586-026-11407-5",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11407-5 The rate of SBS5, a single-base substitution signature, increases with proxies of DNA damage and covaries with repair rates along the genome, indicating that it is the footprint of errors in DNA synthesis …",
+          "author": "Natanael Spisak"
         },
         {
-          "id": "23f27a2e31da4a90",
-          "title": "A universal log for medical AI",
-          "url": "https://www.nature.com/articles/s41586-026-11510-7",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11510-7 A universal log for medical AI",
-          "author": "Ayush Noori"
+          "id": "4ef587c70e846ca3",
+          "title": "The safety and scalability trade-off over 20 years of autonomous driving",
+          "url": "https://www.nature.com/articles/s41586-026-11374-x",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11374-x Over 20 years of autonomous driving development provides a mature case study from which to examine the pursuit of safe and scalable autonomy.",
+          "author": "Henry X. Liu"
         },
         {
-          "id": "72d60dc8fc298195",
-          "title": "How to advance universal health coverage in the poorest countries",
-          "url": "https://www.nature.com/articles/d41586-026-03965-5",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03965-5 Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.",
-          "author": "Fabian Moser"
+          "id": "683038e26c245cfa",
+          "title": "Diffusion-limited redox catalysis in covalently constrained protein interfaces",
+          "url": "https://www.nature.com/articles/s41586-026-11414-6",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11414-6 A minimal design strategy is used to construct two disulfide-linked, dimeric copper proteins in which the placement of histidine-rich motifs relative to the disulfide controls the coordination geometry and…",
+          "author": "Wonseok Lee"
         },
         {
-          "id": "eb80f87f4c6d76b7",
-          "title": "Daily briefing: Meet the people who shaped science in 2026",
-          "url": "https://www.nature.com/articles/d41586-026-04027-6",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04027-6 Nature’s 10 celebrates the individuals who informed and inspired us this year. Plus, the first images from the Nancy Grace Roman Space Telescope and how to advance universal health coverage in the poorest …",
-          "author": "Flora Graham"
+          "id": "21eb2585f7a296d0",
+          "title": "The oldest known elephant butchery event",
+          "url": "https://www.nature.com/articles/s41586-026-11386-7",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11386-7 Around 2.6 million years ago, hominins in present-day Ethiopia transported stones to the site of a large elephant carcass, knapped tools at the carcass itself and used these tools to butcher it, while fend…",
+          "author": "David R. Braun"
         },
         {
-          "id": "3c253141b8b8d947",
-          "title": "Fast-warming Arctic sets record for greenness in 2026",
-          "url": "https://www.nature.com/articles/d41586-026-04018-7",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04018-7 The Arctic Report Card, which lost US government support this year, also describes the first acidified ocean basin.",
-          "author": "James Dinneen"
+          "id": "f08ac44b236898b9",
+          "title": "Phosphatidylethanolamine lipids secreted by CD8 + T cells mediate cytotoxic immunity",
+          "url": "https://www.nature.com/articles/s41586-026-11400-y",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11400-y Cone-shaped phosphatidylethanolamine lipids are a class of immune effectors with broad cytotoxic functions against tumour and infected cells.",
+          "author": "Zhaolin Cheng"
         },
         {
-          "id": "0dab59da66c2f0e0",
-          "title": "The NSF has never gone this long without a permanent leader — and there’s no end in sight",
-          "url": "https://www.nature.com/articles/d41586-026-03970-8",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03970-8 National Science Foundation staff members told Nature that the agency will appoint another temporary director when the current one leaves at the end of the year.",
-          "author": "Dan Garisto"
+          "id": "b62964fe57433fe9",
+          "title": "The contribution of animal pollinators to world crops",
+          "url": "https://www.nature.com/articles/s41586-026-11389-4",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11389-4 A global meta-analysis of 893 studies across 80 countries shows that animal pollinators enhance yield or quality in nearly 90% of crops, contributing 13.4% of production and disproportionately benefiting r…",
+          "author": "Diana Obregon"
         },
         {
-          "id": "30aad8278fc60af8",
-          "title": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
-          "url": "https://www.nature.com/articles/d41586-026-03961-9",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03961-9 Bioengineers are developing specialized microbes to extract key metals from ore leftover from mining.",
-          "author": "James Dinneen"
+          "id": "9b946d22686b0cc4",
+          "title": "Electric and magnetic multipoles in g -wave altermagnet CrSb",
+          "url": "https://www.nature.com/articles/s41586-026-11344-3",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11344-3 An integrated approach is used to directly observe electric and magnetic multipoles in the canonical g-wave altermagnet chromium antimonide (CrSb), providing a real-space fingerprint of altermagnetism.",
+          "author": "Ryo Misawa"
         },
         {
-          "id": "307efafe55148e45",
-          "title": "Accelerating extinction risk for reef-building corals",
-          "url": "https://www.nature.com/articles/d41586-026-03618-7",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03618-7 One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels.",
-          "author": "Helen F. Yan"
+          "id": "cd67fd0474501f61",
+          "title": "Multiscale wrinkling and folding dynamics in epithelial shells",
+          "url": "https://www.nature.com/articles/s41586-026-11377-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11377-8 Cytoskeletal contractility, viscoelasticity and geometry govern the multiscale wrinkling and folding of epithelial tissues, linking subcellular mechanics to tissue-scale morphogenesis.",
+          "author": "Nimesh Chahare"
         },
         {
-          "id": "4a74c44391ef1048",
-          "title": "Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
-          "url": "https://www.nature.com/articles/s41586-026-11508-1",
-          "published": "2026-12-08T00:00:00.000Z",
-          "summary": "Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11508-1 Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
-          "author": "Pierrick Wainschtein"
-        },
-        {
-          "id": "547cfcff9c56f896",
-          "title": "Versatile antibody defangs two types of snake-venom toxins",
-          "url": "https://www.nature.com/articles/d41586-026-03901-7",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
-          "author": ""
-        },
-        {
-          "id": "dd8a69d01a2539ce",
-          "title": "Nature ’s 10: Ten people who helped to shape science in 2026",
-          "url": "https://www.nature.com/articles/d41586-026-03739-z",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-z A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mar…",
-          "author": ""
-        },
-        {
-          "id": "3fda9acd8b871b78",
-          "title": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
-          "url": "https://www.nature.com/articles/d41586-026-04002-1",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1 Andrew Robinson reviews five of the best science picks.",
-          "author": "Andrew Robinson"
-        },
-        {
-          "id": "eb7ffea1e23dbc6e",
-          "title": "Photochemical deconstruction of alkenes into alkylating reagents",
-          "url": "https://www.nature.com/articles/s41586-026-11502-7",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents",
-          "author": "Xiaohua Luo"
-        },
-        {
-          "id": "6cbdc49b838139c4",
-          "title": "Cracked — researchers solve the paradox of egg shells",
-          "url": "https://www.nature.com/articles/d41586-026-03990-4",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4 Strong but breakable bird eggs give up their secrets.",
-          "author": ""
-        },
-        {
-          "id": "0c81f6acc416353d",
-          "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
-          "url": "https://www.nature.com/articles/s41586-026-11515-2",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2 Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
-          "author": "Ke Wang"
-        },
-        {
-          "id": "48eedbafa2e05d1c",
-          "title": "Will vibe-coded software help your research?",
-          "url": "https://www.nature.com/articles/d41586-026-03814-5",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
-          "author": "Dhruv Shenai"
-        },
-        {
-          "id": "820d1000d4b69716",
-          "title": "Beyond big pharma: these innovative routes can transform drug development",
-          "url": "https://www.nature.com/articles/d41586-026-03960-w",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03960-w Alternative models provide more reliable ways to develop medicines so that they are available around the world.",
-          "author": "Suerie Moon"
-        },
-        {
-          "id": "6ddc26bb483c1288",
-          "title": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
-          "url": "https://www.nature.com/articles/d41586-026-03734-4",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03734-4 Brian Wolpin is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "Heidi Ledford"
-        },
-        {
-          "id": "3fb718112df1583e",
-          "title": "The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society",
-          "url": "https://www.nature.com/articles/d41586-026-03737-1",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03737-1 Mohammed Khallaf is part of Nature’s 10, a list of people who shaped science in 2026.",
-          "author": "Jacob Smith"
-        },
-        {
-          "id": "88144246418f8586",
-          "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
-          "url": "https://www.nature.com/articles/d41586-026-03928-w",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03928-w The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets and mapping the Universe to better understand dark matter.",
-          "author": "Jenna Ahart"
+          "id": "361dff1a7b31c824",
+          "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4 + T cells",
+          "url": "https://www.nature.com/articles/s41586-026-11412-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11412-8 PLK3 is a key host regulator of HIV-1 translation in resting CD4+ T cells and is a potential therapeutic target for reservoir eradication.",
+          "author": "Li Zhao"
         }
       ]
     },
@@ -1022,9 +1022,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:47.422Z",
+      "fetched": "2026-12-09T16:37:58.539Z",
       "count": 15,
       "items": [
+        {
+          "id": "dd4b3d0231255d81",
+          "title": "Signs of newborn moons spotted in Orion’s ‘jewel’",
+          "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel",
+          "published": "2026-12-09T14:42:58.000Z",
+          "summary": "If confirmed, the moons would be the first ever found beyond our Solar System. Of the nearly 6,500 confirmed exoplanets, none is yet known to have a moon, likely because they are just too small and dimly lit for astronomers to see from a distance. The research is part of a collec…",
+          "author": "Sarah Collins"
+        },
         {
           "id": "143dc5ea697a82e9",
           "title": "Update from Nazir Afzal OBE on part one of independent review following the death of Professor Jason Arday",
@@ -1136,14 +1144,6 @@
           "published": "2026-11-25T10:49:13.000Z",
           "summary": "The University of Cambridge has today announced plans to offer up to 15 funded internships for local young people who are not currently in education, employment or training, thanks to funding from the Cambridgeshire and Peterborough Combined Authority (CPCA). The announcement was…",
           "author": "Jessica Keating"
-        },
-        {
-          "id": "8a866181b98bbddc",
-          "title": "Whole genome screening identifies opportunities for more patients to benefit from existing therapies",
-          "url": "https://www.cam.ac.uk/research/news/whole-genome-screening-identifies-opportunities-for-more-patients-to-benefit-from-existing-therapies",
-          "published": "2026-11-24T00:01:00.000Z",
-          "summary": "Researchers at the University of Cambridge found one in five primary cancers and one in four metastatic cancers contained changes to their DNA associated with targeted therapies already approved for use in at least one cancer type – but many of these changes occur in cancers wher…",
-          "author": "Craig Brierley"
         }
       ]
     },
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:53.607Z",
+      "fetched": "2026-12-09T16:38:02.835Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:54.694Z",
+      "fetched": "2026-12-09T16:38:04.079Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:55.196Z",
+      "fetched": "2026-12-09T16:38:04.847Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:58.266Z",
+      "fetched": "2026-12-09T16:38:08.665Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T13:22:58.633Z",
+      "fetched": "2026-12-09T16:38:09.068Z",
       "count": 10,
       "items": [
         {
