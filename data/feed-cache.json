@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T07:36:15.682Z",
+  "generated": "2026-12-09T10:39:58.841Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,39 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:03.855Z",
+      "fetched": "2026-12-09T10:39:47.105Z",
       "count": 30,
       "items": [
+        {
+          "id": "20623820a42f42fe",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T07:55:55.000Z",
+          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "author": ""
+        },
+        {
+          "id": "c0ef065ffb6eaf96",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T10:33:42.000Z",
+          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "author": ""
+        },
         {
           "id": "79e366aa5177469a",
           "title": "World on borrowed time with AI safety, Microsoft warns",
           "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T17:47:05.000Z",
           "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "author": ""
+        },
+        {
+          "id": "2ebade050fe65ff4",
+          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T05:54:58.000Z",
+          "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
           "author": ""
         },
         {
@@ -38,7 +62,7 @@
           "author": ""
         },
         {
-          "id": "84b4ebe6de93a7c0",
+          "id": "7deb3a881796b83a",
           "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
           "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T19:15:56.000Z",
@@ -46,7 +70,7 @@
           "author": ""
         },
         {
-          "id": "58aa3ce8f15c5c0a",
+          "id": "2e32e451bd2ea9f6",
           "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
           "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T17:18:43.000Z",
@@ -54,7 +78,7 @@
           "author": ""
         },
         {
-          "id": "f2da0ef067d36fda",
+          "id": "195d7047ff74e361",
           "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
           "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T15:16:32.000Z",
@@ -62,7 +86,7 @@
           "author": ""
         },
         {
-          "id": "951a0d42c4d061fd",
+          "id": "76b0be057532503b",
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-09T02:54:35.000Z",
@@ -182,43 +206,43 @@
           "author": ""
         },
         {
-          "id": "0ee5eea3491908a4",
-          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T22:51:59.000Z",
-          "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+          "id": "cd5e704cbbf54c05",
+          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T09:31:05.000Z",
+          "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
           "author": ""
         },
         {
-          "id": "f8bc0ec5a1d8c6c7",
-          "title": "Watch: Destruction as tornadoes hit southern US states",
-          "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T21:27:27.000Z",
-          "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+          "id": "4097196e40f675a3",
+          "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+          "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T16:34:44.000Z",
+          "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
           "author": ""
         },
         {
-          "id": "53e1b07e07a8bc89",
-          "title": "What do Australian teenagers think of the social media ban one year on?",
-          "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T11:51:28.000Z",
-          "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+          "id": "ec2cac7c226c7341",
+          "title": "Moment French billionaire is slapped in the face as he arrives at court",
+          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T02:05:35.000Z",
+          "summary": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
           "author": ""
         },
         {
-          "id": "1c85eb7e7fd6b677",
-          "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T02:39:16.000Z",
-          "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+          "id": "a03f58371d240da3",
+          "title": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T21:24:03.000Z",
+          "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
           "author": ""
         },
         {
-          "id": "bcaf109420073c60",
-          "title": "One year on from Bondi Beach shooting, Australia remembers",
-          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-06T13:04:25.000Z",
-          "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+          "id": "0c0b4f6185dbf8d2",
+          "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+          "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-08T22:09:55.000Z",
+          "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
           "author": ""
         },
         {
@@ -227,30 +251,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T08:53:27.000Z",
           "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-          "author": ""
-        },
-        {
-          "id": "bd4536c7e7c053fb",
-          "title": "Israel is on the verge of a new government. What next?",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T19:41:02.000Z",
-          "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
-          "author": ""
-        },
-        {
-          "id": "a9903c7758db0474",
-          "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-          "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T02:51:57.000Z",
-          "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
-          "author": ""
-        },
-        {
-          "id": "3a4d0796e67fd967",
-          "title": "What we know about New York subway killing of chef Liang Jie Cai",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T23:10:52.000Z",
-          "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
           "author": ""
         }
       ]
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:04.138Z",
+      "fetched": "2026-12-09T10:39:47.492Z",
       "count": 30,
       "items": [
         {
@@ -387,19 +387,27 @@
           "author": "Raphael Rashid in Seoul"
         },
         {
+          "id": "9f47d1eed528771c",
+          "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
+          "published": "2026-12-09T09:25:32.000Z",
+          "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email, free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would…",
+          "author": "Tom McIlroy Political editor"
+        },
+        {
           "id": "ff4c5b86eb960dc2",
           "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
           "url": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
           "published": "2026-12-09T07:19:04.000Z",
-          "summary": "Exclusive: Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of Voice referendum Former minister Linda Burney says Labor should pursue a truth-telling process with Indigenous Australians, saying “there is absolutely a place” for it despite …",
+          "summary": "Exclusive: Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of voice referendum Get our daily political email, free app or daily news podcast The former minister Linda Burney says Labor should pursue a truth-telling process with Indigenous…",
           "author": "Krishani Dhanji and Josh Butler"
         },
         {
           "id": "275415ebcd8d14af",
-          "title": "NAB customers locked out of online accounts as internet banking goes offline",
+          "title": "NAB internet banking partially restored after customers locked out of online accounts",
           "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
           "published": "2026-12-09T07:13:24.000Z",
-          "summary": "Customers told internet banking unavailable on Wednesday night, while banking app appears to also not be working Get our breaking news email, free app or daily news podcast National Australia Bank (NAB) customers have reported being unable to access their accounts after an outage…",
+          "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email, free app or daily news podcast National Australia Bank (NAB) online banking services appear to have been at least partially res…",
           "author": "Achol Arok"
         },
         {
@@ -407,7 +415,7 @@
           "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
           "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
           "published": "2026-12-09T06:27:21.000Z",
-          "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email, free app or daily news podcast Woolworths is unable to say when its online shopping services will return following two cyber-attacks in …",
+          "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email, free app or daily news podcast Woolworths is unable to say when its online shopping services will return after two cyber-attacks in a we…",
           "author": "Nick Visser and Josh Taylor"
         },
         {
@@ -419,12 +427,12 @@
           "author": "Achol Arok"
         },
         {
-          "id": "eb997f4a9b028a88",
-          "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
-          "published": "2026-12-09T03:51:07.000Z",
-          "summary": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here Alan Jones’s graphic texts about the genitals of a man he alleged…",
-          "author": "Australian Associated Press"
+          "id": "a1d7a1ebf86f5723",
+          "title": "White House does not want Ukraine to win war, suggests Zelenskyy – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+          "published": "2026-12-09T10:08:26.000Z",
+          "summary": "Comments from Ukrainian president are latest sign of hardening language towards Trump administration Zelenskyy urges US to keep troops in Europe after Trump threat Jennifer Rankin in Brussels and Chris Stein in Washington Back to Ukraine, president Zelenskyy has also urged the US…",
+          "author": "Jakub Krupa"
         },
         {
           "id": "79d68f10280972cb",
@@ -459,12 +467,12 @@
           "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
         },
         {
-          "id": "3be09109fb0a6f69",
-          "title": "German migrant organisations call for protection as far-right premier elected",
-          "url": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt",
-          "published": "2026-12-08T16:25:30.000Z",
-          "summary": "AfD, which has taken power in Saxony-Anhalt, promised to educate refugees separately in schools and wants funds for integration to be redirected to ‘remigration’ Migrant organisations in Germany have called on federal and state governments to do more to protect minorities as they…",
-          "author": "Ashifa Kassam European community affairs correspondent"
+          "id": "c64baff9a8d6e4f0",
+          "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+          "published": "2026-12-09T08:59:19.000Z",
+          "summary": "Despite being a main gas producer officials have warned of natural gas shortfalls in sanctions-hit Iran Government offices and public facilities were closed across Iran on Wednesday after authorities declared a public holiday to conserve fuel amid energy shortages exacerbated by …",
+          "author": "AFP"
         },
         {
           "id": "9d5e46ea9fe112ed",
@@ -497,14 +505,6 @@
           "published": "2026-12-08T02:59:17.000Z",
           "summary": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials sai…",
           "author": "Guardian staff and agencies"
-        },
-        {
-          "id": "163dfbf289a4bf13",
-          "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-          "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-          "published": "2026-12-07T18:07:21.000Z",
-          "summary": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians. Local a…",
-          "author": "Seham Tantesh in Gaza, Jason Burke and Patrick Wintour"
         }
       ]
     },
@@ -516,16 +516,16 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:04.444Z",
+      "fetched": "2026-12-09T10:39:47.806Z",
       "count": 30,
       "items": [
         {
-          "id": "71f4dee9c063a168",
-          "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
-          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-          "published": "2026-12-09T05:45:45.000Z",
-          "summary": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
-          "author": "The New York Times"
+          "id": "1c64d94894a97305",
+          "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+          "published": "2026-12-09T09:47:27.000Z",
+          "summary": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+          "author": "Michael D. Shear, Jim Tankersley and Jeanna Smialek"
         },
         {
           "id": "b919db727ff63f23",
@@ -534,6 +534,14 @@
           "published": "2026-12-08T22:09:15.000Z",
           "summary": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
           "author": "Matthew Mpoke Bigg"
+        },
+        {
+          "id": "aa81be4b89681d0c",
+          "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+          "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+          "published": "2026-12-09T08:11:57.000Z",
+          "summary": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
+          "author": "Tiffany May"
         },
         {
           "id": "38a6589ebb1b9e6c",
@@ -552,14 +560,6 @@
           "author": "David M. Halbfinger and Isabel Kershner"
         },
         {
-          "id": "460da5369d6d01dc",
-          "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-          "published": "2026-12-08T20:59:21.000Z",
-          "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
-          "author": "Isabel Kershner"
-        },
-        {
           "id": "3374ad839326491d",
           "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
           "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
@@ -568,10 +568,18 @@
           "author": "David Pierson and Berry Wang"
         },
         {
+          "id": "540aca043a2c0ff5",
+          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "published": "2026-12-09T09:04:33.000Z",
+          "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+          "author": "Zane Irwin and Vivian Nereim"
+        },
+        {
           "id": "4a53cc210597446b",
           "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
           "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
-          "published": "2026-12-08T20:23:37.000Z",
+          "published": "2026-12-09T08:23:30.000Z",
           "summary": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
           "author": "Jin Yu Young and Sarah Hurtes"
         },
@@ -590,14 +598,6 @@
           "published": "2026-12-08T11:24:12.000Z",
           "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
           "author": "Zia ur-Rehman"
-        },
-        {
-          "id": "ec815caf9c772a24",
-          "title": "Australian Arrested on Suspicion of Collecting Information for China",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-          "published": "2026-12-08T22:20:37.000Z",
-          "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
-          "author": "Victoria Kim"
         },
         {
           "id": "e944eb47d2e981dd",
@@ -632,18 +632,34 @@
           "author": "Aaron Boxerman"
         },
         {
-          "id": "540aca043a2c0ff5",
-          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-          "published": "2026-12-09T02:32:45.000Z",
-          "summary": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
-          "author": "Zane Irwin"
+          "id": "9e2701a9796a47c6",
+          "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+          "published": "2026-12-09T10:34:33.000Z",
+          "summary": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "ad937307b7cd15ba",
+          "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
+          "url": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
+          "published": "2026-12-09T10:05:18.000Z",
+          "summary": "More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.",
+          "author": "Mark Colley"
+        },
+        {
+          "id": "9991e2d853389d7c",
+          "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+          "published": "2026-12-09T10:09:29.000Z",
+          "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+          "author": "Jim Tankersley"
         },
         {
           "id": "1191435b1894625b",
           "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
-          "published": "2026-12-08T22:33:30.000Z",
+          "published": "2026-12-09T10:14:52.000Z",
           "summary": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
           "author": "Alexandra E. Petri"
         },
@@ -712,6 +728,14 @@
           "author": "Jim Tankersley and Christopher F. Schuetze"
         },
         {
+          "id": "460da5369d6d01dc",
+          "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+          "published": "2026-12-08T20:59:21.000Z",
+          "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
+          "author": "Isabel Kershner"
+        },
+        {
           "id": "9ed37339d683086c",
           "title": "Who is Ulrich Siegmund?",
           "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
@@ -734,30 +758,6 @@
           "published": "2026-12-08T11:26:16.000Z",
           "summary": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
           "author": "Jiawei Wang, Caroline Kim and Rafaela Balster"
-        },
-        {
-          "id": "6d331191af96f52a",
-          "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-          "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-          "published": "2026-12-08T14:57:26.000Z",
-          "summary": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
-          "author": "Matina Stevis-Gridneff and Jane Bradley"
-        },
-        {
-          "id": "14e585651f3ea943",
-          "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
-          "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
-          "published": "2026-12-08T00:52:05.000Z",
-          "summary": "An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.",
-          "author": "Genevieve Glatsky"
-        },
-        {
-          "id": "3931a4c7e050d76f",
-          "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
-          "published": "2026-12-08T16:55:18.000Z",
-          "summary": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.",
-          "author": "Amanda Holpuch"
         }
       ]
     },
@@ -767,11 +767,27 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-09T04:20:57.923Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-09T10:39:48.178Z",
       "count": 30,
       "items": [
+        {
+          "id": "955c9f1bcb341d80",
+          "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+          "url": "https://www.nature.com/articles/d41586-026-03962-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.",
+          "author": "Katherine Bourzac"
+        },
+        {
+          "id": "b6ec1c29c0cd5d23",
+          "title": "AI’s water use is colossal — scientists are now revealing just how big",
+          "url": "https://www.nature.com/articles/d41586-026-04017-8",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
+          "author": "Miryam Naddaf"
+        },
         {
           "id": "c982191bad92cebf",
           "title": "Festive wishes from Nature",
@@ -995,22 +1011,6 @@
           "published": "2026-12-07T00:00:00.000Z",
           "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03732-6 Yanping Huang is part of Nature’s 10, a list of people who shaped science in 2026.",
           "author": "Mohana Basu"
-        },
-        {
-          "id": "728bf50a554dbaa9",
-          "title": "How secret work by female programmers laid the foundations for computing",
-          "url": "https://www.nature.com/articles/d41586-026-03963-7",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7 Stories of women at the US National Security Agency raise questions about who controls technology today.",
-          "author": "Jean J. Ryoo"
-        },
-        {
-          "id": "ad6b728f59c07a37",
-          "title": "Daily briefing: How to create an unpoppable bubble",
-          "url": "https://www.nature.com/articles/d41586-026-04011-0",
-          "published": "2026-12-07T00:00:00.000Z",
-          "summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04011-0 A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the last open question of the Poincaré conjecture.",
-          "author": "Flora Graham"
         }
       ]
     },
@@ -1022,9 +1022,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:05.862Z",
+      "fetched": "2026-12-09T10:39:48.774Z",
       "count": 15,
       "items": [
+        {
+          "id": "d78aa9c7c57518a3",
+          "title": "AI in 2027: expert analysis from Professor Neil Lawrence",
+          "url": "https://www.cam.ac.uk/news/ai-in-2027-expert-analysis-from-professor-neil-lawrence",
+          "published": "2026-12-09T09:05:27.000Z",
+          "summary": "What we learned from AI in 2026 Professor Neil Lawrence says this year has taught us that “any abstract deductive thinking process that humans have engaged in in the past can now be done by a machine.” He explains, “that's somewhat traumatic because there are many domains [in whi…",
+          "author": "Abby Munson"
+        },
         {
           "id": "09cb7fa54754056c",
           "title": "Global collections to drive new research on health and wellbeing",
@@ -1136,14 +1144,6 @@
           "published": "2026-11-23T08:24:11.000Z",
           "summary": "The £10 million NIHR-funded trial is the largest in the world to use an artificial intelligence-assisted tool in breast cancer screening. Cambridgeshire is the first location to launch the trial, which will soon be running at 30 breast screening sites across the UK. All women age…",
           "author": "Craig Brierley"
-        },
-        {
-          "id": "ac4a40616b217b98",
-          "title": "Cambridge Dictionary reveals Word of the Year 2026",
-          "url": "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026",
-          "published": "2026-11-17T15:22:48.000Z",
-          "summary": "The year has been defined by global debates on what it means to be human when AI is blurring the boundaries between people and machines. 'Human' is defined in the Cambridge Dictionary as ‘having the qualities, faults, and feelings that people have, as opposed to gods, animals, or…",
-          "author": "Hilary Fletcher"
         }
       ]
     },
@@ -1155,9 +1155,17 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:11.049Z",
+      "fetched": "2026-12-09T10:39:53.909Z",
       "count": 10,
       "items": [
+        {
+          "id": "c65410a5458e5f26",
+          "title": "左勇：关于殷金文中所见日名十天干的数量统计",
+          "url": "https://www.xianqin.org/blog/archives/27843.html",
+          "published": "2026-12-09T09:08:16.000Z",
+          "summary": "关于殷金文中所见日名十天干的数量统计 （安徽大学 左勇） 关于商代日名的研究，一项非常重要的工作是金文所见日名...",
+          "author": "qiuzhang"
+        },
         {
           "id": "ad97ae4c719f2d7d",
           "title": "甲骨試綴第107-108則【秦楓】",
@@ -1229,14 +1237,6 @@
           "published": "2026-10-29T08:45:18.000Z",
           "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第173則...",
           "author": "鎔燁 姚"
-        },
-        {
-          "id": "dc1e71a3c9403d4a",
-          "title": "甲骨試綴第105則【秦楓】",
-          "url": "https://www.xianqin.org/blog/archives/27741.html",
-          "published": "2026-10-29T08:18:58.000Z",
-          "summary": "甲骨試綴第105則 秦楓 政治大學中文系博士生 A： 冬235 B：上博17645.797",
-          "author": "muztach"
         }
       ]
     },
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:12.229Z",
+      "fetched": "2026-12-09T10:39:55.272Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:12.675Z",
+      "fetched": "2026-12-09T10:39:55.645Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:15.108Z",
+      "fetched": "2026-12-09T10:39:58.277Z",
       "count": 10,
       "items": [
         {
@@ -1455,88 +1455,88 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T07:36:15.432Z",
+      "fetched": "2026-12-09T10:39:58.590Z",
       "count": 10,
       "items": [
         {
-          "id": "ff8872a3c3e2b5d9",
-          "title": "Just Another Tuesday: AI and the Never-Ending Battle for Our Attention",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/08/ai-and-never-ending-battle-our-attention-opinion",
-          "published": "2026-12-08T19:02:00.000Z",
-          "summary": "From every direction, faculty are being pushed and pulled by AI.",
-          "author": "Elizabeth Redden"
+          "id": "86e02801330f803d",
+          "title": "N.Y.C. Council Grills 11 Institutions on Campus Sexual Assault",
+          "url": "https://www.insidehighered.com/news/students/safety/2026/12/09/nyc-council-grills-11-institutions-campus-sexual-assault",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "College presidents and other representatives offered few details about how they’re addressing sexual violence beyond what’s required by federal and New York state law.",
+          "author": "Emma Whitford"
         },
         {
-          "id": "5816213b2ce3dac5",
-          "title": "Zero-Interest Student Loan Programs Expand",
-          "url": "https://www.insidehighered.com/news/students/financial-aid/2026/12/08/zero-interest-student-loan-programs-expand",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "The nonprofit backing the project says outcomes-based loans can help low-income students afford training for well-paying careers.",
-          "author": "jessica.blake@insidehighered.com"
-        },
-        {
-          "id": "dd2411ca988f386d",
-          "title": "Student Aid Fraud Crackdown Leads to Arrests in Kenya",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/08/student-aid-fraud-crackdown-leads-arrests-kenya",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "Byline(s) Jessica Blake Student Aid Fraud Crackdown Leads to Arrests in Kenya jessica.blake@… Tue, 12/08/2026 - 03:00 AM",
-          "author": "jessica.blake@insidehighered.com"
-        },
-        {
-          "id": "166406a1e53e81e1",
-          "title": "The Commission Approves New Standards",
-          "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/08/commission-approves-new-standards",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "The Commission on Colleges and Universities approved new standards at its annual meeting, despite criticism from faculty who argue the changes undercut academic freedom.",
-          "author": "Josh Moody"
-        },
-        {
-          "id": "e51b954145145db9",
-          "title": "Despite Wins in Court, International Ed Experts Say Battle Not Over",
-          "url": "https://www.insidehighered.com/news/global/international-students-us/2026/12/08/where-international-education-stands-going-2027",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "Two college leaders said recovery from Trump’s campaign against international students will not come easily.",
-          "author": "Johanna Alonso"
-        },
-        {
-          "id": "9e4acdbfedfe0197",
-          "title": "4 Ways to Help Students Navigate Transitions",
-          "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/08/4-ways-help-students-navigate-transitions",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "Recent research and campus initiatives highlight how colleges can better anticipate students’ needs at critical junctures in their academic journeys.",
-          "author": "Joshua.Bay"
-        },
-        {
-          "id": "57294fc3fa06b1dc",
-          "title": "Assault Leaves Utah Tech’s Turning Point President With 2 Broken Teeth",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/08/utah-tech-turning-point-president-injured-assault",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "Byline(s) Kathryn Palmer Assault Leaves Utah Tech’s Turning Point President With 2 Broken Teeth kathryn.palmer… Tue, 12/08/2026 - 03:00 AM",
+          "id": "9eebbf984e899119",
+          "title": "New in AI: Philanthropists Fund Higher Ed’s AI Explorations",
+          "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/09/new-ai-philanthropists-fund-higher-eds-ai",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "Inside Higher Ed breaks down some of the latest developments regarding AI and ed tech on campus.",
           "author": "kathryn.palmer@insidehighered.com"
         },
         {
-          "id": "45eeaaad6c143be3",
-          "title": "Ousted Football Coach Sues Colorado State University",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/08/ousted-football-coach-sues-colorado-state-university",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "Byline(s) Sara Weissman Ousted Football Coach Sues Colorado State University Sara Weissman Tue, 12/08/2026 - 03:00 AM",
+          "id": "069546906f5a77db",
+          "title": "College Completion Rate Increases for Pandemic-Era Entrants",
+          "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/09/college-completion-rate-increases-pandemic-era",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "New National Student Clearinghouse data shows particularly strong gains at community colleges, though disparities in credential attainment persist.",
+          "author": "Joshua.Bay"
+        },
+        {
+          "id": "d505bffbed2f5a81",
+          "title": "Advocates Gear Up to Fight for Tuition Equity in Texas",
+          "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/09/advocates-gear-fight-tuition-equity-texas",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "Ahead of the state’s legislative session, TheDream.US and Every Texan argue the Texas Dream Act was successful before it was blocked last year and should be revived in some way.",
+          "author": "Olivia.sanchez"
+        },
+        {
+          "id": "e0bc5cf984bbce9f",
+          "title": "Ohio State CIO Accused of ‘Toxic’ Leadership",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/09/ohio-state-cio-accused-toxic-leadership",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "Byline(s) Josh Moody",
+          "author": "Josh Moody"
+        },
+        {
+          "id": "3610466ee505475e",
+          "title": "A Month of Outages, Cyberattacks and Uncertainty: What Does This Portend?",
+          "url": "https://www.insidehighered.com/opinion/columns/online-trending-now/2026/12/09/month-outages-cyberattacks-and-uncertainty-what-next",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "The past few weeks have brought unprecedented outages and troubling developments related to cyberattacks.",
+          "author": "jdimaggio@upcea.edu"
+        },
+        {
+          "id": "9b1f5eb4cc6b99a0",
+          "title": "House Committee Report Alleges CIA, NIH Cover-Up on Havana Syndrome",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/09/report-alleges-cia-nih-cover-havana-syndrome",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "Byline(s) Ryan Quinn",
+          "author": "Ryan Quinn"
+        },
+        {
+          "id": "52114552b90ed061",
+          "title": "U of Maine Presque Isle President Dies Suddenly",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/09/u-maine-presque-isle-president-dies-suddenly",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "Byline(s) Josh Moody",
+          "author": "Josh Moody"
+        },
+        {
+          "id": "6fae73b22248f841",
+          "title": "A Year of Attacks on Academic Freedom",
+          "url": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/09/year-attacks-academic-freedom",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "A new report from PEN America says state and federal policies chipped away at academic freedom protections this year, spurring censorship on campuses.",
           "author": "Sara Weissman"
         },
         {
-          "id": "64d486b45a1134e6",
-          "title": "What the Fight Over General Education Says About Our Democracy",
-          "url": "https://www.insidehighered.com/opinion/columns/echoes-quad/2026/12/08/what-fight-over-gen-ed-says-about-our-democracy",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "A conversation with professor of higher education Heather McCambly.",
-          "author": "sara.custer@insidehighered.com"
-        },
-        {
-          "id": "17e09feb6756b477",
-          "title": "Part 3: Why We Cannot Walk Away From Individuals in Need",
-          "url": "https://www.insidehighered.com/opinion/columns/just-explain-it-me/2026/12/08/why-we-cannot-walk-away-individuals-need",
-          "published": "2026-12-08T08:00:00.000Z",
-          "summary": "Have institutions become so dependent on acting as risk-averse corporations succumbing to political and financial pressures that they no longer serve all those in need?",
-          "author": "kjohnsonbowles@gmail.com"
+          "id": "2ba483d6ae855352",
+          "title": "Featured Gig: Founding CEO of Collage AI",
+          "url": "https://www.insidehighered.com/opinion/columns/learning-innovation/2026/12/09/featured-gig-founding-ceo-collage-ai",
+          "published": "2026-12-09T08:00:00.000Z",
+          "summary": "Three questions for James DeVaney, a Collage AI board member and the founding executive director of the University of Michigan’s Center for Academic Innovation.",
+          "author": "joshua.m.kim@dartmouth.edu"
         }
       ]
     }
