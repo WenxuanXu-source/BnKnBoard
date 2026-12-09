@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:53:45.239Z",
+  "generated": "2026-12-09T22:02:52.859Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:33.256Z",
+      "fetched": "2026-12-09T22:02:39.363Z",
       "count": 30,
       "items": [
         {
           "id": "3af9c95fe40f3dc1",
           "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
           "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T18:53:01.000Z",
+          "published": "2026-12-09T21:41:34.000Z",
           "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "author": ""
+        },
+        {
+          "id": "828e1e777bd3cac8",
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T19:25:51.000Z",
+          "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+          "author": ""
+        },
+        {
+          "id": "92de45cebfcf9d3b",
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T21:02:37.000Z",
+          "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
           "author": ""
         },
         {
@@ -33,8 +49,8 @@
           "id": "180019fdcaa00550",
           "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
           "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T18:09:28.000Z",
-          "summary": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.",
+          "published": "2026-12-09T19:29:10.000Z",
+          "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
           "author": ""
         },
         {
@@ -46,19 +62,19 @@
           "author": ""
         },
         {
-          "id": "e4ac1f1007b47385",
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T13:08:04.000Z",
-          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-          "author": ""
-        },
-        {
           "id": "ae8a6fef7fe22d37",
           "title": "Elephant grave offers rare glimpse into life of early humans",
           "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-09T16:15:16.000Z",
           "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+          "author": ""
+        },
+        {
+          "id": "27feb2506e9320ab",
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T13:08:04.000Z",
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
           "author": ""
         },
         {
@@ -214,14 +230,6 @@
           "author": ""
         },
         {
-          "id": "10853557d95c0b4b",
-          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T12:34:08.000Z",
-          "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-          "author": ""
-        },
-        {
           "id": "c44925c8a34cc834",
           "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
           "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
@@ -244,14 +252,6 @@
           "published": "2026-12-09T13:41:24.000Z",
           "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
           "author": ""
-        },
-        {
-          "id": "a03f58371d240da3",
-          "title": "What AOC's Senate run could mean for her political future",
-          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T21:24:03.000Z",
-          "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:33.655Z",
+      "fetched": "2026-12-09T22:02:39.785Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,14 @@
           "author": "Rachel Savage in Johannesburg and Sean Ingle"
         },
         {
+          "id": "04bb41d7a03eb444",
+          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+          "published": "2026-12-09T19:04:07.000Z",
+          "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot…",
+          "author": "Leyland Cecco in Toronto"
+        },
+        {
           "id": "378781ca60a168c9",
           "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
           "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
@@ -337,14 +345,6 @@
           "published": "2026-12-07T17:22:04.000Z",
           "summary": "Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades A Canadian pilot who recently dropped leaflets over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglad…",
           "author": "Edward Helmore"
-        },
-        {
-          "id": "c4f7d2ecc1fadfe1",
-          "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
-          "published": "2026-12-07T11:00:24.000Z",
-          "summary": "Online platform lays out in detail how white people tend to have better access to jobs and infrastructure The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive a…",
-          "author": "Tiago Rogero in Rio de Janeiro"
         },
         {
           "id": "c7566fd39c066d29",
@@ -387,11 +387,27 @@
           "author": "Raphael Rashid in Seoul"
         },
         {
+          "id": "1c7e375478dd13e2",
+          "title": "Tony Burke warns of ‘new era’ of cyber-attacks as Woolworths online shopping outage enters third day",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+          "published": "2026-12-09T21:27:24.000Z",
+          "summary": "Cybersecurity minister says businesses need to provide ‘security over service’ as ‘pretty much everybody’ has had data compromised over past decade Get our breaking news email, free app or daily news podcast Tony Burke says Australia is in a new era of “constant” cyber-attacks th…",
+          "author": "Nick Visser"
+        },
+        {
+          "id": "7e34244158971791",
+          "title": "Australian on trial for murder in Thailand says teen victim died during struggle and ‘fell’ into suitcase",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+          "published": "2026-12-09T21:04:15.000Z",
+          "summary": "Simon Peter Carman, 46, denied he murdered Tunchanok Donhomla at his trial on Wednesday Get our breaking news email, free app or daily news podcast An Australian man on trial for murder in Thailand says a teenager died as he tried to fight her off before he rolled her body into a…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "3c63760001f5cb96",
           "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
           "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
           "published": "2026-12-09T18:00:05.000Z",
-          "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them messages, despite having their contact details. Another case saw…",
+          "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds Get our breaking news email, free app or daily news podcast In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them mess…",
           "author": "Jonathan Barrett Business editor"
         },
         {
@@ -411,22 +427,6 @@
           "author": "Tom McIlroy Political editor"
         },
         {
-          "id": "ff4c5b86eb960dc2",
-          "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
-          "published": "2026-12-09T07:19:04.000Z",
-          "summary": "Exclusive: Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of voice referendum Get our daily political email, free app or daily news podcast The former minister Linda Burney says Labor should pursue a truth-telling process with Indigenous…",
-          "author": "Krishani Dhanji and Josh Butler"
-        },
-        {
-          "id": "275415ebcd8d14af",
-          "title": "NAB internet banking access being restored after customers locked out of online accounts",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/09/nab-customers-locked-out-of-online-accounts-as-internet-banking-goes-offline",
-          "published": "2026-12-09T07:13:24.000Z",
-          "summary": "Customers initially told internet banking unavailable on Wednesday night, while banking app appeared to also not be working Get our breaking news email, free app or daily news podcast National Australia Bank (NAB) online banking and app services are being gradually restored after…",
-          "author": "Achol Arok and Josh Taylor"
-        },
-        {
           "id": "361ced60903998c5",
           "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
           "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
@@ -438,7 +438,7 @@
           "id": "f9e2755eb12fe9c1",
           "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
           "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
-          "published": "2026-12-09T18:14:41.000Z",
+          "published": "2026-12-09T18:14:40.000Z",
           "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945, has appointed an all-male, eight-member cabinet in Saxony-Anhalt.…",
           "author": "Kate Connolly in Berlin"
         },
@@ -467,11 +467,19 @@
           "author": "Angela Giuffrida in Rome"
         },
         {
+          "id": "9b15f51a00e7f12d",
+          "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+          "published": "2026-12-09T19:26:48.000Z",
+          "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationshi…",
+          "author": "Joseph Gedeon in Washington"
+        },
+        {
           "id": "9d5e46ea9fe112ed",
-          "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+          "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
           "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-          "published": "2026-12-09T18:26:49.000Z",
-          "summary": "Thirteen people were injured in the attack, which is the second strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on a landmark in the kingdo…",
+          "published": "2026-12-09T19:00:14.000Z",
+          "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were injured when a ​projecti…",
           "author": "William Christou in Beirut"
         },
         {
@@ -497,14 +505,6 @@
           "published": "2026-12-09T11:45:11.000Z",
           "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live – latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industri…",
           "author": "Dan Milmo Global technology editor"
-        },
-        {
-          "id": "364525041f2655a8",
-          "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-          "published": "2026-12-09T00:07:34.000Z",
-          "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto…",
-          "author": "Joseph Gedeon in Washington"
         }
       ]
     },
@@ -516,22 +516,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:34.016Z",
+      "fetched": "2026-12-09T22:02:40.144Z",
       "count": 30,
       "items": [
         {
           "id": "f0602347ba0ef8d8",
           "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-          "published": "2026-12-09T11:47:26.000Z",
+          "published": "2026-12-09T19:28:17.000Z",
           "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
           "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman"
         },
         {
           "id": "9991e2d853389d7c",
-          "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
+          "title": "The Far Right AfD’s Win in Germany Rattles Europe",
           "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-          "published": "2026-12-09T10:09:29.000Z",
+          "published": "2026-12-09T21:44:43.000Z",
           "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
           "author": "Jim Tankersley"
         },
@@ -547,7 +547,7 @@
           "id": "9e2701a9796a47c6",
           "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-          "published": "2026-12-09T13:38:03.000Z",
+          "published": "2026-12-09T19:38:42.000Z",
           "summary": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
           "author": "David M. Halbfinger"
         },
@@ -561,9 +561,9 @@
         },
         {
           "id": "5893a849c2449b73",
-          "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+          "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
           "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
-          "published": "2026-12-09T14:54:21.000Z",
+          "published": "2026-12-09T21:14:56.000Z",
           "summary": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
           "author": "Zia ur-Rehman"
         },
@@ -571,7 +571,7 @@
           "id": "2b42af705f2df2cf",
           "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-          "published": "2026-12-09T17:42:06.000Z",
+          "published": "2026-12-09T19:20:32.000Z",
           "summary": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
           "author": "Abdi Latif Dahir"
         },
@@ -579,7 +579,7 @@
           "id": "aa81be4b89681d0c",
           "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
           "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-          "published": "2026-12-09T08:11:58.000Z",
+          "published": "2026-12-09T19:52:30.000Z",
           "summary": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
           "author": "Tiffany May"
         },
@@ -603,9 +603,9 @@
           "id": "540aca043a2c0ff5",
           "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
           "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-          "published": "2026-12-09T15:40:42.000Z",
-          "summary": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
-          "author": "Zane Irwin and Vivian Nereim"
+          "published": "2026-12-09T19:27:04.000Z",
+          "summary": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+          "author": "Vivian Nereim and Zane Irwin"
         },
         {
           "id": "b919db727ff63f23",
@@ -630,6 +630,38 @@
           "published": "2026-12-08T10:02:32.000Z",
           "summary": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
           "author": "Muktita Suhartono"
+        },
+        {
+          "id": "b0fc6d117f9f354f",
+          "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
+          "url": "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html",
+          "published": "2026-12-09T22:00:07.000Z",
+          "summary": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
+          "author": "Javier C. Hernández and Hisako Ueno"
+        },
+        {
+          "id": "7fc187116c4fcce3",
+          "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+          "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+          "published": "2026-12-09T21:38:48.000Z",
+          "summary": "President Abelardo De La Espriella said an explosive drone had targeted his helicopter, killing a person several blocks from the landing pad.",
+          "author": "Annie Correal"
+        },
+        {
+          "id": "5561144010d6d24a",
+          "title": "Is World War III Closer Than We Think?",
+          "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+          "published": "2026-12-09T20:42:52.000Z",
+          "summary": "Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "94cd9fb21a1d0a3c",
+          "title": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
+          "published": "2026-12-09T19:35:10.000Z",
+          "summary": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.",
+          "author": "Isabella Kwai"
         },
         {
           "id": "9c0b20f43314016f",
@@ -726,38 +758,6 @@
           "published": "2026-12-08T16:04:26.000Z",
           "summary": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.",
           "author": "Aaron Boxerman, Nour Idriss, Jon Hazell, Leila Medina, Rebecca Suner, Joey Sendaydiego and Rafaela Balster"
-        },
-        {
-          "id": "2d9cdeb86d59ae4a",
-          "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-          "published": "2026-12-08T19:04:59.000Z",
-          "summary": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
-          "author": "David M. Halbfinger and Isabel Kershner"
-        },
-        {
-          "id": "3374ad839326491d",
-          "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-          "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-          "published": "2026-12-08T19:36:07.000Z",
-          "summary": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
-          "author": "David Pierson and Berry Wang"
-        },
-        {
-          "id": "56df87dc4da38478",
-          "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-          "published": "2026-12-08T15:32:12.000Z",
-          "summary": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
-          "author": "Jim Tankersley and Christopher F. Schuetze"
-        },
-        {
-          "id": "460da5369d6d01dc",
-          "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-          "published": "2026-12-08T20:59:21.000Z",
-          "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
-          "author": "Isabel Kershner"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:34.394Z",
+      "fetched": "2026-12-09T22:02:40.586Z",
       "count": 30,
       "items": [
         {
@@ -1022,9 +1022,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:36.372Z",
+      "fetched": "2026-12-09T22:02:41.153Z",
       "count": 15,
       "items": [
+        {
+          "id": "4be3a01c7930e78a",
+          "title": "Simply restoring biodiversity won’t make ecosystems healthier, say researchers",
+          "url": "https://www.cam.ac.uk/research/news/simply-restoring-biodiversity-wont-make-ecosystems-healthier-say-researchers",
+          "published": "2026-12-09T19:00:00.000Z",
+          "summary": "A Cambridge-led has team found that freshwater ecosystems function better when there’s a rich mix of organic molecules in the water, which are like a bonanza buffet for lake-dwelling microscopic life. That’s because different species eat different organic molecules, so the greate…",
+          "author": "Jacqueline Garget"
+        },
         {
           "id": "dd4b3d0231255d81",
           "title": "Signs of newborn moons spotted in Orion’s ‘jewel’",
@@ -1136,14 +1144,6 @@
           "published": "2026-11-26T13:18:35.000Z",
           "summary": "Since moving to the UK from America I have come to appreciate the extraordinary contribution which this country’s universities make to its intellectual, cultural and economic life. Few institutions embody that contribution more profoundly than the University of Cambridge. When I …",
           "author": "Jessica Keating"
-        },
-        {
-          "id": "f7562073c6c514f5",
-          "title": "University of Cambridge and CPCA announce fully funded internships for local young people",
-          "url": "https://www.cam.ac.uk/news/university-of-cambridge-and-cpca-announce-fully-funded-internships-for-local-young-people",
-          "published": "2026-11-25T10:49:13.000Z",
-          "summary": "The University of Cambridge has today announced plans to offer up to 15 funded internships for local young people who are not currently in education, employment or training, thanks to funding from the Cambridgeshire and Peterborough Combined Authority (CPCA). The announcement was…",
-          "author": "Jessica Keating"
         }
       ]
     },
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:40.351Z",
+      "fetched": "2026-12-09T22:02:46.054Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:41.288Z",
+      "fetched": "2026-12-09T22:02:47.254Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:41.847Z",
+      "fetched": "2026-12-09T22:02:47.902Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:44.604Z",
+      "fetched": "2026-12-09T22:02:52.175Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T18:53:44.989Z",
+      "fetched": "2026-12-09T22:02:52.610Z",
       "count": 10,
       "items": [
         {
