@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:38:09.318Z",
+  "generated": "2026-12-09T18:53:45.239Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:37:56.709Z",
+      "fetched": "2026-12-09T18:53:33.256Z",
       "count": 30,
       "items": [
         {
           "id": "3af9c95fe40f3dc1",
           "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
           "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T15:39:22.000Z",
+          "published": "2026-12-09T18:53:01.000Z",
           "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
           "author": ""
         },
@@ -30,6 +30,14 @@
           "author": ""
         },
         {
+          "id": "180019fdcaa00550",
+          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T18:09:28.000Z",
+          "summary": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.",
+          "author": ""
+        },
+        {
           "id": "335eb50118613755",
           "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
           "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
@@ -38,27 +46,27 @@
           "author": ""
         },
         {
-          "id": "c0ef065ffb6eaf96",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T10:33:42.000Z",
-          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-          "author": ""
-        },
-        {
-          "id": "d5c970529f5a1dc8",
-          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T14:14:29.000Z",
-          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-          "author": ""
-        },
-        {
           "id": "e4ac1f1007b47385",
           "title": "Anthropic tries to block Claude AI from being used to crack security systems",
           "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-09T13:08:04.000Z",
           "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "author": ""
+        },
+        {
+          "id": "ae8a6fef7fe22d37",
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T16:15:16.000Z",
+          "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+          "author": ""
+        },
+        {
+          "id": "4e79e10ed72197d8",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T10:33:42.000Z",
+          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
           "author": ""
         },
         {
@@ -75,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T18:58:15.000Z",
           "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "author": ""
+        },
+        {
+          "id": "b0e156f34dbe3341",
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T14:14:29.000Z",
+          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
           "author": ""
         },
         {
@@ -206,35 +222,11 @@
           "author": ""
         },
         {
-          "id": "a6f2cc344188696c",
-          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T10:17:17.000Z",
-          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-          "author": ""
-        },
-        {
-          "id": "881743636e93f455",
-          "title": "Snubs and surprises from this year's Golden Globe nominations",
-          "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T21:19:41.000Z",
-          "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
-          "author": ""
-        },
-        {
-          "id": "9b2338303aaa9357",
-          "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-          "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T13:41:24.000Z",
-          "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
-          "author": ""
-        },
-        {
-          "id": "414a6d8fc0baa0e5",
-          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T05:54:58.000Z",
-          "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+          "id": "c44925c8a34cc834",
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T16:55:04.000Z",
+          "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
           "author": ""
         },
         {
@@ -243,6 +235,14 @@
           "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-09T09:31:05.000Z",
           "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+          "author": ""
+        },
+        {
+          "id": "9b2338303aaa9357",
+          "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+          "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T13:41:24.000Z",
+          "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
           "author": ""
         },
         {
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:37:57.147Z",
+      "fetched": "2026-12-09T18:53:33.655Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,14 @@
           "author": "Raphael Rashid in Seoul"
         },
         {
+          "id": "3c63760001f5cb96",
+          "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
+          "published": "2026-12-09T18:00:05.000Z",
+          "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them messages, despite having their contact details. Another case saw…",
+          "author": "Jonathan Barrett Business editor"
+        },
+        {
           "id": "ef5d4761e55ab532",
           "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
           "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
@@ -419,52 +427,60 @@
           "author": "Achol Arok and Josh Taylor"
         },
         {
-          "id": "3443b09b54303a43",
-          "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-          "published": "2026-12-09T06:27:21.000Z",
-          "summary": "Cybersecurity minister Tony Burke warns hackers can now find and exploit online vulnerabilities in just 31 minutes Get our breaking news email, free app or daily news podcast Woolworths is unable to say when its online shopping services will return after two cyber-attacks in a we…",
-          "author": "Nick Visser and Josh Taylor"
+          "id": "361ced60903998c5",
+          "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+          "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+          "published": "2026-12-09T18:31:33.000Z",
+          "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state Who’s who in the new cabinet in Saxony-Anhalt? Germany’s chancellor, Friedrich Merz, has furiously rejected the charge that members of his own party helped put the …",
+          "author": "Kate Connolly in Berlin"
         },
         {
-          "id": "a1d7a1ebf86f5723",
-          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-          "published": "2026-12-09T16:13:56.000Z",
-          "summary": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-Anhalt We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europ…",
-          "author": "Jakub Krupa (now and earlier) and Taz Ali (earlier)"
+          "id": "f9e2755eb12fe9c1",
+          "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+          "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+          "published": "2026-12-09T18:14:41.000Z",
+          "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945, has appointed an all-male, eight-member cabinet in Saxony-Anhalt.…",
+          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "f1fbd07792234d86",
           "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
           "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-          "published": "2026-12-09T15:35:10.000Z",
+          "published": "2026-12-09T18:07:39.000Z",
           "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting voters who felt the…",
           "author": "Ben Quinn Political correspondent"
         },
         {
-          "id": "f21c8727bef02623",
-          "title": "​The AfD’s victory in Germany has sent shockwaves across the continent",
-          "url": "https://www.theguardian.com/world/2026/dec/09/the-afds-victory-in-germany-has-sent-shockwaves-across-the-continent",
-          "published": "2026-12-09T15:30:42.000Z",
-          "summary": "​The election of Germany’s first far-right state premier since the second world war has repercussions far beyond its borders • Don’t get This Is Europe delivered to your inbox? Sign up here In April 1932, Germany elected its first Nazi-led state government after a breakthrough in…",
-          "author": "Katherine Butler, associate editor, Europe"
-        },
-        {
-          "id": "4e3e2a81e911df84",
-          "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
-          "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
-          "published": "2026-12-09T14:30:21.000Z",
-          "summary": "Diversify EU proposals will restrict access to markets if necessary and ‘act in advance’ to stop trade dependencies Business live – latest updates The European Commission has revealed a set of rapid-action measures to protect the bloc in a trade war, including a “kill switch” to …",
-          "author": "Jennifer Rankin in Brussels"
+          "id": "a1d7a1ebf86f5723",
+          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+          "published": "2026-12-09T17:10:54.000Z",
+          "summary": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspiln…",
+          "author": "Tom Ambrose (now); Jakub Krupa and Taz Ali (earlier)"
         },
         {
           "id": "74799405f648c81f",
           "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
           "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-          "published": "2026-12-09T13:56:16.000Z",
+          "published": "2026-12-09T17:07:20.000Z",
           "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. Th…",
           "author": "Angela Giuffrida in Rome"
+        },
+        {
+          "id": "9d5e46ea9fe112ed",
+          "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "published": "2026-12-09T18:26:49.000Z",
+          "summary": "Thirteen people were injured in the attack, which is the second strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on a landmark in the kingdo…",
+          "author": "William Christou in Beirut"
+        },
+        {
+          "id": "3b7b37b2367b624b",
+          "title": "Knesset to vote on installing new Israeli government on Thursday",
+          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+          "published": "2026-12-09T17:28:04.000Z",
+          "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for…",
+          "author": "Emma Graham-Harrison in Jerusalem"
         },
         {
           "id": "c64baff9a8d6e4f0",
@@ -483,28 +499,12 @@
           "author": "Dan Milmo Global technology editor"
         },
         {
-          "id": "9d5e46ea9fe112ed",
-          "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
-          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-          "published": "2026-12-09T03:08:29.000Z",
-          "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Ira…",
-          "author": "Reuters"
-        },
-        {
           "id": "364525041f2655a8",
           "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
           "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
           "published": "2026-12-09T00:07:34.000Z",
           "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto…",
           "author": "Joseph Gedeon in Washington"
-        },
-        {
-          "id": "75e636f618bdcc43",
-          "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
-          "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
-          "published": "2026-12-08T17:51:35.000Z",
-          "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyahu to back an opposition coalition led by Gadi Eisenkot, clea…",
-          "author": "Emma Graham-Harrison Chief Middle East correspondent"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:37:57.627Z",
+      "fetched": "2026-12-09T18:53:34.016Z",
       "count": 30,
       "items": [
         {
@@ -545,7 +545,7 @@
         },
         {
           "id": "9e2701a9796a47c6",
-          "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+          "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
           "published": "2026-12-09T13:38:03.000Z",
           "summary": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
@@ -555,7 +555,7 @@
           "id": "e7f39cd4e88d6a2a",
           "title": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
           "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
-          "published": "2026-12-09T15:45:06.000Z",
+          "published": "2026-12-09T17:46:33.000Z",
           "summary": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
           "author": "Ivan Nechepurenko"
         },
@@ -571,7 +571,7 @@
           "id": "2b42af705f2df2cf",
           "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-          "published": "2026-12-09T11:45:43.000Z",
+          "published": "2026-12-09T17:42:06.000Z",
           "summary": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
           "author": "Abdi Latif Dahir"
         },
@@ -587,8 +587,8 @@
           "id": "e86b6e279ee2d19b",
           "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
           "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-          "published": "2026-12-09T12:11:27.000Z",
-          "summary": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
+          "published": "2026-12-09T16:46:34.000Z",
+          "summary": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
           "author": "Yeganeh Torbati and Sanam Mahoozi"
         },
         {
@@ -632,6 +632,14 @@
           "author": "Muktita Suhartono"
         },
         {
+          "id": "9c0b20f43314016f",
+          "title": "52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
+          "published": "2026-12-09T17:12:12.000Z",
+          "summary": "Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.",
+          "author": "Karla Adam"
+        },
+        {
           "id": "cb19687d563d4fad",
           "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
           "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
@@ -643,7 +651,7 @@
           "id": "658cedba021aa857",
           "title": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
           "url": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
-          "published": "2026-12-09T15:56:47.000Z",
+          "published": "2026-12-09T15:56:48.000Z",
           "summary": "The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.",
           "author": "Genevieve Glatsky"
         },
@@ -651,7 +659,7 @@
           "id": "ad937307b7cd15ba",
           "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
           "url": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
-          "published": "2026-12-09T10:05:18.000Z",
+          "published": "2026-12-09T10:05:19.000Z",
           "summary": "More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.",
           "author": "Mark Colley"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-08T20:59:21.000Z",
           "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
           "author": "Isabel Kershner"
-        },
-        {
-          "id": "9ed37339d683086c",
-          "title": "Who is Ulrich Siegmund?",
-          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
-          "published": "2026-12-08T08:29:38.000Z",
-          "summary": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
-          "author": "Christopher F. Schuetze"
         }
       ]
     },
@@ -769,9 +769,17 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:37:58.003Z",
+      "fetched": "2026-12-09T18:53:34.394Z",
       "count": 30,
       "items": [
+        {
+          "id": "d5fbdc02fd33f19b",
+          "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
+          "url": "https://www.nature.com/articles/d41586-026-04029-4",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04029-4 Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’.",
+          "author": "Benjamin Thompson"
+        },
         {
           "id": "955c9f1bcb341d80",
           "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
@@ -805,6 +813,14 @@
           "author": "Nancy Bird"
         },
         {
+          "id": "f061db03f3868b05",
+          "title": "These are the top wild creatures living in people’s homes",
+          "url": "https://www.nature.com/articles/d41586-026-03996-y",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03996-y Volunteer scientists in Canada and the United States recorded thousands of species, including insects, arachnids and even an alligator.",
+          "author": "Mariana Lenharo"
+        },
+        {
           "id": "1b32a1b72f191b01",
           "title": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
           "url": "https://www.nature.com/articles/d41586-026-03956-6",
@@ -813,12 +829,28 @@
           "author": "Laurie Udesky"
         },
         {
+          "id": "0f5dbbf9027ac61a",
+          "title": "Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
+          "url": "https://www.nature.com/articles/s41586-026-11492-6",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
+          "author": "Jie Luo"
+        },
+        {
           "id": "3737d9be22c19460",
           "title": "Global warming will weaken ocean currents — could this make Europe colder?",
           "url": "https://www.nature.com/articles/d41586-026-03617-8",
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
           "author": "Oliver Mehling"
+        },
+        {
+          "id": "878c330addd7c136",
+          "title": "Peak crisis for Cuban science as power cuts bite",
+          "url": "https://www.nature.com/articles/d41586-026-03457-6",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03457-6 US-imposed sanctions against the island nation are having a major impact on its science sector.",
+          "author": "Christine Ro"
         },
         {
           "id": "2140701701896906",
@@ -835,6 +867,14 @@
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03688-7 The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
           "author": "Massimo Mastrangeli"
+        },
+        {
+          "id": "945fdf1d7923473b",
+          "title": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
+          "url": "https://www.nature.com/articles/d41586-026-03997-x",
+          "published": "2026-12-09T00:00:00.000Z",
+          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03997-x Massive cavities play a part in shaping our galaxy and dictating where stars form.",
+          "author": "Kaia Glickman"
         },
         {
           "id": "5c4db9ef403b3e43",
@@ -971,46 +1011,6 @@
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11386-7 Around 2.6 million years ago, hominins in present-day Ethiopia transported stones to the site of a large elephant carcass, knapped tools at the carcass itself and used these tools to butcher it, while fend…",
           "author": "David R. Braun"
-        },
-        {
-          "id": "f08ac44b236898b9",
-          "title": "Phosphatidylethanolamine lipids secreted by CD8 + T cells mediate cytotoxic immunity",
-          "url": "https://www.nature.com/articles/s41586-026-11400-y",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11400-y Cone-shaped phosphatidylethanolamine lipids are a class of immune effectors with broad cytotoxic functions against tumour and infected cells.",
-          "author": "Zhaolin Cheng"
-        },
-        {
-          "id": "b62964fe57433fe9",
-          "title": "The contribution of animal pollinators to world crops",
-          "url": "https://www.nature.com/articles/s41586-026-11389-4",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11389-4 A global meta-analysis of 893 studies across 80 countries shows that animal pollinators enhance yield or quality in nearly 90% of crops, contributing 13.4% of production and disproportionately benefiting r…",
-          "author": "Diana Obregon"
-        },
-        {
-          "id": "9b946d22686b0cc4",
-          "title": "Electric and magnetic multipoles in g -wave altermagnet CrSb",
-          "url": "https://www.nature.com/articles/s41586-026-11344-3",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11344-3 An integrated approach is used to directly observe electric and magnetic multipoles in the canonical g-wave altermagnet chromium antimonide (CrSb), providing a real-space fingerprint of altermagnetism.",
-          "author": "Ryo Misawa"
-        },
-        {
-          "id": "cd67fd0474501f61",
-          "title": "Multiscale wrinkling and folding dynamics in epithelial shells",
-          "url": "https://www.nature.com/articles/s41586-026-11377-8",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11377-8 Cytoskeletal contractility, viscoelasticity and geometry govern the multiscale wrinkling and folding of epithelial tissues, linking subcellular mechanics to tissue-scale morphogenesis.",
-          "author": "Nimesh Chahare"
-        },
-        {
-          "id": "361dff1a7b31c824",
-          "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4 + T cells",
-          "url": "https://www.nature.com/articles/s41586-026-11412-8",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11412-8 PLK3 is a key host regulator of HIV-1 translation in resting CD4+ T cells and is a potential therapeutic target for reservoir eradication.",
-          "author": "Li Zhao"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:37:58.539Z",
+      "fetched": "2026-12-09T18:53:36.372Z",
       "count": 15,
       "items": [
         {
@@ -1086,7 +1086,7 @@
           "title": "AI points researchers to novel coronaviruses in museum’s frozen bats",
           "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
           "published": "2026-12-04T10:00:18.000Z",
-          "summary": "In a study led by the University of Cambridge, sixteen coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three …",
+          "summary": "In a study led by the University of Cambridge, 16 coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three seque…",
           "author": "Jacqueline Garget"
         },
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:38:02.835Z",
+      "fetched": "2026-12-09T18:53:40.351Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:38:04.079Z",
+      "fetched": "2026-12-09T18:53:41.288Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:38:04.847Z",
+      "fetched": "2026-12-09T18:53:41.847Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:38:08.665Z",
+      "fetched": "2026-12-09T18:53:44.604Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T16:38:09.068Z",
+      "fetched": "2026-12-09T18:53:44.989Z",
       "count": 10,
       "items": [
         {
