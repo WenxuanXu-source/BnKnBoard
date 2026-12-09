@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T01:07:15.364Z",
+  "generated": "2026-12-09T04:21:08.250Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:02.133Z",
+      "fetched": "2026-12-09T04:20:56.854Z",
       "count": 30,
       "items": [
         {
@@ -65,7 +65,7 @@
           "id": "951a0d42c4d061fd",
           "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T19:31:06.000Z",
+          "published": "2026-12-09T02:54:35.000Z",
           "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
           "author": ""
         },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:02.428Z",
+      "fetched": "2026-12-09T04:20:57.238Z",
       "count": 30,
       "items": [
         {
@@ -347,6 +347,14 @@
           "author": "Ruaridh Nicoll in Havana"
         },
         {
+          "id": "01de3ab8bb6227d4",
+          "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
+          "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+          "published": "2026-12-09T02:14:23.000Z",
+          "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email, free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase h…",
+          "author": "Agencies"
+        },
+        {
           "id": "fe0eda0e09d7762e",
           "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
           "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
@@ -379,12 +387,28 @@
           "author": "Agence France-Presse"
         },
         {
-          "id": "df811cc8ebd77949",
-          "title": "North Korea calls on its citizens to crowdfund warship construction",
-          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
-          "published": "2026-12-07T05:58:28.000Z",
-          "summary": "State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of cit…",
-          "author": "Raphael Rashid in Seoul"
+          "id": "eb997f4a9b028a88",
+          "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
+          "published": "2026-12-09T03:51:07.000Z",
+          "summary": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here Alan Jones’s graphic texts about the genitals of a man he alleged…",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "ce6aa94f50d490b5",
+          "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
+          "published": "2026-12-09T02:51:16.000Z",
+          "summary": "Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months Get our breaking news email, free app or daily news podcast Australia’s veterinary medicines regulator has granted an emergency permit allowing the use of the …",
+          "author": "Donna Lu Assistant editor, climate, environment and science"
+        },
+        {
+          "id": "3443b09b54303a43",
+          "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+          "published": "2026-12-09T02:18:19.000Z",
+          "summary": "Minister for cyber security says it used to take years for bad actors to find and exploit vulnerabilities, but now it can be done in just 31 minutes Get our breaking news email, free app or daily news podcast Tony Burke has warned cyber-attackers have access to tools that were pr…",
+          "author": "Nick Visser"
         },
         {
           "id": "d3e98b0f526de4f3",
@@ -395,36 +419,12 @@
           "author": "Sarah Basford Canales"
         },
         {
-          "id": "3443b09b54303a43",
-          "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
-          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
-          "published": "2026-12-08T21:58:33.000Z",
-          "summary": "Home delivery and direct-to-boot shopping services suspended and website remains down as grocery giant ‘rapidly’ investigates hack Get our breaking news email, free app or daily news podcast Woolworths’ website and apps remain offline and customers are being refunded for their on…",
-          "author": "Nick Visser"
-        },
-        {
           "id": "021e0e784075dbb6",
           "title": "‘Renting is impossible’: Australian retirees feel the squeeze as super lags behind rent hikes",
           "url": "https://www.theguardian.com/australia-news/2026/dec/09/renting-superannuation-super-rent-hikes-retirement-housing",
           "published": "2026-12-08T14:07:36.000Z",
           "summary": "Retired renters need almost four times as much superannuation as homeowners, with the problem likely to worsen as home ownership falls Get our breaking news email, free app or daily news podcast As a single mum with two kids, doing casual teaching for most of her career, Sharon D…",
           "author": "Cait Kelly Inequality reporter"
-        },
-        {
-          "id": "7ad16b626c165999",
-          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-          "published": "2026-12-08T12:06:25.000Z",
-          "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email, free app or daily news podcast A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling informatio…",
-          "author": "Kat Wong"
-        },
-        {
-          "id": "d95c28a4936c17b4",
-          "title": "Pigeon hair, rust and beans: Pinterest predictions suggest no end to cost-of-living crisis in 2027",
-          "url": "https://www.theguardian.com/media/2026/dec/08/pigeon-hair-rust-and-beans-pinterest-predicts-2027-trends",
-          "published": "2026-12-08T11:00:48.000Z",
-          "summary": "Pinterest data also highlights thriving ‘bird subculture’ on social media platform, and that users are seeking ‘interconnectivity’ in offline interactions Household financial pressures may be manifesting in people’s mood boards, based on trends forecast in the social image-sharin…",
-          "author": "Alyx Gorman"
         },
         {
           "id": "27fde88211bb9a45",
@@ -467,6 +467,22 @@
           "author": "Kate Connolly in Berlin"
         },
         {
+          "id": "9d5e46ea9fe112ed",
+          "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+          "published": "2026-12-09T03:08:29.000Z",
+          "summary": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Ira…",
+          "author": "Reuters"
+        },
+        {
+          "id": "364525041f2655a8",
+          "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+          "published": "2026-12-09T00:07:34.000Z",
+          "summary": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto…",
+          "author": "Joseph Gedeon in Washington"
+        },
+        {
           "id": "75e636f618bdcc43",
           "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
           "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
@@ -489,22 +505,6 @@
           "published": "2026-12-07T18:07:21.000Z",
           "summary": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians. Local a…",
           "author": "Seham Tantesh in Gaza, Jason Burke and Patrick Wintour"
-        },
-        {
-          "id": "1bd76730d8ccf4c5",
-          "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "published": "2026-12-07T17:50:13.000Z",
-          "summary": "Speaker Matan Kahana formally notified Knesset on Monday that Gadi Eisenkot was ready to form government Israel’s Eisenkot announces he can form government and oust Netanyahu Over in Tehran, Iran’s foreign minister has given his weekly briefing where he commented on Israel’s coal…",
-          "author": "Tom Ambrose (now) and Yohannes Lowe (earlier)"
-        },
-        {
-          "id": "df63fb40ff29c5c0",
-          "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
-          "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
-          "published": "2026-12-07T16:17:37.000Z",
-          "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new Israeli government, he admitted he did not know exactly who would b…",
-          "author": "Emma Graham-Harrison"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:02.736Z",
+      "fetched": "2026-12-09T04:20:57.623Z",
       "count": 30,
       "items": [
         {
@@ -539,7 +539,7 @@
           "id": "38a6589ebb1b9e6c",
           "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
           "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-          "published": "2026-12-08T17:23:03.000Z",
+          "published": "2026-12-09T03:38:55.000Z",
           "summary": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
           "author": "Keith Bradsher and Andrew Higgins"
         },
@@ -595,7 +595,7 @@
           "id": "ec815caf9c772a24",
           "title": "Australian Arrested on Suspicion of Collecting Information for China",
           "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
-          "published": "2026-12-08T22:20:36.000Z",
+          "published": "2026-12-08T22:20:37.000Z",
           "summary": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
           "author": "Victoria Kim"
         },
@@ -630,6 +630,14 @@
           "published": "2026-12-07T16:31:24.000Z",
           "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
           "author": "Aaron Boxerman"
+        },
+        {
+          "id": "540aca043a2c0ff5",
+          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+          "published": "2026-12-09T02:32:45.000Z",
+          "summary": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
+          "author": "Zane Irwin"
         },
         {
           "id": "1191435b1894625b",
@@ -667,7 +675,7 @@
           "id": "0838e82054b5fa17",
           "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
           "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
-          "published": "2026-12-08T17:04:02.000Z",
+          "published": "2026-12-09T03:01:38.000Z",
           "summary": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
           "author": "Adam Nossiter"
         },
@@ -675,7 +683,7 @@
           "id": "dbed22003dc8d3f1",
           "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
           "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "published": "2026-12-08T22:41:30.000Z",
+          "published": "2026-12-08T22:41:31.000Z",
           "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
           "author": "Devlin Barrett"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-08T16:55:18.000Z",
           "summary": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.",
           "author": "Amanda Holpuch"
-        },
-        {
-          "id": "78c42d56dbbc057e",
-          "title": "A New Israeli Government?",
-          "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
-          "published": "2026-12-08T05:43:52.000Z",
-          "summary": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky.",
-          "author": "Katrin Bennhold"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:03.065Z",
+      "fetched": "2026-12-09T04:20:57.923Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:03.496Z",
+      "fetched": "2026-12-09T04:20:58.323Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:09.963Z",
+      "fetched": "2026-12-09T04:21:03.889Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:11.040Z",
+      "fetched": "2026-12-09T04:21:04.866Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:11.430Z",
+      "fetched": "2026-12-09T04:21:05.257Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:14.793Z",
+      "fetched": "2026-12-09T04:21:07.663Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-09T01:07:15.113Z",
+      "fetched": "2026-12-09T04:21:08.000Z",
       "count": 10,
       "items": [
         {
