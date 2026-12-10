@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T19:12:03.093Z",
+  "generated": "2026-12-10T22:11:57.140Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,39 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:38.640Z",
+      "fetched": "2026-12-10T22:11:47.651Z",
       "count": 30,
       "items": [
         {
-          "id": "39598a872fbcb802",
-          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T13:44:50.000Z",
-          "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+          "id": "03fcdeb6159c6daf",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T21:05:53.000Z",
+          "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "author": ""
+        },
+        {
+          "id": "08074fb2c67320a1",
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T19:23:11.000Z",
+          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+          "author": ""
+        },
+        {
+          "id": "4393880a3839c178",
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T19:28:58.000Z",
+          "summary": "Artists fear the changes could weaken copyright laws, tunring the county into \"a kind of pariah\".",
+          "author": ""
+        },
+        {
+          "id": "1e82aef055c636f6",
+          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T18:01:01.000Z",
+          "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
           "author": ""
         },
         {
@@ -30,15 +54,7 @@
           "author": ""
         },
         {
-          "id": "ff8138336c9969da",
-          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T11:20:41.000Z",
-          "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-          "author": ""
-        },
-        {
-          "id": "3c1ab66588e2444f",
+          "id": "6a6eac513a501035",
           "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
           "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T17:31:39.000Z",
@@ -46,7 +62,23 @@
           "author": ""
         },
         {
-          "id": "b25d6ccb9c468628",
+          "id": "bb45f1aad2017f21",
+          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T11:20:41.000Z",
+          "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+          "author": ""
+        },
+        {
+          "id": "bf230ec0f52acdda",
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T13:44:50.000Z",
+          "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+          "author": ""
+        },
+        {
+          "id": "a8d5ba6f0794e979",
           "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
           "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T11:25:53.000Z",
@@ -87,10 +119,10 @@
         },
         {
           "id": "6b41f378ee731955",
-          "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+          "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
           "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T07:27:46.000Z",
-          "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+          "published": "2026-12-10T20:21:05.000Z",
+          "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
           "author": ""
         },
         {
@@ -182,38 +214,6 @@
           "author": ""
         },
         {
-          "id": "7b4ee22b4eee0d89",
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T18:58:15.000Z",
-          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-          "author": ""
-        },
-        {
-          "id": "b0e156f34dbe3341",
-          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T14:14:29.000Z",
-          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-          "author": ""
-        },
-        {
-          "id": "7deb3a881796b83a",
-          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T19:15:56.000Z",
-          "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-          "author": ""
-        },
-        {
-          "id": "f3b9bb171c890966",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T12:49:43.000Z",
-          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-          "author": ""
-        },
-        {
           "id": "c44925c8a34cc834",
           "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
           "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:39.015Z",
+      "fetched": "2026-12-10T22:11:47.942Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,22 @@
           "author": "David Hambling"
         },
         {
+          "id": "7191d3f1bbc2eec4",
+          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+          "published": "2026-12-10T20:13:00.000Z",
+          "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda c…",
+          "author": "Jenna Amatulli and José Olivares"
+        },
+        {
+          "id": "ddad8d5d57e7f656",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+          "published": "2026-12-10T20:12:34.000Z",
+          "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing…",
+          "author": "Leyland Cecco in Toronto"
+        },
+        {
           "id": "960416f5144f7164",
           "title": "Chileans turn on far-right president who took power after election landslide",
           "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
@@ -328,22 +344,6 @@
           "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
           "published": "2026-12-09T22:21:04.000Z",
           "summary": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have l…",
-          "author": "Associated Press"
-        },
-        {
-          "id": "04bb41d7a03eb444",
-          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-          "published": "2026-12-09T19:04:07.000Z",
-          "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot…",
-          "author": "Leyland Cecco in Toronto"
-        },
-        {
-          "id": "378781ca60a168c9",
-          "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-          "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-          "published": "2026-12-09T05:03:03.000Z",
-          "summary": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause A US House committee has said an investigation into the government’s handling of Havana syndrome found t…",
           "author": "Associated Press"
         },
         {
@@ -387,6 +387,14 @@
           "author": "Agencies"
         },
         {
+          "id": "7fb7f99bd7cb3ed8",
+          "title": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
+          "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+          "published": "2026-12-10T21:39:26.000Z",
+          "summary": "Slowing economy and rising unemployment leave the deficit a combined $13.4bn worse off over four years despite cuts, midyear economic and fiscal outlook says Myefo 2026 live updates Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subs…",
+          "author": "Patrick Commins and Tom McIlroy"
+        },
+        {
           "id": "ea13701b2ef3c029",
           "title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
           "url": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
@@ -419,12 +427,12 @@
           "author": "Patrick Commins Economics editor"
         },
         {
-          "id": "1c7e375478dd13e2",
-          "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-          "published": "2026-12-10T09:28:31.000Z",
-          "summary": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are t…",
-          "author": "Luca Ittimani, Nick Visser and Josh Taylor"
+          "id": "56a97f0c5c0c25fc",
+          "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
+          "published": "2026-12-10T19:24:11.000Z",
+          "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists…",
+          "author": "Nicola Davis Science correspondent"
         },
         {
           "id": "dc13c15e6cde3ba7",
@@ -459,20 +467,36 @@
           "author": "Jakub Krupa"
         },
         {
-          "id": "c753a70d0be13124",
-          "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
-          "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
-          "published": "2026-12-10T15:37:31.000Z",
-          "summary": "President claims Russia is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad, using his a…",
-          "author": "Pjotr Sauer"
+          "id": "a0ffacd063ca2e00",
+          "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+          "published": "2026-12-10T21:57:33.000Z",
+          "summary": "Leaders of France, UK, EU and Ukraine welcome swearing in of Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour afte…",
+          "author": "Lucy Campbell (now); Tom Ambrose, Taz Ali and Emma Graham-Harrison (earlier)"
         },
         {
-          "id": "a0ffacd063ca2e00",
-          "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-          "published": "2026-12-10T18:43:15.000Z",
-          "summary": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset, Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow vic…",
-          "author": "Tom Ambrose (now); Taz Ali and Emma Graham-Harrison (earlier)"
+          "id": "6ed6ce97e0e190dc",
+          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "published": "2026-12-10T20:28:53.000Z",
+          "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four yea…",
+          "author": "Emma Graham-Harrison in Jerusalem"
+        },
+        {
+          "id": "6a81f561abd1b603",
+          "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+          "published": "2026-12-10T20:24:24.000Z",
+          "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just ye…",
+          "author": "Julian Borger Senior international correspondent"
+        },
+        {
+          "id": "11d47c556135e0fe",
+          "title": "US ends temporary protected status for eligible Lebanese people",
+          "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
+          "published": "2026-12-10T19:50:03.000Z",
+          "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne …",
+          "author": "Maya Yang"
         },
         {
           "id": "9b15f51a00e7f12d",
@@ -481,30 +505,6 @@
           "published": "2026-12-09T19:26:48.000Z",
           "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationshi…",
           "author": "Joseph Gedeon in Washington"
-        },
-        {
-          "id": "9d5e46ea9fe112ed",
-          "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-          "published": "2026-12-09T19:00:14.000Z",
-          "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were injured when a ​projecti…",
-          "author": "William Christou in Beirut"
-        },
-        {
-          "id": "3b7b37b2367b624b",
-          "title": "Knesset to vote on installing new Israeli government on Thursday",
-          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-          "published": "2026-12-09T17:28:04.000Z",
-          "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for…",
-          "author": "Emma Graham-Harrison in Jerusalem"
-        },
-        {
-          "id": "c64baff9a8d6e4f0",
-          "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-          "published": "2026-12-09T12:32:30.000Z",
-          "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that…",
-          "author": "Patrick Wintour Diplomatic editor"
         }
       ]
     },
@@ -516,22 +516,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:39.403Z",
+      "fetched": "2026-12-10T22:11:48.233Z",
       "count": 30,
       "items": [
         {
           "id": "335f49d8d4f3bfcb",
-          "title": "Live Updates: Eisenkot Makes Case to Israel’s Parliament Before Vote on New Government",
+          "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
           "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-          "published": "2026-12-10T18:57:49.000Z",
-          "summary": "Gadi Eisenkot told lawmakers he would “change the direction” of the country before a vote that could allow him to replace Benjamin Netanyahu, who defended his record as prime minister and attacked his rival’s coalition.",
+          "published": "2026-12-10T22:03:48.000Z",
+          "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
           "author": "The New York Times"
         },
         {
           "id": "0625c6f9902a0551",
           "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
           "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-          "published": "2026-12-10T13:42:04.000Z",
+          "published": "2026-12-10T20:40:48.000Z",
           "summary": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
           "author": "Valerie Hopkins, Paul Sonne and Ivan Nechepurenko"
         },
@@ -539,7 +539,7 @@
           "id": "20cd7cdbf30f642a",
           "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
           "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-          "published": "2026-12-10T18:57:04.000Z",
+          "published": "2026-12-10T21:05:52.000Z",
           "summary": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
           "author": "Genevieve Glatsky"
         },
@@ -547,7 +547,7 @@
           "id": "9702f91f2b278bad",
           "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
           "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
-          "published": "2026-12-10T17:34:15.000Z",
+          "published": "2026-12-10T20:36:03.000Z",
           "summary": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
           "author": "Matina Stevis-Gridneff"
         },
@@ -555,7 +555,7 @@
           "id": "672077014d2dc009",
           "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
           "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
-          "published": "2026-12-10T18:11:35.000Z",
+          "published": "2026-12-10T19:29:13.000Z",
           "summary": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
           "author": "Megan Specia and Matthew Mpoke Bigg"
         },
@@ -563,7 +563,7 @@
           "id": "b71c6eeca9c4aef3",
           "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
           "url": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
-          "published": "2026-12-10T18:22:45.000Z",
+          "published": "2026-12-10T21:29:50.000Z",
           "summary": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
           "author": "Amelia Nierenberg and Maya Tekeli"
         },
@@ -603,7 +603,7 @@
           "id": "9af0a558e493ed00",
           "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
           "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-          "published": "2026-12-10T14:50:54.000Z",
+          "published": "2026-12-10T19:22:50.000Z",
           "summary": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
           "author": "Farnaz Fassihi"
         },
@@ -632,11 +632,43 @@
           "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman"
         },
         {
-          "id": "d237234f7bce4528",
-          "title": "Read Gadi Eisenkot’s speech to Israel’s Parliament.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/read-gadi-eisenkots-speech-to-israels-parliament",
-          "published": "2026-12-10T18:12:15.000Z",
+          "id": "a8043a52e82475ba",
+          "title": "Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
+          "published": "2026-12-10T22:03:47.000Z",
+          "summary": "Benjam",
+          "author": "Isabel Kershner"
+        },
+        {
+          "id": "9ecf2abc914b65ab",
+          "title": "Here are some of the challenges Eisenkot’s minority government will face.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face",
+          "published": "2026-12-10T22:02:04.000Z",
           "summary": "",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "118c21bfa61beea4",
+          "title": "The Year’s Best Performances",
+          "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
+          "published": "2026-12-10T20:44:34.000Z",
+          "summary": "Our culture critic hands out his own quirky awards for the year in acting.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "e6d2774761816d9a",
+          "title": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
+          "published": "2026-12-10T19:37:42.000Z",
+          "summary": "",
+          "author": "Isabel Kershner"
+        },
+        {
+          "id": "4c0664bf1a67d2d0",
+          "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+          "published": "2026-12-10T21:54:55.000Z",
+          "summary": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.",
           "author": "David M. Halbfinger"
         },
         {
@@ -656,11 +688,11 @@
           "author": "Suhasini Raj"
         },
         {
-          "id": "f38515c13f0c340d",
-          "title": "Who could be in the new Israeli government?",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who",
-          "published": "2026-12-10T15:08:07.000Z",
-          "summary": "",
+          "id": "622f67def543317c",
+          "title": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+          "published": "2026-12-10T21:41:00.000Z",
+          "summary": "The coalition partners assuming positions in Gadi Eisenkot’s government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid and Yair Golan.",
           "author": "Isabel Kershner and Johnatan Reiss"
         },
         {
@@ -683,15 +715,15 @@
           "id": "a6994ef8a4aee674",
           "title": "Here’s the latest.",
           "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-          "published": "2026-12-10T18:06:35.000Z",
+          "published": "2026-12-10T21:47:16.000Z",
           "summary": "",
-          "author": "Aaron Boxerman, Max Bearak, Isabel Kershner and David M. Halbfinger"
+          "author": "Aaron Boxerman, Max Bearak, Isabel Kershner, David M. Halbfinger and Johnatan Reiss"
         },
         {
           "id": "24c9da7a1e3ecf3c",
           "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
           "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-          "published": "2026-12-10T11:05:24.000Z",
+          "published": "2026-12-10T19:44:30.000Z",
           "summary": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
           "author": "Choe Sang-Hun"
         },
@@ -726,38 +758,6 @@
           "published": "2026-12-09T22:00:08.000Z",
           "summary": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
           "author": "Javier C. Hernández and Hisako Ueno"
-        },
-        {
-          "id": "7fc187116c4fcce3",
-          "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
-          "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-          "published": "2026-12-10T08:24:59.000Z",
-          "summary": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
-          "author": "Annie Correal"
-        },
-        {
-          "id": "5561144010d6d24a",
-          "title": "Is World War III Closer Than We Think?",
-          "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
-          "published": "2026-12-10T06:40:58.000Z",
-          "summary": "Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.",
-          "author": "Katrin Bennhold"
-        },
-        {
-          "id": "94cd9fb21a1d0a3c",
-          "title": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
-          "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
-          "published": "2026-12-09T19:35:10.000Z",
-          "summary": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.",
-          "author": "Isabella Kwai"
-        },
-        {
-          "id": "9c0b20f43314016f",
-          "title": "52 Years After Grandma Made a Christmas Pudding, Her Family Finally Eats It",
-          "url": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
-          "published": "2026-12-10T16:25:24.000Z",
-          "summary": "Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.",
-          "author": "Karla Adam"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:39.836Z",
+      "fetched": "2026-12-10T22:11:48.533Z",
       "count": 30,
       "items": [
         {
@@ -835,6 +835,14 @@
           "published": "2026-12-10T00:00:00.000Z",
           "summary": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
           "author": "Stephane Ferretti"
+        },
+        {
+          "id": "12714b4397a85e26",
+          "title": "Brains co-opted by cancer can unleash damage across the body",
+          "url": "https://www.nature.com/articles/d41586-026-04009-8",
+          "published": "2026-12-10T00:00:00.000Z",
+          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.",
+          "author": "Elie Dolgin"
         },
         {
           "id": "8ee6fb8c60abb91c",
@@ -1003,14 +1011,6 @@
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03460-x Three people who made the move explain the benefits of a career change and how their scientific training carried over.",
           "author": "Oscar Allan"
-        },
-        {
-          "id": "b6ec1c29c0cd5d23",
-          "title": "AI’s water use is colossal — scientists are now revealing just how big",
-          "url": "https://www.nature.com/articles/d41586-026-04017-8",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
-          "author": "Miryam Naddaf"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:40.296Z",
+      "fetched": "2026-12-10T22:11:48.999Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:57.368Z",
+      "fetched": "2026-12-10T22:11:52.297Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:58.779Z",
+      "fetched": "2026-12-10T22:11:54.231Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:11:59.365Z",
+      "fetched": "2026-12-10T22:11:54.564Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:12:02.404Z",
+      "fetched": "2026-12-10T22:11:56.502Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T19:12:02.844Z",
+      "fetched": "2026-12-10T22:11:56.891Z",
       "count": 10,
       "items": [
         {
