@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T04:41:49.636Z",
+  "generated": "2026-12-10T07:43:38.512Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:36.490Z",
+      "fetched": "2026-12-10T07:43:24.438Z",
       "count": 30,
       "items": [
         {
@@ -19,6 +19,30 @@
           "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-09T21:41:34.000Z",
           "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "author": ""
+        },
+        {
+          "id": "9b52a3fff90001b5",
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T00:27:23.000Z",
+          "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+          "author": ""
+        },
+        {
+          "id": "51c29aed4a47fa6d",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T03:59:52.000Z",
+          "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+          "author": ""
+        },
+        {
+          "id": "49e69345313097c4",
+          "title": "Can $34,000 buy you a decent job in China? This family thought so",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T23:05:22.000Z",
+          "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
           "author": ""
         },
         {
@@ -38,35 +62,11 @@
           "author": ""
         },
         {
-          "id": "20623820a42f42fe",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T12:49:43.000Z",
-          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-          "author": ""
-        },
-        {
-          "id": "180019fdcaa00550",
-          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T19:29:10.000Z",
-          "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-          "author": ""
-        },
-        {
-          "id": "335eb50118613755",
-          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T15:45:58.000Z",
-          "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-          "author": ""
-        },
-        {
-          "id": "ae8a6fef7fe22d37",
-          "title": "Elephant grave offers rare glimpse into life of early humans",
-          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T16:15:16.000Z",
-          "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+          "id": "368f049dcfe84791",
+          "title": "Has Australia's under-16s social media ban worked, one year on?",
+          "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T23:09:13.000Z",
+          "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
           "author": ""
         },
         {
@@ -115,6 +115,38 @@
           "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-08T19:15:56.000Z",
           "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "author": ""
+        },
+        {
+          "id": "f3b9bb171c890966",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T12:49:43.000Z",
+          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "author": ""
+        },
+        {
+          "id": "2d92ba5c38a00c9f",
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T16:15:16.000Z",
+          "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+          "author": ""
+        },
+        {
+          "id": "cdd15daf29aa940d",
+          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T15:45:58.000Z",
+          "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+          "author": ""
+        },
+        {
+          "id": "ed063977d468fa8e",
+          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-09T19:29:10.000Z",
+          "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
           "author": ""
         },
         {
@@ -198,38 +230,6 @@
           "author": ""
         },
         {
-          "id": "e696d222be080ad1",
-          "title": "Indigenous deaths in custody jump to record level in Australia",
-          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T02:28:45.000Z",
-          "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
-          "author": ""
-        },
-        {
-          "id": "36eb9f594a912b79",
-          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T09:21:13.000Z",
-          "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-          "author": ""
-        },
-        {
-          "id": "6d6e9cdea4fb3af6",
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T11:35:44.000Z",
-          "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-          "author": ""
-        },
-        {
-          "id": "a0ebd0619e342cd1",
-          "title": "Belgian murderer swaps clothes with daughter to escape prison",
-          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-07T17:08:23.000Z",
-          "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-          "author": ""
-        },
-        {
           "id": "c44925c8a34cc834",
           "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
           "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
@@ -263,9 +263,33 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:36.837Z",
+      "fetched": "2026-12-10T07:43:24.801Z",
       "count": 30,
       "items": [
+        {
+          "id": "d8caa37221ff1143",
+          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+          "published": "2026-12-10T06:00:20.000Z",
+          "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
+          "author": "Nada Farhoud"
+        },
+        {
+          "id": "0dccf4cc612169e2",
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "published": "2026-12-10T06:00:20.000Z",
+          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
+          "author": "Mark Townsend"
+        },
+        {
+          "id": "adaf777f4d9f46a7",
+          "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+          "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+          "published": "2026-12-10T06:00:19.000Z",
+          "summary": "Also known as the head-stander beetle, the toktokkie goes out at night to get water by immersing itself in fog Nobody really likes fog, with the exception of the toktokkie or head-stander beetle. This is an unusual insect found in the coastal Namib desert of south-western Africa.…",
+          "author": "David Hambling"
+        },
         {
           "id": "fd46cf35ac46a088",
           "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
@@ -281,30 +305,6 @@
           "published": "2026-12-09T11:00:38.000Z",
           "summary": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center. Harvard University has for years…",
           "author": "Michela Wrong in London and James Okong’o in Nairobi"
-        },
-        {
-          "id": "7426187a7d7473d8",
-          "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-          "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-          "published": "2026-12-09T11:00:37.000Z",
-          "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in th…",
-          "author": "Tracy McVeigh"
-        },
-        {
-          "id": "b6515bd50889f0f0",
-          "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-          "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-          "published": "2026-12-09T06:00:03.000Z",
-          "summary": "As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a growing movement of religious conservative…",
-          "author": "Weronika Strzyżyńska and Isabel Choat"
-        },
-        {
-          "id": "364a3f1c7f7447dd",
-          "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-          "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-          "published": "2026-12-08T12:40:52.000Z",
-          "summary": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplech…",
-          "author": "Rachel Savage in Johannesburg and Sean Ingle"
         },
         {
           "id": "d9a3445f8f1c0880",
@@ -388,11 +388,35 @@
         },
         {
           "id": "1451d34c9ec5873b",
-          "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach;; NAB online banking services return after outage – latest updates",
+          "title": "Law firm flags class action over Woolworths breach as hacking crisis expands – as it happened",
           "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-          "published": "2026-12-10T04:18:30.000Z",
-          "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email, f…",
-          "author": "Penry Buckley (now), Nick Visser (earlier)"
+          "published": "2026-12-10T06:18:46.000Z",
+          "summary": "This blog is now closed Report: At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat Explainer: As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Wool…",
+          "author": "Penry Buckley and Nick Visser"
+        },
+        {
+          "id": "1c7e375478dd13e2",
+          "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+          "published": "2026-12-10T05:49:13.000Z",
+          "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths onli…",
+          "author": "Luca Ittimani and Nick Visser"
+        },
+        {
+          "id": "b447d40a028dde95",
+          "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
+          "published": "2026-12-10T05:19:46.000Z",
+          "summary": "Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apart Get our breaking news email, free app or daily news podcast Looking like giant interlocked cogs, a phenomenon of “twinned” tropical storms…",
+          "author": "Graham Readfearn"
+        },
+        {
+          "id": "9999e18d1caf609e",
+          "title": "First gas exploration licence in more than a decade approved by NSW government",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
+          "published": "2026-12-10T04:52:41.000Z",
+          "summary": "Achilles Energy to explore 8,800 sq km area in state’s far west, a move criticised as a ‘major threat’ to land, water and communities Get our breaking news email, free app or daily news podcast The New South Wales government has approved the first gas exploration licence in the s…",
+          "author": "Penry Buckley NSW state reporter"
         },
         {
           "id": "a6253b3beadb2513",
@@ -403,28 +427,20 @@
           "author": "Tess Ikonomou"
         },
         {
-          "id": "1c7e375478dd13e2",
-          "title": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-          "published": "2026-12-10T02:57:11.000Z",
-          "summary": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-att…",
-          "author": "Luca Ittimani and Nick Visser"
+          "id": "5c0398e4ec479619",
+          "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
+          "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
+          "published": "2026-12-10T06:43:48.000Z",
+          "summary": "In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe Good morning. Ulrich Siegmund, Germany’s first far-right state premier since the second world war, made clear yes…",
+          "author": "Libby Brooks"
         },
         {
-          "id": "e5cecdda805425dd",
-          "title": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
-          "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
-          "published": "2026-12-10T02:28:40.000Z",
-          "summary": "Christopher Sherring targeted building that had two women and children known to him inside, police say Get our breaking news email, free app or daily news podcast A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an ac…",
-          "author": "Andrew Messenger"
-        },
-        {
-          "id": "bbb5276f81de438b",
-          "title": "Media mogul Antony Catalano admits to falsely imprisoning wife",
-          "url": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
-          "published": "2026-12-10T02:20:20.000Z",
-          "summary": "In deal with prosecutors, Catalano pleads guilty to single charge of false imprisonment with all other charges withdrawn Get our breaking news email, free app or daily news podcast Media mogul Antony Catalano has admitted to falsely imprisoning his wife but has had several seriou…",
-          "author": "Australian Associated Press"
+          "id": "9a2835862f254dcb",
+          "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+          "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+          "published": "2026-12-10T05:00:18.000Z",
+          "summary": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the ext…",
+          "author": "Jason Burke International security correspondent"
         },
         {
           "id": "80bf0e7a54c3cd73",
@@ -449,22 +465,6 @@
           "published": "2026-12-09T18:14:40.000Z",
           "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945, has appointed an all-male, eight-member cabinet in Saxony-Anhalt.…",
           "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "f1fbd07792234d86",
-          "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-          "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
-          "published": "2026-12-09T18:07:39.000Z",
-          "summary": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschland party and so should Andy Burnham, claiming it was attracting voters who felt the…",
-          "author": "Ben Quinn Political correspondent"
-        },
-        {
-          "id": "a1d7a1ebf86f5723",
-          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
-          "published": "2026-12-09T17:10:54.000Z",
-          "summary": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspiln…",
-          "author": "Tom Ambrose (now); Jakub Krupa and Taz Ali (earlier)"
         },
         {
           "id": "9b15f51a00e7f12d",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:37.223Z",
+      "fetched": "2026-12-10T07:43:25.161Z",
       "count": 30,
       "items": [
         {
@@ -632,6 +632,30 @@
           "author": "Muktita Suhartono"
         },
         {
+          "id": "0ea59efdaadb20f5",
+          "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
+          "url": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
+          "published": "2026-12-10T05:45:49.000Z",
+          "summary": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.",
+          "author": "Javier C. Hernández"
+        },
+        {
+          "id": "9af0a558e493ed00",
+          "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+          "published": "2026-12-10T05:01:10.000Z",
+          "summary": "Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling.",
+          "author": "Farnaz Fassihi"
+        },
+        {
+          "id": "dea823293d8fc1d3",
+          "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+          "published": "2026-12-10T05:01:06.000Z",
+          "summary": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
+          "author": "Stephen Castle"
+        },
+        {
           "id": "237749e2745cb6f3",
           "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
           "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
@@ -659,7 +683,7 @@
           "id": "5561144010d6d24a",
           "title": "Is World War III Closer Than We Think?",
           "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
-          "published": "2026-12-09T20:42:52.000Z",
+          "published": "2026-12-10T06:40:58.000Z",
           "summary": "Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.",
           "author": "Katrin Bennhold"
         },
@@ -734,30 +758,6 @@
           "published": "2026-12-08T20:40:23.000Z",
           "summary": "A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.",
           "author": "Ana Ley, Luis Ferré-Sadurní, Todd Heisler and Lexi Parra"
-        },
-        {
-          "id": "334e961eb63a6f33",
-          "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
-          "published": "2026-12-09T11:42:49.000Z",
-          "summary": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
-          "author": "Adam Nossiter"
-        },
-        {
-          "id": "dbed22003dc8d3f1",
-          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "published": "2026-12-09T13:54:25.000Z",
-          "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
-          "author": "Devlin Barrett"
-        },
-        {
-          "id": "b017e801e9f1fcde",
-          "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-          "published": "2026-12-08T17:18:32.000Z",
-          "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
-          "author": "Jim Tankersley and Christopher F. Schuetze"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:37.591Z",
+      "fetched": "2026-12-10T07:43:25.499Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:38.390Z",
+      "fetched": "2026-12-10T07:43:26.526Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:43.535Z",
+      "fetched": "2026-12-10T07:43:33.224Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:44.975Z",
+      "fetched": "2026-12-10T07:43:34.442Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:45.523Z",
+      "fetched": "2026-12-10T07:43:34.960Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:49.048Z",
+      "fetched": "2026-12-10T07:43:37.932Z",
       "count": 10,
       "items": [
         {
@@ -1455,9 +1455,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T04:41:49.385Z",
+      "fetched": "2026-12-10T07:43:38.263Z",
       "count": 10,
       "items": [
+        {
+          "id": "4513f99c8aad6aef",
+          "title": "California Drives 5.3% Jump in Nationwide State Funding for Higher Ed",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/10/calif-drives-53-jump-state-funding-higher-ed",
+          "published": "2026-12-10T05:01:00.000Z",
+          "summary": "Byline(s) Ryan Quinn",
+          "author": "Ryan Quinn"
+        },
         {
           "id": "a6099f7d03356a34",
           "title": "ABA Accreditation Council Loses Federal Recognition",
@@ -1529,14 +1537,6 @@
           "published": "2026-12-09T08:00:00.000Z",
           "summary": "Byline(s) Josh Moody",
           "author": "Josh Moody"
-        },
-        {
-          "id": "6fae73b22248f841",
-          "title": "A Year of Attacks on Academic Freedom",
-          "url": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/09/year-attacks-academic-freedom",
-          "published": "2026-12-09T08:00:00.000Z",
-          "summary": "A new report from PEN America says state and federal policies chipped away at academic freedom protections this year, spurring censorship on campuses.",
-          "author": "Sara Weissman"
         }
       ]
     }
