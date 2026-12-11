@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T04:34:31.115Z",
+  "generated": "2026-12-11T07:36:26.535Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:20.544Z",
+      "fetched": "2026-12-11T07:36:13.640Z",
       "count": 30,
       "items": [
         {
@@ -30,27 +30,35 @@
           "author": ""
         },
         {
+          "id": "cea786366499cfac",
+          "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T03:11:04.000Z",
+          "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+          "author": ""
+        },
+        {
+          "id": "d39884322e210d6d",
+          "title": "Cubans' mental health at breaking point as US blockade bites",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T06:03:06.000Z",
+          "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+          "author": ""
+        },
+        {
+          "id": "52308266f6cdb0af",
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T04:44:15.000Z",
+          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+          "author": ""
+        },
+        {
           "id": "03fcdeb6159c6daf",
           "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
           "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T21:05:53.000Z",
           "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-          "author": ""
-        },
-        {
-          "id": "08074fb2c67320a1",
-          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T19:23:11.000Z",
-          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-          "author": ""
-        },
-        {
-          "id": "4393880a3839c178",
-          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T19:28:58.000Z",
-          "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
           "author": ""
         },
         {
@@ -62,6 +70,14 @@
           "author": ""
         },
         {
+          "id": "0ed2f15f2a3d6ae1",
+          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T02:42:20.000Z",
+          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+          "author": ""
+        },
+        {
           "id": "4e4b17aa6028d886",
           "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
           "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
@@ -70,11 +86,43 @@
           "author": ""
         },
         {
+          "id": "e1bffac5fecc2558",
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T19:28:58.000Z",
+          "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+          "author": ""
+        },
+        {
+          "id": "32de86d077724b2f",
+          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T00:42:04.000Z",
+          "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+          "author": ""
+        },
+        {
+          "id": "4145cc0babd5924b",
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T19:23:11.000Z",
+          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+          "author": ""
+        },
+        {
           "id": "f1625599b9d1216b",
           "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
           "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T18:01:01.000Z",
           "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+          "author": ""
+        },
+        {
+          "id": "bbc5ead4967cb641",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T04:17:38.000Z",
+          "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
           "author": ""
         },
         {
@@ -110,14 +158,6 @@
           "author": ""
         },
         {
-          "id": "2beb394e0529d850",
-          "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T23:05:22.000Z",
-          "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-          "author": ""
-        },
-        {
           "id": "6838f6d5dead9875",
           "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
           "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
@@ -134,99 +174,11 @@
           "author": ""
         },
         {
-          "id": "fef51139fad8d2ea",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T10:10:25.000Z",
-          "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-          "author": ""
-        },
-        {
-          "id": "6b41f378ee731955",
-          "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-          "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T20:21:05.000Z",
-          "summary": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
-          "author": ""
-        },
-        {
-          "id": "eea5294f862faa33",
-          "title": "Elephants join search for Indian tiger on the loose for six days",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T09:53:36.000Z",
-          "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
-          "author": ""
-        },
-        {
-          "id": "18b62fa4045dce82",
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T19:25:51.000Z",
-          "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-          "author": ""
-        },
-        {
-          "id": "4ca5d7840e3a4f0a",
-          "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-          "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T10:18:59.000Z",
-          "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
-          "author": ""
-        },
-        {
-          "id": "4ce8ac5c43366546",
-          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T21:02:37.000Z",
-          "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-          "author": ""
-        },
-        {
-          "id": "3b5d614c3c973234",
-          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T06:07:39.000Z",
-          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-          "author": ""
-        },
-        {
-          "id": "5ee86e1f9b354348",
-          "title": "Indian state races to fight spread of deadly Nipah virus",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T07:08:53.000Z",
-          "summary": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
-          "author": ""
-        },
-        {
-          "id": "8046caecdb871d36",
-          "title": "Nigeria demands justice after citizen is shot dead by South African police",
-          "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T12:14:04.000Z",
-          "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
-          "author": ""
-        },
-        {
-          "id": "7db78598e2e6ed4c",
-          "title": "Has Australia's under-16s social media ban worked, one year on?",
-          "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T23:09:13.000Z",
-          "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
-          "author": ""
-        },
-        {
-          "id": "27feb2506e9320ab",
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T13:08:04.000Z",
-          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-          "author": ""
-        },
-        {
-          "id": "22e5ceec596718b3",
-          "title": "Looking back at the career of American Pie singer Don McLean",
-          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T22:16:10.000Z",
-          "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+          "id": "20bc04040daa1887",
+          "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T22:12:55.000Z",
+          "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
           "author": ""
         },
         {
@@ -235,6 +187,22 @@
           "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T00:57:03.000Z",
           "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+          "author": ""
+        },
+        {
+          "id": "a8fcb71d24699103",
+          "title": "President Trump is now an FBI Special Agent. What does that mean?",
+          "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T18:59:39.000Z",
+          "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+          "author": ""
+        },
+        {
+          "id": "22e5ceec596718b3",
+          "title": "Looking back at the career of American Pie singer Don McLean",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T22:16:10.000Z",
+          "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
           "author": ""
         },
         {
@@ -252,6 +220,38 @@
           "published": "2026-12-09T09:31:05.000Z",
           "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
           "author": ""
+        },
+        {
+          "id": "186db1887bbae68a",
+          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T21:37:53.000Z",
+          "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+          "author": ""
+        },
+        {
+          "id": "82123969da162aab",
+          "title": "Africa's $10bn startup boom in question as firms close shop",
+          "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T04:57:17.000Z",
+          "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+          "author": ""
+        },
+        {
+          "id": "c92ce71291fc212e",
+          "title": "How much crime is there on the New York City subway?",
+          "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T16:46:44.000Z",
+          "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+          "author": ""
+        },
+        {
+          "id": "72be25829f6395c0",
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T00:27:23.000Z",
+          "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:20.845Z",
+      "fetched": "2026-12-11T07:36:14.029Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,14 @@
           "author": "David Hambling"
         },
         {
+          "id": "18e20dc7e342e091",
+          "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+          "published": "2026-12-11T06:23:16.000Z",
+          "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest d…",
+          "author": "Agence France-Presse"
+        },
+        {
           "id": "7191d3f1bbc2eec4",
           "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
           "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
@@ -339,12 +347,12 @@
           "author": "Tiago Rogero South America correspondent"
         },
         {
-          "id": "4b08609ec9c4b202",
-          "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-          "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-          "published": "2026-12-09T22:21:04.000Z",
-          "summary": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have l…",
-          "author": "Associated Press"
+          "id": "a851e6d22467257d",
+          "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+          "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+          "published": "2026-12-11T04:54:06.000Z",
+          "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence Japan is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from ca…",
+          "author": "Justin McCurry in Tokyo"
         },
         {
           "id": "a97a7c11019b391a",
@@ -379,20 +387,36 @@
           "author": "Eva Corlett in Wellington"
         },
         {
-          "id": "01de3ab8bb6227d4",
-          "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
-          "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-          "published": "2026-12-09T02:14:23.000Z",
-          "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email, free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase h…",
-          "author": "Agencies"
+          "id": "6c79690591c4b79a",
+          "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+          "published": "2026-12-11T06:45:24.000Z",
+          "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash Get our daily political email, free app or daily news podcast Last week the New South Wales opposition leader, Kellie Sloane, welco…",
+          "author": "Penry Buckley"
         },
         {
           "id": "5a0d3948f463b84a",
-          "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+          "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
           "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-          "published": "2026-12-11T04:13:42.000Z",
-          "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolw…",
+          "published": "2026-12-11T06:16:00.000Z",
+          "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsi…",
           "author": "Achol Arok"
+        },
+        {
+          "id": "782d471136f1d5ef",
+          "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+          "published": "2026-12-11T06:05:18.000Z",
+          "summary": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here A judge has been urged to find Alan Jones not guilty of indecently …",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "31816da8c0468ed5",
+          "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+          "published": "2026-12-11T05:39:56.000Z",
+          "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email, free app or daily news podcast The treasurer, Jim Chalmers, has handed down the midyear budget update, delive…",
+          "author": "Tess Ikonomou"
         },
         {
           "id": "393a4163541c9d07",
@@ -401,30 +425,6 @@
           "published": "2026-12-11T03:52:14.000Z",
           "summary": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation Get our daily political email, free app or daily news podcast Let’s be clear: the mid-year budget won’t make a jot of difference to inflation over the next …",
           "author": "Patrick Commins"
-        },
-        {
-          "id": "8d43a6d3fe6b6f16",
-          "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-          "published": "2026-12-11T03:40:49.000Z",
-          "summary": "Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email, free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concern…",
-          "author": "Nick Visser"
-        },
-        {
-          "id": "e2aef5e76a6612b5",
-          "title": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
-          "published": "2026-12-11T02:17:42.000Z",
-          "summary": "Former Victorian union official Joe Myles tells royal commission of ‘good working relationship’ with underworld figure Get our breaking news email, free app or daily news podcast The presence of an infamous underworld figure at the Big Build royal commission for the second consec…",
-          "author": "Australian Associated Press"
-        },
-        {
-          "id": "238eb3ce7cd573f3",
-          "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and checks on hot chickens hit",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
-          "published": "2026-12-11T01:56:36.000Z",
-          "summary": "Exclusive: Internal documents sent to Woolworths staff reveal extent of hack which brought down supermarket’s online shopping services LIVE: Australia cyber-attacks –latest news and updates Australian attorney general’s department hit by cyber-attack as Woolworths remains offline…",
-          "author": "Josh Taylor"
         },
         {
           "id": "56a97f0c5c0c25fc",
@@ -467,6 +467,22 @@
           "author": "Jakub Krupa"
         },
         {
+          "id": "bc134dc99e269903",
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+          "published": "2026-12-11T06:44:48.000Z",
+          "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the K…",
+          "author": "Michael Segalov"
+        },
+        {
+          "id": "7a9eae953b3b3f8e",
+          "title": "Burnham expected to be drawn into battle over new UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+          "published": "2026-12-11T05:00:47.000Z",
+          "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Mi…",
+          "author": "Patrick Wintour Diplomatic editor"
+        },
+        {
           "id": "a0ffacd063ca2e00",
           "title": "World leaders welcome Eisenkot’s election – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
@@ -489,22 +505,6 @@
           "published": "2026-12-10T20:24:24.000Z",
           "summary": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just ye…",
           "author": "Julian Borger Senior international correspondent"
-        },
-        {
-          "id": "11d47c556135e0fe",
-          "title": "US ends temporary protected status for eligible Lebanese people",
-          "url": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
-          "published": "2026-12-10T19:50:03.000Z",
-          "summary": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’ The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States. On Thursday, Markwayne …",
-          "author": "Maya Yang"
-        },
-        {
-          "id": "9b15f51a00e7f12d",
-          "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
-          "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
-          "published": "2026-12-09T19:26:48.000Z",
-          "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationshi…",
-          "author": "Joseph Gedeon in Washington"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:21.225Z",
+      "fetched": "2026-12-11T07:36:14.388Z",
       "count": 30,
       "items": [
         {
@@ -632,6 +632,30 @@
           "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman"
         },
         {
+          "id": "17062e5b7e1a5777",
+          "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+          "published": "2026-12-11T06:29:27.000Z",
+          "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+          "author": "Laura Chung"
+        },
+        {
+          "id": "b5f5f262ca3a64d6",
+          "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+          "published": "2026-12-11T05:01:08.000Z",
+          "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "8af1689b9ad97442",
+          "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+          "published": "2026-12-11T05:01:08.000Z",
+          "summary": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+          "author": "Motoko Rich"
+        },
+        {
           "id": "3af74a5c2be02e99",
           "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
           "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
@@ -707,7 +731,7 @@
           "id": "118c21bfa61beea4",
           "title": "The Year’s Best Performances",
           "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-          "published": "2026-12-10T20:44:34.000Z",
+          "published": "2026-12-11T05:50:26.000Z",
           "summary": "Our culture critic hands out his own quirky awards for the year in acting.",
           "author": "Katrin Bennhold"
         },
@@ -734,30 +758,6 @@
           "published": "2026-12-10T18:51:48.000Z",
           "summary": "Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.",
           "author": "Natan Odenheimer and David M. Halbfinger"
-        },
-        {
-          "id": "2113b36d8ff8ef5d",
-          "title": "Hunt for an Escaped Tiger Transfixes India",
-          "url": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
-          "published": "2026-12-10T16:59:26.000Z",
-          "summary": "Since Saturday, a search near the city of Chennai has drawn alarm, amusement and a sweeping operation to find the big cat.",
-          "author": "Suhasini Raj"
-        },
-        {
-          "id": "622f67def543317c",
-          "title": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-          "published": "2026-12-10T21:41:00.000Z",
-          "summary": "The coalition partners assuming positions in Gadi Eisenkot’s government include Avigdor Liberman, Liran Avisar Ben Horin, Yair Lapid and Yair Golan.",
-          "author": "Isabel Kershner and Johnatan Reiss"
-        },
-        {
-          "id": "6f1cb6cc5d8821b2",
-          "title": "Eisenkot compromises on ultra-Orthodox military service in a coalition deal.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
-          "published": "2026-12-10T15:50:38.000Z",
-          "summary": "",
-          "author": "Adam Rasgon"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:21.552Z",
+      "fetched": "2026-12-11T07:36:14.810Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:22.100Z",
+      "fetched": "2026-12-11T07:36:15.357Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:26.257Z",
+      "fetched": "2026-12-11T07:36:21.785Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:27.330Z",
+      "fetched": "2026-12-11T07:36:22.908Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:27.706Z",
+      "fetched": "2026-12-11T07:36:23.388Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:30.512Z",
+      "fetched": "2026-12-11T07:36:25.909Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T04:34:30.865Z",
+      "fetched": "2026-12-11T07:36:26.284Z",
       "count": 10,
       "items": [
         {
