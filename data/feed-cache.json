@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T13:21:35.433Z",
+  "generated": "2026-12-11T16:28:08.455Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:20.866Z",
-      "count": 24,
+      "fetched": "2026-12-11T16:27:58.785Z",
+      "count": 25,
       "items": [
         {
           "id": "cde8ed03c32a89a2",
-          "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T13:16:33.000Z",
-          "summary": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+          "published": "2026-12-11T14:22:47.000Z",
+          "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
           "author": ""
         },
         {
@@ -46,7 +46,15 @@
           "author": ""
         },
         {
-          "id": "eae9262328f30499",
+          "id": "1f0402e42c1edbd6",
+          "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T15:11:21.000Z",
+          "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+          "author": ""
+        },
+        {
+          "id": "3d97b9c196888510",
           "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
           "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T12:32:25.000Z",
@@ -54,7 +62,7 @@
           "author": ""
         },
         {
-          "id": "c8ef0fb5d3103828",
+          "id": "32de86d077724b2f",
           "title": "India-Bangladesh water treaty set to expire with no deal in sight",
           "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T00:42:04.000Z",
@@ -102,6 +110,14 @@
           "author": ""
         },
         {
+          "id": "cbedf6e9734bb623",
+          "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T12:20:40.000Z",
+          "summary": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+          "author": ""
+        },
+        {
           "id": "04c6464cc4b23756",
           "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
           "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
@@ -142,14 +158,6 @@
           "author": ""
         },
         {
-          "id": "22e5ceec596718b3",
-          "title": "Looking back at the career of American Pie singer Don McLean",
-          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T22:16:10.000Z",
-          "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
-          "author": ""
-        },
-        {
           "id": "c8d9a1b0d172f2a9",
           "title": "Cubans' mental health at breaking point as US blockade bites",
           "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
@@ -163,6 +171,30 @@
           "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T00:12:22.000Z",
           "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+          "author": ""
+        },
+        {
+          "id": "095ed85ea6646565",
+          "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+          "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T14:55:06.000Z",
+          "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.",
+          "author": ""
+        },
+        {
+          "id": "853fafd7fa52c52e",
+          "title": "What to know about the new US ban on popular hemp products",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T00:50:27.000Z",
+          "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
+          "author": ""
+        },
+        {
+          "id": "ded5c0748c9077f8",
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T04:44:15.000Z",
+          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
           "author": ""
         },
         {
@@ -180,30 +212,6 @@
           "published": "2026-12-11T04:57:17.000Z",
           "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
           "author": ""
-        },
-        {
-          "id": "ded5c0748c9077f8",
-          "title": "Who is Time Person of The Year Dario Amodei?",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T04:44:15.000Z",
-          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-          "author": ""
-        },
-        {
-          "id": "c92ce71291fc212e",
-          "title": "How much crime is there on the New York City subway?",
-          "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T16:46:44.000Z",
-          "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
-          "author": ""
-        },
-        {
-          "id": "e30a66d23fb7992c",
-          "title": "What can Germany's far-right AfD do with its new power in east?",
-          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T16:12:12.000Z",
-          "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-          "author": ""
         }
       ]
     },
@@ -215,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:21.238Z",
+      "fetched": "2026-12-11T16:27:59.083Z",
       "count": 30,
       "items": [
         {
@@ -299,6 +307,14 @@
           "author": "John Bartlett in Bogota"
         },
         {
+          "id": "e6bd69f854924d8c",
+          "title": "French journalist accused of making up visit to North Korea for new book",
+          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+          "published": "2026-12-11T13:29:19.000Z",
+          "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and…",
+          "author": "Raphael Rashid in Seoul, Amy Hawkins in Beijing and Angelique Chrisafis in Paris"
+        },
+        {
           "id": "09385ac2e8fd10c5",
           "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
           "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
@@ -331,19 +347,11 @@
           "author": "Rebecca Bailey with agencies"
         },
         {
-          "id": "d7f544a0809a1c34",
-          "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
-          "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
-          "published": "2026-12-10T01:08:08.000Z",
-          "summary": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a mov…",
-          "author": "Agence France-Presse"
-        },
-        {
           "id": "8d43a6d3fe6b6f16",
           "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
           "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
           "published": "2026-12-11T13:08:44.000Z",
-          "summary": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email, free app or daily news podcast The prime minister, Anthony Alban…",
+          "summary": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email, free app or daily news podcast The…",
           "author": "Nick Visser and Josh Taylor"
         },
         {
@@ -380,18 +388,18 @@
         },
         {
           "id": "a2fb783d1173824d",
-          "title": "Explosion in central Kyiv provisionally classified as terrorist act – Europe live",
+          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv - Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-          "published": "2026-12-11T13:06:06.000Z",
-          "summary": "At least four people were killed in a blast in central Kyiv on Friday Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the…",
-          "author": "Jakub Krupa"
+          "published": "2026-12-11T16:06:40.000Z",
+          "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Ky…",
+          "author": "Jakub Krupa (now and earlier) and Taz Ali (earlier)"
         },
         {
           "id": "4a9f9308b4b7d723",
-          "title": "Four killed and one injured in suspected car bombing in central Kyiv",
+          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
           "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-          "published": "2026-12-11T12:40:48.000Z",
-          "summary": "Explosion outside a business centre occurred during intense Russian airstrikes on capital and across Ukraine Europe live – latest updates An apparent car bomb in Kyiv has killed four people and injured one as heavy Russian airstrikes continued on Ukraine. The morning explosion ou…",
+          "published": "2026-12-11T15:48:47.000Z",
+          "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Europe live – latest updates Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as fou…",
           "author": "Peter Beaumont in Kyiv"
         },
         {
@@ -431,7 +439,7 @@
           "title": "Burnham expected to be drawn into battle over new UN secretary general",
           "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
           "published": "2026-12-11T05:00:47.000Z",
-          "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Mi…",
+          "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Mi…",
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
@@ -468,7 +476,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:21.572Z",
+      "fetched": "2026-12-11T16:27:59.416Z",
       "count": 30,
       "items": [
         {
@@ -491,8 +499,8 @@
           "id": "88f5850e572e3be3",
           "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
           "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-          "published": "2026-12-11T12:41:37.000Z",
-          "summary": "Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.",
+          "published": "2026-12-11T14:40:37.000Z",
+          "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
           "author": "Adam Rasgon"
         },
         {
@@ -515,7 +523,7 @@
           "id": "bfd15264a94c974b",
           "title": "What to Know About the U.S. Blockade of Cuba",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-          "published": "2026-12-11T11:45:56.000Z",
+          "published": "2026-12-11T15:39:36.000Z",
           "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
           "author": "The New York Times"
         },
@@ -523,7 +531,7 @@
           "id": "06421cb9f071a5a5",
           "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
-          "published": "2026-12-11T10:00:16.000Z",
+          "published": "2026-12-11T15:51:10.000Z",
           "summary": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
           "author": "Genevieve Glatsky, David C. Adams, Benjamin Swift and María Silvia Trigo"
         },
@@ -545,9 +553,9 @@
         },
         {
           "id": "17062e5b7e1a5777",
-          "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+          "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
           "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-          "published": "2026-12-11T06:29:28.000Z",
+          "published": "2026-12-11T13:57:34.000Z",
           "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
           "author": "Laura Chung"
         },
@@ -561,9 +569,9 @@
         },
         {
           "id": "bf096575dfde1e59",
-          "title": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
+          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
           "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-          "published": "2026-12-11T11:02:28.000Z",
+          "published": "2026-12-11T15:27:43.000Z",
           "summary": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
           "author": "Javier C. Hernández"
         },
@@ -587,7 +595,7 @@
           "id": "bea340ec36eff18b",
           "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
           "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-          "published": "2026-12-11T12:11:13.000Z",
+          "published": "2026-12-11T14:39:39.000Z",
           "summary": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
           "author": "Alan Burdick"
         },
@@ -627,7 +635,7 @@
           "id": "d37bc4dad4f99f91",
           "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
           "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-          "published": "2026-12-11T09:59:25.000Z",
+          "published": "2026-12-11T16:16:45.000Z",
           "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
           "author": "Adam Rasgon, Fatima AbdulKarim and Zane Irwin"
         },
@@ -675,7 +683,7 @@
           "id": "118c21bfa61beea4",
           "title": "The Year’s Best Performances",
           "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-          "published": "2026-12-11T05:50:26.000Z",
+          "published": "2026-12-11T14:26:33.000Z",
           "summary": "Our culture critic hands out his own quirky awards for the year in acting.",
           "author": "Katrin Bennhold"
         },
@@ -721,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:21.961Z",
+      "fetched": "2026-12-11T16:27:59.721Z",
       "count": 30,
       "items": [
         {
@@ -974,9 +982,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:22.498Z",
+      "fetched": "2026-12-11T16:28:00.472Z",
       "count": 15,
       "items": [
+        {
+          "id": "80ede8aa73ba6c4f",
+          "title": "Two Cambridge-led hubs win more than £28m in funding to develop and commercialise secure, resilient networks for the UK",
+          "url": "https://www.cam.ac.uk/research/news/two-cambridge-led-hubs-win-more-than-ps28m-in-funding-to-develop-and-commercialise-secure-resilient",
+          "published": "2026-12-11T14:41:53.000Z",
+          "summary": "The TITAN Future Connectivity Hub, led by the University of Cambridge, has received more than £22m to design the next generation of secure and resilient communications systems for the UK, bringing together disparate networks into one trusted system that keeps working through disa…",
+          "author": "Anonymous"
+        },
         {
           "id": "70e4b0c5be0e595f",
           "title": "Cambridge researchers awarded European Research Council mid-career grants",
@@ -1042,20 +1058,20 @@
           "author": "Sarah Collins"
         },
         {
-          "id": "e8771716c2319636",
-          "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
-          "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
-          "published": "2026-12-04T10:00:00.000Z",
-          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost 9 in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early det…",
-          "author": "Craig Brierley"
-        },
-        {
           "id": "5e63b9dd479eab89",
           "title": "AI points researchers to novel coronaviruses in museum’s frozen bats",
           "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
           "published": "2026-12-04T10:00:18.000Z",
           "summary": "In a study led by the University of Cambridge, 16 coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three seque…",
           "author": "Jacqueline Garget"
+        },
+        {
+          "id": "e8771716c2319636",
+          "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
+          "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+          "published": "2026-12-04T10:00:00.000Z",
+          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost 9 in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early det…",
+          "author": "Craig Brierley"
         },
         {
           "id": "52ed97548bcadda8",
@@ -1088,14 +1104,6 @@
           "published": "2026-11-30T12:57:57.000Z",
           "summary": "University of Cambridge researchers studied how 149 sixth formers handled a series of maths problems they had never been taught to solve, when given different types of support: from a human teacher, an AI chatbot, and an internet search engine. As the task developed, students usi…",
           "author": "Fred Lewsey"
-        },
-        {
-          "id": "873a2580676e1d28",
-          "title": "New UK hub launches to advance next-generation human disease models",
-          "url": "https://www.cam.ac.uk/research/news/new-uk-hub-launches-to-advance-next-generation-human-disease-models",
-          "published": "2026-11-27T08:15:02.000Z",
-          "summary": "Hundreds of sophisticated models have already been developed by researchers, but they are currently rarely used beyond the lab or institution where they were created. Despite these scientific advances, many promising models struggle to achieve adoption at scale because of challen…",
-          "author": "Craig Brierley"
         }
       ]
     },
@@ -1107,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:30.401Z",
+      "fetched": "2026-12-11T16:28:03.870Z",
       "count": 10,
       "items": [
         {
@@ -1200,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:31.400Z",
+      "fetched": "2026-12-11T16:28:05.003Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:31.920Z",
+      "fetched": "2026-12-11T16:28:05.354Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:34.775Z",
+      "fetched": "2026-12-11T16:28:07.837Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T13:21:35.182Z",
+      "fetched": "2026-12-11T16:28:08.204Z",
       "count": 10,
       "items": [
         {
