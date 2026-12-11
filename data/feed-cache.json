@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T07:36:26.535Z",
+  "generated": "2026-12-11T10:37:03.147Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:13.640Z",
+      "fetched": "2026-12-11T10:36:50.579Z",
       "count": 30,
       "items": [
         {
           "id": "f4c895e39f32b237",
-          "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
           "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T04:22:31.000Z",
-          "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+          "published": "2026-12-11T09:53:07.000Z",
+          "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
           "author": ""
         },
         {
@@ -30,35 +30,11 @@
           "author": ""
         },
         {
-          "id": "cea786366499cfac",
-          "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T03:11:04.000Z",
-          "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
-          "author": ""
-        },
-        {
-          "id": "d39884322e210d6d",
-          "title": "Cubans' mental health at breaking point as US blockade bites",
-          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T06:03:06.000Z",
-          "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-          "author": ""
-        },
-        {
-          "id": "52308266f6cdb0af",
-          "title": "Who is Time Person of The Year Dario Amodei?",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T04:44:15.000Z",
-          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-          "author": ""
-        },
-        {
-          "id": "03fcdeb6159c6daf",
-          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T21:05:53.000Z",
-          "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "id": "c8ef0fb5d3103828",
+          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T00:42:04.000Z",
+          "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
           "author": ""
         },
         {
@@ -70,43 +46,19 @@
           "author": ""
         },
         {
-          "id": "0ed2f15f2a3d6ae1",
+          "id": "ca8a46132f836ae8",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T04:17:38.000Z",
+          "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+          "author": ""
+        },
+        {
+          "id": "528e9e2d8e959b07",
           "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
           "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T02:42:20.000Z",
           "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-          "author": ""
-        },
-        {
-          "id": "4e4b17aa6028d886",
-          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-          "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T15:21:37.000Z",
-          "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-          "author": ""
-        },
-        {
-          "id": "e1bffac5fecc2558",
-          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T19:28:58.000Z",
-          "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-          "author": ""
-        },
-        {
-          "id": "32de86d077724b2f",
-          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T00:42:04.000Z",
-          "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-          "author": ""
-        },
-        {
-          "id": "4145cc0babd5924b",
-          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T19:23:11.000Z",
-          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
           "author": ""
         },
         {
@@ -118,11 +70,43 @@
           "author": ""
         },
         {
-          "id": "bbc5ead4967cb641",
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T04:17:38.000Z",
-          "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+          "id": "33a2f00b8c200de8",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T21:05:53.000Z",
+          "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "author": ""
+        },
+        {
+          "id": "4e4b17aa6028d886",
+          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+          "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T15:21:37.000Z",
+          "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+          "author": ""
+        },
+        {
+          "id": "8bf7bb394eda73e9",
+          "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T03:11:04.000Z",
+          "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+          "author": ""
+        },
+        {
+          "id": "e1bffac5fecc2558",
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T19:28:58.000Z",
+          "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+          "author": ""
+        },
+        {
+          "id": "4145cc0babd5924b",
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T19:23:11.000Z",
+          "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
           "author": ""
         },
         {
@@ -174,6 +158,22 @@
           "author": ""
         },
         {
+          "id": "04c6464cc4b23756",
+          "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T09:45:23.000Z",
+          "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+          "author": ""
+        },
+        {
+          "id": "bda6cc4734a7ffd3",
+          "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+          "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T08:58:59.000Z",
+          "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+          "author": ""
+        },
+        {
           "id": "20bc04040daa1887",
           "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
           "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
@@ -206,19 +206,11 @@
           "author": ""
         },
         {
-          "id": "c44925c8a34cc834",
-          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-          "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T16:55:04.000Z",
-          "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
-          "author": ""
-        },
-        {
-          "id": "cd5e704cbbf54c05",
-          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-09T09:31:05.000Z",
-          "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+          "id": "c8d9a1b0d172f2a9",
+          "title": "Cubans' mental health at breaking point as US blockade bites",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T06:03:06.000Z",
+          "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
           "author": ""
         },
         {
@@ -230,6 +222,14 @@
           "author": ""
         },
         {
+          "id": "20ff1d3607bcb18c",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T08:02:42.000Z",
+          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+          "author": ""
+        },
+        {
           "id": "82123969da162aab",
           "title": "Africa's $10bn startup boom in question as firms close shop",
           "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
@@ -238,19 +238,19 @@
           "author": ""
         },
         {
+          "id": "ded5c0748c9077f8",
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T04:44:15.000Z",
+          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+          "author": ""
+        },
+        {
           "id": "c92ce71291fc212e",
           "title": "How much crime is there on the New York City subway?",
           "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T16:46:44.000Z",
           "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
-          "author": ""
-        },
-        {
-          "id": "72be25829f6395c0",
-          "title": "Why this super El Niño is raising new questions about our changing climate",
-          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T00:27:23.000Z",
-          "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
           "author": ""
         }
       ]
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:14.029Z",
+      "fetched": "2026-12-11T10:36:50.903Z",
       "count": 30,
       "items": [
         {
@@ -347,6 +347,14 @@
           "author": "Tiago Rogero South America correspondent"
         },
         {
+          "id": "3bfa34ff0f3f63fb",
+          "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+          "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+          "published": "2026-12-11T09:37:53.000Z",
+          "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever reco…",
+          "author": "Ollie Lewis for MetDesk"
+        },
+        {
           "id": "a851e6d22467257d",
           "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
           "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
@@ -379,12 +387,12 @@
           "author": "Jonathan Watts"
         },
         {
-          "id": "c7566fd39c066d29",
-          "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-          "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-          "published": "2026-12-09T04:31:29.000Z",
-          "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has rule…",
-          "author": "Eva Corlett in Wellington"
+          "id": "8d43a6d3fe6b6f16",
+          "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+          "published": "2026-12-11T09:31:48.000Z",
+          "summary": "Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email, free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concer…",
+          "author": "Nick Visser and Josh Taylor"
         },
         {
           "id": "6c79690591c4b79a",
@@ -419,12 +427,20 @@
           "author": "Tess Ikonomou"
         },
         {
-          "id": "393a4163541c9d07",
-          "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia",
-          "published": "2026-12-11T03:52:14.000Z",
-          "summary": "Friday’s ‘do no harm’ mid-year budget was designed to convince voters Albanese government isn’t to blame for high inflation Get our daily political email, free app or daily news podcast Let’s be clear: the mid-year budget won’t make a jot of difference to inflation over the next …",
-          "author": "Patrick Commins"
+          "id": "a2fb783d1173824d",
+          "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+          "published": "2026-12-11T10:26:18.000Z",
+          "summary": "Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support Lecornu ends with a passionate warning as to what would happen if his government gets censured and his proposals rejected. He says “a special law would be required to continue …",
+          "author": "Jakub Krupa"
+        },
+        {
+          "id": "39f3011b5935cdb4",
+          "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+          "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+          "published": "2026-12-11T08:53:06.000Z",
+          "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s biggest defence contractor…",
+          "author": "Mark Sweney"
         },
         {
           "id": "56a97f0c5c0c25fc",
@@ -449,22 +465,6 @@
           "published": "2026-12-10T17:22:57.000Z",
           "summary": "Other premiers at odds over how to interact with the new far-right leader of Saxony-Anhalt at gathering in Berlin The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state pre…",
           "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "bfc1d451e757398f",
-          "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
-          "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
-          "published": "2026-12-10T17:14:40.000Z",
-          "summary": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as he entered a Paris courtroom to stand trial on corruption charges has said he does not regret it, despite n…",
-          "author": "Jon Henley in Paris"
-        },
-        {
-          "id": "5322e9d76ca26734",
-          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-          "published": "2026-12-10T16:23:31.000Z",
-          "summary": "Russia’s president is facing questions from the media in televised event that often runs for hours Meanwhile, just as the Q&A session gets under way, we are getting the news that a ⁠Russian court sentenced Oleg Roldugin, an ⁠investigative ⁠journalist for ​independent newspaper No…",
-          "author": "Jakub Krupa"
         },
         {
           "id": "bc134dc99e269903",
@@ -516,16 +516,72 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:14.388Z",
+      "fetched": "2026-12-11T10:36:51.201Z",
       "count": 30,
       "items": [
         {
-          "id": "335f49d8d4f3bfcb",
-          "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-          "published": "2026-12-11T03:09:44.000Z",
-          "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
-          "author": "The New York Times"
+          "id": "06421cb9f071a5a5",
+          "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+          "published": "2026-12-11T10:00:16.000Z",
+          "summary": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
+          "author": "Genevieve Glatsky, David C. Adams, Benjamin Swift and María Silvia Trigo"
+        },
+        {
+          "id": "88f5850e572e3be3",
+          "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+          "published": "2026-12-11T10:14:23.000Z",
+          "summary": "Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.",
+          "author": "Adam Rasgon"
+        },
+        {
+          "id": "b5f5f262ca3a64d6",
+          "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+          "published": "2026-12-11T05:01:08.000Z",
+          "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "69b90663828f342c",
+          "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+          "published": "2026-12-11T07:48:07.000Z",
+          "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+          "author": "David Pierson and Berry Wang"
+        },
+        {
+          "id": "17062e5b7e1a5777",
+          "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+          "published": "2026-12-11T06:29:28.000Z",
+          "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+          "author": "Laura Chung"
+        },
+        {
+          "id": "8af1689b9ad97442",
+          "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+          "published": "2026-12-11T05:01:08.000Z",
+          "summary": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+          "author": "Motoko Rich"
+        },
+        {
+          "id": "bf096575dfde1e59",
+          "title": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+          "published": "2026-12-11T09:17:46.000Z",
+          "summary": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
+          "author": "Javier C. Hernández"
+        },
+        {
+          "id": "916f30fca12dfbf3",
+          "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+          "published": "2026-12-10T22:42:00.000Z",
+          "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+          "author": "Jeanna Smialek"
         },
         {
           "id": "0625c6f9902a0551",
@@ -534,6 +590,14 @@
           "published": "2026-12-10T20:40:48.000Z",
           "summary": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
           "author": "Valerie Hopkins, Paul Sonne and Ivan Nechepurenko"
+        },
+        {
+          "id": "335f49d8d4f3bfcb",
+          "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+          "published": "2026-12-11T10:18:13.000Z",
+          "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+          "author": "The New York Times"
         },
         {
           "id": "20cd7cdbf30f642a",
@@ -552,28 +616,12 @@
           "author": "Matina Stevis-Gridneff"
         },
         {
-          "id": "672077014d2dc009",
-          "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
-          "published": "2026-12-10T19:29:13.000Z",
-          "summary": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers.",
-          "author": "Megan Specia and Matthew Mpoke Bigg"
-        },
-        {
           "id": "b71c6eeca9c4aef3",
           "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
           "url": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
           "published": "2026-12-10T21:29:50.000Z",
           "summary": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
           "author": "Amelia Nierenberg and Maya Tekeli"
-        },
-        {
-          "id": "605bb28f65a2270e",
-          "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-          "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-          "published": "2026-12-11T00:11:36.000Z",
-          "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-          "author": "Tiffany May"
         },
         {
           "id": "b7bac88ed8e419da",
@@ -584,76 +632,44 @@
           "author": "Ségolène Le Stradic"
         },
         {
-          "id": "557ff62443872006",
-          "title": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
-          "published": "2026-12-10T16:43:10.000Z",
-          "summary": "In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.",
-          "author": "Amelia Nierenberg and Henrik Pryser Libell"
+          "id": "9836f4f037ed5fe9",
+          "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+          "published": "2026-12-11T10:34:22.000Z",
+          "summary": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
+          "author": "Christopher F. Schuetze"
         },
         {
-          "id": "0501773800ed79d3",
-          "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-          "published": "2026-12-10T16:58:00.000Z",
-          "summary": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
-          "author": "Lara Jakes"
+          "id": "43cf64effdc7def2",
+          "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+          "published": "2026-12-11T10:14:19.000Z",
+          "summary": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
+          "author": "Carlotta Gall and Oleksandr Chubko"
         },
         {
-          "id": "9af0a558e493ed00",
-          "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-          "published": "2026-12-10T19:22:50.000Z",
-          "summary": "A U.S. push to isolate Iran with a naval blockade, punishing sanctions and other economic measures has led to shortages and soaring costs of medicines, vaccines and treatments.",
-          "author": "Farnaz Fassihi"
+          "id": "bea340ec36eff18b",
+          "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+          "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+          "published": "2026-12-11T10:01:50.000Z",
+          "summary": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
+          "author": "Alan Burdick"
         },
         {
-          "id": "dea823293d8fc1d3",
-          "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
-          "published": "2026-12-10T05:01:07.000Z",
-          "summary": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
-          "author": "Stephen Castle"
+          "id": "5d3cc8da3d10b57e",
+          "title": "Anarchy in the U.K. … and Everywhere Else",
+          "url": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
+          "published": "2026-12-11T10:00:33.000Z",
+          "summary": "Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.",
+          "author": "Alex Marshall"
         },
         {
-          "id": "0ea59efdaadb20f5",
-          "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
-          "url": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
-          "published": "2026-12-10T05:45:50.000Z",
-          "summary": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.",
-          "author": "Javier C. Hernández"
-        },
-        {
-          "id": "f0602347ba0ef8d8",
-          "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-          "published": "2026-12-09T19:28:17.000Z",
-          "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
-          "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman"
-        },
-        {
-          "id": "17062e5b7e1a5777",
-          "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-          "published": "2026-12-11T06:29:27.000Z",
-          "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-          "author": "Laura Chung"
-        },
-        {
-          "id": "b5f5f262ca3a64d6",
-          "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-          "published": "2026-12-11T05:01:08.000Z",
-          "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
-          "author": "David M. Halbfinger"
-        },
-        {
-          "id": "8af1689b9ad97442",
-          "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-          "published": "2026-12-11T05:01:08.000Z",
-          "summary": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
-          "author": "Motoko Rich"
+          "id": "1cc4efd9472fba3c",
+          "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+          "published": "2026-12-11T10:04:24.000Z",
+          "summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+          "author": "Pranav Baskar"
         },
         {
           "id": "3af74a5c2be02e99",
@@ -675,7 +691,7 @@
           "id": "d37bc4dad4f99f91",
           "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
           "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-          "published": "2026-12-10T23:54:27.000Z",
+          "published": "2026-12-11T09:59:25.000Z",
           "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
           "author": "Adam Rasgon, Fatima AbdulKarim and Zane Irwin"
         },
@@ -696,18 +712,10 @@
           "author": "Natan Odenheimer"
         },
         {
-          "id": "916f30fca12dfbf3",
-          "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-          "published": "2026-12-10T22:42:00.000Z",
-          "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
-          "author": "Jeanna Smialek"
-        },
-        {
           "id": "dd686e5768d38b68",
           "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
           "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-          "published": "2026-12-10T23:36:17.000Z",
+          "published": "2026-12-11T08:06:14.000Z",
           "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
           "author": "Aaron Boxerman, Isabel Kershner, David M. Halbfinger and Michael Levenson"
         },
@@ -720,11 +728,11 @@
           "author": "Isabel Kershner"
         },
         {
-          "id": "9ecf2abc914b65ab",
-          "title": "Here are some of the challenges Eisenkot’s minority government will face.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/here-are-some-of-the-challenges-eisenkots-minority-government-will-face",
-          "published": "2026-12-10T22:02:04.000Z",
-          "summary": "",
+          "id": "98a78010fffc79ae",
+          "title": "Eisenkot’s Fragile Minority Government Will Face Challenges",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+          "published": "2026-12-11T10:05:27.000Z",
+          "summary": "Prime Minister Gadi Eisenkot of Israel helms a governing coalition that is already contending with deep divisions, analysts say.",
           "author": "Aaron Boxerman"
         },
         {
@@ -750,14 +758,6 @@
           "published": "2026-12-10T21:54:55.000Z",
           "summary": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.",
           "author": "David M. Halbfinger"
-        },
-        {
-          "id": "eb501cdccb311bc3",
-          "title": "Lawmaker From Netanyahu’s Party Calls on Him to Resign",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
-          "published": "2026-12-10T18:51:48.000Z",
-          "summary": "Hours before a new Israeli government took office, Nir Barkat, a Likud lawmaker, urged Mr. Netanyahu to resign so their party could join a unity government.",
-          "author": "Natan Odenheimer and David M. Halbfinger"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:14.810Z",
+      "fetched": "2026-12-11T10:36:51.577Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:15.357Z",
+      "fetched": "2026-12-11T10:36:52.502Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:21.785Z",
+      "fetched": "2026-12-11T10:36:57.803Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:22.908Z",
+      "fetched": "2026-12-11T10:36:59.615Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:23.388Z",
+      "fetched": "2026-12-11T10:36:59.972Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:25.909Z",
+      "fetched": "2026-12-11T10:37:02.603Z",
       "count": 10,
       "items": [
         {
@@ -1455,88 +1455,88 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T07:36:26.284Z",
+      "fetched": "2026-12-11T10:37:02.898Z",
       "count": 10,
       "items": [
         {
-          "id": "2b0640365636b745",
-          "title": "The Key Podcast: AI and Early-Career Jobs",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/10/key-podcast-ai-and-early-career-jobs",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Byline(s) IHE Staff The Key Podcast: AI and Early-Career Jobs sara.custer@in… Thu, 12/10/2026 - 03:00 AM",
-          "author": "sara.custer@insidehighered.com"
-        },
-        {
-          "id": "4eb235affe8705ab",
-          "title": "The Push to Put 988 on College Student IDs",
-          "url": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/10/push-put-988-college-student-ids",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "A national student-led initiative aims to make the crisis lifeline more visible while complementing existing campus mental health services.",
-          "author": "Joshua.Bay"
-        },
-        {
-          "id": "8b46703efb178101",
-          "title": "Texas AG Paxton Seeks to End DACA Nationwide",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/10/texas-ag-paxton-makes-last-push-end-daca-nationwide",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Byline(s) Olivia Sanchez Texas AG Paxton Seeks to End DACA Nationwide Olivia.sanchez Thu, 12/10/2026 - 03:00 AM",
-          "author": "Olivia.sanchez"
-        },
-        {
-          "id": "ccbea44eb0347966",
-          "title": "AI Job Disruption Could Be Higher Ed’s Moment to Shine",
-          "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/10/ai-job-disruption-could-be-higher-eds-moment-shine",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Institutions have spent more than a decade responding to labor market needs. Now they’ll need to do it faster—and at scale.",
-          "author": "sara.custer@insidehighered.com"
-        },
-        {
-          "id": "a44c63a339f649db",
-          "title": "How the Proposed Farm Bill Could Support Public Land-Grants",
-          "url": "https://www.insidehighered.com/news/government/science-research-policy/2026/12/10/how-proposed-farm-bill-could-support-public-land",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Congress is working to pass the sweeping legislation, which includes agriculture research funding and federal food assistance, before the end of the year.",
+          "id": "f16bff1ca27f4036",
+          "title": "At House Hearing, Kent Defends ABA Accreditation Decision",
+          "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/11/house-hearing-kent-defends-aba-accreditation-decision",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "Several Democrats raised concerns about how ending federal recognition for the law school accreditor could impact student veterans and accused the Trump administration of weaponizing accreditation.",
           "author": "jessica.blake@insidehighered.com"
         },
         {
-          "id": "1bb593cda6b18d92",
-          "title": "N.C. Community Colleges Underspent on Faculty Pay By $10M in 4 Years",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/10/north-carolina-community-colleges-underspent-faculty-pay",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Byline(s) Olivia Sanchez N.C. Community Colleges Underspent on Faculty Pay By $10M in 4 Years Olivia.sanchez Thu, 12/10/2026 - 03:00 AM",
-          "author": "Olivia.sanchez"
+          "id": "f6f960482d48f87b",
+          "title": "Kentucky Board Reclaims Power to Pick Deans After Controversial Law School Hire",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/11/uk-board-takes-power-pick-deans-after-controversial-hire",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "Byline(s) Emma Whitford Kentucky Board Reclaims Power to Pick Deans After Controversial Law School Hire Emma Whitford Fri, 12/11/2026 - 03:00 AM",
+          "author": "Emma Whitford"
         },
         {
-          "id": "21e193f6296a8118",
-          "title": "New Book Urges College Leaders to Broaden Their Idea of Who Noncitizens Are",
-          "url": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/10/new-book-urges-leaders-see-diversity-among-noncitizens",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "An author of Beyond Dreamers: Transitions to Adulthood in an Uncertain Age said that even positive stereotypes about noncitizen students can be detrimental.",
-          "author": "Olivia.sanchez"
+          "id": "56ccf4717922cd0f",
+          "title": "Large Share of Research Faculty Faced Grant Disruptions, Survey Finds",
+          "url": "https://www.insidehighered.com/news/faculty/research/2026/12/11/survey-many-research-faculty-faced-grant-disruptions",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "The newly released working paper also found more R-1 faculty disagreed than agreed with pro-Palestinian protesters’ methods on their campuses.",
+          "author": "Ryan Quinn"
         },
         {
-          "id": "a80e0b6e555b2c7e",
-          "title": "Texas Christian University Ends Women and Gender Studies Major",
-          "url": "https://www.insidehighered.com/news/diversity/sex-gender/2026/12/10/texas-christian-ends-women-and-gender-studies-major",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Officials attribute the major’s dissolution to paltry enrollment, down to two students. But faculty say the program lacked support and didn’t deserve its abrupt demise.",
-          "author": "Sara Weissman"
+          "id": "66f2bcbe66460890",
+          "title": "Preparing Students for a Changing World",
+          "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/11/preparing-students-changing-world",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "Four higher ed experts explore how institutions can support students’ academic, personal and career development.",
+          "author": "Joshua.Bay"
         },
         {
-          "id": "1767690d41f8ced7",
-          "title": "Transfer by Design",
-          "url": "https://www.insidehighered.com/opinion/columns/beyond-transfer/2026/12/10/building-academic-programs-around-student-mobility",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Building academic programs around student mobility.",
-          "author": "quintina.barnett-gallion@sova.org"
+          "id": "fe77ee2dcddd488f",
+          "title": "What’s Right and Wrong with FIRE’s Statement on Academic Freedom",
+          "url": "https://www.insidehighered.com/opinion/columns/debatable-ideas/2026/12/11/right-and-wrong-fires-statement-academic-freedom",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "My larger concerns are about FIRE’s willingness to embrace institutional and government control over higher education and undermine the faculty.",
+          "author": "Sara Brady"
         },
         {
-          "id": "266814912a1b5f0a",
-          "title": "A Bigger Role for the Graduate School",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/10/bigger-role-graduate-school-opinion",
-          "published": "2026-12-10T08:00:00.000Z",
-          "summary": "Historically, graduate schools have mostly served as referees. It’s time they take on the additional job of coach.",
-          "author": "Elizabeth Redden"
+          "id": "2dd3200a7f7c80b1",
+          "title": "Yes, Health Insurance Is Killing Us",
+          "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/11/yes-health-insurance-killing-us",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "The rest of the world figured this out a long time ago.",
+          "author": "Sara Brady"
+        },
+        {
+          "id": "5e7541148ce09f56",
+          "title": "SUNY Canton ‘Failed’ to Stop Professor Who Improved Grades for Money",
+          "url": "https://www.insidehighered.com/news/faculty/teaching/2026/12/11/suny-canton-professor-boosted-grades-money",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "Between 2018 and 2023, chemistry professor Rajiv Narula solicited more than $11,000 from students in exchange for extra credit. The New York inspector general says university officials knew about the schemes but did not report him.",
+          "author": "Emma Whitford"
+        },
+        {
+          "id": "8f96398c555b1914",
+          "title": "OpenAI Gives GW $74.8M for Maternal, Infant Health Research",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/11/openai-gives-gw-748m-maternal-infant-health-research",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "Byline(s) Kathryn Palmer OpenAI Gives GW $74.8M for Maternal, Infant Health Research kathryn.palmer… Fri, 12/11/2026 - 03:00 AM",
+          "author": "kathryn.palmer@insidehighered.com"
+        },
+        {
+          "id": "4d8f6adb64652a6c",
+          "title": "Boundaries Aren’t a Buzzword. They’re a Skill.",
+          "url": "https://www.insidehighered.com/opinion/columns/everything-fine/2026/12/11/boundaries-arent-buzzword-theyre-skill",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "How to practice saying no—even to your family—and other tips for rethinking what a break actually looks like this holiday season.",
+          "author": "sara.custer@insidehighered.com"
+        },
+        {
+          "id": "c243819bd7973dfa",
+          "title": "Connecticut Rep Tapped to Lead House Education Committee",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/11/longtime-house-education-committee-leader-ousted",
+          "published": "2026-12-11T08:00:00.000Z",
+          "summary": "Byline(s) Katherine Knott Connecticut Rep Tapped to Lead House Education Committee Katherine Knott Fri, 12/11/2026 - 03:00 AM",
+          "author": "Katherine Knott"
         }
       ]
     }
