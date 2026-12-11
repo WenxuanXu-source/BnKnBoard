@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T16:28:08.455Z",
+  "generated": "2026-12-11T19:08:33.776Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:27:58.785Z",
+      "fetched": "2026-12-11T19:08:22.555Z",
       "count": 25,
       "items": [
         {
           "id": "cde8ed03c32a89a2",
-          "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+          "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T14:22:47.000Z",
-          "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+          "published": "2026-12-11T18:47:24.000Z",
+          "summary": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
           "author": ""
         },
         {
@@ -33,7 +33,7 @@
           "id": "e2ea8307893c16fa",
           "title": "Eritreans flee to the mountains as military call-up intensifies",
           "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T08:02:42.000Z",
+          "published": "2026-12-11T18:56:18.000Z",
           "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
           "author": ""
         },
@@ -41,7 +41,7 @@
           "id": "ca8a46132f836ae8",
           "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
           "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T04:17:38.000Z",
+          "published": "2026-12-11T17:03:26.000Z",
           "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
           "author": ""
         },
@@ -111,10 +111,10 @@
         },
         {
           "id": "cbedf6e9734bb623",
-          "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
           "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T12:20:40.000Z",
-          "summary": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+          "published": "2026-12-11T16:43:48.000Z",
+          "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
           "author": ""
         },
         {
@@ -178,14 +178,14 @@
           "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
           "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T14:55:06.000Z",
-          "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.",
+          "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
           "author": ""
         },
         {
           "id": "853fafd7fa52c52e",
           "title": "What to know about the new US ban on popular hemp products",
           "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T00:50:27.000Z",
+          "published": "2026-12-11T16:54:17.000Z",
           "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
           "author": ""
         },
@@ -223,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:27:59.083Z",
+      "fetched": "2026-12-11T19:08:22.911Z",
       "count": 30,
       "items": [
         {
@@ -387,10 +387,26 @@
           "author": "Tess Ikonomou"
         },
         {
+          "id": "b8661d9e70458aa0",
+          "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+          "published": "2026-12-11T17:51:37.000Z",
+          "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crosse…",
+          "author": "Jon Henley in Paris"
+        },
+        {
+          "id": "2b4d0a2f86b9d6ef",
+          "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+          "published": "2026-12-11T17:26:22.000Z",
+          "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Sie…",
+          "author": "Kate Connolly in Berlin"
+        },
+        {
           "id": "a2fb783d1173824d",
-          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv - Europe live",
+          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-          "published": "2026-12-11T16:06:40.000Z",
+          "published": "2026-12-11T16:40:42.000Z",
           "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Ky…",
           "author": "Jakub Krupa (now and earlier) and Taz Ali (earlier)"
         },
@@ -399,7 +415,7 @@
           "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
           "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
           "published": "2026-12-11T15:48:47.000Z",
-          "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Europe live – latest updates Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as fou…",
+          "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as four people including one of Ukr…",
           "author": "Peter Beaumont in Kyiv"
         },
         {
@@ -409,22 +425,6 @@
           "published": "2026-12-11T08:53:06.000Z",
           "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s biggest defence contractor…",
           "author": "Mark Sweney"
-        },
-        {
-          "id": "56a97f0c5c0c25fc",
-          "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-          "published": "2026-12-10T19:24:11.000Z",
-          "summary": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests. Scientists…",
-          "author": "Nicola Davis Science correspondent"
-        },
-        {
-          "id": "dc13c15e6cde3ba7",
-          "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
-          "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-          "published": "2026-12-10T18:59:41.000Z",
-          "summary": "State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038 Europe’s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend €100bn (£83bn) on the first phase of its most ambitious atomic progra…",
-          "author": "Jillian Ambrose"
         },
         {
           "id": "bc134dc99e269903",
@@ -476,9 +476,41 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:27:59.416Z",
+      "fetched": "2026-12-11T19:08:23.214Z",
       "count": 30,
       "items": [
+        {
+          "id": "1afaa3ece4671b13",
+          "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+          "published": "2026-12-11T18:52:52.000Z",
+          "summary": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
+          "author": "Carlotta Gall and Oleksandr Chubko"
+        },
+        {
+          "id": "16da7bebdf17bd5f",
+          "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+          "published": "2026-12-11T16:44:00.000Z",
+          "summary": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
+          "author": "Mark Mazzetti, Tyler Pager, Julian E. Barnes, Eric Schmitt, Anatoly Kurmanaev and Jack Nicas"
+        },
+        {
+          "id": "4a9944282983304a",
+          "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+          "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+          "published": "2026-12-11T18:38:08.000Z",
+          "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+          "author": "Ian Austen"
+        },
+        {
+          "id": "88f5850e572e3be3",
+          "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+          "published": "2026-12-11T16:57:32.000Z",
+          "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
+          "author": "Adam Rasgon"
+        },
         {
           "id": "43cf64effdc7def2",
           "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
@@ -488,20 +520,12 @@
           "author": "Carlotta Gall and Oleksandr Chubko"
         },
         {
-          "id": "1afaa3ece4671b13",
-          "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-          "published": "2026-12-11T13:05:37.000Z",
-          "summary": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
-          "author": "Carlotta Gall and Oleksandr Chubko"
-        },
-        {
-          "id": "88f5850e572e3be3",
-          "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-          "published": "2026-12-11T14:40:37.000Z",
-          "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
-          "author": "Adam Rasgon"
+          "id": "0a901c941c7fc8be",
+          "title": "India’s Prime Minister to Visit Canada and the U.S.",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+          "published": "2026-12-11T18:54:05.000Z",
+          "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+          "author": "Jeremy W. Peters"
         },
         {
           "id": "8eff88f2e2a81cec",
@@ -510,14 +534,6 @@
           "published": "2026-12-11T11:34:31.000Z",
           "summary": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
           "author": "Abdi Latif Dahir and Vivian Nereim"
-        },
-        {
-          "id": "9836f4f037ed5fe9",
-          "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
-          "published": "2026-12-11T10:34:23.000Z",
-          "summary": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
-          "author": "Christopher F. Schuetze"
         },
         {
           "id": "bfd15264a94c974b",
@@ -576,20 +592,20 @@
           "author": "Javier C. Hernández"
         },
         {
-          "id": "916f30fca12dfbf3",
-          "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-          "published": "2026-12-10T22:42:00.000Z",
-          "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
-          "author": "Jeanna Smialek"
+          "id": "f7e02af077153436",
+          "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+          "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+          "published": "2026-12-11T18:37:36.000Z",
+          "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+          "author": "Isabella Kwai and Karla Adam"
         },
         {
-          "id": "0625c6f9902a0551",
-          "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-          "published": "2026-12-10T20:40:48.000Z",
-          "summary": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
-          "author": "Valerie Hopkins, Paul Sonne and Ivan Nechepurenko"
+          "id": "9836f4f037ed5fe9",
+          "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+          "published": "2026-12-11T10:34:23.000Z",
+          "summary": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
+          "author": "Christopher F. Schuetze"
         },
         {
           "id": "bea340ec36eff18b",
@@ -603,7 +619,7 @@
           "id": "5d3cc8da3d10b57e",
           "title": "Anarchy in the U.K. … and Everywhere Else",
           "url": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
-          "published": "2026-12-11T12:22:27.000Z",
+          "published": "2026-12-11T12:22:28.000Z",
           "summary": "Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.",
           "author": "Alex Marshall"
         },
@@ -635,7 +651,7 @@
           "id": "d37bc4dad4f99f91",
           "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
           "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-          "published": "2026-12-11T16:16:45.000Z",
+          "published": "2026-12-11T18:39:47.000Z",
           "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
           "author": "Adam Rasgon, Fatima AbdulKarim and Zane Irwin"
         },
@@ -654,6 +670,14 @@
           "published": "2026-12-10T23:00:05.000Z",
           "summary": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
           "author": "Natan Odenheimer"
+        },
+        {
+          "id": "916f30fca12dfbf3",
+          "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+          "published": "2026-12-10T22:42:00.000Z",
+          "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+          "author": "Jeanna Smialek"
         },
         {
           "id": "dd686e5768d38b68",
@@ -694,30 +718,6 @@
           "published": "2026-12-10T19:37:42.000Z",
           "summary": "",
           "author": "Isabel Kershner"
-        },
-        {
-          "id": "20cd7cdbf30f642a",
-          "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-          "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-          "published": "2026-12-10T23:40:01.000Z",
-          "summary": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
-          "author": "Genevieve Glatsky"
-        },
-        {
-          "id": "b71c6eeca9c4aef3",
-          "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
-          "published": "2026-12-10T21:29:50.000Z",
-          "summary": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
-          "author": "Amelia Nierenberg and Maya Tekeli"
-        },
-        {
-          "id": "4c0664bf1a67d2d0",
-          "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-          "published": "2026-12-10T21:54:55.000Z",
-          "summary": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.",
-          "author": "David M. Halbfinger"
         }
       ]
     },
@@ -729,9 +729,41 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:27:59.721Z",
+      "fetched": "2026-12-11T19:08:23.526Z",
       "count": 30,
       "items": [
+        {
+          "id": "daec7f565a522c02",
+          "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+          "url": "https://www.nature.com/articles/s41586-026-11528-x",
+          "published": "2026-12-11T00:00:00.000Z",
+          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+          "author": "Jian Zhao"
+        },
+        {
+          "id": "2789af3d6bae347b",
+          "title": "How humpback whales beat the heat in tropical waters",
+          "url": "https://www.nature.com/articles/d41586-026-03995-z",
+          "published": "2026-12-11T00:00:00.000Z",
+          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.",
+          "author": ""
+        },
+        {
+          "id": "4a91347bff883c2f",
+          "title": "Briefing Chat: Live from the world’s biggest AI conference",
+          "url": "https://www.nature.com/articles/d41586-026-04071-2",
+          "published": "2026-12-11T00:00:00.000Z",
+          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
+          "author": "Benjamin Thompson"
+        },
+        {
+          "id": "5d077e932f7b0631",
+          "title": "Surge in delayed grant renewals at NIH linked to political screening",
+          "url": "https://www.nature.com/articles/d41586-026-04062-3",
+          "published": "2026-12-11T00:00:00.000Z",
+          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.",
+          "author": "Max Kozlov"
+        },
         {
           "id": "4118a8690e577e34",
           "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
@@ -755,6 +787,14 @@
           "published": "2026-12-11T00:00:00.000Z",
           "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
           "author": "Nisha Gaind"
+        },
+        {
+          "id": "f97fa59af8942650",
+          "title": "Tracking microplastics in wild ecosystems",
+          "url": "https://www.nature.com/articles/d41586-026-03691-y",
+          "published": "2026-12-11T00:00:00.000Z",
+          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03691-y Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.",
+          "author": "Tamara S. Galloway"
         },
         {
           "id": "3d3074b198cfadb9",
@@ -931,46 +971,6 @@
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
           "author": "Oliver Mehling"
-        },
-        {
-          "id": "878c330addd7c136",
-          "title": "Peak crisis for Cuban science as power cuts bite",
-          "url": "https://www.nature.com/articles/d41586-026-03457-6",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03457-6 US-imposed sanctions against the island nation are having a major impact on its science sector.",
-          "author": "Christine Ro"
-        },
-        {
-          "id": "2140701701896906",
-          "title": "Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA",
-          "url": "https://www.nature.com/articles/d41586-026-04004-z",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04004-z A new-found enzyme slices open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.",
-          "author": "Max Kozlov"
-        },
-        {
-          "id": "137747586b301ce1",
-          "title": "Breakthrough in self-assembly process could usher in next-generation displays",
-          "url": "https://www.nature.com/articles/d41586-026-03688-7",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03688-7 The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
-          "author": "Massimo Mastrangeli"
-        },
-        {
-          "id": "945fdf1d7923473b",
-          "title": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
-          "url": "https://www.nature.com/articles/d41586-026-03997-x",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03997-x Massive cavities play a part in shaping our Galaxy and dictating where stars form.",
-          "author": "Kaia Glickman"
-        },
-        {
-          "id": "5c4db9ef403b3e43",
-          "title": "Quantum-photonic circuits made at chip size by combining materials",
-          "url": "https://www.nature.com/articles/d41586-026-03933-z",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03933-z Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these building blocks could pro…",
-          "author": ""
         }
       ]
     },
@@ -982,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:28:00.472Z",
+      "fetched": "2026-12-11T19:08:24.055Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:28:03.870Z",
+      "fetched": "2026-12-11T19:08:28.792Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:28:05.003Z",
+      "fetched": "2026-12-11T19:08:29.655Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:28:05.354Z",
+      "fetched": "2026-12-11T19:08:30.130Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:28:07.837Z",
+      "fetched": "2026-12-11T19:08:33.214Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T16:28:08.204Z",
+      "fetched": "2026-12-11T19:08:33.525Z",
       "count": 10,
       "items": [
         {
