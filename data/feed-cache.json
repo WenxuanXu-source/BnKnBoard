@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T22:11:57.140Z",
+  "generated": "2026-12-11T01:17:17.269Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:47.651Z",
+      "fetched": "2026-12-11T01:17:03.853Z",
       "count": 30,
       "items": [
+        {
+          "id": "f4c895e39f32b237",
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T00:11:25.000Z",
+          "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+          "author": ""
+        },
         {
           "id": "03fcdeb6159c6daf",
           "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
@@ -34,7 +42,7 @@
           "title": "AI firms want Australia to change copyright laws - artists are crying foul",
           "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T19:28:58.000Z",
-          "summary": "Artists fear the changes could weaken copyright laws, tunring the county into \"a kind of pariah\".",
+          "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
           "author": ""
         },
         {
@@ -214,6 +222,14 @@
           "author": ""
         },
         {
+          "id": "22e5ceec596718b3",
+          "title": "Looking back at the career of American Pie singer Don McLean",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-10T22:16:10.000Z",
+          "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+          "author": ""
+        },
+        {
           "id": "c44925c8a34cc834",
           "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
           "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
@@ -236,22 +252,6 @@
           "published": "2026-12-09T13:41:24.000Z",
           "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
           "author": ""
-        },
-        {
-          "id": "a03f58371d240da3",
-          "title": "What AOC's Senate run could mean for her political future",
-          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T21:24:03.000Z",
-          "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-          "author": ""
-        },
-        {
-          "id": "0c0b4f6185dbf8d2",
-          "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-          "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-08T22:09:55.000Z",
-          "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:47.942Z",
+      "fetched": "2026-12-11T01:17:04.264Z",
       "count": 30,
       "items": [
         {
@@ -387,11 +387,27 @@
           "author": "Agencies"
         },
         {
+          "id": "5a0d3948f463b84a",
+          "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "published": "2026-12-11T00:57:36.000Z",
+          "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Welcome Welcome to Guardian Australia’s live coverage of the hacking crisis that first hit the nation on Tuesday. I’m Achol Arok and I…",
+          "author": "Achol Arok"
+        },
+        {
+          "id": "8d43a6d3fe6b6f16",
+          "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+          "published": "2026-12-10T23:56:09.000Z",
+          "summary": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email, free app or daily news podcast The Woolworths website remains offline as the company cont…",
+          "author": "Nick Visser"
+        },
+        {
           "id": "7fb7f99bd7cb3ed8",
-          "title": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
+          "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
           "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
-          "published": "2026-12-10T21:39:26.000Z",
-          "summary": "Slowing economy and rising unemployment leave the deficit a combined $13.4bn worse off over four years despite cuts, midyear economic and fiscal outlook says Myefo 2026 live updates Jim Chalmers will delay infrastructure and defence spending into the 2030s, trim home battery subs…",
+          "published": "2026-12-10T23:25:37.000Z",
+          "summary": "Treasurer says fighting inflation is ‘primary focus’ as he unveils austere midyear budget that prioritises cuts over additional cost of living assistance Myefo 2026 live updates Get our daily political email, free app or daily news podcast Jim Chalmers will delay infrastructure a…",
           "author": "Patrick Commins and Tom McIlroy"
         },
         {
@@ -409,22 +425,6 @@
           "published": "2026-12-10T14:00:30.000Z",
           "summary": "Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says Get our breaking news email, free app or daily news podcast The federal government refused to give a temporary medical treatment visa to …",
           "author": "Adeshola Ore Community affairs reporter"
-        },
-        {
-          "id": "89ff381706ff00d6",
-          "title": "Gina Rinehart claims victory after eldest children drop claim for mine royalties",
-          "url": "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties",
-          "published": "2026-12-10T11:34:51.000Z",
-          "summary": "Court moves to drop a claim by John Hancock and Bianca Rinehart on Hope Downs, ending a long-running battle with Australia’s richest woman Get our breaking news email, free app or daily news podcast A court has moved to drop a claim by Gina Rinehart’s children to part of her iron…",
-          "author": "Luca Ittimani"
-        },
-        {
-          "id": "15d2380fdd389d0a",
-          "title": "Chalmers says Myefo will be ‘most responsible’ ever as Labor looks to reset political narrative",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/10/chalmers-says-myefo-will-be-most-responsible-ever-as-labor-looks-to-reset-political-narrative",
-          "published": "2026-12-10T11:30:26.000Z",
-          "summary": "Treasurer’s mid-year economic and fiscal outlook will contain more than $13bn of government savings in effort to fight inflation Get our breaking news email, free app or daily news podcast Jim Chalmers has boasted he will deliver “the most responsible mid-year budget update ever”…",
-          "author": "Patrick Commins Economics editor"
         },
         {
           "id": "56a97f0c5c0c25fc",
@@ -470,15 +470,15 @@
           "id": "a0ffacd063ca2e00",
           "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
           "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-          "published": "2026-12-10T21:57:33.000Z",
-          "summary": "Leaders of France, UK, EU and Ukraine welcome swearing in of Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour afte…",
-          "author": "Lucy Campbell (now); Tom Ambrose, Taz Ali and Emma Graham-Harrison (earlier)"
+          "published": "2026-12-11T00:47:36.000Z",
+          "summary": "Leaders of US, France, UK, EU and Ukraine among those congratulating Eisenkot, who appeared emotional as he read and signed pledge of allegiance Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an h…",
+          "author": "Adam Fulton (now); Lucy Campbell, Tom Ambrose, Taz Ali and Emma Graham-Harrison (earlier)"
         },
         {
           "id": "6ed6ce97e0e190dc",
           "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
           "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-          "published": "2026-12-10T20:28:53.000Z",
+          "published": "2026-12-10T22:55:10.000Z",
           "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four yea…",
           "author": "Emma Graham-Harrison in Jerusalem"
         },
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:48.233Z",
+      "fetched": "2026-12-11T01:17:04.610Z",
       "count": 30,
       "items": [
         {
           "id": "335f49d8d4f3bfcb",
           "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
           "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-          "published": "2026-12-10T22:03:48.000Z",
+          "published": "2026-12-11T00:51:06.000Z",
           "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
           "author": "The New York Times"
         },
@@ -539,7 +539,7 @@
           "id": "20cd7cdbf30f642a",
           "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
           "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-          "published": "2026-12-10T21:05:52.000Z",
+          "published": "2026-12-10T23:40:01.000Z",
           "summary": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
           "author": "Genevieve Glatsky"
         },
@@ -571,7 +571,7 @@
           "id": "605bb28f65a2270e",
           "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
           "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-          "published": "2026-12-10T12:35:38.000Z",
+          "published": "2026-12-11T00:11:36.000Z",
           "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
           "author": "Tiffany May"
         },
@@ -630,6 +630,46 @@
           "published": "2026-12-09T19:28:17.000Z",
           "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
           "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman"
+        },
+        {
+          "id": "d37bc4dad4f99f91",
+          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+          "published": "2026-12-10T23:54:27.000Z",
+          "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
+          "author": "Adam Rasgon, Fatima AbdulKarim and Zane Irwin"
+        },
+        {
+          "id": "6e3b5e940e87af08",
+          "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
+          "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
+          "published": "2026-12-10T23:43:04.000Z",
+          "summary": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
+          "author": "Nicole Stock"
+        },
+        {
+          "id": "07fab44881657b47",
+          "title": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+          "published": "2026-12-10T23:00:05.000Z",
+          "summary": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
+          "author": "Natan Odenheimer"
+        },
+        {
+          "id": "916f30fca12dfbf3",
+          "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+          "published": "2026-12-10T22:41:59.000Z",
+          "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+          "author": "Jeanna Smialek"
+        },
+        {
+          "id": "dd686e5768d38b68",
+          "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+          "published": "2026-12-10T23:36:17.000Z",
+          "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+          "author": "Aaron Boxerman, Isabel Kershner, David M. Halbfinger and Michael Levenson"
         },
         {
           "id": "a8043a52e82475ba",
@@ -715,49 +755,9 @@
           "id": "a6994ef8a4aee674",
           "title": "Here’s the latest.",
           "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-          "published": "2026-12-10T21:47:16.000Z",
+          "published": "2026-12-10T22:37:43.000Z",
           "summary": "",
           "author": "Aaron Boxerman, Max Bearak, Isabel Kershner, David M. Halbfinger and Johnatan Reiss"
-        },
-        {
-          "id": "24c9da7a1e3ecf3c",
-          "title": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
-          "url": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-          "published": "2026-12-10T19:44:30.000Z",
-          "summary": "​The push to remove Jo Hee-de illustrated the political polarization in South Korea. The Constitutional Court has the final say on his fate.",
-          "author": "Choe Sang-Hun"
-        },
-        {
-          "id": "aaee8ae272202c2e",
-          "title": "Is Javier Milei Making Argentina Great Again?",
-          "url": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
-          "published": "2026-12-10T13:50:24.000Z",
-          "summary": "The Argentine president has achieved landmark goals of wiping out the budget deficit and lowering inflation, but his citizens are far from enjoying an economic boom.",
-          "author": "Emma Bubola"
-        },
-        {
-          "id": "78df769ff927e1d2",
-          "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
-          "published": "2026-12-10T18:44:30.000Z",
-          "summary": "The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.",
-          "author": "Leo Sands and Andrew Testa"
-        },
-        {
-          "id": "237749e2745cb6f3",
-          "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
-          "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-          "published": "2026-12-10T00:35:17.000Z",
-          "summary": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.",
-          "author": "Edward Wong"
-        },
-        {
-          "id": "b0fc6d117f9f354f",
-          "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
-          "url": "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html",
-          "published": "2026-12-09T22:00:08.000Z",
-          "summary": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
-          "author": "Javier C. Hernández and Hisako Ueno"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:48.533Z",
+      "fetched": "2026-12-11T01:17:05.020Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:48.999Z",
+      "fetched": "2026-12-11T01:17:05.819Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:52.297Z",
+      "fetched": "2026-12-11T01:17:10.038Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:54.231Z",
+      "fetched": "2026-12-11T01:17:13.045Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:54.564Z",
+      "fetched": "2026-12-11T01:17:13.617Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:56.502Z",
+      "fetched": "2026-12-11T01:17:16.698Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-10T22:11:56.891Z",
+      "fetched": "2026-12-11T01:17:17.018Z",
       "count": 10,
       "items": [
         {
