@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T10:13:46.573Z",
+  "generated": "2026-12-12T13:00:46.685Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:33.584Z",
-      "count": 29,
+      "fetched": "2026-12-12T13:00:34.457Z",
+      "count": 30,
       "items": [
         {
-          "id": "623b31fff53e03d8",
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T06:02:14.000Z",
-          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "id": "318793292da9c733",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T11:33:13.000Z",
+          "summary": "A number of people are dead and hundreds injured, local officials say.",
           "author": ""
         },
         {
@@ -30,19 +30,27 @@
           "author": ""
         },
         {
-          "id": "0557fdc412e16b4f",
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T03:54:14.000Z",
-          "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+          "id": "8682fb55a038b05a",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T12:44:39.000Z",
+          "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
           "author": ""
         },
         {
           "id": "e14c73f9bd35c8dc",
           "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
           "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T07:37:42.000Z",
+          "published": "2026-12-12T11:14:55.000Z",
           "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "author": ""
+        },
+        {
+          "id": "23064cc313b3d97d",
+          "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T12:33:50.000Z",
+          "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
           "author": ""
         },
         {
@@ -54,11 +62,19 @@
           "author": ""
         },
         {
-          "id": "0402fcff91a860fc",
-          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T17:48:41.000Z",
-          "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+          "id": "44769eefa34b03f3",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T06:02:14.000Z",
+          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "author": ""
+        },
+        {
+          "id": "1dc04b46624548a9",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T03:54:14.000Z",
+          "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
           "author": ""
         },
         {
@@ -67,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T19:32:10.000Z",
           "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+          "author": ""
+        },
+        {
+          "id": "270335579bdfed96",
+          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T17:48:41.000Z",
+          "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
           "author": ""
         },
         {
@@ -228,22 +252,6 @@
           "published": "2026-12-12T03:26:49.000Z",
           "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
           "author": ""
-        },
-        {
-          "id": "20ff1d3607bcb18c",
-          "title": "Eritreans flee to the mountains as military call-up intensifies",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T18:56:18.000Z",
-          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-          "author": ""
-        },
-        {
-          "id": "3fdfd025d426aa10",
-          "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-          "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T13:18:53.000Z",
-          "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
-          "author": ""
         }
       ]
     },
@@ -255,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:33.922Z",
+      "fetched": "2026-12-12T13:00:34.797Z",
       "count": 30,
       "items": [
         {
@@ -420,19 +428,19 @@
         },
         {
           "id": "7cff5d62168c510c",
-          "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+          "title": "Seven dead and 1,300 injured after huge blasts at Serbian explosives factory – live",
           "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-          "published": "2026-12-12T09:58:27.000Z",
-          "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says The Prva Iskra factory is a Serbian defence industry facility specialising in the production of high explosives, including TNT and other powerful compounds. The facility, established in 1938, …",
-          "author": "Taz Ali"
+          "published": "2026-12-12T12:31:16.000Z",
+          "summary": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have …",
+          "author": "Hamish Mackay (now) and Taz Ali (earlier)"
         },
         {
           "id": "7d793db4d245c23c",
-          "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
+          "title": "Huge blast at Serbian explosives factory injures at least 700 people",
           "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-          "published": "2026-12-12T07:45:14.000Z",
-          "summary": "Firefighters work to stop fire from spreading after explosion near Belgrade A powerful blast at a Serbian explosives factory has injured hundreds of people, damaged homes and torn through an industrial area near Belgrade, authorities say. The explosion early on Saturday could be …",
-          "author": "Reuters"
+          "published": "2026-12-12T10:29:27.000Z",
+          "summary": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has injured at least 700 people and killed an unknown number, ripping through homes in an industrial are…",
+          "author": "William Christou and agencies"
         },
         {
           "id": "95250f6b02efba1e",
@@ -459,20 +467,20 @@
           "author": "Kate Connolly in Berlin"
         },
         {
+          "id": "7e39dbd492cabf99",
+          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+          "published": "2026-12-12T11:50:21.000Z",
+          "summary": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came…",
+          "author": "Lorenzo Tondo"
+        },
+        {
           "id": "15fe2431c8e3c861",
           "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
           "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
           "published": "2026-12-12T06:00:30.000Z",
           "summary": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whethe…",
           "author": "Emma Graham-Harrison"
-        },
-        {
-          "id": "7e39dbd492cabf99",
-          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-          "published": "2026-12-11T21:41:24.000Z",
-          "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The…",
-          "author": "Lorenzo Tondo"
         },
         {
           "id": "bc134dc99e269903",
@@ -508,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:34.424Z",
+      "fetched": "2026-12-12T13:00:35.170Z",
       "count": 30,
       "items": [
         {
@@ -520,12 +528,28 @@
           "author": "Anatoly Kurmanaev"
         },
         {
+          "id": "6c47a2b4a9df61c4",
+          "title": "Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+          "published": "2026-12-12T12:56:46.000Z",
+          "summary": "The number of deaths was undetermined, and more than 100 people were hospitalized, according to the interior ministry. The blasts outside the capital, Belgrade, also forced evacuations and damaged houses.",
+          "author": "The New York Times"
+        },
+        {
           "id": "c09e5d62d70a9ec0",
           "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
           "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
           "published": "2026-12-12T05:55:30.000Z",
           "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
           "author": "Isabel Kershner"
+        },
+        {
+          "id": "0a39e3054b84cbab",
+          "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+          "published": "2026-12-12T05:01:08.000Z",
+          "summary": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
+          "author": "Jim Tankersley and Helena Smolak"
         },
         {
           "id": "ed2679c0b70d74d3",
@@ -536,12 +560,20 @@
           "author": "Mark Landler and Giulia Imbert"
         },
         {
-          "id": "0a39e3054b84cbab",
-          "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
-          "published": "2026-12-12T05:01:08.000Z",
-          "summary": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
-          "author": "Jim Tankersley and Helena Smolak"
+          "id": "ac1008f91ec63620",
+          "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+          "published": "2026-12-12T11:34:42.000Z",
+          "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+          "author": "Euan Ward"
+        },
+        {
+          "id": "9bea9e328b90cc0f",
+          "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+          "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+          "published": "2026-12-12T10:01:37.000Z",
+          "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+          "author": "Damien Cave"
         },
         {
           "id": "7c268f3a70244cda",
@@ -576,14 +608,6 @@
           "author": "Ian Austen"
         },
         {
-          "id": "88f5850e572e3be3",
-          "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-          "published": "2026-12-11T19:06:06.000Z",
-          "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
-          "author": "Adam Rasgon"
-        },
-        {
           "id": "43cf64effdc7def2",
           "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
           "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
@@ -608,20 +632,28 @@
           "author": "Abdi Latif Dahir and Vivian Nereim"
         },
         {
-          "id": "bfd15264a94c974b",
-          "title": "What to Know About the U.S. Blockade of Cuba",
-          "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-          "published": "2026-12-11T21:37:04.000Z",
-          "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
-          "author": "The New York Times"
+          "id": "ba8432f725fdaeb6",
+          "title": "Weeks after an election, Serbia is still awaiting a new government.",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government",
+          "published": "2026-12-12T12:04:38.000Z",
+          "summary": "",
+          "author": "Andrew Higgins"
         },
         {
-          "id": "06421cb9f071a5a5",
-          "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
-          "url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
-          "published": "2026-12-11T15:51:10.000Z",
-          "summary": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
-          "author": "Genevieve Glatsky, David C. Adams, Benjamin Swift and María Silvia Trigo"
+          "id": "dd151b035512024c",
+          "title": "Party Favor",
+          "url": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
+          "published": "2026-12-12T11:19:25.000Z",
+          "summary": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
+          "author": "Melissa Kirsch"
+        },
+        {
+          "id": "a8c269bd1e2fcab9",
+          "title": "Canada’s National Security Shifts to Meet a Brave New World",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+          "published": "2026-12-12T11:00:10.000Z",
+          "summary": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
+          "author": "Matina Stevis-Gridneff"
         },
         {
           "id": "0cebe88e5b2f1db4",
@@ -630,14 +662,6 @@
           "published": "2026-12-12T10:02:04.000Z",
           "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
           "author": "Mack Liederman"
-        },
-        {
-          "id": "9bea9e328b90cc0f",
-          "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-          "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-          "published": "2026-12-12T10:01:37.000Z",
-          "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-          "author": "Damien Cave"
         },
         {
           "id": "60cd5c02faae9deb",
@@ -651,9 +675,9 @@
           "id": "4cc4f54178a11333",
           "title": "Here’s the latest.",
           "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-          "published": "2026-12-12T10:12:00.000Z",
+          "published": "2026-12-12T12:13:50.000Z",
           "summary": "",
-          "author": "Andrew Higgins"
+          "author": "Andrew Higgins and Alisa Dogramadzieva"
         },
         {
           "id": "0b0bafd9d921cfab",
@@ -696,12 +720,28 @@
           "author": "Isabella Kwai and Karla Adam"
         },
         {
+          "id": "bfd15264a94c974b",
+          "title": "What to Know About the U.S. Blockade of Cuba",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+          "published": "2026-12-11T21:37:04.000Z",
+          "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
+          "author": "The New York Times"
+        },
+        {
           "id": "9836f4f037ed5fe9",
           "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
           "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
           "published": "2026-12-11T10:34:23.000Z",
           "summary": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
           "author": "Christopher F. Schuetze"
+        },
+        {
+          "id": "88f5850e572e3be3",
+          "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+          "published": "2026-12-11T19:06:06.000Z",
+          "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
+          "author": "Adam Rasgon"
         },
         {
           "id": "bea340ec36eff18b",
@@ -718,38 +758,6 @@
           "published": "2026-12-11T12:22:28.000Z",
           "summary": "Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.",
           "author": "Alex Marshall"
-        },
-        {
-          "id": "bf096575dfde1e59",
-          "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-          "published": "2026-12-11T21:35:47.000Z",
-          "summary": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
-          "author": "Javier C. Hernández"
-        },
-        {
-          "id": "1cc4efd9472fba3c",
-          "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-          "published": "2026-12-11T10:04:24.000Z",
-          "summary": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
-          "author": "Pranav Baskar"
-        },
-        {
-          "id": "69b90663828f342c",
-          "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-          "published": "2026-12-11T07:48:07.000Z",
-          "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
-          "author": "David Pierson and Berry Wang"
-        },
-        {
-          "id": "17062e5b7e1a5777",
-          "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-          "published": "2026-12-11T20:26:30.000Z",
-          "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-          "author": "Laura Chung"
         }
       ]
     },
@@ -759,9 +767,9 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-12T07:19:19.690Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-12T13:00:35.548Z",
       "count": 30,
       "items": [
         {
@@ -1014,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:35.992Z",
+      "fetched": "2026-12-12T13:00:36.347Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:41.901Z",
+      "fetched": "2026-12-12T13:00:41.743Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:42.844Z",
+      "fetched": "2026-12-12T13:00:42.834Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:43.166Z",
+      "fetched": "2026-12-12T13:00:43.410Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:46.012Z",
+      "fetched": "2026-12-12T13:00:46.078Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T10:13:46.324Z",
+      "fetched": "2026-12-12T13:00:46.436Z",
       "count": 10,
       "items": [
         {
