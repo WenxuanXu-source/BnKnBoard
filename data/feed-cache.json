@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T04:29:40.380Z",
+  "generated": "2026-12-12T07:19:33.479Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:26.852Z",
+      "fetched": "2026-12-12T07:19:18.730Z",
       "count": 28,
       "items": [
         {
           "id": "623b31fff53e03d8",
           "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
           "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T22:08:16.000Z",
+          "published": "2026-12-12T06:02:14.000Z",
           "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
           "author": ""
         },
@@ -62,7 +62,7 @@
           "author": ""
         },
         {
-          "id": "ca8a46132f836ae8",
+          "id": "bbc5ead4967cb641",
           "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
           "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T17:03:26.000Z",
@@ -247,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:27.257Z",
+      "fetched": "2026-12-12T07:19:19.041Z",
       "count": 30,
       "items": [
         {
@@ -371,6 +371,14 @@
           "author": "Rebecca Bailey with agencies"
         },
         {
+          "id": "076c37c3c4bc6102",
+          "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
+          "published": "2026-12-12T05:41:26.000Z",
+          "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email, free app or daily news podcast The second major heatwave of the summer is in full swing, with all of mainland Aus…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "8d43a6d3fe6b6f16",
           "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
           "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
@@ -403,12 +411,12 @@
           "author": "Australian Associated Press"
         },
         {
-          "id": "31816da8c0468ed5",
-          "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
-          "published": "2026-12-11T05:39:56.000Z",
-          "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email, free app or daily news podcast The treasurer, Jim Chalmers, has handed down the midyear budget update, delive…",
-          "author": "Tess Ikonomou"
+          "id": "95250f6b02efba1e",
+          "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+          "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+          "published": "2026-12-12T05:00:25.000Z",
+          "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the …",
+          "author": "Angelique Chrisafis in Paris"
         },
         {
           "id": "b8661d9e70458aa0",
@@ -443,12 +451,12 @@
           "author": "Peter Beaumont in Kyiv"
         },
         {
-          "id": "39f3011b5935cdb4",
-          "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
-          "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
-          "published": "2026-12-11T08:53:06.000Z",
-          "summary": "Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s biggest defence contractor…",
-          "author": "Mark Sweney"
+          "id": "15fe2431c8e3c861",
+          "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+          "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
+          "published": "2026-12-12T06:00:30.000Z",
+          "summary": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whethe…",
+          "author": "Emma Graham-Harrison"
         },
         {
           "id": "7e39dbd492cabf99",
@@ -481,14 +489,6 @@
           "published": "2026-12-11T02:40:37.000Z",
           "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset, Gadi Eisenkot has been pictured walking into the Isr…",
           "author": "Adam Fulton, Lucy Campbell, Tom Ambrose, Taz Ali and Emma Graham-Harrison"
-        },
-        {
-          "id": "6ed6ce97e0e190dc",
-          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-          "published": "2026-12-10T22:55:10.000Z",
-          "summary": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four yea…",
-          "author": "Emma Graham-Harrison in Jerusalem"
         }
       ]
     },
@@ -500,7 +500,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:27.542Z",
+      "fetched": "2026-12-12T07:19:19.353Z",
       "count": 30,
       "items": [
         {
@@ -616,6 +616,30 @@
           "author": "Motoko Rich"
         },
         {
+          "id": "ed2679c0b70d74d3",
+          "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+          "published": "2026-12-12T05:01:16.000Z",
+          "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+          "author": "Mark Landler and Giulia Imbert"
+        },
+        {
+          "id": "c09e5d62d70a9ec0",
+          "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+          "published": "2026-12-12T05:55:30.000Z",
+          "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+          "author": "Isabel Kershner"
+        },
+        {
+          "id": "0a39e3054b84cbab",
+          "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+          "published": "2026-12-12T05:01:08.000Z",
+          "summary": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
+          "author": "Jim Tankersley and Helena Smolak"
+        },
+        {
           "id": "9d35f754831ef89e",
           "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
           "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
@@ -718,30 +742,6 @@
           "published": "2026-12-11T18:39:47.000Z",
           "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
           "author": "Adam Rasgon, Fatima AbdulKarim and Zane Irwin"
-        },
-        {
-          "id": "6e3b5e940e87af08",
-          "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
-          "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
-          "published": "2026-12-10T23:43:04.000Z",
-          "summary": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
-          "author": "Nicole Stock"
-        },
-        {
-          "id": "07fab44881657b47",
-          "title": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
-          "published": "2026-12-10T23:00:05.000Z",
-          "summary": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
-          "author": "Natan Odenheimer"
-        },
-        {
-          "id": "916f30fca12dfbf3",
-          "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-          "published": "2026-12-10T22:42:00.000Z",
-          "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
-          "author": "Jeanna Smialek"
         }
       ]
     },
@@ -753,7 +753,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:27.813Z",
+      "fetched": "2026-12-12T07:19:19.690Z",
       "count": 30,
       "items": [
         {
@@ -1006,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:28.329Z",
+      "fetched": "2026-12-12T07:19:20.083Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:35.765Z",
+      "fetched": "2026-12-12T07:19:28.376Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:36.843Z",
+      "fetched": "2026-12-12T07:19:29.270Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:37.243Z",
+      "fetched": "2026-12-12T07:19:29.627Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:39.805Z",
+      "fetched": "2026-12-12T07:19:32.912Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T04:29:40.129Z",
+      "fetched": "2026-12-12T07:19:33.228Z",
       "count": 10,
       "items": [
         {
