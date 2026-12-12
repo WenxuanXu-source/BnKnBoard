@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T01:16:34.624Z",
+  "generated": "2026-12-12T04:29:40.380Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:24.948Z",
-      "count": 27,
+      "fetched": "2026-12-12T04:29:26.852Z",
+      "count": 28,
       "items": [
         {
           "id": "623b31fff53e03d8",
@@ -33,8 +33,16 @@
           "id": "f4de58046f34feeb",
           "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
           "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T23:53:09.000Z",
+          "published": "2026-12-12T01:25:30.000Z",
           "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+          "author": ""
+        },
+        {
+          "id": "0557fdc412e16b4f",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T03:54:14.000Z",
+          "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
           "author": ""
         },
         {
@@ -51,14 +59,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T11:40:39.000Z",
           "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-          "author": ""
-        },
-        {
-          "id": "e2ea8307893c16fa",
-          "title": "Eritreans flee to the mountains as military call-up intensifies",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T18:56:18.000Z",
-          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
           "author": ""
         },
         {
@@ -174,6 +174,14 @@
           "author": ""
         },
         {
+          "id": "20ff1d3607bcb18c",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T18:56:18.000Z",
+          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+          "author": ""
+        },
+        {
           "id": "c8d9a1b0d172f2a9",
           "title": "Cubans' mental health at breaking point as US blockade bites",
           "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
@@ -239,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:25.261Z",
+      "fetched": "2026-12-12T04:29:27.257Z",
       "count": 30,
       "items": [
         {
@@ -492,7 +500,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:25.559Z",
+      "fetched": "2026-12-12T04:29:27.542Z",
       "count": 30,
       "items": [
         {
@@ -507,7 +515,7 @@
           "id": "1afaa3ece4671b13",
           "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
           "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-          "published": "2026-12-11T18:52:52.000Z",
+          "published": "2026-12-11T18:52:53.000Z",
           "summary": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
           "author": "Carlotta Gall and Oleksandr Chubko"
         },
@@ -608,6 +616,14 @@
           "author": "Motoko Rich"
         },
         {
+          "id": "9d35f754831ef89e",
+          "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
+          "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+          "published": "2026-12-12T02:13:21.000Z",
+          "summary": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
+          "author": "Vjosa Isai"
+        },
+        {
           "id": "b3303b3163b849af",
           "title": "Here’s How the United States Is Ruling Venezuela",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
@@ -619,7 +635,7 @@
           "id": "cc20027eca2abcfd",
           "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-          "published": "2026-12-12T00:12:45.000Z",
+          "published": "2026-12-12T03:58:54.000Z",
           "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
           "author": "Anatoly Kurmanaev"
         },
@@ -667,7 +683,7 @@
           "id": "bf096575dfde1e59",
           "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
           "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-          "published": "2026-12-11T21:35:46.000Z",
+          "published": "2026-12-11T21:35:47.000Z",
           "summary": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
           "author": "Javier C. Hernández"
         },
@@ -726,14 +742,6 @@
           "published": "2026-12-10T22:42:00.000Z",
           "summary": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
           "author": "Jeanna Smialek"
-        },
-        {
-          "id": "dd686e5768d38b68",
-          "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-          "published": "2026-12-11T19:06:10.000Z",
-          "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
-          "author": "Aaron Boxerman, Isabel Kershner, David M. Halbfinger and Michael Levenson"
         }
       ]
     },
@@ -745,9 +753,17 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:25.878Z",
+      "fetched": "2026-12-12T04:29:27.813Z",
       "count": 30,
       "items": [
+        {
+          "id": "e83c45c4ffff8185",
+          "title": "US lawmakers block controversial White House science overhaul",
+          "url": "https://www.nature.com/articles/d41586-026-04068-x",
+          "published": "2026-12-12T00:00:00.000Z",
+          "summary": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+          "author": "Dan Garisto"
+        },
         {
           "id": "daec7f565a522c02",
           "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
@@ -979,14 +995,6 @@
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
           "author": "Jie Luo"
-        },
-        {
-          "id": "3737d9be22c19460",
-          "title": "Global warming will weaken ocean currents — could this make Europe colder?",
-          "url": "https://www.nature.com/articles/d41586-026-03617-8",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
-          "author": "Oliver Mehling"
         }
       ]
     },
@@ -998,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:26.367Z",
+      "fetched": "2026-12-12T04:29:28.329Z",
       "count": 15,
       "items": [
         {
@@ -1131,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:29.877Z",
+      "fetched": "2026-12-12T04:29:35.765Z",
       "count": 10,
       "items": [
         {
@@ -1224,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:31.596Z",
+      "fetched": "2026-12-12T04:29:36.843Z",
       "count": 1,
       "items": [
         {
@@ -1245,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:31.923Z",
+      "fetched": "2026-12-12T04:29:37.243Z",
       "count": 10,
       "items": [
         {
@@ -1338,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:34.068Z",
+      "fetched": "2026-12-12T04:29:39.805Z",
       "count": 10,
       "items": [
         {
@@ -1431,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T01:16:34.374Z",
+      "fetched": "2026-12-12T04:29:40.129Z",
       "count": 10,
       "items": [
         {
