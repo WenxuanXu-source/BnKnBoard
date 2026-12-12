@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T13:00:46.685Z",
+  "generated": "2026-12-12T15:56:25.443Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:34.457Z",
+      "fetched": "2026-12-12T15:56:13.235Z",
       "count": 30,
       "items": [
         {
@@ -25,7 +25,7 @@
           "id": "f4de58046f34feeb",
           "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
           "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T01:25:30.000Z",
+          "published": "2026-12-12T14:21:38.000Z",
           "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
           "author": ""
         },
@@ -47,9 +47,9 @@
         },
         {
           "id": "23064cc313b3d97d",
-          "title": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
           "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T12:33:50.000Z",
+          "published": "2026-12-12T13:56:31.000Z",
           "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
           "author": ""
         },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:34.797Z",
+      "fetched": "2026-12-12T15:56:13.544Z",
       "count": 30,
       "items": [
         {
@@ -291,20 +291,20 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "d8caa37221ff1143",
-          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-          "published": "2026-12-10T06:00:20.000Z",
-          "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
-          "author": "Nada Farhoud"
-        },
-        {
           "id": "0dccf4cc612169e2",
           "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
           "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
           "published": "2026-12-10T06:00:20.000Z",
           "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
           "author": "Mark Townsend"
+        },
+        {
+          "id": "d8caa37221ff1143",
+          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+          "published": "2026-12-10T06:00:20.000Z",
+          "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
+          "author": "Nada Farhoud"
         },
         {
           "id": "e12d085a040b2c8b",
@@ -428,19 +428,35 @@
         },
         {
           "id": "7cff5d62168c510c",
-          "title": "Seven dead and 1,300 injured after huge blasts at Serbian explosives factory – live",
+          "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
           "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-          "published": "2026-12-12T12:31:16.000Z",
-          "summary": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,000 people have …",
-          "author": "Hamish Mackay (now) and Taz Ali (earlier)"
+          "published": "2026-12-12T15:09:10.000Z",
+          "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts This drone footage shows the aftermath of the explosion in Barič this morning: Serbia’s health ministry said more than 1,00…",
+          "author": "Taz Ali (now) and Hamish Mackay (earlier)"
+        },
+        {
+          "id": "8ba8bdd22e0b0be5",
+          "title": "Catalan separatist leader returns to Spain after nine years in exile",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+          "published": "2026-12-12T14:52:36.000Z",
+          "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call for an independent C…",
+          "author": "William Christou"
         },
         {
           "id": "7d793db4d245c23c",
-          "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 people",
           "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-          "published": "2026-12-12T10:29:27.000Z",
-          "summary": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has injured at least 700 people and killed an unknown number, ripping through homes in an industrial are…",
-          "author": "William Christou and agencies"
+          "published": "2026-12-12T14:17:52.000Z",
+          "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Be…",
+          "author": "William Christou, Ana Milosavljevic in Belgrade and agencies"
+        },
+        {
+          "id": "bb8fbcbcd1e60a2f",
+          "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+          "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
+          "published": "2026-12-12T13:00:34.000Z",
+          "summary": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes For over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemical…",
+          "author": "Ajit Niranjan in Leuna"
         },
         {
           "id": "95250f6b02efba1e",
@@ -449,22 +465,6 @@
           "published": "2026-12-12T05:00:25.000Z",
           "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the …",
           "author": "Angelique Chrisafis in Paris"
-        },
-        {
-          "id": "b8661d9e70458aa0",
-          "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-          "published": "2026-12-11T17:51:37.000Z",
-          "summary": "Remains of first Norman king of England to be exhumed next year could reveal his hair, skin and eye colour All that is left of him is a thigh bone, but France will next year mark the 1,000th birthday of William the Conqueror by unearthing what little remains of the man who crosse…",
-          "author": "Jon Henley in Paris"
-        },
-        {
-          "id": "2b4d0a2f86b9d6ef",
-          "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-          "published": "2026-12-11T17:26:22.000Z",
-          "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Sie…",
-          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "7e39dbd492cabf99",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:35.170Z",
+      "fetched": "2026-12-12T15:56:13.832Z",
       "count": 30,
       "items": [
         {
@@ -529,17 +529,17 @@
         },
         {
           "id": "6c47a2b4a9df61c4",
-          "title": "Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant",
+          "title": "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
           "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
-          "published": "2026-12-12T12:56:46.000Z",
-          "summary": "The number of deaths was undetermined, and more than 100 people were hospitalized, according to the interior ministry. The blasts outside the capital, Belgrade, also forced evacuations and damaged houses.",
+          "published": "2026-12-12T15:50:25.000Z",
+          "summary": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
           "author": "The New York Times"
         },
         {
           "id": "c09e5d62d70a9ec0",
           "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
           "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-          "published": "2026-12-12T05:55:30.000Z",
+          "published": "2026-12-12T15:46:35.000Z",
           "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
           "author": "Isabel Kershner"
         },
@@ -561,11 +561,11 @@
         },
         {
           "id": "ac1008f91ec63620",
-          "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+          "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
           "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-          "published": "2026-12-12T11:34:42.000Z",
+          "published": "2026-12-12T15:31:46.000Z",
           "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-          "author": "Euan Ward"
+          "author": "Euan Ward and Ismaeel Naar"
         },
         {
           "id": "9bea9e328b90cc0f",
@@ -632,11 +632,35 @@
           "author": "Abdi Latif Dahir and Vivian Nereim"
         },
         {
-          "id": "ba8432f725fdaeb6",
-          "title": "Weeks after an election, Serbia is still awaiting a new government.",
-          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government",
-          "published": "2026-12-12T12:04:38.000Z",
+          "id": "728a9dc82e360b99",
+          "title": "Residents described scenes ‘straight out of an American movie’",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+          "published": "2026-12-12T15:25:13.000Z",
           "summary": "",
+          "author": "Alisa Dogramadzieva and Jonathan Wolfe"
+        },
+        {
+          "id": "21703d04eabd1d88",
+          "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+          "published": "2026-12-12T15:32:22.000Z",
+          "summary": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
+          "author": "Andrew Higgins"
+        },
+        {
+          "id": "bbaf48e4b3f1f080",
+          "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+          "published": "2026-12-12T13:38:58.000Z",
+          "summary": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
+          "author": "Paul Sonne, Michael Schwirtz and Milana Mazaeva"
+        },
+        {
+          "id": "93bd0a086f83c93b",
+          "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+          "published": "2026-12-12T14:18:43.000Z",
+          "summary": "The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.",
           "author": "Andrew Higgins"
         },
         {
@@ -659,14 +683,14 @@
           "id": "0cebe88e5b2f1db4",
           "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-          "published": "2026-12-12T10:02:04.000Z",
+          "published": "2026-12-12T10:02:05.000Z",
           "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
           "author": "Mack Liederman"
         },
         {
-          "id": "60cd5c02faae9deb",
+          "id": "163f8e9ee7966f0f",
           "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
           "published": "2026-12-12T10:01:33.000Z",
           "summary": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
           "author": "Will McCurdy"
@@ -675,7 +699,7 @@
           "id": "4cc4f54178a11333",
           "title": "Here’s the latest.",
           "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-          "published": "2026-12-12T12:13:50.000Z",
+          "published": "2026-12-12T15:07:22.000Z",
           "summary": "",
           "author": "Andrew Higgins and Alisa Dogramadzieva"
         },
@@ -683,7 +707,7 @@
           "id": "0b0bafd9d921cfab",
           "title": "Is This Woman UK TikTok’s New Queen of Food?",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
-          "published": "2026-12-12T10:01:00.000Z",
+          "published": "2026-12-12T13:13:31.000Z",
           "summary": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
           "author": "Karla Adam"
         },
@@ -734,30 +758,6 @@
           "published": "2026-12-11T10:34:23.000Z",
           "summary": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
           "author": "Christopher F. Schuetze"
-        },
-        {
-          "id": "88f5850e572e3be3",
-          "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-          "published": "2026-12-11T19:06:06.000Z",
-          "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
-          "author": "Adam Rasgon"
-        },
-        {
-          "id": "bea340ec36eff18b",
-          "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
-          "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-          "published": "2026-12-11T23:01:38.000Z",
-          "summary": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
-          "author": "Alan Burdick"
-        },
-        {
-          "id": "5d3cc8da3d10b57e",
-          "title": "Anarchy in the U.K. … and Everywhere Else",
-          "url": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
-          "published": "2026-12-11T12:22:28.000Z",
-          "summary": "Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.",
-          "author": "Alex Marshall"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:35.548Z",
+      "fetched": "2026-12-12T15:56:14.143Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:36.347Z",
+      "fetched": "2026-12-12T15:56:14.616Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:41.743Z",
+      "fetched": "2026-12-12T15:56:19.452Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:42.834Z",
+      "fetched": "2026-12-12T15:56:21.357Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:43.410Z",
+      "fetched": "2026-12-12T15:56:23.075Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:46.078Z",
+      "fetched": "2026-12-12T15:56:24.876Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T13:00:46.436Z",
+      "fetched": "2026-12-12T15:56:25.193Z",
       "count": 10,
       "items": [
         {
