@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T07:19:33.479Z",
+  "generated": "2026-12-12T10:13:46.573Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:18.730Z",
-      "count": 28,
+      "fetched": "2026-12-12T10:13:33.584Z",
+      "count": 29,
       "items": [
         {
           "id": "623b31fff53e03d8",
@@ -19,14 +19,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T06:02:14.000Z",
           "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-          "author": ""
-        },
-        {
-          "id": "cde8ed03c32a89a2",
-          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T22:21:56.000Z",
-          "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
           "author": ""
         },
         {
@@ -46,19 +38,35 @@
           "author": ""
         },
         {
-          "id": "0591fdaedc5d4b9c",
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T20:56:01.000Z",
-          "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+          "id": "e14c73f9bd35c8dc",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T07:37:42.000Z",
+          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
           "author": ""
         },
         {
-          "id": "f4c895e39f32b237",
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T11:40:39.000Z",
-          "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+          "id": "7d526ecba0812c5a",
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T07:42:08.000Z",
+          "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+          "author": ""
+        },
+        {
+          "id": "0402fcff91a860fc",
+          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T17:48:41.000Z",
+          "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+          "author": ""
+        },
+        {
+          "id": "9c9c6794e058e949",
+          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T19:32:10.000Z",
+          "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
           "author": ""
         },
         {
@@ -102,6 +110,22 @@
           "author": ""
         },
         {
+          "id": "d1d7456cb69b1470",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T20:56:01.000Z",
+          "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+          "author": ""
+        },
+        {
+          "id": "9f04309a3b0b7026",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T11:40:39.000Z",
+          "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+          "author": ""
+        },
+        {
           "id": "33a2f00b8c200de8",
           "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
           "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
@@ -123,6 +147,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T22:23:13.000Z",
           "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+          "author": ""
+        },
+        {
+          "id": "eeb20ac0a4ce2bdc",
+          "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+          "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T23:09:01.000Z",
+          "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
           "author": ""
         },
         {
@@ -174,6 +206,30 @@
           "author": ""
         },
         {
+          "id": "b5dccc11732dc50f",
+          "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T00:32:35.000Z",
+          "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+          "author": ""
+        },
+        {
+          "id": "0a593b6c2b6e0897",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T23:37:14.000Z",
+          "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+          "author": ""
+        },
+        {
+          "id": "e67b773d9d85ec33",
+          "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+          "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T03:26:49.000Z",
+          "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+          "author": ""
+        },
+        {
           "id": "20ff1d3607bcb18c",
           "title": "Eritreans flee to the mountains as military call-up intensifies",
           "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
@@ -182,59 +238,11 @@
           "author": ""
         },
         {
-          "id": "c8d9a1b0d172f2a9",
-          "title": "Cubans' mental health at breaking point as US blockade bites",
-          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T06:03:06.000Z",
-          "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-          "author": ""
-        },
-        {
-          "id": "53a109b6ddd7ef19",
-          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T00:12:22.000Z",
-          "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-          "author": ""
-        },
-        {
-          "id": "095ed85ea6646565",
-          "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-          "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T14:55:06.000Z",
-          "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-          "author": ""
-        },
-        {
-          "id": "853fafd7fa52c52e",
-          "title": "What to know about the new US ban on popular hemp products",
-          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T16:54:17.000Z",
-          "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-          "author": ""
-        },
-        {
-          "id": "ded5c0748c9077f8",
-          "title": "Who is Time Person of The Year Dario Amodei?",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T04:44:15.000Z",
-          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-          "author": ""
-        },
-        {
-          "id": "186db1887bbae68a",
-          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-10T21:37:53.000Z",
-          "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
-          "author": ""
-        },
-        {
-          "id": "82123969da162aab",
-          "title": "Africa's $10bn startup boom in question as firms close shop",
-          "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T04:57:17.000Z",
-          "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+          "id": "3fdfd025d426aa10",
+          "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T13:18:53.000Z",
+          "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
           "author": ""
         }
       ]
@@ -247,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:19.041Z",
+      "fetched": "2026-12-12T10:13:33.922Z",
       "count": 30,
       "items": [
         {
@@ -411,6 +419,22 @@
           "author": "Australian Associated Press"
         },
         {
+          "id": "7cff5d62168c510c",
+          "title": "Hundreds injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+          "published": "2026-12-12T09:58:27.000Z",
+          "summary": "‘There is almost no house [in the area] that has not been damaged,’ local official says The Prva Iskra factory is a Serbian defence industry facility specialising in the production of high explosives, including TNT and other powerful compounds. The facility, established in 1938, …",
+          "author": "Taz Ali"
+        },
+        {
+          "id": "7d793db4d245c23c",
+          "title": "Huge blast at Serbian explosives factory injures hundreds and rips through industrial area",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "published": "2026-12-12T07:45:14.000Z",
+          "summary": "Firefighters work to stop fire from spreading after explosion near Belgrade A powerful blast at a Serbian explosives factory has injured hundreds of people, damaged homes and torn through an industrial area near Belgrade, authorities say. The explosion early on Saturday could be …",
+          "author": "Reuters"
+        },
+        {
           "id": "95250f6b02efba1e",
           "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
           "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
@@ -433,22 +457,6 @@
           "published": "2026-12-11T17:26:22.000Z",
           "summary": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Sie…",
           "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "a2fb783d1173824d",
-          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-          "published": "2026-12-11T16:40:42.000Z",
-          "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Ky…",
-          "author": "Jakub Krupa (now and earlier) and Taz Ali (earlier)"
-        },
-        {
-          "id": "4a9f9308b4b7d723",
-          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-          "published": "2026-12-11T15:48:47.000Z",
-          "summary": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-eastern Ukraine described by Volodymyr Zelenskyy as insane and savage, as four people including one of Ukr…",
-          "author": "Peter Beaumont in Kyiv"
         },
         {
           "id": "15fe2431c8e3c861",
@@ -500,9 +508,41 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:19.353Z",
+      "fetched": "2026-12-12T10:13:34.424Z",
       "count": 30,
       "items": [
+        {
+          "id": "cc20027eca2abcfd",
+          "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+          "published": "2026-12-12T03:58:55.000Z",
+          "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+          "author": "Anatoly Kurmanaev"
+        },
+        {
+          "id": "c09e5d62d70a9ec0",
+          "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+          "published": "2026-12-12T05:55:30.000Z",
+          "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+          "author": "Isabel Kershner"
+        },
+        {
+          "id": "ed2679c0b70d74d3",
+          "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+          "published": "2026-12-12T05:01:17.000Z",
+          "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+          "author": "Mark Landler and Giulia Imbert"
+        },
+        {
+          "id": "0a39e3054b84cbab",
+          "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+          "published": "2026-12-12T05:01:08.000Z",
+          "summary": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
+          "author": "Jim Tankersley and Helena Smolak"
+        },
         {
           "id": "7c268f3a70244cda",
           "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
@@ -584,60 +624,44 @@
           "author": "Genevieve Glatsky, David C. Adams, Benjamin Swift and María Silvia Trigo"
         },
         {
-          "id": "b5f5f262ca3a64d6",
-          "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-          "published": "2026-12-11T05:01:08.000Z",
-          "summary": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
-          "author": "David M. Halbfinger"
+          "id": "0cebe88e5b2f1db4",
+          "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+          "published": "2026-12-12T10:02:04.000Z",
+          "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+          "author": "Mack Liederman"
         },
         {
-          "id": "69b90663828f342c",
-          "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-          "published": "2026-12-11T07:48:07.000Z",
-          "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
-          "author": "David Pierson and Berry Wang"
+          "id": "9bea9e328b90cc0f",
+          "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+          "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+          "published": "2026-12-12T10:01:37.000Z",
+          "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+          "author": "Damien Cave"
         },
         {
-          "id": "17062e5b7e1a5777",
-          "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-          "published": "2026-12-11T20:26:30.000Z",
-          "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
-          "author": "Laura Chung"
+          "id": "60cd5c02faae9deb",
+          "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+          "published": "2026-12-12T10:01:33.000Z",
+          "summary": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+          "author": "Will McCurdy"
         },
         {
-          "id": "8af1689b9ad97442",
-          "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-          "published": "2026-12-11T05:01:08.000Z",
-          "summary": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
-          "author": "Motoko Rich"
+          "id": "4cc4f54178a11333",
+          "title": "Here’s the latest.",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+          "published": "2026-12-12T10:12:00.000Z",
+          "summary": "",
+          "author": "Andrew Higgins"
         },
         {
-          "id": "ed2679c0b70d74d3",
-          "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-          "published": "2026-12-12T05:01:16.000Z",
-          "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-          "author": "Mark Landler and Giulia Imbert"
-        },
-        {
-          "id": "c09e5d62d70a9ec0",
-          "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-          "published": "2026-12-12T05:55:30.000Z",
-          "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
-          "author": "Isabel Kershner"
-        },
-        {
-          "id": "0a39e3054b84cbab",
-          "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
-          "published": "2026-12-12T05:01:08.000Z",
-          "summary": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
-          "author": "Jim Tankersley and Helena Smolak"
+          "id": "0b0bafd9d921cfab",
+          "title": "Is This Woman UK TikTok’s New Queen of Food?",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+          "published": "2026-12-12T10:01:00.000Z",
+          "summary": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
+          "author": "Karla Adam"
         },
         {
           "id": "9d35f754831ef89e",
@@ -656,14 +680,6 @@
           "author": "The New York Times"
         },
         {
-          "id": "cc20027eca2abcfd",
-          "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-          "published": "2026-12-12T03:58:54.000Z",
-          "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
-          "author": "Anatoly Kurmanaev"
-        },
-        {
           "id": "7ed76fdca118d8e0",
           "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
           "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
@@ -675,7 +691,7 @@
           "id": "f7e02af077153436",
           "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
           "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-          "published": "2026-12-11T19:37:27.000Z",
+          "published": "2026-12-12T09:02:33.000Z",
           "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
           "author": "Isabella Kwai and Karla Adam"
         },
@@ -720,28 +736,20 @@
           "author": "Pranav Baskar"
         },
         {
-          "id": "3af74a5c2be02e99",
-          "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
-          "published": "2026-12-11T02:04:09.000Z",
-          "summary": "",
-          "author": "Karoun Demirjian"
+          "id": "69b90663828f342c",
+          "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+          "published": "2026-12-11T07:48:07.000Z",
+          "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+          "author": "David Pierson and Berry Wang"
         },
         {
-          "id": "4c8d46188b2b7d00",
-          "title": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
-          "published": "2026-12-11T01:33:21.000Z",
-          "summary": "",
-          "author": "Isabel Kershner"
-        },
-        {
-          "id": "d37bc4dad4f99f91",
-          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-          "published": "2026-12-11T18:39:47.000Z",
-          "summary": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
-          "author": "Adam Rasgon, Fatima AbdulKarim and Zane Irwin"
+          "id": "17062e5b7e1a5777",
+          "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+          "published": "2026-12-11T20:26:30.000Z",
+          "summary": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+          "author": "Laura Chung"
         }
       ]
     },
@@ -751,8 +759,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-12T07:19:19.690Z",
       "count": 30,
       "items": [
@@ -1006,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:20.083Z",
+      "fetched": "2026-12-12T10:13:35.992Z",
       "count": 15,
       "items": [
         {
@@ -1139,9 +1147,17 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:28.376Z",
+      "fetched": "2026-12-12T10:13:41.901Z",
       "count": 10,
       "items": [
+        {
+          "id": "acab2aa778705629",
+          "title": "甲骨拼綴第180-183則【姚鎔燁】",
+          "url": "https://www.xianqin.org/blog/archives/30454.html",
+          "published": "2026-12-12T08:19:53.000Z",
+          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第180則...",
+          "author": "鎔燁 姚"
+        },
         {
           "id": "c65410a5458e5f26",
           "title": "左勇：关于殷金文中所见日名十天干的数量统计",
@@ -1213,14 +1229,6 @@
           "published": "2026-11-04T04:46:56.000Z",
           "summary": "甲骨試綴第一則 潘天形 政大中文系碩士 一、著錄號 A：《合集》35013（上博新...",
           "author": "muztach"
-        },
-        {
-          "id": "7b0504de83328be8",
-          "title": "甲骨拼綴第173-174則【姚鎔燁】",
-          "url": "https://www.xianqin.org/blog/archives/27745.html",
-          "published": "2026-10-29T08:45:18.000Z",
-          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第173則...",
-          "author": "鎔燁 姚"
         }
       ]
     },
@@ -1232,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:29.270Z",
+      "fetched": "2026-12-12T10:13:42.844Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:29.627Z",
+      "fetched": "2026-12-12T10:13:43.166Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:32.912Z",
+      "fetched": "2026-12-12T10:13:46.012Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T07:19:33.228Z",
+      "fetched": "2026-12-12T10:13:46.324Z",
       "count": 10,
       "items": [
         {
