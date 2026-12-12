@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T18:57:49.418Z",
+  "generated": "2026-12-12T22:00:36.977Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:36.566Z",
-      "count": 29,
+      "fetched": "2026-12-12T22:00:27.633Z",
+      "count": 30,
       "items": [
+        {
+          "id": "308a66ce304d2739",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T21:08:28.000Z",
+          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+          "author": ""
+        },
         {
           "id": "318793292da9c733",
           "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -25,15 +33,15 @@
           "id": "c754fb0e4ea3ac16",
           "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
           "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T18:04:30.000Z",
-          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+          "published": "2026-12-12T19:36:43.000Z",
+          "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
           "author": ""
         },
         {
           "id": "4eb6aea0aa05e4e2",
           "title": "Belgium's prime minister resigns after failed budget negotiations",
           "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T17:15:24.000Z",
+          "published": "2026-12-12T19:03:04.000Z",
           "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
           "author": ""
         },
@@ -255,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:36.849Z",
+      "fetched": "2026-12-12T22:00:27.917Z",
       "count": 30,
       "items": [
         {
@@ -283,20 +291,20 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "0dccf4cc612169e2",
-          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-          "published": "2026-12-10T06:00:20.000Z",
-          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
-          "author": "Mark Townsend"
-        },
-        {
           "id": "d8caa37221ff1143",
           "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
           "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
           "published": "2026-12-10T06:00:20.000Z",
           "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
           "author": "Nada Farhoud"
+        },
+        {
+          "id": "0dccf4cc612169e2",
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "published": "2026-12-10T06:00:20.000Z",
+          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
+          "author": "Mark Townsend"
         },
         {
           "id": "e12d085a040b2c8b",
@@ -379,6 +387,14 @@
           "author": "Rebecca Bailey with agencies"
         },
         {
+          "id": "cd3a951ef543441f",
+          "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+          "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
+          "published": "2026-12-12T19:00:44.000Z",
+          "summary": "Howe’s employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email, free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University…",
+          "author": "Tory Shepherd"
+        },
+        {
           "id": "076c37c3c4bc6102",
           "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
           "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
@@ -411,19 +427,19 @@
           "author": "Achol Arok"
         },
         {
-          "id": "782d471136f1d5ef",
-          "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
-          "published": "2026-12-11T06:05:18.000Z",
-          "summary": "Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s free weekly media newsletter here A judge has been urged to find Alan Jones not guilty of indecently …",
-          "author": "Australian Associated Press"
+          "id": "c6786e4f7359e352",
+          "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+          "published": "2026-12-12T20:15:54.000Z",
+          "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart …",
+          "author": "Oliver Milman"
         },
         {
           "id": "b338abe670cbd007",
-          "title": "Belgian government resigns after failure to agree cost-cutting budget",
+          "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
           "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
           "published": "2026-12-12T18:38:29.000Z",
-          "summary": "Political crisis deepens as Bart De Wever’s five-party coalition fails to reach austerity savings deal The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget a…",
+          "summary": "Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of neg…",
           "author": "Jane Clinton"
         },
         {
@@ -447,16 +463,8 @@
           "title": "Huge blast at Serbian explosives factory kills at least 11 people",
           "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
           "published": "2026-12-12T14:17:52.000Z",
-          "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Be…",
+          "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Belgrade. The explosion occurre…",
           "author": "William Christou, Ana Milosavljevic in Belgrade and agencies"
-        },
-        {
-          "id": "bb8fbcbcd1e60a2f",
-          "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
-          "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany",
-          "published": "2026-12-12T13:00:34.000Z",
-          "summary": "The AfD in Saxony-Anhalt says it ‘rejects globalist climate ideology’, but it may not be able to go as far as it wishes For over a century, the stacks at the Leuna works have belched putrid fumes as engineers forged synthetic fuels from lignite and refined crude oil into chemical…",
-          "author": "Ajit Niranjan in Leuna"
         },
         {
           "id": "2e98aea6f52a0a36",
@@ -508,16 +516,16 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:37.176Z",
+      "fetched": "2026-12-12T22:00:28.182Z",
       "count": 30,
       "items": [
         {
-          "id": "6c47a2b4a9df61c4",
-          "title": "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
-          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
-          "published": "2026-12-12T18:38:49.000Z",
-          "summary": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
-          "author": "The New York Times"
+          "id": "a3330dd5bab73236",
+          "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+          "published": "2026-12-12T19:41:30.000Z",
+          "summary": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+          "author": "Andrew Higgins and Alisa Dogramadzieva"
         },
         {
           "id": "cc20027eca2abcfd",
@@ -675,7 +683,7 @@
           "id": "0cebe88e5b2f1db4",
           "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-          "published": "2026-12-12T10:02:05.000Z",
+          "published": "2026-12-12T19:28:06.000Z",
           "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
           "author": "Mack Liederman"
         },
@@ -761,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:37.466Z",
+      "fetched": "2026-12-12T22:00:28.450Z",
       "count": 30,
       "items": [
         {
@@ -1014,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:37.942Z",
+      "fetched": "2026-12-12T22:00:28.838Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:44.816Z",
+      "fetched": "2026-12-12T22:00:32.544Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:45.898Z",
+      "fetched": "2026-12-12T22:00:33.743Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:46.271Z",
+      "fetched": "2026-12-12T22:00:34.089Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:48.818Z",
+      "fetched": "2026-12-12T22:00:36.444Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T18:57:49.168Z",
+      "fetched": "2026-12-12T22:00:36.727Z",
       "count": 10,
       "items": [
         {
