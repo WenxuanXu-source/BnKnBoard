@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T21:59:13.796Z",
+  "generated": "2026-12-12T01:16:34.624Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,39 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:00.285Z",
-      "count": 25,
+      "fetched": "2026-12-12T01:16:24.948Z",
+      "count": 27,
       "items": [
+        {
+          "id": "623b31fff53e03d8",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T22:08:16.000Z",
+          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "author": ""
+        },
         {
           "id": "cde8ed03c32a89a2",
           "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T21:09:39.000Z",
+          "published": "2026-12-11T22:21:56.000Z",
           "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+          "author": ""
+        },
+        {
+          "id": "f4de58046f34feeb",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T23:53:09.000Z",
+          "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+          "author": ""
+        },
+        {
+          "id": "0591fdaedc5d4b9c",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T20:56:01.000Z",
+          "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
           "author": ""
         },
         {
@@ -46,7 +70,7 @@
           "author": ""
         },
         {
-          "id": "1f0402e42c1edbd6",
+          "id": "5008e4f30a7e2a4b",
           "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
           "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-11T15:11:21.000Z",
@@ -99,14 +123,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-10T22:23:13.000Z",
           "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
-          "author": ""
-        },
-        {
-          "id": "0ed2f15f2a3d6ae1",
-          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T11:15:53.000Z",
-          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
           "author": ""
         },
         {
@@ -223,7 +239,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:00.602Z",
+      "fetched": "2026-12-12T01:16:25.261Z",
       "count": 30,
       "items": [
         {
@@ -428,7 +444,7 @@
         },
         {
           "id": "7e39dbd492cabf99",
-          "title": "Israeli strikes kill 10 in Gaza on Eisenkot’s first day as PM",
+          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
           "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
           "published": "2026-12-11T21:41:24.000Z",
           "summary": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The…",
@@ -476,7 +492,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:00.986Z",
+      "fetched": "2026-12-12T01:16:25.559Z",
       "count": 30,
       "items": [
         {
@@ -592,10 +608,34 @@
           "author": "Motoko Rich"
         },
         {
+          "id": "b3303b3163b849af",
+          "title": "Here’s How the United States Is Ruling Venezuela",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+          "published": "2026-12-11T23:54:12.000Z",
+          "summary": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
+          "author": "The New York Times"
+        },
+        {
+          "id": "cc20027eca2abcfd",
+          "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+          "published": "2026-12-12T00:12:45.000Z",
+          "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+          "author": "Anatoly Kurmanaev"
+        },
+        {
+          "id": "7ed76fdca118d8e0",
+          "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
+          "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+          "published": "2026-12-11T22:04:53.000Z",
+          "summary": "Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.",
+          "author": "Matthew Mpoke Bigg"
+        },
+        {
           "id": "f7e02af077153436",
           "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
           "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-          "published": "2026-12-11T19:37:26.000Z",
+          "published": "2026-12-11T19:37:27.000Z",
           "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
           "author": "Isabella Kwai and Karla Adam"
         },
@@ -611,7 +651,7 @@
           "id": "bea340ec36eff18b",
           "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
           "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-          "published": "2026-12-11T14:39:39.000Z",
+          "published": "2026-12-11T23:01:38.000Z",
           "summary": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
           "author": "Alan Burdick"
         },
@@ -694,30 +734,6 @@
           "published": "2026-12-11T19:06:10.000Z",
           "summary": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
           "author": "Aaron Boxerman, Isabel Kershner, David M. Halbfinger and Michael Levenson"
-        },
-        {
-          "id": "a8043a52e82475ba",
-          "title": "Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.",
-          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
-          "published": "2026-12-10T22:03:47.000Z",
-          "summary": "Benjam",
-          "author": "Isabel Kershner"
-        },
-        {
-          "id": "98a78010fffc79ae",
-          "title": "Eisenkot’s Fragile Minority Government Will Face Challenges",
-          "url": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-          "published": "2026-12-11T10:05:27.000Z",
-          "summary": "Prime Minister Gadi Eisenkot of Israel helms a governing coalition that is already contending with deep divisions, analysts say.",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "118c21bfa61beea4",
-          "title": "The Year’s Best Performances",
-          "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-          "published": "2026-12-11T14:26:33.000Z",
-          "summary": "Our culture critic hands out his own quirky awards for the year in acting.",
-          "author": "Katrin Bennhold"
         }
       ]
     },
@@ -729,7 +745,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:01.281Z",
+      "fetched": "2026-12-12T01:16:25.878Z",
       "count": 30,
       "items": [
         {
@@ -982,7 +998,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:01.796Z",
+      "fetched": "2026-12-12T01:16:26.367Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1131,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:08.019Z",
+      "fetched": "2026-12-12T01:16:29.877Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1224,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:09.135Z",
+      "fetched": "2026-12-12T01:16:31.596Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1245,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:09.611Z",
+      "fetched": "2026-12-12T01:16:31.923Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1338,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:13.206Z",
+      "fetched": "2026-12-12T01:16:34.068Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1431,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-11T21:59:13.546Z",
+      "fetched": "2026-12-12T01:16:34.374Z",
       "count": 10,
       "items": [
         {
