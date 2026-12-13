@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T10:21:31.550Z",
+  "generated": "2026-12-13T13:04:27.423Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:18.190Z",
-      "count": 30,
+      "fetched": "2026-12-13T13:04:16.600Z",
+      "count": 29,
       "items": [
         {
-          "id": "8b056f87ba40bedc",
-          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T00:02:27.000Z",
-          "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+          "id": "ffdd153e9a82fa3e",
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T10:38:08.000Z",
+          "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
           "author": ""
         },
         {
-          "id": "c754fb0e4ea3ac16",
-          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T19:36:43.000Z",
-          "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+          "id": "e3a56ffef4b8341a",
+          "title": "What we know about the deadly Serbia factory blast",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T06:34:05.000Z",
+          "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
           "author": ""
         },
         {
@@ -38,11 +38,19 @@
           "author": ""
         },
         {
-          "id": "4df8686bd3b39b6d",
-          "title": "500 applications and no luck: A top student's battle to find a job in China",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T22:59:55.000Z",
-          "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+          "id": "47eba75c05777c05",
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T03:36:30.000Z",
+          "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+          "author": ""
+        },
+        {
+          "id": "83476e20bfdbeff5",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T11:33:40.000Z",
+          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
           "author": ""
         },
         {
@@ -54,7 +62,15 @@
           "author": ""
         },
         {
-          "id": "026baa7f159110bb",
+          "id": "7f8b268038d6fb8d",
+          "title": "500 applications and no luck: A top student's battle to find a job in China",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T22:59:55.000Z",
+          "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+          "author": ""
+        },
+        {
+          "id": "96c31f7178ea7bf9",
           "title": "Escaped tiger recaptured alive in India after a week on loose",
           "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T02:25:54.000Z",
@@ -70,19 +86,19 @@
           "author": ""
         },
         {
-          "id": "9c37f3b28b27f28d",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T12:44:39.000Z",
-          "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-          "author": ""
-        },
-        {
           "id": "ec6e62408a23356d",
           "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
           "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T13:56:31.000Z",
           "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+          "author": ""
+        },
+        {
+          "id": "9c37f3b28b27f28d",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T12:44:39.000Z",
+          "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
           "author": ""
         },
         {
@@ -126,51 +142,11 @@
           "author": ""
         },
         {
-          "id": "9c9c6794e058e949",
-          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T19:32:10.000Z",
-          "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-          "author": ""
-        },
-        {
-          "id": "270335579bdfed96",
-          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T17:48:41.000Z",
-          "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
-          "author": ""
-        },
-        {
-          "id": "bbc5ead4967cb641",
-          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T17:03:26.000Z",
-          "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-          "author": ""
-        },
-        {
-          "id": "5008e4f30a7e2a4b",
-          "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T15:11:21.000Z",
-          "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-          "author": ""
-        },
-        {
-          "id": "3d97b9c196888510",
-          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T12:32:25.000Z",
-          "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-          "author": ""
-        },
-        {
-          "id": "32de86d077724b2f",
-          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T00:42:04.000Z",
-          "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+          "id": "4d5b1ae26cb85e1a",
+          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T00:02:27.000Z",
+          "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
           "author": ""
         },
         {
@@ -238,11 +214,11 @@
           "author": ""
         },
         {
-          "id": "975198fc91f1ece0",
-          "title": "What we know about the deadly Serbia factory blast",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T06:34:05.000Z",
-          "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+          "id": "13ec48820aec7e39",
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T19:36:43.000Z",
+          "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
           "author": ""
         },
         {
@@ -251,6 +227,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T00:33:20.000Z",
           "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+          "author": ""
+        },
+        {
+          "id": "b5dccc11732dc50f",
+          "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T00:32:35.000Z",
+          "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+          "author": ""
+        },
+        {
+          "id": "0a593b6c2b6e0897",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-11T23:37:14.000Z",
+          "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
           "author": ""
         }
       ]
@@ -263,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:18.587Z",
+      "fetched": "2026-12-13T13:04:16.877Z",
       "count": 30,
       "items": [
         {
@@ -291,20 +283,20 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "d8caa37221ff1143",
-          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-          "published": "2026-12-10T06:00:20.000Z",
-          "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
-          "author": "Nada Farhoud"
-        },
-        {
           "id": "0dccf4cc612169e2",
           "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
           "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
           "published": "2026-12-10T06:00:20.000Z",
           "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
           "author": "Mark Townsend"
+        },
+        {
+          "id": "d8caa37221ff1143",
+          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+          "published": "2026-12-10T06:00:20.000Z",
+          "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
+          "author": "Nada Farhoud"
         },
         {
           "id": "e12d085a040b2c8b",
@@ -427,12 +419,20 @@
           "author": "Ben Doherty in Miami, and Tom McIlroy"
         },
         {
+          "id": "b1eef68a35038e95",
+          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+          "published": "2026-12-13T12:44:41.000Z",
+          "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade kil…",
+          "author": "Jennifer Rankin in Brussels"
+        },
+        {
           "id": "0ee62899ef15c357",
-          "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+          "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
           "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-          "published": "2026-12-13T10:12:32.000Z",
-          "summary": "Three days of mourning declared after blast at explosives factory near Belgrade kill at least 11 people and injured more than 1,700 Three days of mourning were declared in Serbia from Sunday after the devastating explosion. “A difficult and sad day is behind us,” acting President…",
-          "author": "Charlie Moloney"
+          "published": "2026-12-13T12:39:14.000Z",
+          "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with wi…",
+          "author": "Alessia Manzoni (now);Charlie Moloney (ealier)"
         },
         {
           "id": "a0fb03b97e9cbf26",
@@ -459,12 +459,12 @@
           "author": "William Christou, Ana Milosavljevic in Belgrade and agencies"
         },
         {
-          "id": "c6786e4f7359e352",
-          "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-          "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-          "published": "2026-12-12T20:15:54.000Z",
-          "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart …",
-          "author": "Oliver Milman"
+          "id": "c40d798a7101e9aa",
+          "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
+          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+          "published": "2026-12-13T11:53:56.000Z",
+          "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They inju…",
+          "author": "Emma Graham-Harrison in Jerusalem and agencies"
         },
         {
           "id": "2e98aea6f52a0a36",
@@ -497,14 +497,6 @@
           "published": "2026-12-11T06:44:48.000Z",
           "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the K…",
           "author": "Michael Segalov"
-        },
-        {
-          "id": "7a9eae953b3b3f8e",
-          "title": "Burnham expected to be drawn into battle over new UN secretary general",
-          "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
-          "published": "2026-12-11T05:00:47.000Z",
-          "summary": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week Andy Burnham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to resolve the deadlock at the G20 summit in Mi…",
-          "author": "Patrick Wintour Diplomatic editor"
         }
       ]
     },
@@ -516,9 +508,17 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:19.043Z",
+      "fetched": "2026-12-13T13:04:17.150Z",
       "count": 30,
       "items": [
+        {
+          "id": "328714ebbc7319e2",
+          "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+          "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+          "published": "2026-12-13T12:20:51.000Z",
+          "summary": "Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.",
+          "author": "Isabel Kershner"
+        },
         {
           "id": "8d0bf7c58596320c",
           "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
@@ -528,12 +528,28 @@
           "author": "Victoria Kim"
         },
         {
-          "id": "e397f97238253246",
-          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-          "published": "2026-12-13T10:01:04.000Z",
-          "summary": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
-          "author": "Lars Dolder"
+          "id": "eadc3e06b2217d95",
+          "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+          "published": "2026-12-13T12:36:45.000Z",
+          "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
+          "author": "Motoko Rich"
+        },
+        {
+          "id": "2a891d33e9402ab9",
+          "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+          "published": "2026-12-13T12:24:10.000Z",
+          "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
+          "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg"
+        },
+        {
+          "id": "68d31065a726c7e7",
+          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "published": "2026-12-13T07:05:42.000Z",
+          "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
+          "author": "Victoria Kim"
         },
         {
           "id": "708fa656006c5d90",
@@ -552,12 +568,12 @@
           "author": "Andrew Higgins and Alisa Dogramadzieva"
         },
         {
-          "id": "68d31065a726c7e7",
-          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-          "published": "2026-12-13T07:05:42.000Z",
-          "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
-          "author": "Victoria Kim"
+          "id": "e397f97238253246",
+          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+          "published": "2026-12-13T10:01:04.000Z",
+          "summary": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
+          "author": "Lars Dolder"
         },
         {
           "id": "cc20027eca2abcfd",
@@ -587,7 +603,7 @@
           "id": "bbaf48e4b3f1f080",
           "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-          "published": "2026-12-12T13:38:58.000Z",
+          "published": "2026-12-13T11:03:41.000Z",
           "summary": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
           "author": "Paul Sonne, Michael Schwirtz and Milana Mazaeva"
         },
@@ -598,38 +614,6 @@
           "published": "2026-12-12T05:01:17.000Z",
           "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
           "author": "Mark Landler and Giulia Imbert"
-        },
-        {
-          "id": "82f3ce4ea7f03520",
-          "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-          "published": "2026-12-12T17:38:54.000Z",
-          "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
-          "author": "Jeanna Smialek and Koba Ryckewaert"
-        },
-        {
-          "id": "ac1008f91ec63620",
-          "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-          "published": "2026-12-12T16:03:04.000Z",
-          "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-          "author": "Euan Ward and Ismaeel Naar"
-        },
-        {
-          "id": "9bea9e328b90cc0f",
-          "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-          "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-          "published": "2026-12-12T10:01:38.000Z",
-          "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-          "author": "Damien Cave"
-        },
-        {
-          "id": "7c268f3a70244cda",
-          "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-          "published": "2026-12-11T21:05:26.000Z",
-          "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
-          "author": "Valerie Hopkins and Paul Sonne"
         },
         {
           "id": "57cdaf53fc9b06aa",
@@ -643,24 +627,16 @@
           "id": "a14aafc6d4d3abd9",
           "title": "Me, Svalbard and the World’s Last Seeds",
           "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-          "published": "2026-12-13T10:00:41.000Z",
+          "published": "2026-12-13T12:25:34.000Z",
           "summary": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
           "author": "Jeffrey Gettleman"
         },
         {
-          "id": "2a891d33e9402ab9",
-          "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-          "published": "2026-12-13T10:00:15.000Z",
-          "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
-          "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg"
-        },
-        {
           "id": "d8ebfbdfc76e8ccb",
-          "title": "At Least 11 Killed in Serbia Explosions: What to Know",
+          "title": "Death Toll Rises to 13 in Serbia Explosions",
           "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-          "published": "2026-12-13T09:56:21.000Z",
-          "summary": "A series of blasts at an explosives factory shook a suburb of the capital. Thousands of residents were told to evacuate as emergency responders picked through the rubble.",
+          "published": "2026-12-13T10:59:29.000Z",
+          "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
           "author": "Zane Irwin"
         },
         {
@@ -670,6 +646,14 @@
           "published": "2026-12-12T18:38:47.000Z",
           "summary": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
           "author": "Andrew E. Kramer"
+        },
+        {
+          "id": "82f3ce4ea7f03520",
+          "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+          "published": "2026-12-12T17:38:54.000Z",
+          "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+          "author": "Jeanna Smialek and Koba Ryckewaert"
         },
         {
           "id": "728a9dc82e360b99",
@@ -696,6 +680,14 @@
           "author": "Andrew Higgins"
         },
         {
+          "id": "ac1008f91ec63620",
+          "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+          "published": "2026-12-12T16:03:04.000Z",
+          "summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+          "author": "Euan Ward and Ismaeel Naar"
+        },
+        {
           "id": "dd151b035512024c",
           "title": "Party Favor",
           "url": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
@@ -718,6 +710,14 @@
           "published": "2026-12-12T22:37:02.000Z",
           "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
           "author": "Mack Liederman"
+        },
+        {
+          "id": "9bea9e328b90cc0f",
+          "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+          "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+          "published": "2026-12-12T10:01:38.000Z",
+          "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+          "author": "Damien Cave"
         },
         {
           "id": "163f8e9ee7966f0f",
@@ -750,14 +750,6 @@
           "published": "2026-12-12T02:13:21.000Z",
           "summary": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
           "author": "Vjosa Isai"
-        },
-        {
-          "id": "b3303b3163b849af",
-          "title": "Here’s How the United States Is Ruling Venezuela",
-          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
-          "published": "2026-12-11T23:54:12.000Z",
-          "summary": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
-          "author": "The New York Times"
         }
       ]
     },
@@ -769,7 +761,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:19.411Z",
+      "fetched": "2026-12-13T13:04:17.418Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:19.957Z",
+      "fetched": "2026-12-13T13:04:17.793Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:26.682Z",
+      "fetched": "2026-12-13T13:04:22.935Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:27.854Z",
+      "fetched": "2026-12-13T13:04:24.155Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:28.364Z",
+      "fetched": "2026-12-13T13:04:24.471Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:30.905Z",
+      "fetched": "2026-12-13T13:04:26.887Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T10:21:31.300Z",
+      "fetched": "2026-12-13T13:04:27.172Z",
       "count": 10,
       "items": [
         {
