@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T18:59:27.315Z",
+  "generated": "2026-12-13T21:56:52.183Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:15.243Z",
-      "count": 27,
+      "fetched": "2026-12-13T21:56:41.206Z",
+      "count": 29,
       "items": [
+        {
+          "id": "1f7b806ddd071aea",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T20:59:41.000Z",
+          "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+          "author": ""
+        },
         {
           "id": "ffdd153e9a82fa3e",
           "title": "Smoke rises from site of Serbia blast as cause remains unclear",
@@ -22,11 +30,11 @@
           "author": ""
         },
         {
-          "id": "e3a56ffef4b8341a",
-          "title": "What we know about the deadly Serbia factory blast",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T06:34:05.000Z",
-          "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+          "id": "9a059d5e76ef75b3",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T19:02:42.000Z",
+          "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
           "author": ""
         },
         {
@@ -35,6 +43,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T11:33:40.000Z",
           "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+          "author": ""
+        },
+        {
+          "id": "c1448cdc83fb3ece",
+          "title": "TV actor Lee Majors dies aged 87",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T16:43:12.000Z",
+          "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
           "author": ""
         },
         {
@@ -49,16 +65,16 @@
           "id": "7a28e3c924c7f587",
           "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
           "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T00:13:23.000Z",
+          "published": "2026-12-13T19:22:18.000Z",
           "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
           "author": ""
         },
         {
-          "id": "c1448cdc83fb3ece",
-          "title": "TV actor Lee Majors dies aged 87",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T16:43:12.000Z",
-          "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+          "id": "8cb8fa58d9987d74",
+          "title": "Journey drummer Deen Castronovo dies aged 62",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T20:10:42.000Z",
+          "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
           "author": ""
         },
         {
@@ -239,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:15.584Z",
+      "fetched": "2026-12-13T21:56:41.530Z",
       "count": 30,
       "items": [
         {
@@ -267,20 +283,20 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "0dccf4cc612169e2",
-          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-          "published": "2026-12-10T06:00:20.000Z",
-          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
-          "author": "Mark Townsend"
-        },
-        {
           "id": "d8caa37221ff1143",
           "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
           "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
           "published": "2026-12-10T06:00:20.000Z",
           "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
           "author": "Nada Farhoud"
+        },
+        {
+          "id": "0dccf4cc612169e2",
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "published": "2026-12-10T06:00:20.000Z",
+          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
+          "author": "Mark Townsend"
         },
         {
           "id": "e12d085a040b2c8b",
@@ -364,10 +380,10 @@
         },
         {
           "id": "2eac67db54a163f9",
-          "title": "Bondi anniversary latest updates: surf lifesavers gather on beach as Australia marks one year since attack",
+          "title": "Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; PM tells Jewish Australians ‘you do not stand alone’",
           "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-          "published": "2026-12-13T18:49:36.000Z",
-          "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates ‘No one died alone that night’ Liz Webb, the president of Bondi Surf Bathers Life Saving Club, is speaking outside the club this morning. She said a year ago today, “an…",
+          "published": "2026-12-13T21:40:44.000Z",
+          "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn, spoke to reporters earlier outside Bondi pavilion, while dresse…",
           "author": "Nick Visser"
         },
         {
@@ -403,6 +419,14 @@
           "author": "Australian Associated Press"
         },
         {
+          "id": "9300dd496db6390a",
+          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+          "published": "2026-12-13T20:00:12.000Z",
+          "summary": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intends not to leave the room but to co…",
+          "author": "Jessica Elgot in Miami and Alexandra Topping"
+        },
+        {
           "id": "95250f6b02efba1e",
           "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
           "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
@@ -433,14 +457,6 @@
           "published": "2026-12-13T08:40:09.000Z",
           "summary": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was o…",
           "author": "Lisa O’Carroll Senior correspondent"
-        },
-        {
-          "id": "575eca23c497bc5b",
-          "title": "Can Europe create a rival to Elon Musk’s Starlink?",
-          "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
-          "published": "2026-12-13T06:00:05.000Z",
-          "summary": "Brussels faces numerous obstacles to its plan for a ‘sovereign’ rival to deliver mobile services and military communications Last year, a Vodafone engineer camped out overnight on a snowy mountain in Wales and made the first ever video call via satellite using a standard smartpho…",
-          "author": "Mark Sweney"
         },
         {
           "id": "c40d798a7101e9aa",
@@ -492,7 +508,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:15.938Z",
+      "fetched": "2026-12-13T21:56:42.023Z",
       "count": 30,
       "items": [
         {
@@ -507,7 +523,7 @@
           "id": "328714ebbc7319e2",
           "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
           "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-          "published": "2026-12-13T17:42:11.000Z",
+          "published": "2026-12-13T19:47:40.000Z",
           "summary": "The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.",
           "author": "Isabel Kershner"
         },
@@ -515,7 +531,7 @@
           "id": "372e7a0da1f035ae",
           "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
           "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-          "published": "2026-12-13T15:50:21.000Z",
+          "published": "2026-12-13T20:46:43.000Z",
           "summary": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
           "author": "Andrew Higgins"
         },
@@ -531,7 +547,7 @@
           "id": "eadc3e06b2217d95",
           "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
           "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-          "published": "2026-12-13T16:03:36.000Z",
+          "published": "2026-12-13T20:17:28.000Z",
           "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
           "author": "Motoko Rich"
         },
@@ -571,7 +587,7 @@
           "id": "cc20027eca2abcfd",
           "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-          "published": "2026-12-13T17:28:49.000Z",
+          "published": "2026-12-13T20:16:17.000Z",
           "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
           "author": "Anatoly Kurmanaev"
         },
@@ -598,6 +614,22 @@
           "published": "2026-12-13T11:03:41.000Z",
           "summary": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
           "author": "Paul Sonne, Michael Schwirtz and Milana Mazaeva"
+        },
+        {
+          "id": "09977281a1e1756d",
+          "title": "A Chance for a U.S.-Israel Reset",
+          "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+          "published": "2026-12-13T20:33:32.000Z",
+          "summary": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "b0fe403a1811ec4e",
+          "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+          "published": "2026-12-13T20:42:13.000Z",
+          "summary": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
+          "author": "Alisa Dogramadzieva and Andrew Higgins"
         },
         {
           "id": "7cbbf304583ddf71",
@@ -633,10 +665,10 @@
         },
         {
           "id": "b1abdf137f7ea68d",
-          "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+          "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-          "published": "2026-12-12T18:38:47.000Z",
-          "summary": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+          "published": "2026-12-13T20:07:05.000Z",
+          "summary": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
           "author": "Andrew E. Kramer"
         },
         {
@@ -718,22 +750,6 @@
           "published": "2026-12-12T10:01:33.000Z",
           "summary": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
           "author": "Will McCurdy"
-        },
-        {
-          "id": "4cc4f54178a11333",
-          "title": "Here’s the latest.",
-          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-          "published": "2026-12-12T18:34:48.000Z",
-          "summary": "",
-          "author": "Andrew Higgins and Alisa Dogramadzieva"
-        },
-        {
-          "id": "0b0bafd9d921cfab",
-          "title": "Is This Woman UK TikTok’s New Queen of Food?",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
-          "published": "2026-12-12T13:13:31.000Z",
-          "summary": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
-          "author": "Karla Adam"
         }
       ]
     },
@@ -745,7 +761,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:16.245Z",
+      "fetched": "2026-12-13T21:56:42.383Z",
       "count": 30,
       "items": [
         {
@@ -998,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:16.737Z",
+      "fetched": "2026-12-13T21:56:43.608Z",
       "count": 15,
       "items": [
         {
@@ -1131,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:22.225Z",
+      "fetched": "2026-12-13T21:56:47.042Z",
       "count": 10,
       "items": [
         {
@@ -1224,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:23.284Z",
+      "fetched": "2026-12-13T21:56:48.701Z",
       "count": 1,
       "items": [
         {
@@ -1245,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:23.649Z",
+      "fetched": "2026-12-13T21:56:49.239Z",
       "count": 10,
       "items": [
         {
@@ -1338,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:26.740Z",
+      "fetched": "2026-12-13T21:56:51.588Z",
       "count": 10,
       "items": [
         {
@@ -1431,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T18:59:27.066Z",
+      "fetched": "2026-12-13T21:56:51.932Z",
       "count": 10,
       "items": [
         {
