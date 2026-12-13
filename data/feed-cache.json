@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T07:49:32.281Z",
+  "generated": "2026-12-13T10:21:31.550Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:18.129Z",
+      "fetched": "2026-12-13T10:21:18.190Z",
       "count": 30,
       "items": [
         {
@@ -18,7 +18,7 @@
           "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
           "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T00:02:27.000Z",
-          "summary": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+          "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
           "author": ""
         },
         {
@@ -174,11 +174,11 @@
           "author": ""
         },
         {
-          "id": "7afbca851e45cbd5",
-          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T17:59:21.000Z",
-          "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+          "id": "5bf1cd17d26f1c37",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T11:33:13.000Z",
+          "summary": "A number of people are dead and hundreds injured, local officials say.",
           "author": ""
         },
         {
@@ -231,7 +231,7 @@
         },
         {
           "id": "02c695d3b1704a38",
-          "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
+          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
           "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T00:27:57.000Z",
           "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
@@ -247,7 +247,7 @@
         },
         {
           "id": "47f13e54cca00a0b",
-          "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
           "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T00:33:20.000Z",
           "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:18.548Z",
+      "fetched": "2026-12-13T10:21:18.587Z",
       "count": 30,
       "items": [
         {
@@ -388,10 +388,10 @@
         },
         {
           "id": "b6e84e955218d808",
-          "title": "Two dead and three critical after Sydney dance music festival Epik, where pill-testing was available",
+          "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
           "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-          "published": "2026-12-13T07:07:58.000Z",
-          "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in a critical condition after a musi…",
+          "published": "2026-12-13T07:34:29.000Z",
+          "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in hospital after a music festival i…",
           "author": "Joe Hinchliffe"
         },
         {
@@ -427,6 +427,22 @@
           "author": "Ben Doherty in Miami, and Tom McIlroy"
         },
         {
+          "id": "0ee62899ef15c357",
+          "title": "Residents sift through rubble as Serbia seeks causes of deadly blast – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "published": "2026-12-13T10:12:32.000Z",
+          "summary": "Three days of mourning declared after blast at explosives factory near Belgrade kill at least 11 people and injured more than 1,700 Three days of mourning were declared in Serbia from Sunday after the devastating explosion. “A difficult and sad day is behind us,” acting President…",
+          "author": "Charlie Moloney"
+        },
+        {
+          "id": "a0fb03b97e9cbf26",
+          "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
+          "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
+          "published": "2026-12-13T08:40:09.000Z",
+          "summary": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was o…",
+          "author": "Lisa O’Carroll Senior correspondent"
+        },
+        {
           "id": "575eca23c497bc5b",
           "title": "Can Europe create a rival to Elon Musk’s Starlink?",
           "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
@@ -449,22 +465,6 @@
           "published": "2026-12-12T20:15:54.000Z",
           "summary": "US president reportedly questions Ukrainian president’s commitment to ending war Russia is waging in his country Donald Trump’s turbulent relationship with Volodymyr ⁠Zelenskyy has again hit trouble, with the US president reportedly raising his voice at his Ukrainian counterpart …",
           "author": "Oliver Milman"
-        },
-        {
-          "id": "b338abe670cbd007",
-          "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
-          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
-          "published": "2026-12-12T18:38:29.000Z",
-          "summary": "Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of neg…",
-          "author": "Jane Clinton"
-        },
-        {
-          "id": "7cff5d62168c510c",
-          "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-          "published": "2026-12-12T17:59:59.000Z",
-          "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: survivors recount explosions This drone footage shows the aftermath of the explosion in Barič this mo…",
-          "author": "Jane Clinton, Taz Ali and Hamish Mackay"
         },
         {
           "id": "2e98aea6f52a0a36",
@@ -516,9 +516,33 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:19.007Z",
+      "fetched": "2026-12-13T10:21:19.043Z",
       "count": 30,
       "items": [
+        {
+          "id": "8d0bf7c58596320c",
+          "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+          "published": "2026-12-13T07:06:34.000Z",
+          "summary": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+          "author": "Victoria Kim"
+        },
+        {
+          "id": "e397f97238253246",
+          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+          "published": "2026-12-13T10:01:04.000Z",
+          "summary": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
+          "author": "Lars Dolder"
+        },
+        {
+          "id": "708fa656006c5d90",
+          "title": "Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "published": "2026-12-12T23:22:38.000Z",
+          "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+          "author": "Vjosa Isai"
+        },
         {
           "id": "a3330dd5bab73236",
           "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
@@ -528,20 +552,20 @@
           "author": "Andrew Higgins and Alisa Dogramadzieva"
         },
         {
+          "id": "68d31065a726c7e7",
+          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "published": "2026-12-13T07:05:42.000Z",
+          "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
+          "author": "Victoria Kim"
+        },
+        {
           "id": "cc20027eca2abcfd",
           "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
           "published": "2026-12-12T22:40:27.000Z",
           "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
           "author": "Anatoly Kurmanaev"
-        },
-        {
-          "id": "708fa656006c5d90",
-          "title": "Canada and India Reach Sweeping Trade Deal",
-          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-          "published": "2026-12-12T23:22:38.000Z",
-          "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-          "author": "Vjosa Isai"
         },
         {
           "id": "c09e5d62d70a9ec0",
@@ -608,52 +632,36 @@
           "author": "Valerie Hopkins and Paul Sonne"
         },
         {
-          "id": "1afaa3ece4671b13",
-          "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-          "published": "2026-12-11T18:52:53.000Z",
-          "summary": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
-          "author": "Carlotta Gall and Oleksandr Chubko"
+          "id": "57cdaf53fc9b06aa",
+          "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+          "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+          "published": "2026-12-13T10:01:00.000Z",
+          "summary": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
+          "author": "Zeyi Yang"
         },
         {
-          "id": "16da7bebdf17bd5f",
-          "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
-          "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-          "published": "2026-12-11T16:44:01.000Z",
-          "summary": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
-          "author": "Mark Mazzetti, Tyler Pager, Julian E. Barnes, Eric Schmitt, Anatoly Kurmanaev and Jack Nicas"
+          "id": "a14aafc6d4d3abd9",
+          "title": "Me, Svalbard and the World’s Last Seeds",
+          "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+          "published": "2026-12-13T10:00:41.000Z",
+          "summary": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
+          "author": "Jeffrey Gettleman"
         },
         {
-          "id": "4a9944282983304a",
-          "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
-          "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
-          "published": "2026-12-11T18:38:08.000Z",
-          "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
-          "author": "Ian Austen"
+          "id": "2a891d33e9402ab9",
+          "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+          "published": "2026-12-13T10:00:15.000Z",
+          "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
+          "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg"
         },
         {
-          "id": "8d0bf7c58596320c",
-          "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
-          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-          "published": "2026-12-13T07:06:34.000Z",
-          "summary": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
-          "author": "Victoria Kim"
-        },
-        {
-          "id": "68d31065a726c7e7",
-          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-          "published": "2026-12-13T07:05:42.000Z",
-          "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
-          "author": "Victoria Kim"
-        },
-        {
-          "id": "e397f97238253246",
-          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-          "published": "2026-12-13T04:28:18.000Z",
-          "summary": "Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.",
-          "author": "Lars Dolder"
+          "id": "d8ebfbdfc76e8ccb",
+          "title": "At Least 11 Killed in Serbia Explosions: What to Know",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+          "published": "2026-12-13T09:56:21.000Z",
+          "summary": "A series of blasts at an explosives factory shook a suburb of the capital. Thousands of residents were told to evacuate as emergency responders picked through the rubble.",
+          "author": "Zane Irwin"
         },
         {
           "id": "b1abdf137f7ea68d",
@@ -750,14 +758,6 @@
           "published": "2026-12-11T23:54:12.000Z",
           "summary": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
           "author": "The New York Times"
-        },
-        {
-          "id": "7ed76fdca118d8e0",
-          "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
-          "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
-          "published": "2026-12-11T22:04:53.000Z",
-          "summary": "Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.",
-          "author": "Matthew Mpoke Bigg"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:19.423Z",
+      "fetched": "2026-12-13T10:21:19.411Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:19.998Z",
+      "fetched": "2026-12-13T10:21:19.957Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:26.028Z",
+      "fetched": "2026-12-13T10:21:26.682Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:27.176Z",
+      "fetched": "2026-12-13T10:21:27.854Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:27.701Z",
+      "fetched": "2026-12-13T10:21:28.364Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:31.706Z",
+      "fetched": "2026-12-13T10:21:30.905Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T07:49:32.031Z",
+      "fetched": "2026-12-13T10:21:31.300Z",
       "count": 10,
       "items": [
         {
