@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T01:27:25.045Z",
+  "generated": "2026-12-13T04:43:29.389Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:12.849Z",
+      "fetched": "2026-12-13T04:43:16.991Z",
       "count": 30,
       "items": [
         {
           "id": "308a66ce304d2739",
           "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
           "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T21:08:28.000Z",
+          "published": "2026-12-13T02:09:38.000Z",
           "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
           "author": ""
         },
@@ -223,7 +223,7 @@
         },
         {
           "id": "47f13e54cca00a0b",
-          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
           "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T00:33:20.000Z",
           "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:13.213Z",
+      "fetched": "2026-12-13T04:43:17.457Z",
       "count": 30,
       "items": [
         {
@@ -387,44 +387,52 @@
           "author": "Rebecca Bailey with agencies"
         },
         {
+          "id": "0c55ebed66d08360",
+          "title": "‘Finally, a real parmi’: 12-year adventure that took Australian around the world without flying",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
+          "published": "2026-12-13T04:11:27.000Z",
+          "summary": "Tyral Dalitz, 39, left Australia in 2014 by sail boat and has become the first person to circumnavigate the globe without flying An Australian man will become the first to circumnavigate the globe without flying as he returns home after 12 years. Tyral Dalitz, 39, grew up in rura…",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "f64ef6076376c47c",
+          "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+          "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+          "published": "2026-12-13T03:46:04.000Z",
+          "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to th…",
+          "author": "Ben Doherty in Miami, and Tom McIlroy"
+        },
+        {
+          "id": "b6e84e955218d808",
+          "title": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+          "published": "2026-12-13T02:51:10.000Z",
+          "summary": "Harm minimisation advocates call for year-round pill-testing in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival…",
+          "author": "Joe Hinchliffe"
+        },
+        {
+          "id": "2afa3794bfb0c051",
+          "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+          "published": "2026-12-13T01:13:28.000Z",
+          "summary": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email, free app or daily news podcast The second multi-state heatwave just two weeks into summer has continued …",
+          "author": "Graham Readfearn Environment and climate correspondent"
+        },
+        {
           "id": "858b6154500d01e3",
           "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
           "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
           "published": "2026-12-13T00:15:46.000Z",
-          "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email, free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia thi…",
-          "author": "Tess Ikonomou"
+          "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email, free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermar…",
+          "author": "Tess Ikonomou and Joe Hinchliffe"
         },
         {
-          "id": "b6e84e955218d808",
-          "title": "Two dead and three others critical after Epik dance music festival in Sydney",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-          "published": "2026-12-13T00:04:40.000Z",
-          "summary": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney, police…",
-          "author": "Joe Hinchliffe"
-        },
-        {
-          "id": "cd3a951ef543441f",
-          "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
-          "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
-          "published": "2026-12-12T19:00:44.000Z",
-          "summary": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email, free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of mak…",
-          "author": "Tory Shepherd"
-        },
-        {
-          "id": "d78c74ffbe0ae46e",
-          "title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
-          "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
-          "published": "2026-12-12T14:00:36.000Z",
-          "summary": "Exclusive: Meta, Google, TikTok and Microsoft’s LinkedIn were all covered by scheme initially forecast to raise up to $250m annually for Australian journalism Get our breaking news email, free app or daily news podcast Meta will not strike deals with Australian media outlets unde…",
-          "author": "Josh Butler"
-        },
-        {
-          "id": "076c37c3c4bc6102",
-          "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
-          "published": "2026-12-12T05:41:26.000Z",
-          "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email, free app or daily news podcast The second major heatwave of the summer is in full swing, with all of mainland Aus…",
-          "author": "Australian Associated Press"
+          "id": "7d793db4d245c23c",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "published": "2026-12-13T01:18:17.000Z",
+          "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurre…",
+          "author": "William Christou, Ana Milosavljevic in Belgrade and agencies"
         },
         {
           "id": "c6786e4f7359e352",
@@ -457,14 +465,6 @@
           "published": "2026-12-12T14:52:36.000Z",
           "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call for an independent C…",
           "author": "William Christou"
-        },
-        {
-          "id": "7d793db4d245c23c",
-          "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-          "published": "2026-12-12T14:17:52.000Z",
-          "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurre…",
-          "author": "William Christou, Ana Milosavljevic in Belgrade and agencies"
         },
         {
           "id": "2e98aea6f52a0a36",
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:13.687Z",
+      "fetched": "2026-12-13T04:43:17.864Z",
       "count": 30,
       "items": [
         {
           "id": "a3330dd5bab73236",
           "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-          "published": "2026-12-12T19:41:30.000Z",
+          "published": "2026-12-12T19:41:31.000Z",
           "summary": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
           "author": "Andrew Higgins and Alisa Dogramadzieva"
         },
@@ -579,7 +579,7 @@
           "id": "82f3ce4ea7f03520",
           "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-          "published": "2026-12-12T17:38:53.000Z",
+          "published": "2026-12-12T17:38:54.000Z",
           "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
           "author": "Jeanna Smialek and Koba Ryckewaert"
         },
@@ -630,6 +630,14 @@
           "published": "2026-12-11T18:38:08.000Z",
           "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
           "author": "Ian Austen"
+        },
+        {
+          "id": "e397f97238253246",
+          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+          "published": "2026-12-13T04:28:18.000Z",
+          "summary": "Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.",
+          "author": "Lars Dolder"
         },
         {
           "id": "b1abdf137f7ea68d",
@@ -750,14 +758,6 @@
           "published": "2026-12-12T09:02:33.000Z",
           "summary": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
           "author": "Isabella Kwai and Karla Adam"
-        },
-        {
-          "id": "bfd15264a94c974b",
-          "title": "What to Know About the U.S. Blockade of Cuba",
-          "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-          "published": "2026-12-11T21:37:04.000Z",
-          "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
-          "author": "The New York Times"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:14.130Z",
+      "fetched": "2026-12-13T04:43:18.323Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:14.742Z",
+      "fetched": "2026-12-13T04:43:18.897Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:20.756Z",
+      "fetched": "2026-12-13T04:43:24.121Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:21.782Z",
+      "fetched": "2026-12-13T04:43:25.364Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:22.158Z",
+      "fetched": "2026-12-13T04:43:25.749Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:24.431Z",
+      "fetched": "2026-12-13T04:43:28.781Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T01:27:24.795Z",
+      "fetched": "2026-12-13T04:43:29.140Z",
       "count": 10,
       "items": [
         {
