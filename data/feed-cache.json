@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T13:04:27.423Z",
+  "generated": "2026-12-13T15:58:00.125Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:16.600Z",
+      "fetched": "2026-12-13T15:57:46.108Z",
       "count": 29,
       "items": [
         {
@@ -255,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:16.877Z",
+      "fetched": "2026-12-13T15:57:46.421Z",
       "count": 30,
       "items": [
         {
@@ -419,20 +419,20 @@
           "author": "Ben Doherty in Miami, and Tom McIlroy"
         },
         {
+          "id": "0ee62899ef15c357",
+          "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+          "published": "2026-12-13T15:25:08.000Z",
+          "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with wi…",
+          "author": "Charlie Moloney (now); Alessia Manzoni (ealier)"
+        },
+        {
           "id": "b1eef68a35038e95",
           "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
           "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
           "published": "2026-12-13T12:44:41.000Z",
           "summary": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade kil…",
           "author": "Jennifer Rankin in Brussels"
-        },
-        {
-          "id": "0ee62899ef15c357",
-          "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosive factory – latest updates",
-          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-          "published": "2026-12-13T12:39:14.000Z",
-          "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with wi…",
-          "author": "Alessia Manzoni (now);Charlie Moloney (ealier)"
         },
         {
           "id": "a0fb03b97e9cbf26",
@@ -460,9 +460,9 @@
         },
         {
           "id": "c40d798a7101e9aa",
-          "title": "Violence and chants of ‘death to Arabs’ break out at Israeli anti-government protest",
+          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
           "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-          "published": "2026-12-13T11:53:56.000Z",
+          "published": "2026-12-13T13:11:07.000Z",
           "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They inju…",
           "author": "Emma Graham-Harrison in Jerusalem and agencies"
         },
@@ -508,14 +508,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:17.150Z",
+      "fetched": "2026-12-13T15:57:46.776Z",
       "count": 30,
       "items": [
+        {
+          "id": "372e7a0da1f035ae",
+          "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+          "published": "2026-12-13T15:50:20.000Z",
+          "summary": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
+          "author": "Andrew Higgins"
+        },
         {
           "id": "328714ebbc7319e2",
           "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
           "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-          "published": "2026-12-13T12:20:51.000Z",
+          "published": "2026-12-13T14:21:35.000Z",
           "summary": "Prime Minister Gadi Eisenkot has promised to repair the country’s internal divisions but thousands turned out to denounce his government overnight, answering the call of Benjamin Netanyahu.",
           "author": "Isabel Kershner"
         },
@@ -531,7 +539,7 @@
           "id": "eadc3e06b2217d95",
           "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
           "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-          "published": "2026-12-13T12:36:45.000Z",
+          "published": "2026-12-13T15:35:37.000Z",
           "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
           "author": "Motoko Rich"
         },
@@ -539,7 +547,7 @@
           "id": "2a891d33e9402ab9",
           "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
           "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-          "published": "2026-12-13T12:24:10.000Z",
+          "published": "2026-12-13T12:24:11.000Z",
           "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
           "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg"
         },
@@ -608,12 +616,12 @@
           "author": "Paul Sonne, Michael Schwirtz and Milana Mazaeva"
         },
         {
-          "id": "ed2679c0b70d74d3",
-          "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-          "published": "2026-12-12T05:01:17.000Z",
-          "summary": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
-          "author": "Mark Landler and Giulia Imbert"
+          "id": "7cbbf304583ddf71",
+          "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
+          "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
+          "published": "2026-12-13T14:56:07.000Z",
+          "summary": "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.",
+          "author": "Leo Sands"
         },
         {
           "id": "57cdaf53fc9b06aa",
@@ -742,14 +750,6 @@
           "published": "2026-12-12T13:13:31.000Z",
           "summary": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
           "author": "Karla Adam"
-        },
-        {
-          "id": "9d35f754831ef89e",
-          "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
-          "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
-          "published": "2026-12-12T02:13:21.000Z",
-          "summary": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
-          "author": "Vjosa Isai"
         }
       ]
     },
@@ -761,7 +761,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:17.418Z",
+      "fetched": "2026-12-13T15:57:47.088Z",
       "count": 30,
       "items": [
         {
@@ -1014,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:17.793Z",
+      "fetched": "2026-12-13T15:57:47.801Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:22.935Z",
+      "fetched": "2026-12-13T15:57:54.765Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:24.155Z",
+      "fetched": "2026-12-13T15:57:55.864Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:24.471Z",
+      "fetched": "2026-12-13T15:57:56.226Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:26.887Z",
+      "fetched": "2026-12-13T15:57:59.548Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-13T13:04:27.172Z",
+      "fetched": "2026-12-13T15:57:59.875Z",
       "count": 10,
       "items": [
         {
