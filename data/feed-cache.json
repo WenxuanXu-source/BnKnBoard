@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T22:00:36.977Z",
+  "generated": "2026-12-13T01:27:25.045Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:27.633Z",
+      "fetched": "2026-12-13T01:27:12.849Z",
       "count": 30,
       "items": [
         {
@@ -38,6 +38,22 @@
           "author": ""
         },
         {
+          "id": "7a28e3c924c7f587",
+          "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T00:13:23.000Z",
+          "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+          "author": ""
+        },
+        {
+          "id": "4df8686bd3b39b6d",
+          "title": "500 applications and no luck: A top student's battle to find a job in China",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T22:59:55.000Z",
+          "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+          "author": ""
+        },
+        {
           "id": "4eb6aea0aa05e4e2",
           "title": "Belgium's prime minister resigns after failed budget negotiations",
           "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
@@ -54,19 +70,11 @@
           "author": ""
         },
         {
-          "id": "23064cc313b3d97d",
+          "id": "ec6e62408a23356d",
           "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
           "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T13:56:31.000Z",
           "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-          "author": ""
-        },
-        {
-          "id": "7d526ecba0812c5a",
-          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T07:42:08.000Z",
-          "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
           "author": ""
         },
         {
@@ -75,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T14:21:38.000Z",
           "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+          "author": ""
+        },
+        {
+          "id": "8c4f7a7f4e71f19b",
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-12T07:42:08.000Z",
+          "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
           "author": ""
         },
         {
@@ -150,14 +166,6 @@
           "author": ""
         },
         {
-          "id": "d1d7456cb69b1470",
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T20:56:01.000Z",
-          "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-          "author": ""
-        },
-        {
           "id": "7afbca851e45cbd5",
           "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
           "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
@@ -214,6 +222,14 @@
           "author": ""
         },
         {
+          "id": "47f13e54cca00a0b",
+          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T00:33:20.000Z",
+          "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+          "author": ""
+        },
+        {
           "id": "b5dccc11732dc50f",
           "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
           "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
@@ -236,22 +252,6 @@
           "published": "2026-12-12T03:26:49.000Z",
           "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
           "author": ""
-        },
-        {
-          "id": "20ff1d3607bcb18c",
-          "title": "Eritreans flee to the mountains as military call-up intensifies",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T18:56:18.000Z",
-          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-          "author": ""
-        },
-        {
-          "id": "3fdfd025d426aa10",
-          "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-          "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T13:18:53.000Z",
-          "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:27.917Z",
+      "fetched": "2026-12-13T01:27:13.213Z",
       "count": 30,
       "items": [
         {
@@ -387,12 +387,36 @@
           "author": "Rebecca Bailey with agencies"
         },
         {
+          "id": "858b6154500d01e3",
+          "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
+          "published": "2026-12-13T00:15:46.000Z",
+          "summary": "‘Humans must remain in control of artificial intelligence’, Anthony Albanese says as he lands in Miami for the G20 and prepares to meet AI companies Get our breaking news email, free app or daily news podcast Shelves were empty at some Woolworths supermarkets across Australia thi…",
+          "author": "Tess Ikonomou"
+        },
+        {
+          "id": "b6e84e955218d808",
+          "title": "Two dead and three others critical after Epik dance music festival in Sydney",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
+          "published": "2026-12-13T00:04:40.000Z",
+          "summary": "NSW police say all five, ranging in age from 18 to 27, attended the same festival at Sydney Olympic Park Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in a critical condition after a music festival in Sydney, police…",
+          "author": "Joe Hinchliffe"
+        },
+        {
           "id": "cd3a951ef543441f",
           "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
           "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
           "published": "2026-12-12T19:00:44.000Z",
-          "summary": "Howe’s employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email, free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University…",
+          "summary": "Employer responds to anti-abortion campaigner’s legal action accusing it of humiliating her and damaging her reputation Get our breaking news email, free app or daily news podcast The anti-abortion campaigner and academic Joanna Howe has been accused by Adelaide University of mak…",
           "author": "Tory Shepherd"
+        },
+        {
+          "id": "d78c74ffbe0ae46e",
+          "title": "Blow to Labor’s news media plan as Meta refuses to strike deals with Australian publishers",
+          "url": "https://www.theguardian.com/media/2026/dec/13/meta-refuses-news-media-bargaining-deals-australian-publishers-advertising-levy-labor",
+          "published": "2026-12-12T14:00:36.000Z",
+          "summary": "Exclusive: Meta, Google, TikTok and Microsoft’s LinkedIn were all covered by scheme initially forecast to raise up to $250m annually for Australian journalism Get our breaking news email, free app or daily news podcast Meta will not strike deals with Australian media outlets unde…",
+          "author": "Josh Butler"
         },
         {
           "id": "076c37c3c4bc6102",
@@ -401,30 +425,6 @@
           "published": "2026-12-12T05:41:26.000Z",
           "summary": "Maximum temperatures expected to reach into the 40s across NSW, Victoria, WA and the NT, with cooler weather unlikely until mid next week Get our breaking news email, free app or daily news podcast The second major heatwave of the summer is in full swing, with all of mainland Aus…",
           "author": "Australian Associated Press"
-        },
-        {
-          "id": "8d43a6d3fe6b6f16",
-          "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-          "published": "2026-12-11T13:08:44.000Z",
-          "summary": "Department store says customer data stolen as intelligence agency boss claims ‘literally hundreds of criminal cyber actors involved’ in attacks across Australia LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email, free app or daily news podcast The…",
-          "author": "Nick Visser and Josh Taylor"
-        },
-        {
-          "id": "6c79690591c4b79a",
-          "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-          "published": "2026-12-11T06:45:24.000Z",
-          "summary": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash Get our daily political email, free app or daily news podcast Last week the New South Wales opposition leader, Kellie Sloane, welco…",
-          "author": "Penry Buckley"
-        },
-        {
-          "id": "5a0d3948f463b84a",
-          "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-          "published": "2026-12-11T06:16:00.000Z",
-          "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsi…",
-          "author": "Achol Arok"
         },
         {
           "id": "c6786e4f7359e352",
@@ -463,7 +463,7 @@
           "title": "Huge blast at Serbian explosives factory kills at least 11 people",
           "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
           "published": "2026-12-12T14:17:52.000Z",
-          "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Belgrade. The explosion occurre…",
+          "summary": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, ripping through homes in an industrial area near Belgrade. The explosion occurre…",
           "author": "William Christou, Ana Milosavljevic in Belgrade and agencies"
         },
         {
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:28.182Z",
+      "fetched": "2026-12-13T01:27:13.687Z",
       "count": 30,
       "items": [
         {
@@ -531,9 +531,17 @@
           "id": "cc20027eca2abcfd",
           "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
           "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-          "published": "2026-12-12T03:58:55.000Z",
+          "published": "2026-12-12T22:40:27.000Z",
           "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
           "author": "Anatoly Kurmanaev"
+        },
+        {
+          "id": "708fa656006c5d90",
+          "title": "Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "published": "2026-12-12T23:22:38.000Z",
+          "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+          "author": "Vjosa Isai"
         },
         {
           "id": "c09e5d62d70a9ec0",
@@ -624,14 +632,6 @@
           "author": "Ian Austen"
         },
         {
-          "id": "0a901c941c7fc8be",
-          "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
-          "published": "2026-12-11T20:48:57.000Z",
-          "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
-          "author": "Jeremy W. Peters"
-        },
-        {
           "id": "b1abdf137f7ea68d",
           "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
@@ -683,7 +683,7 @@
           "id": "0cebe88e5b2f1db4",
           "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-          "published": "2026-12-12T19:28:06.000Z",
+          "published": "2026-12-12T22:37:02.000Z",
           "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
           "author": "Mack Liederman"
         },
@@ -736,6 +736,14 @@
           "author": "Matthew Mpoke Bigg"
         },
         {
+          "id": "0a901c941c7fc8be",
+          "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+          "published": "2026-12-11T20:48:57.000Z",
+          "summary": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+          "author": "Jeremy W. Peters"
+        },
+        {
           "id": "f7e02af077153436",
           "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
           "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
@@ -750,14 +758,6 @@
           "published": "2026-12-11T21:37:04.000Z",
           "summary": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
           "author": "The New York Times"
-        },
-        {
-          "id": "8eff88f2e2a81cec",
-          "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
-          "published": "2026-12-11T11:34:31.000Z",
-          "summary": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
-          "author": "Abdi Latif Dahir and Vivian Nereim"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:28.450Z",
+      "fetched": "2026-12-13T01:27:14.130Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:28.838Z",
+      "fetched": "2026-12-13T01:27:14.742Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:32.544Z",
+      "fetched": "2026-12-13T01:27:20.756Z",
       "count": 10,
       "items": [
         {
@@ -1163,7 +1163,7 @@
           "title": "甲骨試綴第109則【秦楓】",
           "url": "https://www.xianqin.org/blog/archives/30471.html",
           "published": "2026-12-12T18:00:36.000Z",
-          "summary": "甲骨試綴第109則 秦楓 政治大學中文系博士生 第109則 A： 上博17647.345(合集03821部分、...",
+          "summary": "甲骨試綴第109則 秦楓 政治大學中文系博士生 第109則 A： 續2.27.5(合集03821、上博1764...",
           "author": "muztach"
         },
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:33.743Z",
+      "fetched": "2026-12-13T01:27:21.782Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:34.089Z",
+      "fetched": "2026-12-13T01:27:22.158Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:36.444Z",
+      "fetched": "2026-12-13T01:27:24.431Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-12T22:00:36.727Z",
+      "fetched": "2026-12-13T01:27:24.795Z",
       "count": 10,
       "items": [
         {
