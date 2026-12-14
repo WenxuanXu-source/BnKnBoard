@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T01:20:15.768Z",
+  "generated": "2026-12-14T04:44:58.360Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,25 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:05.059Z",
-      "count": 29,
+      "fetched": "2026-12-14T04:44:43.722Z",
+      "count": 30,
       "items": [
+        {
+          "id": "ff2f115dd032ece6",
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T01:18:38.000Z",
+          "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+          "author": ""
+        },
+        {
+          "id": "19b558f32f5a155a",
+          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T18:45:13.000Z",
+          "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+          "author": ""
+        },
         {
           "id": "1f7b806ddd071aea",
           "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
@@ -38,35 +54,11 @@
           "author": ""
         },
         {
-          "id": "83476e20bfdbeff5",
-          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T11:33:40.000Z",
-          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-          "author": ""
-        },
-        {
-          "id": "c1448cdc83fb3ece",
-          "title": "TV actor Lee Majors dies aged 87",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T16:43:12.000Z",
-          "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-          "author": ""
-        },
-        {
-          "id": "47eba75c05777c05",
-          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T03:36:30.000Z",
-          "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-          "author": ""
-        },
-        {
-          "id": "7a28e3c924c7f587",
-          "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T19:22:18.000Z",
-          "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+          "id": "88e69a47b32f5a8f",
+          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T01:08:02.000Z",
+          "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
           "author": ""
         },
         {
@@ -78,11 +70,11 @@
           "author": ""
         },
         {
-          "id": "6d72012b31536fac",
-          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T04:13:21.000Z",
-          "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+          "id": "a29ab5a9acd911ae",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T11:33:40.000Z",
+          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
           "author": ""
         },
         {
@@ -91,6 +83,38 @@
           "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T22:59:55.000Z",
           "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+          "author": ""
+        },
+        {
+          "id": "6d72012b31536fac",
+          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T04:13:21.000Z",
+          "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+          "author": ""
+        },
+        {
+          "id": "5ce8c2ad78cf4946",
+          "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+          "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T19:22:18.000Z",
+          "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
+          "author": ""
+        },
+        {
+          "id": "bbd4c675543e49b2",
+          "title": "TV actor Lee Majors dies aged 87",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T16:43:12.000Z",
+          "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+          "author": ""
+        },
+        {
+          "id": "37e358c6e532955c",
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T03:36:30.000Z",
+          "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
           "author": ""
         },
         {
@@ -139,6 +163,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T07:42:08.000Z",
           "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+          "author": ""
+        },
+        {
+          "id": "f1c780ffa3f72193",
+          "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T01:45:17.000Z",
+          "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
           "author": ""
         },
         {
@@ -198,14 +230,6 @@
           "author": ""
         },
         {
-          "id": "abfafc059e28a76d",
-          "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-          "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-11T00:57:03.000Z",
-          "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-          "author": ""
-        },
-        {
           "id": "63621a904b81e487",
           "title": "Should India's bank customers be worried about their money?",
           "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
@@ -228,22 +252,6 @@
           "published": "2026-12-12T19:36:43.000Z",
           "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
           "author": ""
-        },
-        {
-          "id": "47f13e54cca00a0b",
-          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-          "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T00:33:20.000Z",
-          "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-          "author": ""
-        },
-        {
-          "id": "b5dccc11732dc50f",
-          "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T00:32:35.000Z",
-          "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
-          "author": ""
         }
       ]
     },
@@ -255,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:05.333Z",
+      "fetched": "2026-12-14T04:44:44.029Z",
       "count": 30,
       "items": [
         {
@@ -283,6 +291,14 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
+          "id": "0dccf4cc612169e2",
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+          "published": "2026-12-10T06:00:20.000Z",
+          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
+          "author": "Mark Townsend"
+        },
+        {
           "id": "d8caa37221ff1143",
           "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
           "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
@@ -291,12 +307,12 @@
           "author": "Nada Farhoud"
         },
         {
-          "id": "0dccf4cc612169e2",
-          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-          "published": "2026-12-10T06:00:20.000Z",
-          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
-          "author": "Mark Townsend"
+          "id": "46c72c576bf5adc5",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "published": "2026-12-14T01:24:02.000Z",
+          "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the…",
+          "author": "Priya Bharadia"
         },
         {
           "id": "e12d085a040b2c8b",
@@ -329,14 +345,6 @@
           "published": "2026-12-10T20:12:34.000Z",
           "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing…",
           "author": "Leyland Cecco in Toronto"
-        },
-        {
-          "id": "960416f5144f7164",
-          "title": "Chileans turn on far-right president who took power after election landslide",
-          "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-          "published": "2026-12-10T11:00:26.000Z",
-          "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is …",
-          "author": "John Bartlett in Bogota"
         },
         {
           "id": "e6bd69f854924d8c",
@@ -380,43 +388,43 @@
         },
         {
           "id": "2eac67db54a163f9",
-          "title": "Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; Tehan says Albanese missing commemorations ‘great shame’",
+          "title": "Bondi anniversary latest updates: Minns says ‘we can’t go back to normal’; Marles vows to ‘rapidly’ deliver outcomes of antisemitism royal commission",
           "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-          "published": "2026-12-14T00:59:44.000Z",
-          "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn, spoke to reporters earlier outside Bondi pavilion, while dresse…",
-          "author": "Nick Visser"
+          "published": "2026-12-14T04:33:16.000Z",
+          "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn, spoke to reporters earlier outside Bondi pavilion, while dres…",
+          "author": "Ima Caldwell (now) and Nick Visser (earlier)"
         },
         {
           "id": "faf87556bc28b550",
-          "title": "Woolworths suffers $180m hit after cyber-attack as supermarket warns of further losses",
+          "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
           "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-          "published": "2026-12-14T00:01:50.000Z",
-          "summary": "Online shopping remains offline after data breach forced company to suspend service a week ago Get our breaking news email, free app or daily news podcast Woolworths has suffered an estimated $180m hit after a major cyber-attack knocked its digital storefront offline, Australia’s…",
-          "author": "Jonathan Barrett Business editor"
+          "published": "2026-12-14T04:29:59.000Z",
+          "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email, free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a w…",
+          "author": "Jonathan Barrett and Kat Wong"
         },
         {
-          "id": "b6e84e955218d808",
-          "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney",
-          "published": "2026-12-13T07:34:29.000Z",
-          "summary": "Harm minimisation advocates call for year-round drug-checking services in NSW amid warnings of stifling heat and dangerous new drugs Get our breaking news email, free app or daily news podcast Two men have died and three other young people are in hospital after a music festival i…",
-          "author": "Joe Hinchliffe"
+          "id": "bb7ced7f67f24ff6",
+          "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
+          "published": "2026-12-14T04:27:28.000Z",
+          "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name Get our breaking news email, free app or daily news podcast The traditional owners of world heritage listed K’gari say the state government did not…",
+          "author": "Andrew Messenger"
         },
         {
-          "id": "858b6154500d01e3",
-          "title": "Woolworths warns of pre-Christmas produce ‘gaps’ as fallout from cyber-attacks continues",
-          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-          "published": "2026-12-13T06:43:25.000Z",
-          "summary": "South-east Queensland, Adelaide and inner Melbourne are worst-hit areas for supply disruptions Get our breaking news email, free app or daily news podcast Shoppers have been faced with empty shelves at some Woolworths supermarkets across Australia this weekend in the wake of cybe…",
-          "author": "Tess Ikonomou and Joe Hinchliffe"
+          "id": "21a9671fa91dc71e",
+          "title": "Woman, 32, allegedly linked to Islamic State granted bail in Sydney",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
+          "published": "2026-12-14T04:22:26.000Z",
+          "summary": "Court hears Janai Samarra Safar, arrested in May after returning to Australia from Syria, had ‘long rejected’ extremism and violence A woman who allegedly married two fighters linked to Islamic State has been released on bail after a court heard she had “long rejected” extremism …",
+          "author": "Kat Wong"
         },
         {
-          "id": "d3638b52e00db319",
-          "title": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?",
-          "url": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
-          "published": "2026-12-13T05:28:50.000Z",
-          "summary": "Denham residents in Western Australia are used to seeing the birds but this father’s parental responsibilities go above and beyond As Brittany McIntosh was reversing out of her driveway, she could see 10 little emu heads emerging out of the bushland. “Then there’s another 10 – al…",
-          "author": "Graham Readfearn Environment and climate correspondent"
+          "id": "2c2792c087685df4",
+          "title": "‘Grave allegations’ about Mick Gatto’s role on Big Build projects to be probed at inquiry",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
+          "published": "2026-12-14T03:01:50.000Z",
+          "summary": "Underworld figure attends royal commission into alleged corruption in Victoria’s construction sector as a spectator for third time Get our breaking news email, free app or daily news podcast A royal commission will investigate the involvement of notorious underworld figure Mick G…",
+          "author": "Australian Associated Press"
         },
         {
           "id": "9300dd496db6390a",
@@ -439,7 +447,7 @@
           "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
           "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
           "published": "2026-12-13T17:15:15.000Z",
-          "summary": "Rescue operation continues as death toll rises to 14 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 14 people and injured almost 1,800 others. The ruins of…",
+          "summary": "Rescue operation continues as death toll rises to 14 and public is urged not to speculate about causes of explosion Serbia has begun three days of national mourning after a blast at an explosives factory near Belgrade killed 14 people and injured more than 1,700 others. The ruins…",
           "author": "Jennifer Rankin in Brussels"
         },
         {
@@ -508,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:05.599Z",
+      "fetched": "2026-12-14T04:44:44.382Z",
       "count": 30,
       "items": [
         {
@@ -571,7 +579,7 @@
           "id": "708fa656006c5d90",
           "title": "Canada and India Reach Sweeping Trade Deal",
           "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-          "published": "2026-12-12T23:22:38.000Z",
+          "published": "2026-12-12T23:22:39.000Z",
           "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
           "author": "Vjosa Isai"
         },
@@ -635,7 +643,7 @@
           "id": "dd236fff3525c1be",
           "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
           "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-          "published": "2026-12-13T22:44:26.000Z",
+          "published": "2026-12-14T03:06:06.000Z",
           "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
           "author": "Keith Bradsher"
         },
@@ -759,9 +767,9 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-13T21:56:42.383Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-14T04:44:44.686Z",
       "count": 30,
       "items": [
         {
@@ -1014,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:06.817Z",
+      "fetched": "2026-12-14T04:44:45.084Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:11.030Z",
+      "fetched": "2026-12-14T04:44:52.957Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:12.359Z",
+      "fetched": "2026-12-14T04:44:53.989Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:12.671Z",
+      "fetched": "2026-12-14T04:44:54.347Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:15.242Z",
+      "fetched": "2026-12-14T04:44:57.783Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T01:20:15.518Z",
+      "fetched": "2026-12-14T04:44:58.109Z",
       "count": 10,
       "items": [
         {
