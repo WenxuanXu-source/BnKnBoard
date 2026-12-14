@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T10:47:19.549Z",
+  "generated": "2026-12-14T13:44:19.009Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:07.812Z",
-      "count": 22,
+      "fetched": "2026-12-14T13:44:07.016Z",
+      "count": 23,
       "items": [
         {
           "id": "da76e9a63f972a63",
@@ -25,7 +25,7 @@
           "id": "317724d4ec6fc98f",
           "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
           "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T10:30:41.000Z",
+          "published": "2026-12-14T11:03:53.000Z",
           "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
           "author": ""
         },
@@ -47,10 +47,34 @@
         },
         {
           "id": "402749a7531a184b",
-          "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
           "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T10:00:36.000Z",
           "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+          "author": ""
+        },
+        {
+          "id": "d22bb2a6de10f099",
+          "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T12:38:03.000Z",
+          "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+          "author": ""
+        },
+        {
+          "id": "d0fcbcae913e4e1e",
+          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T12:36:25.000Z",
+          "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+          "author": ""
+        },
+        {
+          "id": "8e629be6f1c3eccc",
+          "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T10:55:44.000Z",
+          "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
           "author": ""
         },
         {
@@ -102,22 +126,6 @@
           "author": ""
         },
         {
-          "id": "98fba10d385692d2",
-          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T01:08:02.000Z",
-          "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-          "author": ""
-        },
-        {
-          "id": "7f8b268038d6fb8d",
-          "title": "500 applications and no luck: A top student's battle to find a job in China",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T22:59:55.000Z",
-          "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-          "author": ""
-        },
-        {
           "id": "49e5165d39425ca6",
           "title": "Scores killed as earthquake strikes mountainous Chinese region",
           "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
@@ -158,6 +166,14 @@
           "author": ""
         },
         {
+          "id": "7d0f478a66d691c7",
+          "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T11:12:55.000Z",
+          "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+          "author": ""
+        },
+        {
           "id": "630a85e5f6dcbf74",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
@@ -180,14 +196,6 @@
           "published": "2026-12-13T00:27:57.000Z",
           "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
           "author": ""
-        },
-        {
-          "id": "13ec48820aec7e39",
-          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T19:36:43.000Z",
-          "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-          "author": ""
         }
       ]
     },
@@ -199,9 +207,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:08.152Z",
+      "fetched": "2026-12-14T13:44:07.306Z",
       "count": 30,
       "items": [
+        {
+          "id": "ba15ded7cffb8389",
+          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+          "published": "2026-12-14T13:33:39.000Z",
+          "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairob…",
+          "author": "Carlos Mureithi in Nairobi"
+        },
         {
           "id": "624bf0a568a11c00",
           "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
@@ -209,14 +225,6 @@
           "published": "2026-12-14T09:57:54.000Z",
           "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdu…",
           "author": "Mohamed Gabobe in Mogadishu"
-        },
-        {
-          "id": "ba15ded7cffb8389",
-          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-          "published": "2026-12-14T06:00:27.000Z",
-          "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairob…",
-          "author": "Carlos Mureithi in Nairobi"
         },
         {
           "id": "1e9b5b28f1d1891e",
@@ -284,10 +292,10 @@
         },
         {
           "id": "dacb67ee407e7b13",
-          "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
           "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "published": "2026-12-14T04:56:11.000Z",
-          "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local au…",
+          "published": "2026-12-14T12:09:25.000Z",
+          "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state …",
           "author": "Amy Hawkins in Beijing and agencies"
         },
         {
@@ -323,11 +331,19 @@
           "author": "Justin McCurry in Tokyo"
         },
         {
+          "id": "13987129cce88960",
+          "title": "From dawn to dusk, survivors and families find light after darkness of Bondi terror attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb",
+          "published": "2026-12-14T11:44:39.000Z",
+          "summary": "Around 1,000 people gather at the site of the massacre, while a new Sefer Torah is dedicated to victims at Sydney’s Great Synagogue Get our breaking news email, free app or daily news podcast At 6:42pm on Bondi Beach, with the evening sun overhead, close to 1,000 stood in silence…",
+          "author": "Luca Ittimani"
+        },
+        {
           "id": "301f67eb07edec45",
-          "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
+          "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
           "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-          "published": "2026-12-14T09:35:13.000Z",
-          "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker Downdetector Business live – latest updates Tens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp. More than 40,000 users had…",
+          "published": "2026-12-14T11:20:45.000Z",
+          "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. …",
           "author": "Mark Sweney"
         },
         {
@@ -355,20 +371,36 @@
           "author": "Sarah Basford Canales"
         },
         {
-          "id": "82dc760d0075c67a",
-          "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
-          "published": "2026-12-14T07:07:25.000Z",
-          "summary": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes Get our daily political email, free app or daily news podcast Australia’s richest woman, Gina Rinehart, is pledging millions to conservative campaign group Advan…",
-          "author": "Josh Butler"
+          "id": "e42d4178f3282e31",
+          "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
+          "published": "2026-12-14T13:18:12.000Z",
+          "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from …",
+          "author": "Jakub Krupa"
         },
         {
-          "id": "e42d4178f3282e31",
-          "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-          "published": "2026-12-14T10:30:22.000Z",
-          "summary": "Ukrainian president has not been invited to summit in Miami despite presence of delegation from Russia I am now catching up with doorstep comments from some other ministers. Finland’s Elina Valtonen was pretty clear in her endorsement of the new sanctions, and particularly bans o…",
-          "author": "Jakub Krupa"
+          "id": "137f981a19a593fd",
+          "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
+          "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
+          "published": "2026-12-14T13:18:00.000Z",
+          "summary": "Kate Connolly and Philip Oltermann will be answering your questions on the recent AFD win and the rise of the far-right in Germany at 2pm GMT Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a firewall against the return …",
+          "author": "Guardian Staff"
+        },
+        {
+          "id": "96a27eb7ae81e791",
+          "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+          "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+          "published": "2026-12-14T12:26:24.000Z",
+          "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsib…",
+          "author": "Patrick Wintour Diplomatic editor"
+        },
+        {
+          "id": "1f8dd5f7743608c3",
+          "title": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
+          "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
+          "published": "2026-12-14T11:26:05.000Z",
+          "summary": "Mayor of Sicilian town, birthplace of notorious mob bosses, says tourists taking selfies face fines of up to €500 Tourists who take selfies at the graves of mafia bosses in Corleone’s cemetery will face fines of up to €500 (£420), the mayor of the Sicilian town has announced. Ita…",
+          "author": "Lorenzo Tondo in Palermo"
         },
         {
           "id": "146a6ec4fc28eab8",
@@ -377,30 +409,6 @@
           "published": "2026-12-14T08:05:06.000Z",
           "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strik…",
           "author": "Jessica Elgot in Miami, Robert Booth, Dan Sabbagh and Peter Walker"
-        },
-        {
-          "id": "2689ec67d9fbd150",
-          "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
-          "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
-          "published": "2026-12-14T06:00:26.000Z",
-          "summary": "Architect Renzo Piano backs €4.3m restoration project ‘to build a more open and supportive city’ When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even findin…",
-          "author": "Angela Giuffrida in Rome"
-        },
-        {
-          "id": "9300dd496db6390a",
-          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-          "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
-          "published": "2026-12-13T20:00:12.000Z",
-          "summary": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his proposed video link appearance at the G20 summit, saying he intends not to leave the room but to co…",
-          "author": "Jessica Elgot in Miami and Alexandra Topping"
-        },
-        {
-          "id": "95250f6b02efba1e",
-          "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-          "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-          "published": "2026-12-13T18:21:36.000Z",
-          "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the Fren…",
-          "author": "Angelique Chrisafis in Paris and Lyon"
         },
         {
           "id": "bd24f3a0897f2adc",
@@ -452,7 +460,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:08.517Z",
+      "fetched": "2026-12-14T13:44:07.593Z",
       "count": 30,
       "items": [
         {
@@ -483,23 +491,31 @@
           "id": "fb4bc534462680c0",
           "title": "Earthquake in Northwest China Kills at Least 62",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-          "published": "2026-12-14T10:01:36.000Z",
+          "published": "2026-12-14T13:28:09.000Z",
           "summary": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
           "author": "Sui-Lee Wee and Li You"
         },
         {
+          "id": "af434ad0d4c7f424",
+          "title": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "published": "2026-12-14T12:45:00.000Z",
+          "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+          "author": "David M. Halbfinger"
+        },
+        {
           "id": "177b45f9914675c0",
-          "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade",
+          "title": "Xi Warns Europe Not to Try to Cut China Out",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-          "published": "2026-12-14T09:06:52.000Z",
-          "summary": "Xi Jinping played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
+          "published": "2026-12-14T12:40:46.000Z",
+          "summary": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
           "author": "David Pierson"
         },
         {
           "id": "2a891d33e9402ab9",
           "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
           "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-          "published": "2026-12-13T12:24:11.000Z",
+          "published": "2026-12-14T12:05:59.000Z",
           "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
           "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg"
         },
@@ -552,12 +568,12 @@
           "author": "Victoria Kim"
         },
         {
-          "id": "708fa656006c5d90",
-          "title": "Canada and India Reach Sweeping Trade Deal",
-          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-          "published": "2026-12-12T23:22:39.000Z",
-          "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-          "author": "Vjosa Isai"
+          "id": "ae74cab5ba1fa536",
+          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+          "published": "2026-12-14T11:40:20.000Z",
+          "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+          "author": "Claire Moses"
         },
         {
           "id": "44502fc1beb8f90f",
@@ -571,7 +587,7 @@
           "id": "0c7d4c7cd802487c",
           "title": "Born Into Yemen’s War",
           "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
-          "published": "2026-12-14T10:01:30.000Z",
+          "published": "2026-12-14T11:29:13.000Z",
           "summary": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay.",
           "author": "Michael Anthony Adams, Alessandro Pavone, Ahmed Baider, Mark Boyer and Jon Hazell"
         },
@@ -579,7 +595,7 @@
           "id": "21fec0c7ac1adeaa",
           "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
           "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
-          "published": "2026-12-14T10:00:11.000Z",
+          "published": "2026-12-14T11:54:02.000Z",
           "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
           "author": "Remy Tumin"
         },
@@ -593,10 +609,10 @@
         },
         {
           "id": "d89e93dd9aca061d",
-          "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+          "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
           "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-          "published": "2026-12-14T00:01:05.000Z",
-          "summary": "A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.",
+          "published": "2026-12-14T13:05:57.000Z",
+          "summary": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks in 2027.",
           "author": "Adam Goldman and Michael Schwirtz"
         },
         {
@@ -656,6 +672,14 @@
           "author": "Lars Dolder"
         },
         {
+          "id": "708fa656006c5d90",
+          "title": "Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+          "published": "2026-12-12T23:22:39.000Z",
+          "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+          "author": "Vjosa Isai"
+        },
+        {
           "id": "a3330dd5bab73236",
           "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
           "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
@@ -678,22 +702,6 @@
           "published": "2026-12-12T17:38:54.000Z",
           "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
           "author": "Jeanna Smialek and Koba Ryckewaert"
-        },
-        {
-          "id": "728a9dc82e360b99",
-          "title": "Residents described scenes ‘straight out of an American movie.’",
-          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
-          "published": "2026-12-12T16:16:24.000Z",
-          "summary": "",
-          "author": "Alisa Dogramadzieva and Jonathan Wolfe"
-        },
-        {
-          "id": "21703d04eabd1d88",
-          "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
-          "published": "2026-12-12T15:32:22.000Z",
-          "summary": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
-          "author": "Andrew Higgins"
         }
       ]
     },
@@ -705,9 +713,57 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:08.794Z",
+      "fetched": "2026-12-14T13:44:07.889Z",
       "count": 30,
       "items": [
+        {
+          "id": "b0cf6d014a3d9c08",
+          "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
+          "url": "https://www.nature.com/articles/s41586-026-11527-y",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep",
+          "author": "Raffaele Sarnataro"
+        },
+        {
+          "id": "02c00cb20b45c96e",
+          "title": "How the G20 can support disaster resilience",
+          "url": "https://www.nature.com/articles/d41586-026-04039-2",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04039-2 Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities.",
+          "author": "Hussam Mahmoud"
+        },
+        {
+          "id": "f911ac8814f5c41b",
+          "title": "The best science images of 2026 — Nature ’s picks",
+          "url": "https://www.nature.com/articles/d41586-026-03984-2",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more.",
+          "author": "Emma Stoye"
+        },
+        {
+          "id": "280fbceaf6737370",
+          "title": "Eat, shoot or leave: how should we handle invasive species?",
+          "url": "https://www.nature.com/articles/d41586-026-04037-4",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.",
+          "author": "Dolly Jørgensen"
+        },
+        {
+          "id": "d6ac7d93142b3df0",
+          "title": "‘Unplug’ — the best way to resist the rise of the artificial state",
+          "url": "https://www.nature.com/articles/d41586-026-04038-3",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.",
+          "author": "Leslie Berlin"
+        },
+        {
+          "id": "0bae61760d20d40e",
+          "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
+          "url": "https://www.nature.com/articles/d41586-026-03458-5",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?",
+          "author": "Olivier Pourret"
+        },
         {
           "id": "e83c45c4ffff8185",
           "title": "US lawmakers block controversial White House science overhaul",
@@ -899,54 +955,6 @@
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-y Although most new medicines developed last year came from North America, China is catching up.",
           "author": "Mohana Basu"
-        },
-        {
-          "id": "1ae31e0ab4670c20",
-          "title": "Humanoid robots have achieved a surgical first — what comes next?",
-          "url": "https://www.nature.com/articles/d41586-026-03786-6",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03786-6 With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.",
-          "author": "Virginia Gewin"
-        },
-        {
-          "id": "530ccf3cc1809ffb",
-          "title": "Ancient DNA traces the origins of European dog breeds",
-          "url": "https://www.nature.com/articles/d41586-026-03619-6",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03619-6 An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds.",
-          "author": "Nancy Bird"
-        },
-        {
-          "id": "f061db03f3868b05",
-          "title": "These are the top wild creatures living in people’s homes",
-          "url": "https://www.nature.com/articles/d41586-026-03996-y",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03996-y Volunteer scientists in Canada and the United States recorded thousands of species, including insects, arachnids and even an alligator.",
-          "author": "Mariana Lenharo"
-        },
-        {
-          "id": "1b32a1b72f191b01",
-          "title": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
-          "url": "https://www.nature.com/articles/d41586-026-03956-6",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03956-6 Educators are testing ways to upskill students as new technology rattles the job market.",
-          "author": "Laurie Udesky"
-        },
-        {
-          "id": "729c730d0e655c64",
-          "title": "Daily briefing: How much water does AI really consume?",
-          "url": "https://www.nature.com/articles/d41586-026-04049-0",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04049-0 Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals climate chaos in the Arctic and the researcher who solved a naked-mole-rat mystery.",
-          "author": "Flora Graham"
-        },
-        {
-          "id": "0f5dbbf9027ac61a",
-          "title": "Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
-          "url": "https://www.nature.com/articles/s41586-026-11492-6",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer",
-          "author": "Jie Luo"
         }
       ]
     },
@@ -958,7 +966,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:09.141Z",
+      "fetched": "2026-12-14T13:44:08.525Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1099,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:14.926Z",
+      "fetched": "2026-12-14T13:44:13.230Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1192,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:15.959Z",
+      "fetched": "2026-12-14T13:44:16.162Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1213,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:16.329Z",
+      "fetched": "2026-12-14T13:44:16.506Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1306,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:19.001Z",
+      "fetched": "2026-12-14T13:44:18.449Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1399,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T10:47:19.299Z",
+      "fetched": "2026-12-14T13:44:18.759Z",
       "count": 10,
       "items": [
         {
