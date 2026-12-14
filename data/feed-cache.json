@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T04:44:58.360Z",
+  "generated": "2026-12-14T08:04:22.287Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:43.722Z",
+      "fetched": "2026-12-14T08:04:08.603Z",
       "count": 30,
       "items": [
+        {
+          "id": "da76e9a63f972a63",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T05:33:36.000Z",
+          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "author": ""
+        },
         {
           "id": "ff2f115dd032ece6",
           "title": "Burnham will call out Putin if he joins G20 via video",
@@ -22,11 +30,11 @@
           "author": ""
         },
         {
-          "id": "19b558f32f5a155a",
-          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T18:45:13.000Z",
-          "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+          "id": "2b6dd79d0dff5097",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T05:17:58.000Z",
+          "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
           "author": ""
         },
         {
@@ -54,11 +62,11 @@
           "author": ""
         },
         {
-          "id": "88e69a47b32f5a8f",
-          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T01:08:02.000Z",
-          "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+          "id": "3164fe91a0515458",
+          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T18:45:13.000Z",
+          "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
           "author": ""
         },
         {
@@ -70,11 +78,11 @@
           "author": ""
         },
         {
-          "id": "a29ab5a9acd911ae",
-          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T11:33:40.000Z",
-          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+          "id": "98fba10d385692d2",
+          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T01:08:02.000Z",
+          "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
           "author": ""
         },
         {
@@ -83,6 +91,14 @@
           "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T22:59:55.000Z",
           "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+          "author": ""
+        },
+        {
+          "id": "a29ab5a9acd911ae",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T11:33:40.000Z",
+          "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
           "author": ""
         },
         {
@@ -139,30 +155,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-12T13:56:31.000Z",
           "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
-          "author": ""
-        },
-        {
-          "id": "9c37f3b28b27f28d",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T12:44:39.000Z",
-          "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-          "author": ""
-        },
-        {
-          "id": "48cbca46c14efba8",
-          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T14:21:38.000Z",
-          "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-          "author": ""
-        },
-        {
-          "id": "8c4f7a7f4e71f19b",
-          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-12T07:42:08.000Z",
-          "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
           "author": ""
         },
         {
@@ -252,6 +244,14 @@
           "published": "2026-12-12T19:36:43.000Z",
           "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
           "author": ""
+        },
+        {
+          "id": "47f13e54cca00a0b",
+          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T00:33:20.000Z",
+          "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+          "author": ""
         }
       ]
     },
@@ -263,9 +263,25 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:44.029Z",
+      "fetched": "2026-12-14T08:04:08.902Z",
       "count": 30,
       "items": [
+        {
+          "id": "ba15ded7cffb8389",
+          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+          "published": "2026-12-14T06:00:27.000Z",
+          "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairob…",
+          "author": "Carlos Mureithi in Nairobi"
+        },
+        {
+          "id": "1e9b5b28f1d1891e",
+          "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+          "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+          "published": "2026-12-14T05:00:27.000Z",
+          "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy…",
+          "author": "Jennifer Rankin in Brussels"
+        },
         {
           "id": "05a33cfaa16b51aa",
           "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
@@ -289,22 +305,6 @@
           "published": "2026-12-10T12:00:27.000Z",
           "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a r…",
           "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "0dccf4cc612169e2",
-          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-          "published": "2026-12-10T06:00:20.000Z",
-          "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that r…",
-          "author": "Mark Townsend"
-        },
-        {
-          "id": "d8caa37221ff1143",
-          "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-          "published": "2026-12-10T06:00:20.000Z",
-          "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation …",
-          "author": "Nada Farhoud"
         },
         {
           "id": "46c72c576bf5adc5",
@@ -347,6 +347,14 @@
           "author": "Leyland Cecco in Toronto"
         },
         {
+          "id": "dacb67ee407e7b13",
+          "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "published": "2026-12-14T04:56:11.000Z",
+          "summary": "The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to at least 61 with about 90 people injured, state media reported, citing local au…",
+          "author": "Amy Hawkins in Beijing and agencies"
+        },
+        {
           "id": "e6bd69f854924d8c",
           "title": "French journalist accused of making up visit to North Korea for new book",
           "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
@@ -379,52 +387,60 @@
           "author": "Justin McCurry in Tokyo"
         },
         {
-          "id": "a97a7c11019b391a",
-          "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
-          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-          "published": "2026-12-10T01:56:53.000Z",
-          "summary": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from acros…",
-          "author": "Rebecca Bailey with agencies"
-        },
-        {
           "id": "2eac67db54a163f9",
-          "title": "Bondi anniversary latest updates: Minns says ‘we can’t go back to normal’; Marles vows to ‘rapidly’ deliver outcomes of antisemitism royal commission",
+          "title": "Bondi anniversary latest updates: hundreds observe minute’s silence at Bondi beach to mark one year since terror attack",
           "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-          "published": "2026-12-14T04:33:16.000Z",
+          "published": "2026-12-14T07:48:37.000Z",
           "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn, spoke to reporters earlier outside Bondi pavilion, while dres…",
           "author": "Ima Caldwell (now) and Nick Visser (earlier)"
         },
         {
-          "id": "faf87556bc28b550",
-          "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
-          "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-          "published": "2026-12-14T04:29:59.000Z",
-          "summary": "Supermarket online shopping remains down after breach a week ago as Origin subsidiary 1Bill takes systems offline while investigating cybersecurity incident Get our breaking news email, free app or daily news podcast Woolworths has suffered an estimated $180m hit in less than a w…",
-          "author": "Jonathan Barrett and Kat Wong"
+          "id": "301f67eb07edec45",
+          "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+          "published": "2026-12-14T07:38:26.000Z",
+          "summary": "Thousands report issues accessing social media platforms, according to outage tracker site Downdetector Business live – latest updates Tens of thousands of users in the across the globe have reported issues accessing Facebook, Instagram and WhatsApp, according to outage tracker s…",
+          "author": "Mark Sweney"
         },
         {
-          "id": "bb7ced7f67f24ff6",
-          "title": "‘An insult’: traditional owners not told about plan to rename K’gari to ‘Fraser Island (K’gari)’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/kgari-fraser-island-name-change-traditional-owners-queensland-tourism-ntwnfb",
-          "published": "2026-12-14T04:27:28.000Z",
-          "summary": "Queensland government argues K’gari is ‘confusing’ and proposes renaming island just three years after it was given traditional name Get our breaking news email, free app or daily news podcast The traditional owners of world heritage listed K’gari say the state government did not…",
-          "author": "Andrew Messenger"
+          "id": "21207885b521c7a0",
+          "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
+          "published": "2026-12-14T07:21:16.000Z",
+          "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds Get our breaking news email, free app or daily news podcast A former aged care agency head engaged in “serious…",
+          "author": "Sarah Basford Canales"
         },
         {
-          "id": "21a9671fa91dc71e",
-          "title": "Woman, 32, allegedly linked to Islamic State granted bail in Sydney",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb",
-          "published": "2026-12-14T04:22:26.000Z",
-          "summary": "Court hears Janai Samarra Safar, arrested in May after returning to Australia from Syria, had ‘long rejected’ extremism and violence A woman who allegedly married two fighters linked to Islamic State has been released on bail after a court heard she had “long rejected” extremism …",
-          "author": "Kat Wong"
+          "id": "82dc760d0075c67a",
+          "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
+          "published": "2026-12-14T07:07:25.000Z",
+          "summary": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes Get our daily political email, free app or daily news podcast Australia’s richest woman, Gina Rinehart, is pledging millions to conservative campaign group Advan…",
+          "author": "Josh Butler"
         },
         {
-          "id": "2c2792c087685df4",
-          "title": "‘Grave allegations’ about Mick Gatto’s role on Big Build projects to be probed at inquiry",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-          "published": "2026-12-14T03:01:50.000Z",
-          "summary": "Underworld figure attends royal commission into alleged corruption in Victoria’s construction sector as a spectator for third time Get our breaking news email, free app or daily news podcast A royal commission will investigate the involvement of notorious underworld figure Mick G…",
-          "author": "Australian Associated Press"
+          "id": "1d913d0d1eebf796",
+          "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+          "published": "2026-12-14T05:10:05.000Z",
+          "summary": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email, free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligen…",
+          "author": "Josh Butler"
+        },
+        {
+          "id": "146a6ec4fc28eab8",
+          "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+          "published": "2026-12-14T07:00:28.000Z",
+          "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known str…",
+          "author": "Jessica Elgot in Miami, Robert Booth and Dan Sabbagh"
+        },
+        {
+          "id": "2689ec67d9fbd150",
+          "title": "Rome’s ‘cinema kids’ battle to save historic venue from developers",
+          "url": "https://www.theguardian.com/world/2026/dec/14/rome-film-cinema-kids-battle-save-historic-venue",
+          "published": "2026-12-14T06:00:26.000Z",
+          "summary": "Architect Renzo Piano backs €4.3m restoration project ‘to build a more open and supportive city’ When Valerio Carocci and his fellow former squatters re-entered an abandoned, 1950s cinema in Trastevere, they found it exactly as they had left it when they were evicted, even findin…",
+          "author": "Angela Giuffrida in Rome"
         },
         {
           "id": "9300dd496db6390a",
@@ -451,20 +467,12 @@
           "author": "Jennifer Rankin in Brussels"
         },
         {
-          "id": "0ee62899ef15c357",
-          "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-          "published": "2026-12-13T15:59:39.000Z",
-          "summary": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister. Amid streets and yards filled with debris, buildings and homes stand with wi…",
-          "author": "Charlie Moloney (now); Alessia Manzoni (ealier)"
-        },
-        {
-          "id": "a0fb03b97e9cbf26",
-          "title": "UK and Denmark exploring youth mobility scheme to get round exclusion from EU deal",
-          "url": "https://www.theguardian.com/world/2026/dec/13/uk-and-denmark-exploring-youth-mobility-scheme-to-get-round-exclusion-from-eu-deal",
-          "published": "2026-12-13T08:40:09.000Z",
-          "summary": "Young Britons face restrictions on studying in Denmark unless separate agreement is reached Plans to allow British and Danish young people to travel, work or study in each other’s countries are to be discussed at talks between the UK and Denmark after the Scandinavian state was o…",
-          "author": "Lisa O’Carroll Senior correspondent"
+          "id": "bd24f3a0897f2adc",
+          "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+          "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+          "published": "2026-12-14T05:00:25.000Z",
+          "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed …",
+          "author": "William Christou in Beirut"
         },
         {
           "id": "c40d798a7101e9aa",
@@ -497,14 +505,6 @@
           "published": "2026-12-12T06:00:30.000Z",
           "summary": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whethe…",
           "author": "Emma Graham-Harrison"
-        },
-        {
-          "id": "bc134dc99e269903",
-          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-          "published": "2026-12-11T06:44:48.000Z",
-          "summary": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the K…",
-          "author": "Michael Segalov"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:44.382Z",
+      "fetched": "2026-12-14T08:04:09.266Z",
       "count": 30,
       "items": [
         {
@@ -624,6 +624,14 @@
           "author": "Paul Sonne, Michael Schwirtz and Milana Mazaeva"
         },
         {
+          "id": "fb4bc534462680c0",
+          "title": "Earthquake Kills Dozens in Northwest China",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+          "published": "2026-12-14T06:25:06.000Z",
+          "summary": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.",
+          "author": "Sui-Lee Wee and Li You"
+        },
+        {
           "id": "e54b22db8b71d8f9",
           "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
           "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
@@ -651,7 +659,7 @@
           "id": "09977281a1e1756d",
           "title": "A Chance for a U.S.-Israel Reset",
           "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
-          "published": "2026-12-13T20:33:32.000Z",
+          "published": "2026-12-14T05:37:57.000Z",
           "summary": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
           "author": "Katrin Bennhold"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-12T11:19:26.000Z",
           "summary": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
           "author": "Melissa Kirsch"
-        },
-        {
-          "id": "a8c269bd1e2fcab9",
-          "title": "Canada’s National Security Shifts to Meet a Brave New World",
-          "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
-          "published": "2026-12-12T11:00:10.000Z",
-          "summary": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
-          "author": "Matina Stevis-Gridneff"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:44.686Z",
+      "fetched": "2026-12-14T08:04:09.593Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:45.084Z",
+      "fetched": "2026-12-14T08:04:09.962Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:52.957Z",
+      "fetched": "2026-12-14T08:04:16.165Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:53.989Z",
+      "fetched": "2026-12-14T08:04:17.532Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:54.347Z",
+      "fetched": "2026-12-14T08:04:17.909Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:57.783Z",
+      "fetched": "2026-12-14T08:04:21.691Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T04:44:58.109Z",
+      "fetched": "2026-12-14T08:04:22.037Z",
       "count": 10,
       "items": [
         {
