@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T16:31:47.161Z",
+  "generated": "2026-12-14T19:16:50.652Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:34.373Z",
-      "count": 22,
+      "fetched": "2026-12-14T19:16:40.591Z",
+      "count": 24,
       "items": [
+        {
+          "id": "3996ed806ca91387",
+          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T18:17:42.000Z",
+          "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+          "author": ""
+        },
         {
           "id": "da76e9a63f972a63",
           "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
@@ -30,11 +38,11 @@
           "author": ""
         },
         {
-          "id": "ff2f115dd032ece6",
-          "title": "Burnham says he will call out Putin if he joins G20 via video",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T09:15:49.000Z",
-          "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+          "id": "c9c74417448e02ee",
+          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T17:55:28.000Z",
+          "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
           "author": ""
         },
         {
@@ -57,24 +65,32 @@
           "id": "402749a7531a184b",
           "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
           "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T14:11:36.000Z",
+          "published": "2026-12-14T18:06:30.000Z",
           "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+          "author": ""
+        },
+        {
+          "id": "2116549d73aba27f",
+          "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T17:53:10.000Z",
+          "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+          "author": ""
+        },
+        {
+          "id": "e1891da007ceccb4",
+          "title": "Japanese choose 'storm' as nation's word of the year",
+          "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T17:17:00.000Z",
+          "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
           "author": ""
         },
         {
           "id": "fe078270cdce77c1",
           "title": "At least 13 killed in armed attack in Colombia, president says",
           "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T15:59:13.000Z",
+          "published": "2026-12-14T18:16:02.000Z",
           "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-          "author": ""
-        },
-        {
-          "id": "d0fcbcae913e4e1e",
-          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T12:36:25.000Z",
-          "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
           "author": ""
         },
         {
@@ -102,19 +118,19 @@
           "author": ""
         },
         {
+          "id": "d0fcbcae913e4e1e",
+          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T12:36:25.000Z",
+          "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+          "author": ""
+        },
+        {
           "id": "eda580582b8e2c9c",
           "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T20:59:41.000Z",
           "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-          "author": ""
-        },
-        {
-          "id": "3164fe91a0515458",
-          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T18:45:13.000Z",
-          "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
           "author": ""
         },
         {
@@ -169,7 +185,7 @@
           "id": "630a85e5f6dcbf74",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T00:28:12.000Z",
+          "published": "2026-12-14T17:53:53.000Z",
           "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
           "author": ""
         },
@@ -199,7 +215,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:34.779Z",
+      "fetched": "2026-12-14T19:16:40.881Z",
       "count": 30,
       "items": [
         {
@@ -247,7 +263,7 @@
           "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
           "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
           "published": "2026-12-14T14:34:54.000Z",
-          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government Gunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s president, said on Monday, amid a wave of viole…",
+          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espri…",
           "author": "Agence France-Presse"
         },
         {
@@ -363,6 +379,22 @@
           "author": "Ben Doherty in Miami and Patrick Commins"
         },
         {
+          "id": "09008f4df6706338",
+          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+          "published": "2026-12-14T18:18:03.000Z",
+          "summary": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into …",
+          "author": "Jon Henley and Guy de Launey"
+        },
+        {
+          "id": "ba6816b380cfc1ac",
+          "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+          "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+          "published": "2026-12-14T18:13:02.000Z",
+          "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a…",
+          "author": "Philip Oltermann European culture editor"
+        },
+        {
           "id": "3beb99ffe74ecfe7",
           "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
           "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
@@ -387,22 +419,6 @@
           "author": "Agence France-Press in Paris"
         },
         {
-          "id": "137f981a19a593fd",
-          "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
-          "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-          "published": "2026-12-14T14:17:04.000Z",
-          "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a firewall against the return of the far ri…",
-          "author": "Guardian Staff"
-        },
-        {
-          "id": "96a27eb7ae81e791",
-          "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
-          "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
-          "published": "2026-12-14T12:26:24.000Z",
-          "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsib…",
-          "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
           "id": "05487dfcad869161",
           "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
           "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
@@ -415,7 +431,7 @@
           "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
           "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
           "published": "2026-12-14T14:07:45.000Z",
-          "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a national inquiry into the Hamas-led attacks of 7 October 2023, meeting a key campaign promise of the prime minister, Gadi Eisenkot. His predecessor, B…",
+          "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Ne…",
           "author": "Emma Graham-Harrison in Jerusalem"
         },
         {
@@ -452,7 +468,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:35.075Z",
+      "fetched": "2026-12-14T19:16:41.164Z",
       "count": 30,
       "items": [
         {
@@ -483,7 +499,7 @@
           "id": "d1ec197bd7e92b93",
           "title": "Dozens of Miners Missing After Deadly Blast in India",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
-          "published": "2026-12-14T13:54:52.000Z",
+          "published": "2026-12-14T18:31:39.000Z",
           "summary": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
           "author": "Suhasini Raj and Pranav Baskar"
         },
@@ -499,7 +515,7 @@
           "id": "af434ad0d4c7f424",
           "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
           "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-          "published": "2026-12-14T16:23:28.000Z",
+          "published": "2026-12-14T19:07:40.000Z",
           "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
           "author": "David M. Halbfinger"
         },
@@ -545,10 +561,10 @@
         },
         {
           "id": "8d0bf7c58596320c",
-          "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+          "title": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
           "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-          "published": "2026-12-13T07:06:34.000Z",
-          "summary": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+          "published": "2026-12-14T19:00:15.000Z",
+          "summary": "Chaya Dadon, 15, ran to save young children on Bondi Beach in Australia as bullets rained down. She is still processing the events.",
           "author": "Victoria Kim"
         },
         {
@@ -558,6 +574,14 @@
           "published": "2026-12-13T20:17:29.000Z",
           "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
           "author": "Motoko Rich"
+        },
+        {
+          "id": "2cdef4f137427c77",
+          "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+          "published": "2026-12-14T18:57:09.000Z",
+          "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
+          "author": "Seth Kugel and Lis Moriconi"
         },
         {
           "id": "297e36749ced327a",
@@ -619,8 +643,8 @@
           "id": "d89e93dd9aca061d",
           "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
           "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-          "published": "2026-12-14T13:05:57.000Z",
-          "summary": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks in 2027.",
+          "published": "2026-12-14T18:46:08.000Z",
+          "summary": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
           "author": "Adam Goldman and Michael Schwirtz"
         },
         {
@@ -667,7 +691,7 @@
           "id": "d8ebfbdfc76e8ccb",
           "title": "Death Toll Rises to 13 in Serbia Explosions",
           "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-          "published": "2026-12-14T08:35:50.000Z",
+          "published": "2026-12-14T08:35:51.000Z",
           "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
           "author": "Zane Irwin"
         },
@@ -686,14 +710,6 @@
           "published": "2026-12-13T10:01:04.000Z",
           "summary": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
           "author": "Lars Dolder"
-        },
-        {
-          "id": "708fa656006c5d90",
-          "title": "Canada and India Reach Sweeping Trade Deal",
-          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-          "published": "2026-12-12T23:22:39.000Z",
-          "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-          "author": "Vjosa Isai"
         }
       ]
     },
@@ -705,7 +721,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:35.383Z",
+      "fetched": "2026-12-14T19:16:41.468Z",
       "count": 30,
       "items": [
         {
@@ -715,6 +731,22 @@
           "published": "2026-12-14T00:00:00.000Z",
           "summary": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep",
           "author": "Raffaele Sarnataro"
+        },
+        {
+          "id": "b8e175578e3e9c07",
+          "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
+          "url": "https://www.nature.com/articles/s41586-026-11517-0",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11517-0 Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
+          "author": "Gang Wang"
+        },
+        {
+          "id": "7067cab49e1a7d8d",
+          "title": "Is mathematics solved? How AI took over a field in four years",
+          "url": "https://www.nature.com/articles/d41586-026-04090-z",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04090-z And why it might be coming for your discipline next.",
+          "author": "Elizabeth Gibney"
         },
         {
           "id": "02c00cb20b45c96e",
@@ -731,6 +763,14 @@
           "published": "2026-12-14T00:00:00.000Z",
           "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more.",
           "author": "Emma Stoye"
+        },
+        {
+          "id": "8d8dbaeda0e03716",
+          "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+          "url": "https://www.nature.com/articles/d41586-026-04079-8",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.",
+          "author": "Davide Castelvecchi"
         },
         {
           "id": "280fbceaf6737370",
@@ -923,30 +963,6 @@
           "published": "2026-12-10T00:00:00.000Z",
           "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7 The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
           "author": "Ewen Callaway"
-        },
-        {
-          "id": "7553ca2943df45bd",
-          "title": "Author Correction: Food systems transformation would reshape global agriculture",
-          "url": "https://www.nature.com/articles/s41586-026-11529-w",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11529-w Author Correction: Food systems transformation would reshape global agriculture",
-          "author": "Matthew Gibson"
-        },
-        {
-          "id": "d5fbdc02fd33f19b",
-          "title": "Cut marks and a smashed skull reveal evidence of ancient elephant butchery",
-          "url": "https://www.nature.com/articles/d41586-026-04029-4",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04029-4 Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’.",
-          "author": "Benjamin Thompson"
-        },
-        {
-          "id": "955c9f1bcb341d80",
-          "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
-          "url": "https://www.nature.com/articles/d41586-026-03962-8",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.",
-          "author": "Katherine Bourzac"
         }
       ]
     },
@@ -958,7 +974,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:35.778Z",
+      "fetched": "2026-12-14T19:16:42.093Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1107,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:40.926Z",
+      "fetched": "2026-12-14T19:16:45.931Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1200,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:41.964Z",
+      "fetched": "2026-12-14T19:16:47.767Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1221,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:42.455Z",
+      "fetched": "2026-12-14T19:16:48.271Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1314,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:46.584Z",
+      "fetched": "2026-12-14T19:16:49.972Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1407,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T16:31:46.910Z",
+      "fetched": "2026-12-14T19:16:50.402Z",
       "count": 10,
       "items": [
         {
