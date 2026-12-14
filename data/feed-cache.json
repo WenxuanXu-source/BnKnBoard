@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T19:16:50.652Z",
+  "generated": "2026-12-14T21:55:23.482Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:40.591Z",
-      "count": 24,
+      "fetched": "2026-12-14T21:55:13.509Z",
+      "count": 26,
       "items": [
         {
           "id": "3996ed806ca91387",
           "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
           "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T18:17:42.000Z",
+          "published": "2026-12-14T19:35:45.000Z",
           "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
           "author": ""
         },
@@ -70,6 +70,14 @@
           "author": ""
         },
         {
+          "id": "7bd9afb0028d5acf",
+          "title": "Satellite images reveal scale of Serbia blast damage",
+          "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T18:07:22.000Z",
+          "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+          "author": ""
+        },
+        {
           "id": "2116549d73aba27f",
           "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
           "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
@@ -119,10 +127,10 @@
         },
         {
           "id": "d0fcbcae913e4e1e",
-          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
           "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T12:36:25.000Z",
-          "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+          "published": "2026-12-14T19:37:42.000Z",
+          "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
           "author": ""
         },
         {
@@ -131,6 +139,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T20:59:41.000Z",
           "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+          "author": ""
+        },
+        {
+          "id": "1cb9d917e6df97e7",
+          "title": "Thousands dress up as Santa for annual Mexico City race",
+          "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T19:31:20.000Z",
+          "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
           "author": ""
         },
         {
@@ -174,19 +190,19 @@
           "author": ""
         },
         {
-          "id": "7d0f478a66d691c7",
-          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T14:56:59.000Z",
-          "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-          "author": ""
-        },
-        {
           "id": "630a85e5f6dcbf74",
           "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
           "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T17:53:53.000Z",
           "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+          "author": ""
+        },
+        {
+          "id": "7d0f478a66d691c7",
+          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T14:56:59.000Z",
+          "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
           "author": ""
         },
         {
@@ -215,7 +231,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:40.881Z",
+      "fetched": "2026-12-14T21:55:13.839Z",
       "count": 30,
       "items": [
         {
@@ -259,6 +275,14 @@
           "author": "Rajeev Syal Home affairs editor"
         },
         {
+          "id": "b65f58f85b976b5a",
+          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+          "published": "2026-12-14T20:12:46.000Z",
+          "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenou…",
+          "author": "Tiago Rogero in Rio de Janeiro"
+        },
+        {
           "id": "91c54645f22cdfc7",
           "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
           "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
@@ -289,14 +313,6 @@
           "published": "2026-12-11T06:23:16.000Z",
           "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest d…",
           "author": "Agence France-Presse"
-        },
-        {
-          "id": "7191d3f1bbc2eec4",
-          "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-          "published": "2026-12-10T20:13:00.000Z",
-          "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda c…",
-          "author": "Jenna Amatulli and José Olivares"
         },
         {
           "id": "c539621490e4f41c",
@@ -339,6 +355,14 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "ba746370f4656907",
+          "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+          "published": "2026-12-14T21:23:43.000Z",
+          "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email, free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the a…",
+          "author": "Ben Doherty in Miami"
+        },
+        {
           "id": "c5532564381e646e",
           "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
           "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
@@ -348,10 +372,10 @@
         },
         {
           "id": "89af0831b26c6039",
-          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
+          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
           "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
           "published": "2026-12-14T14:00:56.000Z",
-          "summary": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of…",
+          "summary": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion-dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of…",
           "author": "Nino Bucci Justice and courts reporter"
         },
         {
@@ -371,12 +395,12 @@
           "author": "Graham Readfearn Environment and climate correspondent"
         },
         {
-          "id": "ddd2712e003e387d",
-          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-          "published": "2026-12-14T12:00:22.000Z",
-          "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The l…",
-          "author": "Ben Doherty in Miami and Patrick Commins"
+          "id": "8c0bf736978250b3",
+          "title": "UK has new plans to defend UK and Nato from Russian attack, defence chief says",
+          "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+          "published": "2026-12-14T19:46:47.000Z",
+          "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as …",
+          "author": "Dan Sabbagh, Jessica Elgot and Jillian Ambrose"
         },
         {
           "id": "09008f4df6706338",
@@ -409,14 +433,6 @@
           "published": "2026-12-14T15:33:29.000Z",
           "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments fr…",
           "author": "Jakub Krupa"
-        },
-        {
-          "id": "513f0b51e0b54f20",
-          "title": "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
-          "url": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
-          "published": "2026-12-14T15:22:48.000Z",
-          "summary": "Paris court fines Netflix star €1,000 after argument broke out when he was told to muzzle his pet to board a train A French court has fined the star of Netflix’s hit heist series Lupin, Omar Sy, €1,000 (£830) for insulting a railway employee who wanted him to muzzle his dog. On t…",
-          "author": "Agence France-Press in Paris"
         },
         {
           "id": "05487dfcad869161",
@@ -468,9 +484,17 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:41.164Z",
+      "fetched": "2026-12-14T21:55:14.203Z",
       "count": 30,
       "items": [
+        {
+          "id": "00c66ff5f55e4554",
+          "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+          "published": "2026-12-14T21:48:11.000Z",
+          "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+          "author": "The New York Times"
+        },
         {
           "id": "fb4bc534462680c0",
           "title": "Earthquake in Northwest China Kills at Least 62",
@@ -488,20 +512,20 @@
           "author": "Aaron Boxerman"
         },
         {
-          "id": "a563e743ee71838a",
-          "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-          "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
-          "published": "2026-12-14T10:01:23.000Z",
-          "summary": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
-          "author": "Zanele Mji and Carl van der Linde"
-        },
-        {
           "id": "d1ec197bd7e92b93",
           "title": "Dozens of Miners Missing After Deadly Blast in India",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
           "published": "2026-12-14T18:31:39.000Z",
           "summary": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
           "author": "Suhasini Raj and Pranav Baskar"
+        },
+        {
+          "id": "a563e743ee71838a",
+          "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+          "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+          "published": "2026-12-14T19:59:00.000Z",
+          "summary": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+          "author": "Zanele Mji and Carl van der Linde"
         },
         {
           "id": "3c16516f7cc66234",
@@ -568,18 +592,18 @@
           "author": "Victoria Kim"
         },
         {
-          "id": "eadc3e06b2217d95",
-          "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-          "published": "2026-12-13T20:17:29.000Z",
-          "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
-          "author": "Motoko Rich"
+          "id": "c8a28a0901c27fb5",
+          "title": "Egypt’s Journalists on Trial",
+          "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+          "published": "2026-12-14T20:43:27.000Z",
+          "summary": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
+          "author": "Katrin Bennhold"
         },
         {
           "id": "2cdef4f137427c77",
           "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
           "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-          "published": "2026-12-14T18:57:09.000Z",
+          "published": "2026-12-14T21:13:13.000Z",
           "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
           "author": "Seth Kugel and Lis Moriconi"
         },
@@ -672,6 +696,14 @@
           "author": "Leo Sands"
         },
         {
+          "id": "eadc3e06b2217d95",
+          "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+          "published": "2026-12-13T20:17:29.000Z",
+          "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
+          "author": "Motoko Rich"
+        },
+        {
           "id": "57cdaf53fc9b06aa",
           "title": "Families of Detained Scholars in China Look to Trump",
           "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
@@ -694,22 +726,6 @@
           "published": "2026-12-14T08:35:51.000Z",
           "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
           "author": "Zane Irwin"
-        },
-        {
-          "id": "68d31065a726c7e7",
-          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-          "published": "2026-12-13T07:05:42.000Z",
-          "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
-          "author": "Victoria Kim"
-        },
-        {
-          "id": "e397f97238253246",
-          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-          "published": "2026-12-13T10:01:04.000Z",
-          "summary": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
-          "author": "Lars Dolder"
         }
       ]
     },
@@ -721,7 +737,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:41.468Z",
+      "fetched": "2026-12-14T21:55:14.523Z",
       "count": 30,
       "items": [
         {
@@ -974,7 +990,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:42.093Z",
+      "fetched": "2026-12-14T21:55:14.899Z",
       "count": 15,
       "items": [
         {
@@ -1107,7 +1123,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:45.931Z",
+      "fetched": "2026-12-14T21:55:18.645Z",
       "count": 10,
       "items": [
         {
@@ -1200,7 +1216,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:47.767Z",
+      "fetched": "2026-12-14T21:55:19.732Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1237,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:48.271Z",
+      "fetched": "2026-12-14T21:55:20.101Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1330,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:49.972Z",
+      "fetched": "2026-12-14T21:55:22.867Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1423,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T19:16:50.402Z",
+      "fetched": "2026-12-14T21:55:23.232Z",
       "count": 10,
       "items": [
         {
