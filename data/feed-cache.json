@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T13:44:19.009Z",
+  "generated": "2026-12-14T16:31:47.161Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:07.016Z",
-      "count": 23,
+      "fetched": "2026-12-14T16:31:34.373Z",
+      "count": 22,
       "items": [
         {
           "id": "da76e9a63f972a63",
           "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
           "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T09:43:56.000Z",
+          "published": "2026-12-14T15:03:43.000Z",
           "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
           "author": ""
         },
@@ -25,7 +25,7 @@
           "id": "317724d4ec6fc98f",
           "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
           "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T11:03:53.000Z",
+          "published": "2026-12-14T16:03:02.000Z",
           "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
           "author": ""
         },
@@ -35,6 +35,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T09:15:49.000Z",
           "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+          "author": ""
+        },
+        {
+          "id": "141920ac2d1f9128",
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T16:23:19.000Z",
+          "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
           "author": ""
         },
         {
@@ -49,16 +57,16 @@
           "id": "402749a7531a184b",
           "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
           "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T10:00:36.000Z",
+          "published": "2026-12-14T14:11:36.000Z",
           "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
           "author": ""
         },
         {
-          "id": "d22bb2a6de10f099",
-          "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+          "id": "fe078270cdce77c1",
+          "title": "At least 13 killed in armed attack in Colombia, president says",
           "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T12:38:03.000Z",
-          "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+          "published": "2026-12-14T15:59:13.000Z",
+          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
           "author": ""
         },
         {
@@ -71,7 +79,7 @@
         },
         {
           "id": "8e629be6f1c3eccc",
-          "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+          "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
           "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T10:55:44.000Z",
           "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
@@ -102,27 +110,11 @@
           "author": ""
         },
         {
-          "id": "721f62cd71184363",
-          "title": "Somalia's national airline takes off again after 35 years on the ground",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T05:18:43.000Z",
-          "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-          "author": ""
-        },
-        {
           "id": "3164fe91a0515458",
           "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
           "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-13T18:45:13.000Z",
           "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-          "author": ""
-        },
-        {
-          "id": "8cb8fa58d9987d74",
-          "title": "Journey drummer Deen Castronovo dies aged 62",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T20:10:42.000Z",
-          "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
           "author": ""
         },
         {
@@ -167,9 +159,9 @@
         },
         {
           "id": "7d0f478a66d691c7",
-          "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
           "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T11:12:55.000Z",
+          "published": "2026-12-14T14:56:59.000Z",
           "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
           "author": ""
         },
@@ -207,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:07.306Z",
+      "fetched": "2026-12-14T16:31:34.779Z",
       "count": 30,
       "items": [
         {
@@ -251,6 +243,14 @@
           "author": "Rajeev Syal Home affairs editor"
         },
         {
+          "id": "91c54645f22cdfc7",
+          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+          "published": "2026-12-14T14:34:54.000Z",
+          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government Gunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s president, said on Monday, amid a wave of viole…",
+          "author": "Agence France-Presse"
+        },
+        {
           "id": "46c72c576bf5adc5",
           "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
           "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
@@ -283,12 +283,12 @@
           "author": "Jenna Amatulli and José Olivares"
         },
         {
-          "id": "ddad8d5d57e7f656",
-          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-          "published": "2026-12-10T20:12:34.000Z",
-          "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing…",
-          "author": "Leyland Cecco in Toronto"
+          "id": "c539621490e4f41c",
+          "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+          "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+          "published": "2026-12-14T13:45:09.000Z",
+          "summary": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed,…",
+          "author": "Guaridan staff and agencies in Tokyo"
         },
         {
           "id": "dacb67ee407e7b13",
@@ -323,67 +323,75 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
-          "id": "a851e6d22467257d",
-          "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-          "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-          "published": "2026-12-11T04:54:06.000Z",
-          "summary": "Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence Japan is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from ca…",
-          "author": "Justin McCurry in Tokyo"
+          "id": "c5532564381e646e",
+          "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
+          "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
+          "published": "2026-12-14T14:12:53.000Z",
+          "summary": "Cattle farmers ‘are the ones that are going to be bearing the brunt’ of the backlog in meat supply chain, NSW online meat retailer says Get our breaking news email, free app or daily news podcast Independent greengrocers and produce retailers have seen a surge in customers as sho…",
+          "author": "Stephanie Convery"
         },
         {
-          "id": "13987129cce88960",
-          "title": "From dawn to dusk, survivors and families find light after darkness of Bondi terror attack",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb",
-          "published": "2026-12-14T11:44:39.000Z",
-          "summary": "Around 1,000 people gather at the site of the massacre, while a new Sefer Torah is dedicated to victims at Sydney’s Great Synagogue Get our breaking news email, free app or daily news podcast At 6:42pm on Bondi Beach, with the evening sun overhead, close to 1,000 stood in silence…",
-          "author": "Luca Ittimani"
+          "id": "89af0831b26c6039",
+          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
+          "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
+          "published": "2026-12-14T14:00:56.000Z",
+          "summary": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of…",
+          "author": "Nino Bucci Justice and courts reporter"
         },
         {
-          "id": "301f67eb07edec45",
-          "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
-          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-          "published": "2026-12-14T11:20:45.000Z",
-          "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. …",
-          "author": "Mark Sweney"
+          "id": "6fc835199ad0b481",
+          "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
+          "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
+          "published": "2026-12-14T14:00:54.000Z",
+          "summary": "Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A group of Australian sea lions and their “irresistibly cute” pups will r…",
+          "author": "Petra Stock"
         },
         {
-          "id": "2eac67db54a163f9",
-          "title": "Hundreds observe minute’s silence at Bondi beach to mark one year since terror attack – as it happened",
-          "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-          "published": "2026-12-14T08:32:52.000Z",
-          "summary": "This blog is now closed Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn, spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear. They showed what courage looks like and what compassion looks…",
-          "author": "Ima Caldwell and Nick Visser"
+          "id": "90783310b2256725",
+          "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
+          "published": "2026-12-14T14:00:53.000Z",
+          "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Temperatures across land and ocean in Australia have smashed record…",
+          "author": "Graham Readfearn Environment and climate correspondent"
         },
         {
-          "id": "2c2792c087685df4",
-          "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-          "published": "2026-12-14T08:07:21.000Z",
-          "summary": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email, free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commissi…",
-          "author": "Australian Associated Press"
+          "id": "ddd2712e003e387d",
+          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+          "published": "2026-12-14T12:00:22.000Z",
+          "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World leaders urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The l…",
+          "author": "Ben Doherty in Miami and Patrick Commins"
         },
         {
-          "id": "21207885b521c7a0",
-          "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
-          "published": "2026-12-14T07:21:16.000Z",
-          "summary": "Former health official John Dicer did not declare conflict of interest with consultant despite lending her $46,000 to buy property, anti-corruption watchdog report finds Get our breaking news email, free app or daily news podcast A former aged care agency head engaged in “serious…",
-          "author": "Sarah Basford Canales"
+          "id": "3beb99ffe74ecfe7",
+          "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+          "published": "2026-12-14T15:35:35.000Z",
+          "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in t…",
+          "author": "Aisha Down and Robert Booth"
         },
         {
           "id": "e42d4178f3282e31",
-          "title": "Finland and Norway call for Russian tourist visa bans as EU meets to discuss sanctions – Europe live",
+          "title": "EU split over Russian tourism ban – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-          "published": "2026-12-14T13:18:12.000Z",
-          "summary": "EU foreign ministers meet in Brussels to finalise 22nd sanctions package as G20 summit begins in US without Ukraine Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments from …",
+          "published": "2026-12-14T15:33:29.000Z",
+          "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments fr…",
           "author": "Jakub Krupa"
+        },
+        {
+          "id": "513f0b51e0b54f20",
+          "title": "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
+          "url": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker",
+          "published": "2026-12-14T15:22:48.000Z",
+          "summary": "Paris court fines Netflix star €1,000 after argument broke out when he was told to muzzle his pet to board a train A French court has fined the star of Netflix’s hit heist series Lupin, Omar Sy, €1,000 (£830) for insulting a railway employee who wanted him to muzzle his dog. On t…",
+          "author": "Agence France-Press in Paris"
         },
         {
           "id": "137f981a19a593fd",
           "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
           "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-          "published": "2026-12-14T13:18:00.000Z",
-          "summary": "Kate Connolly and Philip Oltermann will be answering your questions on the recent AFD win and the rise of the far-right in Germany at 2pm GMT Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a firewall against the return …",
+          "published": "2026-12-14T14:17:04.000Z",
+          "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Put your questions to our Berlin correspondent and European culture editor. Ask a question: log in or sign up here Since the end of the second world war Germany has sought to maintain a firewall against the return of the far ri…",
           "author": "Guardian Staff"
         },
         {
@@ -395,20 +403,28 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "1f8dd5f7743608c3",
-          "title": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
-          "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
-          "published": "2026-12-14T11:26:05.000Z",
-          "summary": "Mayor of Sicilian town, birthplace of notorious mob bosses, says tourists taking selfies face fines of up to €500 Tourists who take selfies at the graves of mafia bosses in Corleone’s cemetery will face fines of up to €500 (£420), the mayor of the Sicilian town has announced. Ita…",
-          "author": "Lorenzo Tondo in Palermo"
+          "id": "05487dfcad869161",
+          "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+          "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+          "published": "2026-12-14T16:13:50.000Z",
+          "summary": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&A with its director, Yousef Alhelou A UK arts charity has apologised for cancelling the screening of a documentary about life in Gaza earlier this year. The Midlands Arts Centre …",
+          "author": "Neha Gohil Midlands correspondent"
         },
         {
-          "id": "146a6ec4fc28eab8",
-          "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-          "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-          "published": "2026-12-14T08:05:06.000Z",
-          "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strik…",
-          "author": "Jessica Elgot in Miami, Robert Booth, Dan Sabbagh and Peter Walker"
+          "id": "79e20bd8196fca43",
+          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+          "published": "2026-12-14T14:07:45.000Z",
+          "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a national inquiry into the Hamas-led attacks of 7 October 2023, meeting a key campaign promise of the prime minister, Gadi Eisenkot. His predecessor, B…",
+          "author": "Emma Graham-Harrison in Jerusalem"
+        },
+        {
+          "id": "6cc61a5ad322722c",
+          "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+          "published": "2026-12-14T14:00:53.000Z",
+          "summary": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates…",
+          "author": "Jessica Elgot in Miami"
         },
         {
           "id": "bd24f3a0897f2adc",
@@ -425,30 +441,6 @@
           "published": "2026-12-13T15:54:54.000Z",
           "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They inju…",
           "author": "Emma Graham-Harrison in Jerusalem and agencies"
-        },
-        {
-          "id": "2e98aea6f52a0a36",
-          "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-          "published": "2026-12-12T16:35:24.000Z",
-          "summary": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike o…",
-          "author": "William Christou"
-        },
-        {
-          "id": "7e39dbd492cabf99",
-          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-          "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-          "published": "2026-12-12T11:50:21.000Z",
-          "summary": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. The strikes came…",
-          "author": "Lorenzo Tondo"
-        },
-        {
-          "id": "15fe2431c8e3c861",
-          "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
-          "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
-          "published": "2026-12-12T06:00:30.000Z",
-          "summary": "Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whethe…",
-          "author": "Emma Graham-Harrison"
         }
       ]
     },
@@ -460,22 +452,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:07.593Z",
+      "fetched": "2026-12-14T16:31:35.075Z",
       "count": 30,
       "items": [
         {
-          "id": "3c16516f7cc66234",
-          "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-          "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-          "published": "2026-12-14T10:19:54.000Z",
-          "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
-          "author": "Jeanna Smialek and Koba Ryckewaert"
+          "id": "fb4bc534462680c0",
+          "title": "Earthquake in Northwest China Kills at Least 62",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+          "published": "2026-12-14T13:28:09.000Z",
+          "summary": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+          "author": "Sui-Lee Wee and Li You"
         },
         {
           "id": "bd80e022b5b9cb45",
           "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
           "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-          "published": "2026-12-14T10:24:58.000Z",
+          "published": "2026-12-14T10:24:59.000Z",
           "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
           "author": "Aaron Boxerman"
         },
@@ -488,18 +480,26 @@
           "author": "Zanele Mji and Carl van der Linde"
         },
         {
-          "id": "fb4bc534462680c0",
-          "title": "Earthquake in Northwest China Kills at Least 62",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-          "published": "2026-12-14T13:28:09.000Z",
-          "summary": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
-          "author": "Sui-Lee Wee and Li You"
+          "id": "d1ec197bd7e92b93",
+          "title": "Dozens of Miners Missing After Deadly Blast in India",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+          "published": "2026-12-14T13:54:52.000Z",
+          "summary": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
+          "author": "Suhasini Raj and Pranav Baskar"
+        },
+        {
+          "id": "3c16516f7cc66234",
+          "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+          "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+          "published": "2026-12-14T10:19:54.000Z",
+          "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+          "author": "Jeanna Smialek and Koba Ryckewaert"
         },
         {
           "id": "af434ad0d4c7f424",
-          "title": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
+          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
           "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-          "published": "2026-12-14T12:45:00.000Z",
+          "published": "2026-12-14T16:23:28.000Z",
           "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
           "author": "David M. Halbfinger"
         },
@@ -560,12 +560,20 @@
           "author": "Motoko Rich"
         },
         {
-          "id": "68d31065a726c7e7",
-          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-          "published": "2026-12-13T07:05:42.000Z",
-          "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
-          "author": "Victoria Kim"
+          "id": "297e36749ced327a",
+          "title": "Japan’s Leader Seeks to Talk Defense With Trump",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+          "published": "2026-12-14T15:58:08.000Z",
+          "summary": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.",
+          "author": "Javier C. Hernández"
+        },
+        {
+          "id": "8cce8ff31ef86345",
+          "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+          "published": "2026-12-14T15:54:59.000Z",
+          "summary": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+          "author": "Tung Ngo and Damien Cave"
         },
         {
           "id": "ae74cab5ba1fa536",
@@ -579,7 +587,7 @@
           "id": "44502fc1beb8f90f",
           "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
           "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
-          "published": "2026-12-14T10:03:33.000Z",
+          "published": "2026-12-14T15:53:19.000Z",
           "summary": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
           "author": "Susan Dominus"
         },
@@ -617,9 +625,9 @@
         },
         {
           "id": "dd236fff3525c1be",
-          "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+          "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
           "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-          "published": "2026-12-14T03:06:06.000Z",
+          "published": "2026-12-14T15:25:22.000Z",
           "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
           "author": "Keith Bradsher"
         },
@@ -641,10 +649,10 @@
         },
         {
           "id": "57cdaf53fc9b06aa",
-          "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+          "title": "Families of Detained Scholars in China Look to Trump",
           "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-          "published": "2026-12-13T10:01:00.000Z",
-          "summary": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
+          "published": "2026-12-14T15:06:15.000Z",
+          "summary": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
           "author": "Zeyi Yang"
         },
         {
@@ -664,6 +672,14 @@
           "author": "Zane Irwin"
         },
         {
+          "id": "68d31065a726c7e7",
+          "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+          "published": "2026-12-13T07:05:42.000Z",
+          "summary": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
+          "author": "Victoria Kim"
+        },
+        {
           "id": "e397f97238253246",
           "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
           "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
@@ -678,30 +694,6 @@
           "published": "2026-12-12T23:22:39.000Z",
           "summary": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
           "author": "Vjosa Isai"
-        },
-        {
-          "id": "a3330dd5bab73236",
-          "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-          "published": "2026-12-12T19:41:31.000Z",
-          "summary": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
-          "author": "Andrew Higgins and Alisa Dogramadzieva"
-        },
-        {
-          "id": "b1abdf137f7ea68d",
-          "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
-          "published": "2026-12-13T20:07:05.000Z",
-          "summary": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
-          "author": "Andrew E. Kramer"
-        },
-        {
-          "id": "82f3ce4ea7f03520",
-          "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
-          "published": "2026-12-12T17:38:54.000Z",
-          "summary": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
-          "author": "Jeanna Smialek and Koba Ryckewaert"
         }
       ]
     },
@@ -713,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:07.889Z",
+      "fetched": "2026-12-14T16:31:35.383Z",
       "count": 30,
       "items": [
         {
@@ -755,6 +747,14 @@
           "published": "2026-12-14T00:00:00.000Z",
           "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.",
           "author": "Leslie Berlin"
+        },
+        {
+          "id": "0a88a5259d3b5042",
+          "title": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+          "url": "https://www.nature.com/articles/d41586-026-04033-8",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04033-8 Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher.",
+          "author": "William Moss"
         },
         {
           "id": "0bae61760d20d40e",
@@ -947,14 +947,6 @@
           "published": "2026-12-09T00:00:00.000Z",
           "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.",
           "author": "Katherine Bourzac"
-        },
-        {
-          "id": "2fcfe743b78ec063",
-          "title": "China is the global leader in clinical trials — and it’s changing what drugs get made",
-          "url": "https://www.nature.com/articles/d41586-026-03918-y",
-          "published": "2026-12-09T00:00:00.000Z",
-          "summary": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-y Although most new medicines developed last year came from North America, China is catching up.",
-          "author": "Mohana Basu"
         }
       ]
     },
@@ -966,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:08.525Z",
+      "fetched": "2026-12-14T16:31:35.778Z",
       "count": 15,
       "items": [
         {
@@ -1099,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:13.230Z",
+      "fetched": "2026-12-14T16:31:40.926Z",
       "count": 10,
       "items": [
         {
@@ -1192,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:16.162Z",
+      "fetched": "2026-12-14T16:31:41.964Z",
       "count": 1,
       "items": [
         {
@@ -1213,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:16.506Z",
+      "fetched": "2026-12-14T16:31:42.455Z",
       "count": 10,
       "items": [
         {
@@ -1306,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:18.449Z",
+      "fetched": "2026-12-14T16:31:46.584Z",
       "count": 10,
       "items": [
         {
@@ -1399,9 +1391,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T13:44:18.759Z",
+      "fetched": "2026-12-14T16:31:46.910Z",
       "count": 10,
       "items": [
+        {
+          "id": "c0d6af2dac0fc8e8",
+          "title": "Hey, How Can I Make $800K as an Adjunct?",
+          "url": "https://www.insidehighered.com/opinion/views/2026/12/14/hey-how-can-i-make-800k-adjunct-opinion",
+          "published": "2026-12-14T14:35:00.000Z",
+          "summary": "I was outraged by the professor who made nearly $800,000. Then I wanted to know her secret.",
+          "author": "Elizabeth Redden"
+        },
         {
           "id": "1cc997c43dccf2da",
           "title": "Penn State Sells 3 Campuses for $1 Each",
@@ -1473,14 +1473,6 @@
           "published": "2026-12-14T08:00:00.000Z",
           "summary": "Don’t wait until the end of your graduate program to start building your networking skills.",
           "author": "Elizabeth Redden"
-        },
-        {
-          "id": "ae4a4a8f34638b2b",
-          "title": "Records Show Stockton Bowed to Donor Pressure",
-          "url": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/14/records-show-stockton-bowed-donor-pressure",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Stockton deleted departmental statements, including one that accused Israel of genocide, after donors complained. New records show officials scrambled to take them down.",
-          "author": "Josh Moody"
         }
       ]
     }
