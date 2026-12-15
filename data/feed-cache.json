@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T21:55:23.482Z",
+  "generated": "2026-12-15T01:21:10.823Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:13.509Z",
-      "count": 26,
+      "fetched": "2026-12-15T01:20:56.270Z",
+      "count": 27,
       "items": [
         {
           "id": "3996ed806ca91387",
           "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
           "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T19:35:45.000Z",
+          "published": "2026-12-15T00:57:29.000Z",
           "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
           "author": ""
         },
@@ -62,7 +62,15 @@
           "author": ""
         },
         {
-          "id": "402749a7531a184b",
+          "id": "a46a49a1e2264b30",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T23:27:58.000Z",
+          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+          "author": ""
+        },
+        {
+          "id": "30707f97be8c2c3f",
           "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
           "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T18:06:30.000Z",
@@ -81,8 +89,8 @@
           "id": "2116549d73aba27f",
           "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
           "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T17:53:10.000Z",
-          "summary": "A judge also rules that Naizaya Gaddist's case will stay in criminal court rather than family court, where sentencing is less severe.",
+          "published": "2026-12-14T22:25:15.000Z",
+          "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
           "author": ""
         },
         {
@@ -103,10 +111,10 @@
         },
         {
           "id": "8e629be6f1c3eccc",
-          "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
           "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T10:55:44.000Z",
-          "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+          "published": "2026-12-14T22:17:46.000Z",
+          "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
           "author": ""
         },
         {
@@ -142,6 +150,14 @@
           "author": ""
         },
         {
+          "id": "e6173e6807c6139b",
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T21:38:18.000Z",
+          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+          "author": ""
+        },
+        {
           "id": "1cb9d917e6df97e7",
           "title": "Thousands dress up as Santa for annual Mexico City race",
           "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
@@ -174,11 +190,27 @@
           "author": ""
         },
         {
-          "id": "4d5b1ae26cb85e1a",
-          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T00:02:27.000Z",
-          "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+          "id": "11f1e2f1273eb259",
+          "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+          "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T23:08:01.000Z",
+          "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
+          "author": ""
+        },
+        {
+          "id": "6e3d5629e42ab251",
+          "title": "How India became the world's 'protest capital'",
+          "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T00:31:52.000Z",
+          "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+          "author": ""
+        },
+        {
+          "id": "7bf1e734a11b3dee",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T00:03:13.000Z",
+          "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
           "author": ""
         },
         {
@@ -190,35 +222,11 @@
           "author": ""
         },
         {
-          "id": "630a85e5f6dcbf74",
-          "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T17:53:53.000Z",
-          "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-          "author": ""
-        },
-        {
           "id": "7d0f478a66d691c7",
           "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
           "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T14:56:59.000Z",
           "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-          "author": ""
-        },
-        {
-          "id": "63621a904b81e487",
-          "title": "Should India's bank customers be worried about their money?",
-          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T23:34:11.000Z",
-          "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-          "author": ""
-        },
-        {
-          "id": "02c695d3b1704a38",
-          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T00:27:57.000Z",
-          "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
           "author": ""
         }
       ]
@@ -231,9 +239,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:13.839Z",
+      "fetched": "2026-12-15T01:20:56.570Z",
       "count": 30,
       "items": [
+        {
+          "id": "dd7cf473816cbc65",
+          "title": "Morocco appoints first ambassador to Israel to deepen ties",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+          "published": "2026-12-14T22:54:23.000Z",
+          "summary": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another st…",
+          "author": "Reuters"
+        },
         {
           "id": "ba15ded7cffb8389",
           "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
@@ -265,14 +281,6 @@
           "published": "2026-12-11T11:48:18.000Z",
           "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on F…",
           "author": "Carlos Mureithi in Nairobi"
-        },
-        {
-          "id": "42e046a89298d9e2",
-          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-          "published": "2026-12-10T17:42:51.000Z",
-          "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concer…",
-          "author": "Rajeev Syal Home affairs editor"
         },
         {
           "id": "b65f58f85b976b5a",
@@ -320,7 +328,7 @@
           "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
           "published": "2026-12-14T13:45:09.000Z",
           "summary": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed,…",
-          "author": "Guaridan staff and agencies in Tokyo"
+          "author": "Guardian staff and agencies in Tokyo"
         },
         {
           "id": "dacb67ee407e7b13",
@@ -355,6 +363,30 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "782dea43348e34b9",
+          "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
+          "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+          "published": "2026-12-15T01:05:35.000Z",
+          "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answ…",
+          "author": "Josh Taylor, Josh Butler and Guardian moderators"
+        },
+        {
+          "id": "aa7a03c06f343359",
+          "title": "Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m",
+          "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+          "published": "2026-12-15T00:58:30.000Z",
+          "summary": "Some Woolworths stores still experiencing ‘gaps in supply’, with some locations low on fruit, vegetables and milk Get our breaking news email, free app or daily news podcast Ingham’s, one of Australia’s largest poultry producers, has warned that supply chain disruptions caused by…",
+          "author": "Jonathan Barrett and Nick Visser"
+        },
+        {
+          "id": "541d31043f008d85",
+          "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+          "published": "2026-12-15T00:39:41.000Z",
+          "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email, free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee…",
+          "author": "Lisa Cox"
+        },
+        {
           "id": "ba746370f4656907",
           "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
           "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
@@ -371,32 +403,8 @@
           "author": "Stephanie Convery"
         },
         {
-          "id": "89af0831b26c6039",
-          "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
-          "url": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
-          "published": "2026-12-14T14:00:56.000Z",
-          "summary": "The pair were arrested at Sydney airport over what the FBI claims is a multimillion-dollar crypto crime operation Two Russian cryptocurrency operators arrested in Australia after being alleged by the FBI to have helped North Korean state-sponsored cybercriminals steal hundreds of…",
-          "author": "Nino Bucci Justice and courts reporter"
-        },
-        {
-          "id": "6fc835199ad0b481",
-          "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
-          "url": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
-          "published": "2026-12-14T14:00:54.000Z",
-          "summary": "Pups and adults will receive the jab to protect the endangered population from ‘potentially catastrophic risk’ of H5N1 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here A group of Australian sea lions and their “irresistibly cute” pups will r…",
-          "author": "Petra Stock"
-        },
-        {
-          "id": "90783310b2256725",
-          "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
-          "url": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-          "published": "2026-12-14T14:00:53.000Z",
-          "summary": "State of the Climate says every decade since 1950 was warmer than one before and 10 of 11 hottest years have been since 2013 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Temperatures across land and ocean in Australia have smashed record…",
-          "author": "Graham Readfearn Environment and climate correspondent"
-        },
-        {
           "id": "8c0bf736978250b3",
-          "title": "UK has new plans to defend UK and Nato from Russian attack, defence chief says",
+          "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
           "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
           "published": "2026-12-14T19:46:47.000Z",
           "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as …",
@@ -484,14 +492,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:14.203Z",
+      "fetched": "2026-12-15T01:20:57.028Z",
       "count": 30,
       "items": [
         {
           "id": "00c66ff5f55e4554",
           "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
           "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-          "published": "2026-12-14T21:48:11.000Z",
+          "published": "2026-12-15T01:18:40.000Z",
           "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
           "author": "The New York Times"
         },
@@ -531,7 +539,7 @@
           "id": "3c16516f7cc66234",
           "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
           "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-          "published": "2026-12-14T10:19:54.000Z",
+          "published": "2026-12-15T00:22:50.000Z",
           "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
           "author": "Jeanna Smialek and Koba Ryckewaert"
         },
@@ -603,7 +611,7 @@
           "id": "2cdef4f137427c77",
           "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
           "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-          "published": "2026-12-14T21:13:13.000Z",
+          "published": "2026-12-14T23:23:23.000Z",
           "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
           "author": "Seth Kugel and Lis Moriconi"
         },
@@ -737,7 +745,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:14.523Z",
+      "fetched": "2026-12-15T01:20:57.315Z",
       "count": 30,
       "items": [
         {
@@ -990,7 +998,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:14.899Z",
+      "fetched": "2026-12-15T01:20:57.696Z",
       "count": 15,
       "items": [
         {
@@ -1123,7 +1131,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:18.645Z",
+      "fetched": "2026-12-15T01:21:05.316Z",
       "count": 10,
       "items": [
         {
@@ -1216,7 +1224,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:19.732Z",
+      "fetched": "2026-12-15T01:21:06.277Z",
       "count": 1,
       "items": [
         {
@@ -1237,7 +1245,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:20.101Z",
+      "fetched": "2026-12-15T01:21:06.741Z",
       "count": 10,
       "items": [
         {
@@ -1330,7 +1338,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:22.867Z",
+      "fetched": "2026-12-15T01:21:10.261Z",
       "count": 10,
       "items": [
         {
@@ -1423,7 +1431,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-14T21:55:23.232Z",
+      "fetched": "2026-12-15T01:21:10.574Z",
       "count": 10,
       "items": [
         {
