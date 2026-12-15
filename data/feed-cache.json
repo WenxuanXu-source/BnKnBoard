@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T07:41:50.064Z",
+  "generated": "2026-12-15T10:38:17.455Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:35.719Z",
-      "count": 30,
+      "fetched": "2026-12-15T10:38:06.804Z",
+      "count": 24,
       "items": [
         {
           "id": "65e1a5a0f6ec35e8",
           "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
           "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T04:15:13.000Z",
-          "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+          "published": "2026-12-15T10:24:52.000Z",
+          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+          "author": ""
+        },
+        {
+          "id": "2e4bab029453354f",
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T08:47:52.000Z",
+          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
           "author": ""
         },
         {
@@ -30,11 +38,11 @@
           "author": ""
         },
         {
-          "id": "4c1f5312e979cd9d",
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T21:38:18.000Z",
-          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+          "id": "7bcb09ad86259240",
+          "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+          "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T07:53:41.000Z",
+          "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
           "author": ""
         },
         {
@@ -46,7 +54,23 @@
           "author": ""
         },
         {
-          "id": "af83b7f53ffe70c5",
+          "id": "74b6ffc582c82fe3",
+          "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+          "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T07:53:08.000Z",
+          "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+          "author": ""
+        },
+        {
+          "id": "1f0dc788c94349b5",
+          "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T00:25:06.000Z",
+          "summary": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
+          "author": ""
+        },
+        {
+          "id": "57c7946cada3db3c",
           "title": "Guterres laments deepening conflict and division in farewell to United Nations",
           "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T02:18:29.000Z",
@@ -54,7 +78,7 @@
           "author": ""
         },
         {
-          "id": "f058697ca4721521",
+          "id": "451d5acf5cb8fcdb",
           "title": "Judge throws out classified leak case against former FBI boss James Comey",
           "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T02:06:56.000Z",
@@ -62,7 +86,7 @@
           "author": ""
         },
         {
-          "id": "317724d4ec6fc98f",
+          "id": "4d6795c9a9ded211",
           "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
           "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T16:03:02.000Z",
@@ -102,91 +126,27 @@
           "author": ""
         },
         {
-          "id": "30707f97be8c2c3f",
-          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T18:06:30.000Z",
-          "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+          "id": "e6173e6807c6139b",
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T21:38:18.000Z",
+          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
           "author": ""
         },
         {
-          "id": "bb69159fa8df45fb",
-          "title": "Race to find survivors as dozens feared trapped in India coal mine",
-          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T06:57:45.000Z",
-          "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+          "id": "0ac7e7e907c6681d",
+          "title": "'Some of them I do not like', Trump on G20 leaders",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T07:42:28.000Z",
+          "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
           "author": ""
         },
         {
-          "id": "7bd9afb0028d5acf",
+          "id": "0d28bd0832bba98a",
           "title": "Satellite images reveal scale of Serbia blast damage",
           "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T18:07:22.000Z",
           "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-          "author": ""
-        },
-        {
-          "id": "2116549d73aba27f",
-          "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T22:25:15.000Z",
-          "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
-          "author": ""
-        },
-        {
-          "id": "e1891da007ceccb4",
-          "title": "Japanese choose 'storm' as nation's word of the year",
-          "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T17:17:00.000Z",
-          "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
-          "author": ""
-        },
-        {
-          "id": "fe078270cdce77c1",
-          "title": "At least 13 killed in armed attack in Colombia, president says",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T18:16:02.000Z",
-          "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
-          "author": ""
-        },
-        {
-          "id": "8e629be6f1c3eccc",
-          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-          "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T22:17:46.000Z",
-          "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-          "author": ""
-        },
-        {
-          "id": "66ec20b8f93a6918",
-          "title": "Trump to host new Israeli PM in Florida next week",
-          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T05:17:58.000Z",
-          "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-          "author": ""
-        },
-        {
-          "id": "99c4676bc1328464",
-          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T07:54:07.000Z",
-          "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
-          "author": ""
-        },
-        {
-          "id": "d0fcbcae913e4e1e",
-          "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T19:37:42.000Z",
-          "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
-          "author": ""
-        },
-        {
-          "id": "eda580582b8e2c9c",
-          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T20:59:41.000Z",
-          "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
           "author": ""
         },
         {
@@ -206,35 +166,11 @@
           "author": ""
         },
         {
-          "id": "49e5165d39425ca6",
-          "title": "Scores killed as earthquake strikes mountainous Chinese region",
-          "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T09:19:52.000Z",
-          "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
-          "author": ""
-        },
-        {
-          "id": "ff74ae3fd8059f3c",
-          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T10:38:08.000Z",
-          "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-          "author": ""
-        },
-        {
-          "id": "f1c780ffa3f72193",
-          "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
-          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T01:45:17.000Z",
-          "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
-          "author": ""
-        },
-        {
           "id": "11f1e2f1273eb259",
-          "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+          "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
           "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T23:08:01.000Z",
-          "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
+          "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
           "author": ""
         },
         {
@@ -252,6 +188,22 @@
           "published": "2026-12-15T00:03:13.000Z",
           "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
           "author": ""
+        },
+        {
+          "id": "88e6f834ab96318e",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-13T19:02:42.000Z",
+          "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+          "author": ""
+        },
+        {
+          "id": "7d0f478a66d691c7",
+          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T14:56:59.000Z",
+          "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+          "author": ""
         }
       ]
     },
@@ -263,7 +215,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:36.091Z",
+      "fetched": "2026-12-15T10:38:07.085Z",
       "count": 30,
       "items": [
         {
@@ -387,19 +339,35 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "80f2542e9db2016b",
+          "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
+          "published": "2026-12-15T09:45:43.000Z",
+          "summary": "A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say Get our breaking news email, free app or daily news podcast Federal health agencies have issued a national safety warning after a number of reported hos…",
+          "author": "Achol Arok"
+        },
+        {
+          "id": "ba882baf1abe4816",
+          "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
+          "published": "2026-12-15T09:21:28.000Z",
+          "summary": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already Full Victorian election results: votes tracker and seat counts Get our daily political email, free app or daily news podcast The Greens said they…",
+          "author": "Benita Kolovos and Cait Kelly"
+        },
+        {
           "id": "aa7a03c06f343359",
-          "title": "Tafe and Legal Aid in NSW latest victims of cyber-attacks as hacking crisis continues",
+          "title": "Cyber-attacks affect NIB travel, NSW police website, Tafe and Legal Aid as hacking crisis continues",
           "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
-          "published": "2026-12-15T06:50:02.000Z",
-          "summary": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email, free app or daily news podc…",
+          "published": "2026-12-15T08:12:43.000Z",
+          "summary": "Hacks continue more than 10 days after Woolworths first revealed the data of millions of Australians had been exposed Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email, free app or daily news podcast NIB …",
           "author": "Jonathan Barrett, Nick Visser and Penry Buckley"
         },
         {
           "id": "83f135e14cef2728",
-          "title": "Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns",
+          "title": "Inquiry hears Big Build was like ‘pot of honey to a flock of bees’ to bikies, as Mick Gatto returns",
           "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
-          "published": "2026-12-15T06:34:15.000Z",
-          "summary": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission Get our breaking news email, free app or daily news podcast Police have limited powers to prevent unions using concocted health and safety concer…",
+          "published": "2026-12-15T08:08:33.000Z",
+          "summary": "Victoria police Det Supt Wayne Cheesman says outlaw motorcycle gangs were like ‘fat cats’ looking for ‘any opportunity to make money’ Get our breaking news email, free app or daily news podcast There was so much money sloshing around Victoria’s Big Build that outlaw motorcycle cl…",
           "author": "Australian Associated Press"
         },
         {
@@ -411,27 +379,19 @@
           "author": "Jordyn Beazley and Penry Buckley"
         },
         {
-          "id": "a8c6dc82685177c7",
-          "title": "Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb",
-          "published": "2026-12-15T05:28:47.000Z",
-          "summary": "The 85-year-old’s barrister argued a message from Jones was taken out of context, and that he was replying to a sexually suggestive text Listen to the podcast Alan Jones on Trial Get our breaking news email, free app or daily news podcast Texts about genitals sent by Alan Jones w…",
-          "author": "Australian Associated Press"
-        },
-        {
-          "id": "d6d864e5bcafb536",
-          "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
-          "published": "2026-12-15T04:00:10.000Z",
-          "summary": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, …",
-          "author": "Nick Visser"
+          "id": "f922f4bbd3629c6e",
+          "title": "AfD leader pledges funding cuts for ‘far-left’ NGOs as he outlines plans for Saxony-Anhalt – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+          "published": "2026-12-15T10:15:16.000Z",
+          "summary": "Ulrich Siegmund also says he will start withdrawing state from Germany’s public broadcaster Saxony-Anhalt’s far-right government moves to exit public broadcaster Siegmund then moves on to his plans to introduce “mandatory work requirement” for all asylum seekers, and he says he i…",
+          "author": "Jakub Krupa"
         },
         {
           "id": "cdf84c2ddb0fe18c",
           "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
           "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
           "published": "2026-12-15T06:00:15.000Z",
-          "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague The trade body for the $1bn (£780m) global aviation industry has been urged to launch a wide-ranging investigation into alleged governance issues including b…",
+          "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague The trade body for the $1tn (£780bn) global aviation industry has been urged to launch a wide-ranging investigation into alleged governance issues including …",
           "author": "Rob Davies"
         },
         {
@@ -444,7 +404,7 @@
         },
         {
           "id": "8c0bf736978250b3",
-          "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+          "title": "UK prepares new war plan in event of Russian attack",
           "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
           "published": "2026-12-14T19:46:47.000Z",
           "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as …",
@@ -457,14 +417,6 @@
           "published": "2026-12-14T18:18:03.000Z",
           "summary": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into …",
           "author": "Jon Henley and Guy de Launey"
-        },
-        {
-          "id": "ba6816b380cfc1ac",
-          "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-          "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-          "published": "2026-12-14T18:13:02.000Z",
-          "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a…",
-          "author": "Philip Oltermann European culture editor"
         },
         {
           "id": "64f03aa50c5ab7ed",
@@ -499,12 +451,12 @@
           "author": "Jessica Elgot in Miami"
         },
         {
-          "id": "bd24f3a0897f2adc",
-          "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-          "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-          "published": "2026-12-14T05:00:25.000Z",
-          "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed …",
-          "author": "William Christou in Beirut"
+          "id": "96a27eb7ae81e791",
+          "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+          "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+          "published": "2026-12-14T12:26:24.000Z",
+          "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsib…",
+          "author": "Patrick Wintour Diplomatic editor"
         }
       ]
     },
@@ -516,16 +468,40 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:36.500Z",
+      "fetched": "2026-12-15T10:38:07.463Z",
       "count": 30,
       "items": [
         {
-          "id": "00c66ff5f55e4554",
-          "title": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
-          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-          "published": "2026-12-15T05:29:03.000Z",
-          "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
-          "author": "The New York Times"
+          "id": "8c0a22b64b51b1b1",
+          "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+          "published": "2026-12-15T10:01:44.000Z",
+          "summary": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+          "author": "Ed Augustin"
+        },
+        {
+          "id": "0e75ff9cd724deb1",
+          "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+          "published": "2026-12-15T10:02:23.000Z",
+          "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+          "author": "David M. Halbfinger, Johnatan Reiss and Natan Odenheimer"
+        },
+        {
+          "id": "bff01bcdce492fe1",
+          "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+          "published": "2026-12-15T07:28:17.000Z",
+          "summary": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+          "author": "Jin Yu Young"
+        },
+        {
+          "id": "a563e743ee71838a",
+          "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+          "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+          "published": "2026-12-14T19:59:00.000Z",
+          "summary": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+          "author": "Zanele Mji and Carl van der Linde"
         },
         {
           "id": "fb4bc534462680c0",
@@ -536,28 +512,12 @@
           "author": "Sui-Lee Wee and Li You"
         },
         {
-          "id": "bd80e022b5b9cb45",
-          "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-          "published": "2026-12-14T10:24:59.000Z",
-          "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-          "author": "Aaron Boxerman"
-        },
-        {
           "id": "d1ec197bd7e92b93",
           "title": "Dozens of Miners Missing After Deadly Blast in India",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
           "published": "2026-12-14T18:31:39.000Z",
           "summary": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
           "author": "Suhasini Raj and Pranav Baskar"
-        },
-        {
-          "id": "a563e743ee71838a",
-          "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-          "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
-          "published": "2026-12-14T19:59:00.000Z",
-          "summary": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
-          "author": "Zanele Mji and Carl van der Linde"
         },
         {
           "id": "3c16516f7cc66234",
@@ -571,7 +531,7 @@
           "id": "af434ad0d4c7f424",
           "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
           "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-          "published": "2026-12-14T19:07:40.000Z",
+          "published": "2026-12-14T19:07:41.000Z",
           "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
           "author": "David M. Halbfinger"
         },
@@ -582,6 +542,14 @@
           "published": "2026-12-14T12:40:46.000Z",
           "summary": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
           "author": "David Pierson"
+        },
+        {
+          "id": "bd80e022b5b9cb45",
+          "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+          "published": "2026-12-14T10:24:59.000Z",
+          "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+          "author": "Aaron Boxerman"
         },
         {
           "id": "2a891d33e9402ab9",
@@ -608,27 +576,27 @@
           "author": "Andrew Higgins"
         },
         {
-          "id": "b0fe403a1811ec4e",
-          "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
-          "published": "2026-12-14T08:35:40.000Z",
-          "summary": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
-          "author": "Alisa Dogramadzieva and Andrew Higgins"
+          "id": "8d2e16a3541901d6",
+          "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+          "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+          "published": "2026-12-15T10:00:52.000Z",
+          "summary": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
+          "author": "Ryley Ober"
         },
         {
-          "id": "8d0bf7c58596320c",
-          "title": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
-          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-          "published": "2026-12-14T19:00:15.000Z",
-          "summary": "Chaya Dadon, 15, ran to save young children on Bondi Beach in Australia as bullets rained down. She is still processing the events.",
-          "author": "Victoria Kim"
+          "id": "786109631fbb6e1e",
+          "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+          "url": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+          "published": "2026-12-15T10:09:56.000Z",
+          "summary": "Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.",
+          "author": "Jack Nicas, Alex Pena, Ben Laffin, Ed Augustin, Diana Karla Hernández and Dariel Pradas"
         },
         {
-          "id": "bff01bcdce492fe1",
-          "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
-          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-          "published": "2026-12-15T07:28:17.000Z",
-          "summary": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+          "id": "f5b2b849e5db777f",
+          "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+          "published": "2026-12-15T09:09:20.000Z",
+          "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
           "author": "Jin Yu Young"
         },
         {
@@ -736,28 +704,12 @@
           "author": "Katrin Bennhold"
         },
         {
-          "id": "7cbbf304583ddf71",
-          "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
-          "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
-          "published": "2026-12-13T14:56:07.000Z",
-          "summary": "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.",
-          "author": "Leo Sands"
-        },
-        {
-          "id": "eadc3e06b2217d95",
-          "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-          "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-          "published": "2026-12-13T20:17:29.000Z",
-          "summary": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
-          "author": "Motoko Rich"
-        },
-        {
-          "id": "57cdaf53fc9b06aa",
-          "title": "Families of Detained Scholars in China Look to Trump",
-          "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-          "published": "2026-12-14T15:06:15.000Z",
-          "summary": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
-          "author": "Zeyi Yang"
+          "id": "b0fe403a1811ec4e",
+          "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+          "published": "2026-12-14T08:35:40.000Z",
+          "summary": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
+          "author": "Alisa Dogramadzieva and Andrew Higgins"
         }
       ]
     },
@@ -767,11 +719,19 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-15T04:30:22.433Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-15T10:38:07.748Z",
       "count": 30,
       "items": [
+        {
+          "id": "a676b085ac7d131c",
+          "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+          "url": "https://www.nature.com/articles/s41586-026-11525-0",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
+          "author": "Kan Yang"
+        },
         {
           "id": "b0cf6d014a3d9c08",
           "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
@@ -1003,14 +963,6 @@
           "published": "2026-12-10T00:00:00.000Z",
           "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04030-x Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
           "author": "Ewen Callaway"
-        },
-        {
-          "id": "8d7015a6983d2ad4",
-          "title": "New AlphaFold model maps hidden chemical signals in cells",
-          "url": "https://www.nature.com/articles/d41586-026-04042-7",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7 The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
-          "author": "Ewen Callaway"
         }
       ]
     },
@@ -1022,9 +974,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:37.891Z",
+      "fetched": "2026-12-15T10:38:08.301Z",
       "count": 15,
       "items": [
+        {
+          "id": "d31458e55ca608a0",
+          "title": "AI agents help Cambridge researchers top cosmology competition – but only with human ‘steering’",
+          "url": "https://www.cam.ac.uk/research/news/ai-agents-help-cambridge-researchers-top-cosmology-competition-but-only-with-human-steering",
+          "published": "2026-12-15T10:00:00.000Z",
+          "summary": "The researchers, from the University of Cambridge and ENS Paris, topped one of three leaderboards at the FAIR Universe competition, which challenged scientists to find the parameters of a model of the evolution of the universe. The competition was part of the NeurIPS conference i…",
+          "author": "Sarah Collins"
+        },
         {
           "id": "80ede8aa73ba6c4f",
           "title": "Two Cambridge-led hubs win more than £28m in funding to develop and commercialise secure, resilient networks for the UK",
@@ -1136,14 +1096,6 @@
           "published": "2026-12-01T19:00:00.000Z",
           "summary": "The findings, published in PLOS Medicine, show that women from all ethnic groups face increased risks, but South Asian women and Black African and Caribbean women are most affected. High blood pressure problems – known as hypertensive disorders - during pregnancy occur in almost …",
           "author": "Craig Brierley"
-        },
-        {
-          "id": "6182e5ae306aaaac",
-          "title": "AI tutor kept students working on difficult maths – but real teachers made it feel easier",
-          "url": "https://www.cam.ac.uk/research/news/ai-tutor-kept-students-working-on-difficult-maths-but-real-teachers-made-it-feel-easier",
-          "published": "2026-11-30T12:57:57.000Z",
-          "summary": "University of Cambridge researchers studied how 149 sixth formers handled a series of maths problems they had never been taught to solve, when given different types of support: from a human teacher, an AI chatbot, and an internet search engine. As the task developed, students usi…",
-          "author": "Fred Lewsey"
         }
       ]
     },
@@ -1155,7 +1107,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:45.349Z",
+      "fetched": "2026-12-15T10:38:12.548Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1200,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:46.339Z",
+      "fetched": "2026-12-15T10:38:13.583Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1221,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:46.666Z",
+      "fetched": "2026-12-15T10:38:13.954Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1314,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:49.477Z",
+      "fetched": "2026-12-15T10:38:16.927Z",
       "count": 10,
       "items": [
         {
@@ -1455,88 +1407,88 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T07:41:49.814Z",
+      "fetched": "2026-12-15T10:38:17.205Z",
       "count": 10,
       "items": [
         {
-          "id": "c0d6af2dac0fc8e8",
-          "title": "Hey, How Can I Make $800K as an Adjunct?",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/14/hey-how-can-i-make-800k-adjunct-opinion",
-          "published": "2026-12-14T14:35:00.000Z",
-          "summary": "I was outraged by the professor who made nearly $800,000. Then I wanted to know her secret.",
-          "author": "Elizabeth Redden"
+          "id": "5350c46a7672da36",
+          "title": "Missouri Debates College Funding Formulas With Huge Deficit Looming",
+          "url": "https://www.insidehighered.com/news/government/state-policy/2026/12/15/mo-debates-college-funding-formulas-deficit-looming",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "The state may raise billions of dollars less than its agencies are requesting. The governor is still pushing for tax cuts. Some fear a “double whammy” for higher ed budgets.",
+          "author": "Ryan Quinn"
         },
         {
-          "id": "1cc997c43dccf2da",
-          "title": "Penn State Sells 3 Campuses for $1 Each",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/penn-state-sells-3-campuses-1-each",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Byline(s) Susan H. Greenberg Penn State Sells 3 Campuses for $1 Each Susan H. Greenberg Mon, 12/14/2026 - 03:00 AM",
-          "author": "Susan H. Greenberg"
+          "id": "95fd6a63a23ac420",
+          "title": "Purdue Global to Pay $680M to End Contract With Kaplan",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/purdue-global-pay-680m-end-kaplan-contract",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "Byline(s) Emma Whitford Purdue Global to Pay $680M to End Contract With Kaplan Emma Whitford Tue, 12/15/2026 - 03:00 AM",
+          "author": "Emma Whitford"
         },
         {
-          "id": "b9d064c80c12199e",
-          "title": "Notes on the Middle States Conference: Looking a Little Lost",
-          "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/14/notes-middle-states-conference",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Accreditors are under fire from the current administration, and the way forward isn’t obvious.",
-          "author": "Sara Brady"
-        },
-        {
-          "id": "0a0f89f61b48634d",
-          "title": "Congress Blocks OMB Grant Rule Again",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/congress-blocks-omb-grant-rule-again",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Byline(s) Katherine Knott Congress Blocks OMB Grant Rule Again Katherine Knott Mon, 12/14/2026 - 03:00 AM",
-          "author": "Katherine Knott"
-        },
-        {
-          "id": "1baa5e6514c071a3",
-          "title": "The Year of the Higher Ed Cyber Hack",
-          "url": "https://www.insidehighered.com/news/tech-innovation/administrative-tech/2026/12/14/2026-year-higher-ed-cyber-hack",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Increasingly sophisticated artificial intelligence tools have lowered the skill level required to hack systems that support higher education. One expert calls it “the tip of the iceberg.”",
+          "id": "8a39a8569ee34411",
+          "title": "What Does AI Literacy Mean?",
+          "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "Researchers from Ithaka S+R asked that question to dozens of students and faculty at the California State University system. Their answers shared a practical core but varied in depth.",
           "author": "kathryn.palmer@insidehighered.com"
         },
         {
-          "id": "6b74d87a5b665273",
-          "title": "The Overlooked Work of Suicide Postvention",
-          "url": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/14/overlooked-work-suicide-postvention",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "A partnership between the University of Tennessee System and The Jed Foundation aims to strengthen support across five campuses following suicide loss.",
+          "id": "af13361b934f1c6a",
+          "title": "The Student Success Outlook for 2027",
+          "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "Two experts discuss how colleges can translate institutional commitments into practice, in everything from advancing financial wellness to embedding career readiness.",
           "author": "Joshua.Bay"
         },
         {
-          "id": "96628f2f83edfc8d",
-          "title": "Counting the Cost of Ending In-State Tuition for Undocumented Students",
-          "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/14/cost-ending-state-tuition-noncitizens",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Advocates believe that pricing undocumented students out of public, four-year colleges will affect institutions’ enrollment, tuition revenue and campus morale.",
-          "author": "Olivia.sanchez"
-        },
-        {
-          "id": "d7db88f49961039b",
-          "title": "Education Dept. Uses AI to Review Civil Rights Complaints",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/ed-uses-ai-review-civil-rights-complaints",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Byline(s) Jessica Blake Education Dept. Uses AI to Review Civil Rights Complaints jessica.blake@… Mon, 12/14/2026 - 03:00 AM",
+          "id": "198fc4c03ba894c6",
+          "title": "ED Plans Changes to College Merger Regs and Other Topics",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/2027-ed-plans-changes-merger-regs-other-topics",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "Byline(s) Jessica Blake ED Plans Changes to College Merger Regs and Other Topics jessica.blake@… Tue, 12/15/2026 - 03:00 AM",
           "author": "jessica.blake@insidehighered.com"
         },
         {
-          "id": "89adad05d01e4030",
-          "title": "University of Minnesota Returns Land to Tribe",
-          "url": "https://www.insidehighered.com/news/governance/trustees-regents/2026/12/14/university-minnesota-returns-land-local-tribe",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "The Fond du Lac Band says it’s the biggest land return made by any university nationwide.",
+          "id": "d82d86c2e05d81c1",
+          "title": "After ABA Lost Federal Recognition, Could Other Accreditors Be Next?",
+          "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/15/ed-axed-abas-recognition-could-other-accreditors-be-next",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "While a Trump official didn’t explicitly name other quality-assurance agencies on the chopping block, he did raise concerns about medical school accreditors.",
+          "author": "jessica.blake@insidehighered.com"
+        },
+        {
+          "id": "da330107cf82c20a",
+          "title": "SCOTUS Lets Stand Laws Requiring Ten Commandments in Classrooms",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/scotus-allows-laws-requiring-ten-commandments-classrooms",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "Byline(s) Emma Whitford SCOTUS Lets Stand Laws Requiring Ten Commandments in Classrooms Emma Whitford Tue, 12/15/2026 - 03:00 AM",
+          "author": "Emma Whitford"
+        },
+        {
+          "id": "8177ebef5c48d1ae",
+          "title": "Certificates Surging",
+          "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/15/new-research-shows-surge-certificates",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "A new report shows certificate programs have rapidly proliferated over a 25-year period.",
           "author": "Sara Weissman"
         },
         {
-          "id": "672906de7c12cf63",
-          "title": "The Advantages of Low-Stakes Networking",
-          "url": "https://www.insidehighered.com/opinion/career-advice/carpe-careers/2026/12/14/advantages-low-stakes-networking-opinion",
-          "published": "2026-12-14T08:00:00.000Z",
-          "summary": "Don’t wait until the end of your graduate program to start building your networking skills.",
+          "id": "6ef882d2042fea4b",
+          "title": "Predicting the Unpredictable: 2027 Projections for College Athletics",
+          "url": "https://www.insidehighered.com/opinion/views/2026/12/15/projections-college-athletics-2027-opinion",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "From Division I to Division III, change and uncertainty are the constants.",
           "author": "Elizabeth Redden"
+        },
+        {
+          "id": "23619e860d6a3775",
+          "title": "3 Questions for Anant Agarwal",
+          "url": "https://www.insidehighered.com/opinion/columns/learning-innovation/2026/12/15/3-questions-anant-agarwal",
+          "published": "2026-12-15T08:00:00.000Z",
+          "summary": "A conversation with the MIT professor, founder of edX and CEO of Grady.",
+          "author": "joshua.m.kim@dartmouth.edu"
         }
       ]
     }
