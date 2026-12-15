@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T19:13:03.273Z",
+  "generated": "2026-12-15T22:04:14.440Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,30 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:12:52.844Z",
+      "fetched": "2026-12-15T22:04:04.949Z",
       "count": 25,
       "items": [
-        {
-          "id": "65e1a5a0f6ec35e8",
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T10:24:52.000Z",
-          "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-          "author": ""
-        },
-        {
-          "id": "2e4bab029453354f",
-          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T08:47:52.000Z",
-          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-          "author": ""
-        },
         {
           "id": "849c312522310707",
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T17:38:11.000Z",
+          "published": "2026-12-15T21:32:38.000Z",
           "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
           "author": ""
         },
@@ -62,27 +46,27 @@
           "author": ""
         },
         {
-          "id": "640e0f49289ab662",
+          "id": "2375ed56578579fe",
+          "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+          "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T19:32:53.000Z",
+          "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+          "author": ""
+        },
+        {
+          "id": "e98329fef33134a6",
+          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T16:49:01.000Z",
+          "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+          "author": ""
+        },
+        {
+          "id": "d44af9420e33f63f",
           "title": "Belgium confirms raids on houses linked to DR Congo president",
           "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T16:49:17.000Z",
           "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-          "author": ""
-        },
-        {
-          "id": "f8eeacc7e09db2dd",
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:21:45.000Z",
-          "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-          "author": ""
-        },
-        {
-          "id": "b66b031001c7f155",
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T12:51:18.000Z",
-          "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
           "author": ""
         },
         {
@@ -91,6 +75,14 @@
           "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T11:32:52.000Z",
           "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+          "author": ""
+        },
+        {
+          "id": "b66b031001c7f155",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T12:51:18.000Z",
+          "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
           "author": ""
         },
         {
@@ -107,6 +99,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T11:29:12.000Z",
           "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+          "author": ""
+        },
+        {
+          "id": "f8eeacc7e09db2dd",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:21:45.000Z",
+          "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
           "author": ""
         },
         {
@@ -182,6 +182,14 @@
           "author": ""
         },
         {
+          "id": "677e128aa97d62df",
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T08:47:52.000Z",
+          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+          "author": ""
+        },
+        {
           "id": "6e3d5629e42ab251",
           "title": "How India became the world's 'protest capital'",
           "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
@@ -195,14 +203,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T00:03:13.000Z",
           "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-          "author": ""
-        },
-        {
-          "id": "88e6f834ab96318e",
-          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T19:02:42.000Z",
-          "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
           "author": ""
         },
         {
@@ -223,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:12:53.143Z",
+      "fetched": "2026-12-15T22:04:05.256Z",
       "count": 30,
       "items": [
         {
@@ -284,10 +284,10 @@
         },
         {
           "id": "f2dccf0b8e2f7204",
-          "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
           "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
           "published": "2026-12-15T13:52:00.000Z",
-          "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. The acting leader had promised the pardons two weeks ago, and announc…",
+          "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two weeks ago, and announced…",
           "author": "Tiago Rogero South America correspondent"
         },
         {
@@ -347,6 +347,14 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "ef9a1da9258c2d9f",
+          "title": "Australia’s most complained about commercials revealed",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
+          "published": "2026-12-15T21:44:15.000Z",
+          "summary": "Lyka’s ad for dog food depicting a messy poo pick-up garnered the most individual complaints Australians do not want to see dog poo at dinner or laugh with a telco, according to newly-revealed viewer feedback. Commercials regulator Ad Standards received nearly 6,000 complaints th…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "ac155008ab615f4b",
           "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
           "url": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
@@ -359,7 +367,7 @@
           "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
           "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
           "published": "2026-12-15T14:00:03.000Z",
-          "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email, free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a re…",
+          "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email, free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll findi…",
           "author": "Josh Butler"
         },
         {
@@ -379,12 +387,20 @@
           "author": "Achol Arok"
         },
         {
-          "id": "ba882baf1abe4816",
-          "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
-          "published": "2026-12-15T09:21:28.000Z",
-          "summary": "New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already Full Victorian election results: votes tracker and seat counts Get our daily political email, free app or daily news podcast The Greens said they…",
-          "author": "Benita Kolovos and Cait Kelly"
+          "id": "7fbac1e3ac9a2731",
+          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+          "published": "2026-12-15T21:00:08.000Z",
+          "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasio…",
+          "author": "Andrew Roth Global affairs correspondent, Ben Doherty and Jessica Elgot in Miami"
+        },
+        {
+          "id": "7369daf13b34fe07",
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "published": "2026-12-15T20:31:46.000Z",
+          "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government conti…",
+          "author": "Jennifer Rankin in Brussels and Emma Graham-Harrison in Jerusalem"
         },
         {
           "id": "46a04042ccc34c1c",
@@ -399,16 +415,8 @@
           "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
           "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
           "published": "2026-12-15T17:42:51.000Z",
-          "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine UK politics live – latest updates Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russ…",
+          "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for …",
           "author": "Jessica Elgotin Miami and Emine Sinmaz"
-        },
-        {
-          "id": "7369daf13b34fe07",
-          "title": "New Israeli foreign minister promises to crack down on militant Israeli extremists",
-          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-          "published": "2026-12-15T17:13:39.000Z",
-          "summary": "Yair Lapid hopes to rebuild relations with EU even as new government continues to back settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new…",
-          "author": "Jennifer Rankin in Brussels and Emma Graham-Harrison in Jerusalem"
         },
         {
           "id": "f922f4bbd3629c6e",
@@ -417,14 +425,6 @@
           "published": "2026-12-15T16:13:42.000Z",
           "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’…",
           "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
-        },
-        {
-          "id": "137f981a19a593fd",
-          "title": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
-          "url": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-          "published": "2026-12-15T15:31:32.000Z",
-          "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions. Ask a question: log in or sign up here Mikeyboy asks: There seems to be split happening between the East and West of Germany now with the East having…",
-          "author": "Guardian Staff"
         },
         {
           "id": "0fe4f9d4e593e8b3",
@@ -476,15 +476,15 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:12:53.428Z",
+      "fetched": "2026-12-15T22:04:05.638Z",
       "count": 30,
       "items": [
         {
           "id": "d81ecabe37cedf80",
-          "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
+          "title": "G20 Live Updates: Trump to Answer Questions After Summit Ends",
           "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "published": "2026-12-15T18:58:20.000Z",
-          "summary": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+          "published": "2026-12-15T22:01:01.000Z",
+          "summary": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.",
           "author": "The New York Times"
         },
         {
@@ -507,7 +507,7 @@
           "id": "eba9386a472b6bc6",
           "title": "Russia and Ukraine Swap Record Number of POWs",
           "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-          "published": "2026-12-15T18:27:02.000Z",
+          "published": "2026-12-15T21:50:06.000Z",
           "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
           "author": "Siobhán O’Grady"
         },
@@ -523,7 +523,7 @@
           "id": "c6b5430bcc6740dc",
           "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
           "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
-          "published": "2026-12-15T17:39:51.000Z",
+          "published": "2026-12-15T21:15:38.000Z",
           "summary": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
           "author": "Maria Varenikova, Siobhán O’Grady and Andrew E. Kramer"
         },
@@ -555,7 +555,7 @@
           "id": "f5b2b849e5db777f",
           "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
           "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
-          "published": "2026-12-15T09:09:21.000Z",
+          "published": "2026-12-15T21:01:20.000Z",
           "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
           "author": "Jin Yu Young"
         },
@@ -592,10 +592,26 @@
           "author": "Jeanna Smialek and Koba Ryckewaert"
         },
         {
+          "id": "053600e545e380a9",
+          "title": "Why Modern Wars Last So Long",
+          "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+          "published": "2026-12-15T20:34:19.000Z",
+          "summary": "Armed conflicts around the world aren’t just multiplying. They’re also lasting longer.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "4dd3f3472e3b7d4e",
+          "title": "When Disaster Aid Suddenly Stops",
+          "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+          "published": "2026-12-15T21:45:47.000Z",
+          "summary": "The Trump administration has halted assistance to Minnesota, and more news.",
+          "author": "Claire Brown"
+        },
+        {
           "id": "87000f74c76ed6f1",
           "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
           "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
-          "published": "2026-12-15T18:21:06.000Z",
+          "published": "2026-12-15T19:56:31.000Z",
           "summary": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
           "author": "Edward Wong"
         },
@@ -702,22 +718,6 @@
           "published": "2026-12-14T11:54:02.000Z",
           "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
           "author": "Remy Tumin"
-        },
-        {
-          "id": "177b45f9914675c0",
-          "title": "Xi Warns Europe Not to Try to Cut China Out",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-          "published": "2026-12-14T12:40:46.000Z",
-          "summary": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
-          "author": "David Pierson"
-        },
-        {
-          "id": "e54b22db8b71d8f9",
-          "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
-          "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
-          "published": "2026-12-14T00:39:37.000Z",
-          "summary": "The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.",
-          "author": "Alan Cowell"
         }
       ]
     },
@@ -729,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:12:53.760Z",
+      "fetched": "2026-12-15T22:04:06.004Z",
       "count": 30,
       "items": [
         {
@@ -982,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:12:54.382Z",
+      "fetched": "2026-12-15T22:04:06.457Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:12:57.589Z",
+      "fetched": "2026-12-15T22:04:10.030Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:12:59.455Z",
+      "fetched": "2026-12-15T22:04:11.400Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:13:00.655Z",
+      "fetched": "2026-12-15T22:04:11.778Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:13:02.704Z",
+      "fetched": "2026-12-15T22:04:13.836Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T19:13:03.024Z",
+      "fetched": "2026-12-15T22:04:14.189Z",
       "count": 10,
       "items": [
         {
