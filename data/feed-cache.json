@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T16:31:18.552Z",
+  "generated": "2026-12-15T19:13:03.273Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:01.806Z",
-      "count": 24,
+      "fetched": "2026-12-15T19:12:52.844Z",
+      "count": 25,
       "items": [
         {
           "id": "65e1a5a0f6ec35e8",
@@ -33,32 +33,16 @@
           "id": "849c312522310707",
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T15:28:02.000Z",
+          "published": "2026-12-15T17:38:11.000Z",
           "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
           "author": ""
         },
         {
-          "id": "7bcb09ad86259240",
-          "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-          "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T07:53:41.000Z",
-          "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-          "author": ""
-        },
-        {
-          "id": "983fd375816ae8cd",
-          "title": "Tesla's self-driving system approved for whole of EU",
-          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T14:06:38.000Z",
-          "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-          "author": ""
-        },
-        {
-          "id": "736f0304324b8047",
-          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:32:52.000Z",
-          "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+          "id": "47f7d155376d00a2",
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T18:22:58.000Z",
+          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
           "author": ""
         },
         {
@@ -67,6 +51,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T11:00:17.000Z",
           "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+          "author": ""
+        },
+        {
+          "id": "cde2a1b2ad344116",
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T17:02:38.000Z",
+          "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+          "author": ""
+        },
+        {
+          "id": "640e0f49289ab662",
+          "title": "Belgium confirms raids on houses linked to DR Congo president",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T16:49:17.000Z",
+          "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
           "author": ""
         },
         {
@@ -86,11 +86,19 @@
           "author": ""
         },
         {
-          "id": "c40624f5d9dfab75",
-          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T04:14:31.000Z",
-          "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+          "id": "c4c94288e8faad80",
+          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:32:52.000Z",
+          "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+          "author": ""
+        },
+        {
+          "id": "4558e94e5ab8a54b",
+          "title": "UN decries Haiti raids that killed nearly 300 people",
+          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T17:32:27.000Z",
+          "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
           "author": ""
         },
         {
@@ -126,11 +134,19 @@
           "author": ""
         },
         {
-          "id": "1eaced2479608ee3",
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T15:06:25.000Z",
-          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+          "id": "0bf4d7bb635dd27d",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T17:42:03.000Z",
+          "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+          "author": ""
+        },
+        {
+          "id": "407d3e6f80cf9a21",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T04:14:31.000Z",
+          "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
           "author": ""
         },
         {
@@ -142,27 +158,19 @@
           "author": ""
         },
         {
+          "id": "0ac7e7e907c6681d",
+          "title": "'Some of them I do not like': Trump on G20 leaders",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T07:42:28.000Z",
+          "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+          "author": ""
+        },
+        {
           "id": "e6173e6807c6139b",
           "title": "Diplomacy and Trump branding collide at G20 summit",
           "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T21:38:18.000Z",
           "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-          "author": ""
-        },
-        {
-          "id": "0ac7e7e907c6681d",
-          "title": "'Some of them I do not like': Trump on G20 leaders",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T07:42:28.000Z",
-          "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-          "author": ""
-        },
-        {
-          "id": "0d28bd0832bba98a",
-          "title": "Satellite images reveal scale of Serbia blast damage",
-          "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T18:07:22.000Z",
-          "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
           "author": ""
         },
         {
@@ -215,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:02.145Z",
+      "fetched": "2026-12-15T19:12:53.143Z",
       "count": 30,
       "items": [
         {
@@ -259,6 +267,14 @@
           "author": "Jennifer Rankin in Brussels"
         },
         {
+          "id": "690783908d41d493",
+          "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+          "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+          "published": "2026-12-15T17:31:49.000Z",
+          "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.…",
+          "author": "Oliver Milman"
+        },
+        {
           "id": "f498bd498003fe5a",
           "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
           "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
@@ -289,14 +305,6 @@
           "published": "2026-12-14T14:34:54.000Z",
           "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espri…",
           "author": "Agence France-Presse"
-        },
-        {
-          "id": "46c72c576bf5adc5",
-          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "published": "2026-12-14T01:24:02.000Z",
-          "summary": "Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88. Martin, who was a member of the…",
-          "author": "Priya Bharadia"
         },
         {
           "id": "c539621490e4f41c",
@@ -379,6 +387,30 @@
           "author": "Benita Kolovos and Cait Kelly"
         },
         {
+          "id": "46a04042ccc34c1c",
+          "title": "Europe takes €260m step towards becoming independent space power",
+          "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+          "published": "2026-12-15T18:24:28.000Z",
+          "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to be…",
+          "author": "Angela Giuffrida in Rome and Lisa O’Carroll"
+        },
+        {
+          "id": "ed6d7d5c1d64a0ef",
+          "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+          "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+          "published": "2026-12-15T17:42:51.000Z",
+          "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine UK politics live – latest updates Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russ…",
+          "author": "Jessica Elgotin Miami and Emine Sinmaz"
+        },
+        {
+          "id": "7369daf13b34fe07",
+          "title": "New Israeli foreign minister promises to crack down on militant Israeli extremists",
+          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "published": "2026-12-15T17:13:39.000Z",
+          "summary": "Yair Lapid hopes to rebuild relations with EU even as new government continues to back settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new…",
+          "author": "Jennifer Rankin in Brussels and Emma Graham-Harrison in Jerusalem"
+        },
+        {
           "id": "f922f4bbd3629c6e",
           "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
@@ -393,30 +425,6 @@
           "published": "2026-12-15T15:31:32.000Z",
           "summary": "Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions. Ask a question: log in or sign up here Mikeyboy asks: There seems to be split happening between the East and West of Germany now with the East having…",
           "author": "Guardian Staff"
-        },
-        {
-          "id": "85246b1c4a43c489",
-          "title": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
-          "url": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
-          "published": "2026-12-15T14:46:27.000Z",
-          "summary": "Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament Europe live – latest updates Germany’s first far-right state leader since the second world war has said his new administration will immediately set up a…",
-          "author": "Jon Henley Europe correspondent"
-        },
-        {
-          "id": "8724372e03c90c07",
-          "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
-          "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
-          "published": "2026-12-15T14:31:26.000Z",
-          "summary": "The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a cyber-attack on the UK energy sector in June, and to be at the f…",
-          "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "00b003a5303929fc",
-          "title": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
-          "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
-          "published": "2026-12-15T13:55:35.000Z",
-          "summary": "Largest exchange since Russia’s full-scale invasion is expected, the only concrete outcome so far from talks Russia and Ukraine have begun what is expected to be the largest prisoner exchange since the start of Moscow’s full-scale invasion, allowing more than 3,400 prisoners to r…",
-          "author": "Pjotr Sauer"
         },
         {
           "id": "0fe4f9d4e593e8b3",
@@ -468,22 +476,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:02.474Z",
+      "fetched": "2026-12-15T19:12:53.428Z",
       "count": 30,
       "items": [
         {
           "id": "d81ecabe37cedf80",
-          "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+          "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
           "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "published": "2026-12-15T15:44:30.000Z",
-          "summary": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+          "published": "2026-12-15T18:58:20.000Z",
+          "summary": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
           "author": "The New York Times"
         },
         {
           "id": "8c0a22b64b51b1b1",
           "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
           "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-          "published": "2026-12-15T15:09:41.000Z",
+          "published": "2026-12-15T16:29:07.000Z",
           "summary": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
           "author": "Ed Augustin"
         },
@@ -494,6 +502,38 @@
           "published": "2026-12-15T10:02:23.000Z",
           "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
           "author": "David M. Halbfinger, Johnatan Reiss and Natan Odenheimer"
+        },
+        {
+          "id": "eba9386a472b6bc6",
+          "title": "Russia and Ukraine Swap Record Number of POWs",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "published": "2026-12-15T18:27:02.000Z",
+          "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+          "author": "Siobhán O’Grady"
+        },
+        {
+          "id": "459c63c9ec3edd87",
+          "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+          "published": "2026-12-15T18:50:11.000Z",
+          "summary": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
+          "author": "Michael D. Shear"
+        },
+        {
+          "id": "c6b5430bcc6740dc",
+          "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+          "published": "2026-12-15T17:39:51.000Z",
+          "summary": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+          "author": "Maria Varenikova, Siobhán O’Grady and Andrew E. Kramer"
+        },
+        {
+          "id": "4b050364a7e82ddf",
+          "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+          "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+          "published": "2026-12-15T18:26:50.000Z",
+          "summary": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
+          "author": "Megha Rajagopalan"
         },
         {
           "id": "bff01bcdce492fe1",
@@ -552,36 +592,12 @@
           "author": "Jeanna Smialek and Koba Ryckewaert"
         },
         {
-          "id": "af434ad0d4c7f424",
-          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-          "published": "2026-12-14T19:07:41.000Z",
-          "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-          "author": "David M. Halbfinger"
-        },
-        {
-          "id": "177b45f9914675c0",
-          "title": "Xi Warns Europe Not to Try to Cut China Out",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-          "published": "2026-12-14T12:40:46.000Z",
-          "summary": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
-          "author": "David Pierson"
-        },
-        {
-          "id": "bd80e022b5b9cb45",
-          "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-          "published": "2026-12-14T10:24:59.000Z",
-          "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "2a891d33e9402ab9",
-          "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-          "published": "2026-12-14T12:05:59.000Z",
-          "summary": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
-          "author": "Jeffrey Gettleman, Lynsey Chutel and Amelia Nierenberg"
+          "id": "87000f74c76ed6f1",
+          "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+          "published": "2026-12-15T18:21:06.000Z",
+          "summary": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+          "author": "Edward Wong"
         },
         {
           "id": "8d2e16a3541901d6",
@@ -595,7 +611,7 @@
           "id": "786109631fbb6e1e",
           "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
           "url": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
-          "published": "2026-12-15T10:09:56.000Z",
+          "published": "2026-12-15T16:29:05.000Z",
           "summary": "Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.",
           "author": "Jack Nicas, Alex Pena, Ben Laffin, Ed Augustin, Diana Karla Hernández and Dariel Pradas"
         },
@@ -603,7 +619,7 @@
           "id": "5086de7b04db8b8f",
           "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
-          "published": "2026-12-15T03:00:19.000Z",
+          "published": "2026-12-15T17:32:10.000Z",
           "summary": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
           "author": "Azam Ahmed and Meridith Kohut"
         },
@@ -619,7 +635,7 @@
           "id": "2cdef4f137427c77",
           "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
           "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-          "published": "2026-12-14T23:23:23.000Z",
+          "published": "2026-12-14T23:23:24.000Z",
           "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
           "author": "Seth Kugel and Lis Moriconi"
         },
@@ -648,6 +664,22 @@
           "author": "Claire Moses"
         },
         {
+          "id": "af434ad0d4c7f424",
+          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+          "published": "2026-12-14T19:07:41.000Z",
+          "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "bd80e022b5b9cb45",
+          "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+          "published": "2026-12-14T10:24:59.000Z",
+          "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+          "author": "Aaron Boxerman"
+        },
+        {
           "id": "44502fc1beb8f90f",
           "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
           "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
@@ -672,44 +704,20 @@
           "author": "Remy Tumin"
         },
         {
+          "id": "177b45f9914675c0",
+          "title": "Xi Warns Europe Not to Try to Cut China Out",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+          "published": "2026-12-14T12:40:46.000Z",
+          "summary": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
+          "author": "David Pierson"
+        },
+        {
           "id": "e54b22db8b71d8f9",
           "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
           "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
           "published": "2026-12-14T00:39:37.000Z",
           "summary": "The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.",
           "author": "Alan Cowell"
-        },
-        {
-          "id": "d89e93dd9aca061d",
-          "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-          "published": "2026-12-14T18:46:08.000Z",
-          "summary": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
-          "author": "Adam Goldman and Michael Schwirtz"
-        },
-        {
-          "id": "dd236fff3525c1be",
-          "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-          "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-          "published": "2026-12-14T15:25:22.000Z",
-          "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-          "author": "Keith Bradsher"
-        },
-        {
-          "id": "09977281a1e1756d",
-          "title": "A Chance for a U.S.-Israel Reset",
-          "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
-          "published": "2026-12-14T05:37:57.000Z",
-          "summary": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
-          "author": "Katrin Bennhold"
-        },
-        {
-          "id": "b0fe403a1811ec4e",
-          "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
-          "published": "2026-12-14T08:35:40.000Z",
-          "summary": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
-          "author": "Alisa Dogramadzieva and Andrew Higgins"
         }
       ]
     },
@@ -719,11 +727,51 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-15T13:25:44.279Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-15T19:12:53.760Z",
       "count": 30,
       "items": [
+        {
+          "id": "74cecb4c556330ba",
+          "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+          "url": "https://www.nature.com/articles/d41586-026-04088-7",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy",
+          "author": "Vincent Straub"
+        },
+        {
+          "id": "aac3dee4c049f0e0",
+          "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+          "url": "https://www.nature.com/articles/d41586-026-04086-9",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?",
+          "author": "Anthony Ruesta-Maijala"
+        },
+        {
+          "id": "cd03adcd0cf723ab",
+          "title": "Pay reviewers for quality, not just speed",
+          "url": "https://www.nature.com/articles/d41586-026-04089-6",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6 Pay reviewers for quality, not just speed",
+          "author": "Jiangwei Zhu"
+        },
+        {
+          "id": "477d5760c356c0c2",
+          "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
+          "url": "https://www.nature.com/articles/d41586-026-03728-2",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2 Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.",
+          "author": ""
+        },
+        {
+          "id": "7400787d6b20720a",
+          "title": "AI data centres must account for seasonal water stress",
+          "url": "https://www.nature.com/articles/d41586-026-04087-8",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8 AI data centres must account for seasonal water stress",
+          "author": "Ran Xu"
+        },
         {
           "id": "a676b085ac7d131c",
           "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
@@ -731,6 +779,46 @@
           "published": "2026-12-15T00:00:00.000Z",
           "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
           "author": "Kan Yang"
+        },
+        {
+          "id": "b5e7e7f77847ffe9",
+          "title": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+          "url": "https://www.nature.com/articles/s41586-026-11514-3",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3 Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
+          "author": "Xuemei Yang"
+        },
+        {
+          "id": "07f78cdf01780187",
+          "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
+          "url": "https://www.nature.com/articles/d41586-026-04069-w",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.",
+          "author": "Elizabeth Gibney"
+        },
+        {
+          "id": "502fba792a6aedc6",
+          "title": "How I’m using AI to help biologists reinvent discovery",
+          "url": "https://www.nature.com/articles/d41586-026-04040-9",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9 A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.",
+          "author": "Mihaela van der Schaar"
+        },
+        {
+          "id": "228df6f470efe946",
+          "title": "CRISPR was meant to transform medicine. What’s holding it back?",
+          "url": "https://www.nature.com/articles/d41586-026-04036-5",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.",
+          "author": "Liam Drew"
+        },
+        {
+          "id": "71b0cf1a0d200a7d",
+          "title": "Is biology AI’s biggest challenge?",
+          "url": "https://www.nature.com/articles/d41586-026-03979-z",
+          "published": "2026-12-15T00:00:00.000Z",
+          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.",
+          "author": ""
         },
         {
           "id": "b0cf6d014a3d9c08",
@@ -787,6 +875,14 @@
           "published": "2026-12-14T00:00:00.000Z",
           "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.",
           "author": "Dolly Jørgensen"
+        },
+        {
+          "id": "8d3a6d5928c10d74",
+          "title": "Daily briefing: What we learnt at the biggest AI conference in the world",
+          "url": "https://www.nature.com/articles/d41586-026-04108-6",
+          "published": "2026-12-14T00:00:00.000Z",
+          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04108-6 Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.",
+          "author": "Elizabeth Gibney"
         },
         {
           "id": "d6ac7d93142b3df0",
@@ -853,6 +949,14 @@
           "author": "Max Kozlov"
         },
         {
+          "id": "a20e194f1755e37d",
+          "title": "Daily briefing: How immortal jellyfish wind back the clock",
+          "url": "https://www.nature.com/articles/d41586-026-04081-0",
+          "published": "2026-12-11T00:00:00.000Z",
+          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04081-0 Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals. Plus, how tumour mutations can lead to cardiovascular symptoms and early evidence of elephant butchery.",
+          "author": "Flora Graham"
+        },
+        {
           "id": "4118a8690e577e34",
           "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
           "url": "https://www.nature.com/articles/d41586-026-03914-2",
@@ -867,102 +971,6 @@
           "published": "2026-12-11T00:00:00.000Z",
           "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check.",
           "author": "June Emerson Gray"
-        },
-        {
-          "id": "957c7492e89b245e",
-          "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-          "url": "https://www.nature.com/articles/d41586-026-04061-4",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
-          "author": "Nisha Gaind"
-        },
-        {
-          "id": "f97fa59af8942650",
-          "title": "Tracking microplastics in wild ecosystems",
-          "url": "https://www.nature.com/articles/d41586-026-03691-y",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03691-y Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.",
-          "author": "Tamara S. Galloway"
-        },
-        {
-          "id": "3d3074b198cfadb9",
-          "title": "The maggot makes the Malbec",
-          "url": "https://www.nature.com/articles/d41586-026-03991-3",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
-          "author": ""
-        },
-        {
-          "id": "049a1ae58b016bbc",
-          "title": "How to spot a sham scientific society — and protect your reputation",
-          "url": "https://www.nature.com/articles/d41586-026-03758-w",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
-          "author": "Max Kozlov"
-        },
-        {
-          "id": "1e196e5e4e200538",
-          "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-          "url": "https://www.nature.com/articles/d41586-026-04034-7",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7 Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
-          "author": "Jia Li"
-        },
-        {
-          "id": "3cc1d932095f9319",
-          "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
-          "url": "https://www.nature.com/articles/d41586-026-04041-8",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8 A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
-          "author": "Gemma Conroy"
-        },
-        {
-          "id": "48c731c0a9a1ddeb",
-          "title": "What’s a Nobel prize really worth?",
-          "url": "https://www.nature.com/articles/d41586-026-03850-1",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
-          "author": "Elliot Yates"
-        },
-        {
-          "id": "013584ea36be6062",
-          "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
-          "url": "https://www.nature.com/articles/d41586-026-03855-w",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
-          "author": "Mary Abraham"
-        },
-        {
-          "id": "14508bf942b6c431",
-          "title": "AI researchers’ big fear: being responsible for a technology they do not control",
-          "url": "https://www.nature.com/articles/d41586-026-04063-2",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2 At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
-          "author": "Elizabeth Gibney"
-        },
-        {
-          "id": "8514d41f42fa96a6",
-          "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
-          "url": "https://www.nature.com/articles/s41586-026-11471-x",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
-          "author": "Stephane Ferretti"
-        },
-        {
-          "id": "12714b4397a85e26",
-          "title": "Brains co-opted by cancer can unleash damage across the body",
-          "url": "https://www.nature.com/articles/d41586-026-04009-8",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.",
-          "author": "Elie Dolgin"
-        },
-        {
-          "id": "8ee6fb8c60abb91c",
-          "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
-          "url": "https://www.nature.com/articles/d41586-026-04030-x",
-          "published": "2026-12-10T00:00:00.000Z",
-          "summary": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04030-x Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
-          "author": "Ewen Callaway"
         }
       ]
     },
@@ -974,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:03.911Z",
+      "fetched": "2026-12-15T19:12:54.382Z",
       "count": 15,
       "items": [
         {
@@ -1107,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:13.195Z",
+      "fetched": "2026-12-15T19:12:57.589Z",
       "count": 10,
       "items": [
         {
@@ -1200,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:14.093Z",
+      "fetched": "2026-12-15T19:12:59.455Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:14.657Z",
+      "fetched": "2026-12-15T19:13:00.655Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:17.689Z",
+      "fetched": "2026-12-15T19:13:02.704Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T16:31:18.301Z",
+      "fetched": "2026-12-15T19:13:03.024Z",
       "count": 10,
       "items": [
         {
