@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T04:30:36.110Z",
+  "generated": "2026-12-15T07:41:50.064Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:21.379Z",
+      "fetched": "2026-12-15T07:41:35.719Z",
       "count": 30,
       "items": [
         {
@@ -38,6 +38,14 @@
           "author": ""
         },
         {
+          "id": "a46a49a1e2264b30",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T23:27:58.000Z",
+          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+          "author": ""
+        },
+        {
           "id": "af83b7f53ffe70c5",
           "title": "Guterres laments deepening conflict and division in farewell to United Nations",
           "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
@@ -46,11 +54,11 @@
           "author": ""
         },
         {
-          "id": "1f518d9067415ddb",
-          "title": "First major redesign of euro banknotes revealed",
-          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T02:21:05.000Z",
-          "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+          "id": "f058697ca4721521",
+          "title": "Judge throws out classified leak case against former FBI boss James Comey",
+          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T02:06:56.000Z",
+          "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
           "author": ""
         },
         {
@@ -62,11 +70,11 @@
           "author": ""
         },
         {
-          "id": "a46a49a1e2264b30",
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T23:27:58.000Z",
-          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+          "id": "37ac85aa0944d6c6",
+          "title": "First major redesign of euro banknotes revealed",
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T02:21:05.000Z",
+          "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
           "author": ""
         },
         {
@@ -244,14 +252,6 @@
           "published": "2026-12-15T00:03:13.000Z",
           "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
           "author": ""
-        },
-        {
-          "id": "88e6f834ab96318e",
-          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-13T19:02:42.000Z",
-          "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-          "author": ""
         }
       ]
     },
@@ -263,9 +263,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:21.754Z",
+      "fetched": "2026-12-15T07:41:36.091Z",
       "count": 30,
       "items": [
+        {
+          "id": "ca7a0bbfb941145a",
+          "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+          "published": "2026-12-15T05:00:12.000Z",
+          "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them int…",
+          "author": "Stefanie Glinski"
+        },
         {
           "id": "dd7cf473816cbc65",
           "title": "Morocco appoints first ambassador to Israel to deepen ties",
@@ -297,14 +305,6 @@
           "published": "2026-12-14T05:00:27.000Z",
           "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy…",
           "author": "Jennifer Rankin in Brussels"
-        },
-        {
-          "id": "05a33cfaa16b51aa",
-          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-          "published": "2026-12-11T11:48:18.000Z",
-          "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on F…",
-          "author": "Carlos Mureithi in Nairobi"
         },
         {
           "id": "b65f58f85b976b5a",
@@ -387,6 +387,38 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "aa7a03c06f343359",
+          "title": "Tafe and Legal Aid in NSW latest victims of cyber-attacks as hacking crisis continues",
+          "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+          "published": "2026-12-15T06:50:02.000Z",
+          "summary": "Police investigating latest hacks as widespread produce gaps affect Woolworths supermarket shelves with Christmas approaching Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email, free app or daily news podc…",
+          "author": "Jonathan Barrett, Nick Visser and Penry Buckley"
+        },
+        {
+          "id": "83f135e14cef2728",
+          "title": "Victoria police ‘not equipped’ to act against CFMEU, Big Build inquiry hears, as Mick Gatto returns",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/cfmeu-big-build-royal-commission-victoria-police-mick-gatto-tshirt-ntwnfb",
+          "published": "2026-12-15T06:34:15.000Z",
+          "summary": "‘Gone are the days where police are brought in as strike-breakers,’ assistant police commissioner Mark Galliott tells royal commission Get our breaking news email, free app or daily news podcast Police have limited powers to prevent unions using concocted health and safety concer…",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "fd14892f1ff104c7",
+          "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+          "published": "2026-12-15T06:08:23.000Z",
+          "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email, free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years …",
+          "author": "Jordyn Beazley and Penry Buckley"
+        },
+        {
+          "id": "a8c6dc82685177c7",
+          "title": "Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb",
+          "published": "2026-12-15T05:28:47.000Z",
+          "summary": "The 85-year-old’s barrister argued a message from Jones was taken out of context, and that he was replying to a sexually suggestive text Listen to the podcast Alan Jones on Trial Get our breaking news email, free app or daily news podcast Texts about genitals sent by Alan Jones w…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "d6d864e5bcafb536",
           "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
           "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
@@ -395,36 +427,20 @@
           "author": "Nick Visser"
         },
         {
-          "id": "782dea43348e34b9",
-          "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
-          "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-          "published": "2026-12-15T02:33:11.000Z",
-          "summary": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler an…",
-          "author": "Josh Taylor, Josh Butler and Guardian moderators"
+          "id": "cdf84c2ddb0fe18c",
+          "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
+          "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
+          "published": "2026-12-15T06:00:15.000Z",
+          "summary": "Employees write letter after Guardian reported that ex-boss was being investigated over relationship with female colleague The trade body for the $1bn (£780m) global aviation industry has been urged to launch a wide-ranging investigation into alleged governance issues including b…",
+          "author": "Rob Davies"
         },
         {
-          "id": "fd14892f1ff104c7",
-          "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
-          "published": "2026-12-15T02:23:52.000Z",
-          "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email, free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years …",
-          "author": "Jordyn Beazley and Penry Buckley"
-        },
-        {
-          "id": "8065ba055179ad65",
-          "title": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
-          "published": "2026-12-15T02:05:24.000Z",
-          "summary": "The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email, free app or daily news podcast The airline responsible for transporting immigration detainees to Naoero – previously known as Nauru – poses a serious safety ri…",
-          "author": "Sarah Basford Canales"
-        },
-        {
-          "id": "ddf6e39586ab376a",
-          "title": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
-          "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
-          "published": "2026-12-15T01:15:09.000Z",
-          "summary": "BookTok star and former rugby league player says he hopes to bring his debut fantasy novel to ‘every single person’, after being criticised for inaccessible pricing Get our weekend culture and lifestyle email Former rugby league footballer turned BookTok star Luke Bateman has pos…",
-          "author": "Sian Cain"
+          "id": "03a34665314df439",
+          "title": "Saxony-Anhalt’s far-right government moves to exit German public broadcaster",
+          "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
+          "published": "2026-12-15T06:00:14.000Z",
+          "summary": "AfD hopes withdrawal from ‘woke, manipulative’ regional MDR could be repeated across Germany The new far-right leaders of Saxony-Anhalt hope to start the process of withdrawing the east German state from the regional public broadcaster this week in a move the nationalist Alternat…",
+          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "8c0bf736978250b3",
@@ -451,20 +467,12 @@
           "author": "Philip Oltermann European culture editor"
         },
         {
-          "id": "3beb99ffe74ecfe7",
-          "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
-          "published": "2026-12-14T15:35:35.000Z",
-          "summary": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in t…",
-          "author": "Aisha Down and Robert Booth"
-        },
-        {
-          "id": "e42d4178f3282e31",
-          "title": "EU split over Russian tourism ban – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates",
-          "published": "2026-12-14T15:33:29.000Z",
-          "summary": "Italian foreign minister Antonio Tajani says he opposes a total ban despite pressure for move from Denmark and Finland Our special live blog covering the G20 summit in Miami is now live, so you can follow for the latest updates here: I am now catching up with doorstep comments fr…",
-          "author": "Jakub Krupa"
+          "id": "64f03aa50c5ab7ed",
+          "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+          "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+          "published": "2026-12-15T06:00:12.000Z",
+          "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perc…",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "05487dfcad869161",
@@ -497,14 +505,6 @@
           "published": "2026-12-14T05:00:25.000Z",
           "summary": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed …",
           "author": "William Christou in Beirut"
-        },
-        {
-          "id": "c40d798a7101e9aa",
-          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-          "published": "2026-12-13T15:54:54.000Z",
-          "summary": "Police in Tel Aviv injured as group attack journalists and threaten Palestinian-Israeli politician Thousands of Israelis joined a violent, racist protest against their new government on Saturday night, shouting “death to Arabs” and threatening an elected Knesset member. They inju…",
-          "author": "Emma Graham-Harrison in Jerusalem and agencies"
         }
       ]
     },
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:22.130Z",
+      "fetched": "2026-12-15T07:41:36.500Z",
       "count": 30,
       "items": [
         {
           "id": "00c66ff5f55e4554",
-          "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+          "title": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
           "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-          "published": "2026-12-15T03:45:24.000Z",
+          "published": "2026-12-15T05:29:03.000Z",
           "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
           "author": "The New York Times"
         },
@@ -624,6 +624,14 @@
           "author": "Victoria Kim"
         },
         {
+          "id": "bff01bcdce492fe1",
+          "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+          "published": "2026-12-15T07:28:17.000Z",
+          "summary": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+          "author": "Jin Yu Young"
+        },
+        {
           "id": "5086de7b04db8b8f",
           "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
@@ -635,7 +643,7 @@
           "id": "c8a28a0901c27fb5",
           "title": "Egypt’s Journalists on Trial",
           "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
-          "published": "2026-12-14T20:43:27.000Z",
+          "published": "2026-12-15T05:56:39.000Z",
           "summary": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
           "author": "Katrin Bennhold"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-14T15:06:15.000Z",
           "summary": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
           "author": "Zeyi Yang"
-        },
-        {
-          "id": "a14aafc6d4d3abd9",
-          "title": "Me, Svalbard and the World’s Last Seeds",
-          "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-          "published": "2026-12-13T12:25:34.000Z",
-          "summary": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
-          "author": "Jeffrey Gettleman"
         }
       ]
     },
@@ -767,8 +767,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-15T04:30:22.433Z",
       "count": 30,
       "items": [
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:22.925Z",
+      "fetched": "2026-12-15T07:41:37.891Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:31.204Z",
+      "fetched": "2026-12-15T07:41:45.349Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:32.358Z",
+      "fetched": "2026-12-15T07:41:46.339Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:32.730Z",
+      "fetched": "2026-12-15T07:41:46.666Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:35.522Z",
+      "fetched": "2026-12-15T07:41:49.477Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T04:30:35.860Z",
+      "fetched": "2026-12-15T07:41:49.814Z",
       "count": 10,
       "items": [
         {
