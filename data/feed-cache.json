@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:38:17.455Z",
+  "generated": "2026-12-15T13:25:53.649Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:06.804Z",
-      "count": 24,
+      "fetched": "2026-12-15T13:25:43.074Z",
+      "count": 25,
       "items": [
         {
           "id": "65e1a5a0f6ec35e8",
@@ -30,14 +30,6 @@
           "author": ""
         },
         {
-          "id": "46e9cda393f20dd5",
-          "title": "US signs trade deals with Vietnam and India at G20",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T04:05:57.000Z",
-          "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-          "author": ""
-        },
-        {
           "id": "7bcb09ad86259240",
           "title": "Hope and anguish as Indian miners remain trapped since Sunday",
           "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
@@ -46,15 +38,55 @@
           "author": ""
         },
         {
-          "id": "a46a49a1e2264b30",
-          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T23:27:58.000Z",
-          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+          "id": "504f86495c0c4066",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:21:45.000Z",
+          "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
           "author": ""
         },
         {
-          "id": "74b6ffc582c82fe3",
+          "id": "2dc9fa039dd872d2",
+          "title": "Top court asks for Air India crash report to be submitted confidentially",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:29:12.000Z",
+          "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+          "author": ""
+        },
+        {
+          "id": "736f0304324b8047",
+          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:32:52.000Z",
+          "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+          "author": ""
+        },
+        {
+          "id": "1f0dc788c94349b5",
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:00:17.000Z",
+          "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+          "author": ""
+        },
+        {
+          "id": "3a668dfa0e759749",
+          "title": "US star Dionne Warwick, 86, announces retirement from performing",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:08:09.000Z",
+          "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+          "author": ""
+        },
+        {
+          "id": "a4684529432fbf36",
+          "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T12:17:43.000Z",
+          "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+          "author": ""
+        },
+        {
+          "id": "691581aad83cdf5d",
           "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
           "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T07:53:08.000Z",
@@ -62,11 +94,19 @@
           "author": ""
         },
         {
-          "id": "1f0dc788c94349b5",
-          "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T00:25:06.000Z",
-          "summary": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
+          "id": "a336eb4127a8ae1a",
+          "title": "South Africa's poet laureate Wally Serote dies aged 82",
+          "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:19:06.000Z",
+          "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+          "author": ""
+        },
+        {
+          "id": "1eaced2479608ee3",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T12:06:41.000Z",
+          "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
           "author": ""
         },
         {
@@ -86,14 +126,6 @@
           "author": ""
         },
         {
-          "id": "4d6795c9a9ded211",
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T16:03:02.000Z",
-          "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-          "author": ""
-        },
-        {
           "id": "37ac85aa0944d6c6",
           "title": "First major redesign of euro banknotes revealed",
           "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
@@ -102,27 +134,11 @@
           "author": ""
         },
         {
-          "id": "ebccbce97b367918",
-          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T17:55:28.000Z",
-          "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-          "author": ""
-        },
-        {
-          "id": "6aaffdf8fd2393d5",
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T16:23:19.000Z",
-          "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-          "author": ""
-        },
-        {
-          "id": "9e58e117d7fdb6ee",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T15:03:43.000Z",
-          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "id": "9734ffa59fdd3a33",
+          "title": "Massive search operation after mine explosion in West Bengal",
+          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:15:07.000Z",
+          "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
           "author": ""
         },
         {
@@ -135,7 +151,7 @@
         },
         {
           "id": "0ac7e7e907c6681d",
-          "title": "'Some of them I do not like', Trump on G20 leaders",
+          "title": "'Some of them I do not like': Trump on G20 leaders",
           "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T07:42:28.000Z",
           "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
@@ -155,14 +171,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T04:14:31.000Z",
           "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-          "author": ""
-        },
-        {
-          "id": "1cb9d917e6df97e7",
-          "title": "Thousands dress up as Santa for annual Mexico City race",
-          "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T19:31:20.000Z",
-          "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
           "author": ""
         },
         {
@@ -215,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:07.085Z",
+      "fetched": "2026-12-15T13:25:43.420Z",
       "count": 30,
       "items": [
         {
@@ -339,6 +347,14 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "909880c91ecb472c",
+          "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
+          "published": "2026-12-15T13:01:08.000Z",
+          "summary": "Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes Get our breaking news email, free app or daily news podcast Perth and Brisbane’s house price declines have overtaken Sydney’s as Austral…",
+          "author": "Luca Ittimani"
+        },
+        {
           "id": "80f2542e9db2016b",
           "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
           "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
@@ -371,20 +387,28 @@
           "author": "Australian Associated Press"
         },
         {
-          "id": "fd14892f1ff104c7",
-          "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
-          "published": "2026-12-15T06:08:23.000Z",
-          "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email, free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years …",
-          "author": "Jordyn Beazley and Penry Buckley"
+          "id": "f922f4bbd3629c6e",
+          "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
+          "published": "2026-12-15T13:06:14.000Z",
+          "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomor…",
+          "author": "Jakub Krupa"
         },
         {
-          "id": "f922f4bbd3629c6e",
-          "title": "AfD leader pledges funding cuts for ‘far-left’ NGOs as he outlines plans for Saxony-Anhalt – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-          "published": "2026-12-15T10:15:16.000Z",
-          "summary": "Ulrich Siegmund also says he will start withdrawing state from Germany’s public broadcaster Saxony-Anhalt’s far-right government moves to exit public broadcaster Siegmund then moves on to his plans to introduce “mandatory work requirement” for all asylum seekers, and he says he i…",
-          "author": "Jakub Krupa"
+          "id": "7369daf13b34fe07",
+          "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
+          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "published": "2026-12-15T12:59:25.000Z",
+          "summary": "Yair Lapid, seeking to rebuild relations with EU, says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister has said the failure to tackle violence by extremist settlers against innocent Palestinians in the West Bank “brings shame on us”, as he sou…",
+          "author": "Jennifer Rankin in Brussels"
+        },
+        {
+          "id": "177204f650579499",
+          "title": "Sicilian politician charters plane to fly northern Italy workers home for Christmas",
+          "url": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
+          "published": "2026-12-15T12:25:32.000Z",
+          "summary": "Ismaele La Vardera, leader of opposition party Controcorrente, takes action as fares soar A Sicilian politician has chartered an Airbus A320 to fly students and workers based in northern Italy home for Christmas free of charge, as soaring airfares put the journey beyond the reach…",
+          "author": "Lorenzo Tondo in Palermo"
         },
         {
           "id": "cdf84c2ddb0fe18c",
@@ -403,20 +427,12 @@
           "author": "Kate Connolly in Berlin"
         },
         {
-          "id": "8c0bf736978250b3",
-          "title": "UK prepares new war plan in event of Russian attack",
-          "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
-          "published": "2026-12-14T19:46:47.000Z",
-          "summary": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as …",
-          "author": "Dan Sabbagh, Jessica Elgot and Jillian Ambrose"
-        },
-        {
-          "id": "09008f4df6706338",
-          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
-          "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
-          "published": "2026-12-14T18:18:03.000Z",
-          "summary": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into …",
-          "author": "Jon Henley and Guy de Launey"
+          "id": "0fe4f9d4e593e8b3",
+          "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
+          "published": "2026-12-15T12:00:07.000Z",
+          "summary": "Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data An NHS doctor has said he has been “failed by the system” after UK government red tape left him unable to reunite with his wife, who is stuck in Gaza, where Israeli strikes c…",
+          "author": "Geneva Abdul"
         },
         {
           "id": "64f03aa50c5ab7ed",
@@ -449,14 +465,6 @@
           "published": "2026-12-14T14:00:53.000Z",
           "summary": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates…",
           "author": "Jessica Elgot in Miami"
-        },
-        {
-          "id": "96a27eb7ae81e791",
-          "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
-          "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
-          "published": "2026-12-14T12:26:24.000Z",
-          "summary": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsib…",
-          "author": "Patrick Wintour Diplomatic editor"
         }
       ]
     },
@@ -468,14 +476,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:07.463Z",
+      "fetched": "2026-12-15T13:25:43.820Z",
       "count": 30,
       "items": [
+        {
+          "id": "d81ecabe37cedf80",
+          "title": "G20 Live Updates: World Leaders to Focus on Energy Security and A.I.",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+          "published": "2026-12-15T13:20:15.000Z",
+          "summary": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with President Xi Jinping of China.",
+          "author": "The New York Times"
+        },
         {
           "id": "8c0a22b64b51b1b1",
           "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
           "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-          "published": "2026-12-15T10:01:44.000Z",
+          "published": "2026-12-15T12:39:36.000Z",
           "summary": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
           "author": "Ed Augustin"
         },
@@ -568,14 +584,6 @@
           "author": "Isabel Kershner"
         },
         {
-          "id": "372e7a0da1f035ae",
-          "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-          "published": "2026-12-13T20:46:43.000Z",
-          "summary": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
-          "author": "Andrew Higgins"
-        },
-        {
           "id": "8d2e16a3541901d6",
           "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
           "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
@@ -595,7 +603,7 @@
           "id": "f5b2b849e5db777f",
           "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
           "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
-          "published": "2026-12-15T09:09:20.000Z",
+          "published": "2026-12-15T09:09:21.000Z",
           "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
           "author": "Jin Yu Young"
         },
@@ -721,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:07.748Z",
+      "fetched": "2026-12-15T13:25:44.279Z",
       "count": 30,
       "items": [
         {
@@ -974,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:08.301Z",
+      "fetched": "2026-12-15T13:25:44.899Z",
       "count": 15,
       "items": [
         {
@@ -1107,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:12.548Z",
+      "fetched": "2026-12-15T13:25:48.456Z",
       "count": 10,
       "items": [
         {
@@ -1200,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:13.583Z",
+      "fetched": "2026-12-15T13:25:49.925Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:13.954Z",
+      "fetched": "2026-12-15T13:25:50.379Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:16.927Z",
+      "fetched": "2026-12-15T13:25:52.999Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T10:38:17.205Z",
+      "fetched": "2026-12-15T13:25:53.400Z",
       "count": 10,
       "items": [
         {
