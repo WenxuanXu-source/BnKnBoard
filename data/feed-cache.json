@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T01:21:10.823Z",
+  "generated": "2026-12-15T04:30:36.110Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,47 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:20:56.270Z",
-      "count": 27,
+      "fetched": "2026-12-15T04:30:21.379Z",
+      "count": 30,
       "items": [
         {
-          "id": "3996ed806ca91387",
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T00:57:29.000Z",
-          "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+          "id": "65e1a5a0f6ec35e8",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T04:15:13.000Z",
+          "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
           "author": ""
         },
         {
-          "id": "da76e9a63f972a63",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T15:03:43.000Z",
-          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "id": "46e9cda393f20dd5",
+          "title": "US signs trade deals with Vietnam and India at G20",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T04:05:57.000Z",
+          "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+          "author": ""
+        },
+        {
+          "id": "4c1f5312e979cd9d",
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T21:38:18.000Z",
+          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+          "author": ""
+        },
+        {
+          "id": "af83b7f53ffe70c5",
+          "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+          "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T02:18:29.000Z",
+          "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+          "author": ""
+        },
+        {
+          "id": "1f518d9067415ddb",
+          "title": "First major redesign of euro banknotes revealed",
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T02:21:05.000Z",
+          "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
           "author": ""
         },
         {
@@ -38,30 +62,6 @@
           "author": ""
         },
         {
-          "id": "c9c74417448e02ee",
-          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T17:55:28.000Z",
-          "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
-          "author": ""
-        },
-        {
-          "id": "141920ac2d1f9128",
-          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T16:23:19.000Z",
-          "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
-          "author": ""
-        },
-        {
-          "id": "27357cdf328ed2af",
-          "title": "Race to find survivors as dozens feared trapped in India coal mine",
-          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T06:57:45.000Z",
-          "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-          "author": ""
-        },
-        {
           "id": "a46a49a1e2264b30",
           "title": "Billionaire Warren Buffett leaves millions for longtime employees",
           "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
@@ -70,11 +70,43 @@
           "author": ""
         },
         {
+          "id": "ebccbce97b367918",
+          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T17:55:28.000Z",
+          "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+          "author": ""
+        },
+        {
+          "id": "6aaffdf8fd2393d5",
+          "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T16:23:19.000Z",
+          "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+          "author": ""
+        },
+        {
+          "id": "9e58e117d7fdb6ee",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T15:03:43.000Z",
+          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+          "author": ""
+        },
+        {
           "id": "30707f97be8c2c3f",
           "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
           "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-14T18:06:30.000Z",
           "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+          "author": ""
+        },
+        {
+          "id": "bb69159fa8df45fb",
+          "title": "Race to find survivors as dozens feared trapped in India coal mine",
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T06:57:45.000Z",
+          "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
           "author": ""
         },
         {
@@ -150,11 +182,11 @@
           "author": ""
         },
         {
-          "id": "e6173e6807c6139b",
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T21:38:18.000Z",
-          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+          "id": "407d3e6f80cf9a21",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T04:14:31.000Z",
+          "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
           "author": ""
         },
         {
@@ -220,14 +252,6 @@
           "published": "2026-12-13T19:02:42.000Z",
           "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
           "author": ""
-        },
-        {
-          "id": "7d0f478a66d691c7",
-          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T14:56:59.000Z",
-          "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-          "author": ""
         }
       ]
     },
@@ -239,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:20:56.570Z",
+      "fetched": "2026-12-15T04:30:21.754Z",
       "count": 30,
       "items": [
         {
@@ -363,44 +387,44 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "d6d864e5bcafb536",
+          "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
+          "published": "2026-12-15T04:00:10.000Z",
+          "summary": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, …",
+          "author": "Nick Visser"
+        },
+        {
           "id": "782dea43348e34b9",
-          "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
+          "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
           "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-          "published": "2026-12-15T01:05:35.000Z",
-          "summary": "As one of Australia’s two biggest supermarkets remains offline following a cyber-attack that has so far cost it $180m, and reports of breaches continue to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answ…",
+          "published": "2026-12-15T02:33:11.000Z",
+          "summary": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler an…",
           "author": "Josh Taylor, Josh Butler and Guardian moderators"
         },
         {
-          "id": "aa7a03c06f343359",
-          "title": "Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m",
-          "url": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
-          "published": "2026-12-15T00:58:30.000Z",
-          "summary": "Some Woolworths stores still experiencing ‘gaps in supply’, with some locations low on fruit, vegetables and milk Get our breaking news email, free app or daily news podcast Ingham’s, one of Australia’s largest poultry producers, has warned that supply chain disruptions caused by…",
-          "author": "Jonathan Barrett and Nick Visser"
+          "id": "fd14892f1ff104c7",
+          "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+          "published": "2026-12-15T02:23:52.000Z",
+          "summary": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email, free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years …",
+          "author": "Jordyn Beazley and Penry Buckley"
         },
         {
-          "id": "541d31043f008d85",
-          "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-          "published": "2026-12-15T00:39:41.000Z",
-          "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email, free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee…",
-          "author": "Lisa Cox"
+          "id": "8065ba055179ad65",
+          "title": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
+          "published": "2026-12-15T02:05:24.000Z",
+          "summary": "The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email, free app or daily news podcast The airline responsible for transporting immigration detainees to Naoero – previously known as Nauru – poses a serious safety ri…",
+          "author": "Sarah Basford Canales"
         },
         {
-          "id": "ba746370f4656907",
-          "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
-          "published": "2026-12-14T21:23:43.000Z",
-          "summary": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email, free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the a…",
-          "author": "Ben Doherty in Miami"
-        },
-        {
-          "id": "c5532564381e646e",
-          "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
-          "url": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
-          "published": "2026-12-14T14:12:53.000Z",
-          "summary": "Cattle farmers ‘are the ones that are going to be bearing the brunt’ of the backlog in meat supply chain, NSW online meat retailer says Get our breaking news email, free app or daily news podcast Independent greengrocers and produce retailers have seen a surge in customers as sho…",
-          "author": "Stephanie Convery"
+          "id": "ddf6e39586ab376a",
+          "title": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+          "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+          "published": "2026-12-15T01:15:09.000Z",
+          "summary": "BookTok star and former rugby league player says he hopes to bring his debut fantasy novel to ‘every single person’, after being criticised for inaccessible pricing Get our weekend culture and lifestyle email Former rugby league footballer turned BookTok star Luke Bateman has pos…",
+          "author": "Sian Cain"
         },
         {
           "id": "8c0bf736978250b3",
@@ -492,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:20:57.028Z",
+      "fetched": "2026-12-15T04:30:22.130Z",
       "count": 30,
       "items": [
         {
           "id": "00c66ff5f55e4554",
           "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
           "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-          "published": "2026-12-15T01:18:40.000Z",
+          "published": "2026-12-15T03:45:24.000Z",
           "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
           "author": "The New York Times"
         },
@@ -539,7 +563,7 @@
           "id": "3c16516f7cc66234",
           "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
           "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-          "published": "2026-12-15T00:22:50.000Z",
+          "published": "2026-12-15T00:22:51.000Z",
           "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
           "author": "Jeanna Smialek and Koba Ryckewaert"
         },
@@ -598,6 +622,14 @@
           "published": "2026-12-14T19:00:15.000Z",
           "summary": "Chaya Dadon, 15, ran to save young children on Bondi Beach in Australia as bullets rained down. She is still processing the events.",
           "author": "Victoria Kim"
+        },
+        {
+          "id": "5086de7b04db8b8f",
+          "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+          "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+          "published": "2026-12-15T03:00:19.000Z",
+          "summary": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+          "author": "Azam Ahmed and Meridith Kohut"
         },
         {
           "id": "c8a28a0901c27fb5",
@@ -726,14 +758,6 @@
           "published": "2026-12-13T12:25:34.000Z",
           "summary": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
           "author": "Jeffrey Gettleman"
-        },
-        {
-          "id": "d8ebfbdfc76e8ccb",
-          "title": "Death Toll Rises to 13 in Serbia Explosions",
-          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-          "published": "2026-12-14T08:35:51.000Z",
-          "summary": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
-          "author": "Zane Irwin"
         }
       ]
     },
@@ -745,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:20:57.315Z",
+      "fetched": "2026-12-15T04:30:22.433Z",
       "count": 30,
       "items": [
         {
@@ -998,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:20:57.696Z",
+      "fetched": "2026-12-15T04:30:22.925Z",
       "count": 15,
       "items": [
         {
@@ -1131,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:21:05.316Z",
+      "fetched": "2026-12-15T04:30:31.204Z",
       "count": 10,
       "items": [
         {
@@ -1224,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:21:06.277Z",
+      "fetched": "2026-12-15T04:30:32.358Z",
       "count": 1,
       "items": [
         {
@@ -1245,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:21:06.741Z",
+      "fetched": "2026-12-15T04:30:32.730Z",
       "count": 10,
       "items": [
         {
@@ -1338,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:21:10.261Z",
+      "fetched": "2026-12-15T04:30:35.522Z",
       "count": 10,
       "items": [
         {
@@ -1431,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T01:21:10.574Z",
+      "fetched": "2026-12-15T04:30:35.860Z",
       "count": 10,
       "items": [
         {
