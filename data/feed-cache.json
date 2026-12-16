@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T06:45:54.572Z",
+  "generated": "2026-12-16T09:44:41.552Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:41.519Z",
+      "fetched": "2026-12-16T09:44:26.821Z",
       "count": 30,
       "items": [
         {
@@ -215,7 +215,7 @@
         },
         {
           "id": "b855d8a40db55adb",
-          "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+          "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
           "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T04:54:22.000Z",
           "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:41.919Z",
+      "fetched": "2026-12-16T09:44:27.233Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,22 @@
           "author": "Justin McCurryin Tokyo"
         },
         {
+          "id": "7f2fabfde96eac54",
+          "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+          "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+          "published": "2026-12-16T09:00:23.000Z",
+          "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyb…",
+          "author": "Achol Arok and Krishani Dhanji"
+        },
+        {
+          "id": "717e3c8be08fca06",
+          "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+          "published": "2026-12-16T06:22:27.000Z",
+          "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies Reader callout: tell us your experience with the Woolworths online outage and other…",
+          "author": "Caitlin Cassidy"
+        },
+        {
           "id": "8247158bf6d80421",
           "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
           "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
@@ -411,20 +427,20 @@
           "author": "Lisa Cox"
         },
         {
-          "id": "ef9a1da9258c2d9f",
-          "title": "Australia’s most complained about commercials revealed",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
-          "published": "2026-12-15T21:44:15.000Z",
-          "summary": "Lyka’s ad for dog food depicting a messy poo pickup garnered the most individual complaints Get our breaking news email, free app or daily news podcast Australians do not want to see dog poo at dinner or laugh with a telco, according to newly revealed viewer feedback. Commercials…",
-          "author": "Australian Associated Press"
+          "id": "8a92f3168e116330",
+          "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+          "published": "2026-12-16T09:21:51.000Z",
+          "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a “great breakthrough” as he and Steve Witkoff arrived in Belarus on…",
+          "author": "Jakub Krupa"
         },
         {
-          "id": "ac155008ab615f4b",
-          "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
-          "published": "2026-12-15T14:00:05.000Z",
-          "summary": "Exclusive: Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family’s plot Get our breaking news email, free app or daily news podcast A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompti…",
-          "author": "Christopher Knaus and Ariel Bogle"
+          "id": "fecb92bb6a93b19d",
+          "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
+          "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+          "published": "2026-12-16T07:12:46.000Z",
+          "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, includin…",
+          "author": "Jessica Elgot in Miami"
         },
         {
           "id": "5bc5dc99f4534af1",
@@ -451,20 +467,12 @@
           "author": "Jennifer Rankin in Brussels and Emma Graham-Harrison in Jerusalem"
         },
         {
-          "id": "46a04042ccc34c1c",
-          "title": "Europe takes €260m step towards becoming independent space power",
-          "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-          "published": "2026-12-15T18:24:28.000Z",
-          "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to be…",
-          "author": "Angela Giuffrida in Rome and Lisa O’Carroll"
-        },
-        {
-          "id": "ed6d7d5c1d64a0ef",
-          "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-          "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-          "published": "2026-12-15T17:42:51.000Z",
-          "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision t…",
-          "author": "Jessica Elgotin Miami and Emine Sinmaz"
+          "id": "194011f754599310",
+          "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+          "published": "2026-12-16T07:00:32.000Z",
+          "summary": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treat…",
+          "author": "Emma Graham-Harrison in Jerusalem"
         },
         {
           "id": "0fe4f9d4e593e8b3",
@@ -497,14 +505,6 @@
           "published": "2026-12-14T14:07:45.000Z",
           "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Ne…",
           "author": "Emma Graham-Harrison in Jerusalem"
-        },
-        {
-          "id": "6cc61a5ad322722c",
-          "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
-          "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
-          "published": "2026-12-14T14:00:53.000Z",
-          "summary": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates…",
-          "author": "Jessica Elgot in Miami"
         }
       ]
     },
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:42.319Z",
+      "fetched": "2026-12-16T09:44:27.695Z",
       "count": 30,
       "items": [
         {
           "id": "d81ecabe37cedf80",
-          "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+          "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
           "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "published": "2026-12-16T06:32:18.000Z",
+          "published": "2026-12-16T09:07:54.000Z",
           "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
           "author": "The New York Times"
         },
@@ -641,9 +641,9 @@
         },
         {
           "id": "085f6b05744da0bb",
-          "title": "She Married in France. Will Japan Recognize Her Wife?",
+          "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
           "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
-          "published": "2026-12-16T05:01:06.000Z",
+          "published": "2026-12-16T05:01:07.000Z",
           "summary": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
           "author": "Francesca Regalado and Hisako Ueno"
         },
@@ -767,8 +767,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-16T06:45:42.714Z",
       "count": 30,
       "items": [
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:43.305Z",
+      "fetched": "2026-12-16T09:44:29.341Z",
       "count": 15,
       "items": [
         {
@@ -1155,9 +1155,17 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:49.654Z",
+      "fetched": "2026-12-16T09:44:35.814Z",
       "count": 10,
       "items": [
+        {
+          "id": "6dbd8c9af48b7718",
+          "title": "甲骨試綴第110則【秦楓】",
+          "url": "https://www.xianqin.org/blog/archives/30479.html",
+          "published": "2026-12-16T08:50:21.000Z",
+          "summary": "甲骨試綴第110則 秦楓 政治大學中文系博士生 第110則 A： 上博17645.678 B：上博17645....",
+          "author": "muztach"
+        },
         {
           "id": "a8531b7ec482d52e",
           "title": "甲骨試綴第109則【秦楓】",
@@ -1229,14 +1237,6 @@
           "published": "2026-11-18T09:45:15.000Z",
           "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第175則...",
           "author": "鎔燁 姚"
-        },
-        {
-          "id": "e6b52c4d681b2442",
-          "title": "甲骨試綴第二則【潘天形】",
-          "url": "https://www.xianqin.org/blog/archives/27757.html",
-          "published": "2026-11-05T04:51:43.000Z",
-          "summary": "甲骨試綴第二則 潘天形 政大中文系碩士 一、著錄號 A：《輯佚》559 B：《村中南》51 二、圖版 三、說明...",
-          "author": "muztach"
         }
       ]
     },
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:50.672Z",
+      "fetched": "2026-12-16T09:44:36.961Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:51.194Z",
+      "fetched": "2026-12-16T09:44:37.487Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:54.001Z",
+      "fetched": "2026-12-16T09:44:40.957Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T06:45:54.322Z",
+      "fetched": "2026-12-16T09:44:41.301Z",
       "count": 10,
       "items": [
         {
