@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:58:34.674Z",
+  "generated": "2026-12-16T03:36:06.108Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:22.255Z",
-      "count": 29,
+      "fetched": "2026-12-16T03:35:47.716Z",
+      "count": 30,
       "items": [
+        {
+          "id": "4db12d1854150199",
+          "title": "Trump closes G20 summit by defending relationship with Putin",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T02:34:59.000Z",
+          "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+          "author": ""
+        },
+        {
+          "id": "685d7643245088c8",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T01:44:27.000Z",
+          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "author": ""
+        },
         {
           "id": "849c312522310707",
           "title": "Russia and Ukraine begin largest prisoner exchange of the war",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T21:32:38.000Z",
           "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-          "author": ""
-        },
-        {
-          "id": "47f7d155376d00a2",
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T18:22:58.000Z",
-          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
           "author": ""
         },
         {
@@ -51,6 +59,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T19:32:53.000Z",
           "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+          "author": ""
+        },
+        {
+          "id": "beb2e4ae38776c3b",
+          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T18:22:58.000Z",
+          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
           "author": ""
         },
         {
@@ -236,14 +252,6 @@
           "published": "2026-12-15T00:03:13.000Z",
           "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
           "author": ""
-        },
-        {
-          "id": "7d0f478a66d691c7",
-          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T14:56:59.000Z",
-          "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-          "author": ""
         }
       ]
     },
@@ -255,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:22.593Z",
+      "fetched": "2026-12-16T03:35:48.049Z",
       "count": 30,
       "items": [
         {
@@ -339,6 +347,14 @@
           "author": "Agence France-Presse"
         },
         {
+          "id": "ff26d7419a970a2e",
+          "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+          "published": "2026-12-16T01:50:29.000Z",
+          "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-att…",
+          "author": "Eva Corlett in Wellington"
+        },
+        {
           "id": "c539621490e4f41c",
           "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
           "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
@@ -371,12 +387,12 @@
           "author": "Justin McCurryin Tokyo"
         },
         {
-          "id": "3bfa34ff0f3f63fb",
-          "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-          "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-          "published": "2026-12-11T09:37:53.000Z",
-          "summary": "Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever reco…",
-          "author": "Ollie Lewis for MetDesk"
+          "id": "1934e59c29c0b56f",
+          "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+          "published": "2026-12-16T01:36:31.000Z",
+          "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are a…",
+          "author": "Sian Cain"
         },
         {
           "id": "541d31043f008d85",
@@ -409,14 +425,6 @@
           "published": "2026-12-15T14:00:03.000Z",
           "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email, free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll findi…",
           "author": "Josh Butler"
-        },
-        {
-          "id": "909880c91ecb472c",
-          "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
-          "published": "2026-12-15T13:01:08.000Z",
-          "summary": "Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes Get our breaking news email, free app or daily news podcast Perth and Brisbane’s house price declines have overtaken Sydney’s as Austral…",
-          "author": "Luca Ittimani"
         },
         {
           "id": "7fbac1e3ac9a2731",
@@ -508,15 +516,15 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:22.967Z",
+      "fetched": "2026-12-16T03:35:48.400Z",
       "count": 30,
       "items": [
         {
           "id": "d81ecabe37cedf80",
-          "title": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
+          "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
           "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "published": "2026-12-16T00:30:26.000Z",
-          "summary": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
+          "published": "2026-12-16T03:05:43.000Z",
+          "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
           "author": "The New York Times"
         },
         {
@@ -622,6 +630,14 @@
           "published": "2026-12-15T00:22:51.000Z",
           "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
           "author": "Jeanna Smialek and Koba Ryckewaert"
+        },
+        {
+          "id": "a530095ed5a201b2",
+          "title": "5 Takeaways From the G20 Summit",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+          "published": "2026-12-16T02:13:49.000Z",
+          "summary": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
+          "author": "David E. Sanger, Matina Stevis-Gridneff, Alan Rappeport, Katie Rogers and Edward Wong"
         },
         {
           "id": "fd4d39ee6543f3bc",
@@ -742,14 +758,6 @@
           "published": "2026-12-14T10:24:59.000Z",
           "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
           "author": "Aaron Boxerman"
-        },
-        {
-          "id": "44502fc1beb8f90f",
-          "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
-          "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
-          "published": "2026-12-14T15:53:19.000Z",
-          "summary": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
-          "author": "Susan Dominus"
         }
       ]
     },
@@ -761,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:23.420Z",
+      "fetched": "2026-12-16T03:35:48.770Z",
       "count": 30,
       "items": [
         {
@@ -1014,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:23.981Z",
+      "fetched": "2026-12-16T03:35:49.240Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:28.020Z",
+      "fetched": "2026-12-16T03:36:00.384Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:30.926Z",
+      "fetched": "2026-12-16T03:36:01.456Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:31.458Z",
+      "fetched": "2026-12-16T03:36:01.983Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:34.013Z",
+      "fetched": "2026-12-16T03:36:05.531Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T00:58:34.423Z",
+      "fetched": "2026-12-16T03:36:05.858Z",
       "count": 10,
       "items": [
         {
