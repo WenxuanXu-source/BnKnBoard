@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T15:35:27.589Z",
+  "generated": "2026-12-16T18:35:00.911Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,33 +10,9 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:16.890Z",
-      "count": 30,
+      "fetched": "2026-12-16T18:34:50.208Z",
+      "count": 28,
       "items": [
-        {
-          "id": "4db12d1854150199",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T10:02:36.000Z",
-          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-          "author": ""
-        },
-        {
-          "id": "685d7643245088c8",
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T01:44:27.000Z",
-          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-          "author": ""
-        },
-        {
-          "id": "752c5eeb6ffa2be3",
-          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T15:24:44.000Z",
-          "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
-          "author": ""
-        },
         {
           "id": "43c75544fa8d25b7",
           "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
@@ -46,19 +22,43 @@
           "author": ""
         },
         {
-          "id": "605e4f833be78d1b",
-          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T07:38:40.000Z",
-          "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+          "id": "752c5eeb6ffa2be3",
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T16:54:50.000Z",
+          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
           "author": ""
         },
         {
-          "id": "fc75398044194da2",
-          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T13:27:46.000Z",
-          "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+          "id": "4aba327cda031e7a",
+          "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T18:08:21.000Z",
+          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+          "author": ""
+        },
+        {
+          "id": "cc42c8a303000eaa",
+          "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T14:21:56.000Z",
+          "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+          "author": ""
+        },
+        {
+          "id": "375ee3235edbd54a",
+          "title": "Florida couple charged after pet raccoon kills baby at nursery",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T17:46:06.000Z",
+          "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+          "author": ""
+        },
+        {
+          "id": "207232025939b547",
+          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T17:45:34.000Z",
+          "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
           "author": ""
         },
         {
@@ -70,19 +70,43 @@
           "author": ""
         },
         {
-          "id": "3858f7667ff9b15b",
-          "title": "Florida couple charged after pet raccoon kills baby at nursery",
-          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T14:08:06.000Z",
-          "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+          "id": "aa90830a1d1d7c69",
+          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T13:27:46.000Z",
+          "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
           "author": ""
         },
         {
-          "id": "a02197cb8565c619",
-          "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T14:21:56.000Z",
-          "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+          "id": "3d5e52724e3190a4",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T10:02:36.000Z",
+          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+          "author": ""
+        },
+        {
+          "id": "6f4a4b3bc2249b54",
+          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T07:38:40.000Z",
+          "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+          "author": ""
+        },
+        {
+          "id": "7ee71de8c5e74ae7",
+          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T16:02:12.000Z",
+          "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+          "author": ""
+        },
+        {
+          "id": "9f22c020568092fd",
+          "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T15:46:04.000Z",
+          "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
           "author": ""
         },
         {
@@ -110,14 +134,6 @@
           "author": ""
         },
         {
-          "id": "beb2e4ae38776c3b",
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T18:22:58.000Z",
-          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-          "author": ""
-        },
-        {
           "id": "35e6ec69c103efef",
           "title": "Oklahoma town reels after police force quits following violent traffic stop",
           "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
@@ -126,43 +142,11 @@
           "author": ""
         },
         {
-          "id": "9b5d778cc2b74d02",
-          "title": "Top court asks for Air India crash report to be submitted confidentially",
-          "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:29:12.000Z",
-          "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-          "author": ""
-        },
-        {
-          "id": "f8eeacc7e09db2dd",
-          "title": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:21:45.000Z",
-          "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
-          "author": ""
-        },
-        {
-          "id": "3a668dfa0e759749",
-          "title": "US star Dionne Warwick, 86, announces retirement from performing",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:08:09.000Z",
-          "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-          "author": ""
-        },
-        {
-          "id": "691581aad83cdf5d",
-          "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-          "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T07:53:08.000Z",
-          "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-          "author": ""
-        },
-        {
-          "id": "a336eb4127a8ae1a",
-          "title": "South Africa's poet laureate Wally Serote dies aged 82",
-          "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:19:06.000Z",
-          "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+          "id": "c38275397fdfdf95",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T01:44:27.000Z",
+          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
           "author": ""
         },
         {
@@ -198,19 +182,19 @@
           "author": ""
         },
         {
-          "id": "5f6d8dca3f2c043e",
-          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T06:09:13.000Z",
-          "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-          "author": ""
-        },
-        {
           "id": "f46efdf8355e00c3",
           "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
           "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T00:23:55.000Z",
           "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+          "author": ""
+        },
+        {
+          "id": "5f6d8dca3f2c043e",
+          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T06:09:13.000Z",
+          "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
           "author": ""
         },
         {
@@ -263,9 +247,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:17.194Z",
+      "fetched": "2026-12-16T18:34:50.564Z",
       "count": 30,
       "items": [
+        {
+          "id": "18375a0a59249948",
+          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "published": "2026-12-16T16:31:39.000Z",
+          "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has …",
+          "author": "Patrick Wintour Diplomatic editor"
+        },
         {
           "id": "ca7a0bbfb941145a",
           "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
@@ -297,14 +289,6 @@
           "published": "2026-12-14T09:57:54.000Z",
           "summary": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdu…",
           "author": "Mohamed Gabobe in Mogadishu"
-        },
-        {
-          "id": "1e9b5b28f1d1891e",
-          "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-          "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-          "published": "2026-12-14T05:00:27.000Z",
-          "summary": "Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security. The EU’s foreign policy…",
-          "author": "Jennifer Rankin in Brussels"
         },
         {
           "id": "4b03d5f4900281e0",
@@ -427,12 +411,28 @@
           "author": "Sian Cain"
         },
         {
+          "id": "fe887311bf2a9e03",
+          "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+          "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+          "published": "2026-12-16T17:25:18.000Z",
+          "summary": "Teacher was not justified in resorting to ‘humiliating violations’ because of high noise levels, court rules A Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) in fines and damages for taping shut the mouths of some of her six-year-old pupils. The 54-year-old tea…",
+          "author": "Agence France-Presse in Stockholm"
+        },
+        {
           "id": "8a92f3168e116330",
-          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-          "published": "2026-12-16T15:05:32.000Z",
+          "published": "2026-12-16T15:43:40.000Z",
           "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday, the defence ministry said, after ⁠it scrambled several …",
           "author": "Jakub Krupa"
+        },
+        {
+          "id": "4bca9398f0aa870e",
+          "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+          "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+          "published": "2026-12-16T15:25:41.000Z",
+          "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Mar…",
+          "author": "Ajit Niranjan, Europe environment correspondent"
         },
         {
           "id": "866d319153ac89bf",
@@ -451,28 +451,12 @@
           "author": "Jon Henley in Paris"
         },
         {
-          "id": "7cc9fcfb722dc512",
-          "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
-          "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
-          "published": "2026-12-16T11:18:18.000Z",
-          "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to ret…",
-          "author": "Sam Jones in Madrid"
-        },
-        {
-          "id": "fecb92bb6a93b19d",
-          "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
-          "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
-          "published": "2026-12-16T07:12:46.000Z",
-          "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, includin…",
-          "author": "Jessica Elgot in Miami"
-        },
-        {
-          "id": "18375a0a59249948",
-          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-          "published": "2026-12-16T14:40:45.000Z",
-          "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has …",
-          "author": "Patrick Wintour Diplomatic editor"
+          "id": "a77301422c4e33d9",
+          "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+          "published": "2026-12-16T16:58:54.000Z",
+          "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military s…",
+          "author": "William Christou in Beirut"
         },
         {
           "id": "773dfe1bd2245fc1",
@@ -516,25 +500,9 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:17.488Z",
+      "fetched": "2026-12-16T18:34:50.954Z",
       "count": 30,
       "items": [
-        {
-          "id": "c55fe878bbafd735",
-          "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
-          "published": "2026-12-16T10:11:10.000Z",
-          "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
-          "author": "Mark Landler"
-        },
-        {
-          "id": "8c0a22b64b51b1b1",
-          "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-          "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-          "published": "2026-12-15T16:29:07.000Z",
-          "summary": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
-          "author": "Ed Augustin"
-        },
         {
           "id": "f4a850800698ab97",
           "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
@@ -552,10 +520,42 @@
           "author": "Isabel Kershner"
         },
         {
+          "id": "b5740feaa2ed6253",
+          "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+          "published": "2026-12-16T17:45:29.000Z",
+          "summary": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
+          "author": "André Paultre, David C. Adams and Frances Robles"
+        },
+        {
+          "id": "c55fe878bbafd735",
+          "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+          "published": "2026-12-16T10:11:10.000Z",
+          "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
+          "author": "Mark Landler"
+        },
+        {
+          "id": "a3ec76d8d6c6098d",
+          "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html",
+          "published": "2026-12-16T17:37:46.000Z",
+          "summary": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
+          "author": "Frances Robles"
+        },
+        {
+          "id": "9e05274ea14db530",
+          "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+          "published": "2026-12-16T17:23:37.000Z",
+          "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
+          "author": "Adam Rasgon and Johnatan Reiss"
+        },
+        {
           "id": "3216656b0793061a",
           "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
           "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-          "published": "2026-12-16T15:05:34.000Z",
+          "published": "2026-12-16T15:38:52.000Z",
           "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
           "author": "Anton Troianovski"
         },
@@ -563,9 +563,17 @@
           "id": "2dd926e94ef38fee",
           "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
           "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
-          "published": "2026-12-16T14:44:02.000Z",
+          "published": "2026-12-16T14:44:03.000Z",
           "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
           "author": "Michael D. Shear"
+        },
+        {
+          "id": "8c0a22b64b51b1b1",
+          "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+          "published": "2026-12-15T16:29:07.000Z",
+          "summary": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+          "author": "Ed Augustin"
         },
         {
           "id": "718e94df4cf3efae",
@@ -608,36 +616,20 @@
           "author": "Elisabetta Povoledo and Amelia Nierenberg"
         },
         {
-          "id": "78ec82b3eb934723",
-          "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
-          "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
-          "published": "2026-12-16T04:44:01.000Z",
-          "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
-          "author": "Victoria Kim"
-        },
-        {
-          "id": "459c63c9ec3edd87",
-          "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
-          "published": "2026-12-15T18:50:11.000Z",
-          "summary": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "4b050364a7e82ddf",
-          "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
-          "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
-          "published": "2026-12-15T18:26:50.000Z",
-          "summary": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
-          "author": "Megha Rajagopalan"
-        },
-        {
           "id": "085f6b05744da0bb",
           "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
           "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
           "published": "2026-12-16T05:01:07.000Z",
           "summary": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
           "author": "Francesca Regalado and Hisako Ueno"
+        },
+        {
+          "id": "78ec82b3eb934723",
+          "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+          "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+          "published": "2026-12-16T04:44:01.000Z",
+          "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
+          "author": "Victoria Kim"
         },
         {
           "id": "a530095ed5a201b2",
@@ -659,7 +651,7 @@
           "id": "e40e652b510f0848",
           "title": "When the Nazis Stole Our Photo Trove",
           "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
-          "published": "2026-12-15T22:16:13.000Z",
+          "published": "2026-12-16T16:02:23.000Z",
           "summary": "Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.",
           "author": "Anika Burgess"
         },
@@ -678,6 +670,14 @@
           "published": "2026-12-15T21:45:47.000Z",
           "summary": "The Trump administration has halted assistance to Minnesota, and more news.",
           "author": "Claire Brown"
+        },
+        {
+          "id": "459c63c9ec3edd87",
+          "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+          "published": "2026-12-15T18:50:11.000Z",
+          "summary": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
+          "author": "Michael D. Shear"
         },
         {
           "id": "eba9386a472b6bc6",
@@ -702,6 +702,14 @@
           "published": "2026-12-15T21:15:38.000Z",
           "summary": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
           "author": "Maria Varenikova, Siobhán O’Grady and Andrew E. Kramer"
+        },
+        {
+          "id": "4b050364a7e82ddf",
+          "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+          "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+          "published": "2026-12-15T18:26:50.000Z",
+          "summary": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
+          "author": "Megha Rajagopalan"
         },
         {
           "id": "6c4397690c1890b3",
@@ -734,30 +742,6 @@
           "published": "2026-12-15T16:29:05.000Z",
           "summary": "Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.",
           "author": "Jack Nicas, Alex Pena, Ben Laffin, Ed Augustin, Diana Karla Hernández and Dariel Pradas"
-        },
-        {
-          "id": "f5b2b849e5db777f",
-          "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
-          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
-          "published": "2026-12-15T21:01:20.000Z",
-          "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
-          "author": "Jin Yu Young"
-        },
-        {
-          "id": "bff01bcdce492fe1",
-          "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
-          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-          "published": "2026-12-15T07:28:17.000Z",
-          "summary": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
-          "author": "Jin Yu Young"
-        },
-        {
-          "id": "5086de7b04db8b8f",
-          "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
-          "published": "2026-12-15T17:32:10.000Z",
-          "summary": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
-          "author": "Azam Ahmed and Meridith Kohut"
         }
       ]
     },
@@ -769,7 +753,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:17.775Z",
+      "fetched": "2026-12-16T18:34:51.255Z",
       "count": 30,
       "items": [
         {
@@ -787,6 +771,78 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
           "author": "Elizabeth Gibney"
+        },
+        {
+          "id": "62a7ffc6a1072ce5",
+          "title": "Tyres on the road going round and round darken distant ice and snow",
+          "url": "https://www.nature.com/articles/d41586-026-04076-x",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-x Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.",
+          "author": ""
+        },
+        {
+          "id": "1c5a33bd7c877b7d",
+          "title": "How 3D printing could reduce humanity’s ‘material footprint’",
+          "url": "https://www.nature.com/articles/d41586-026-03981-5",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5 Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.",
+          "author": ""
+        },
+        {
+          "id": "12c97273309009f9",
+          "title": "Why we need a science of selection",
+          "url": "https://www.nature.com/articles/d41586-026-04043-6",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6 In a world in which almost anything seems possible, people need to learn how to make the most effective choices.",
+          "author": "Omar M. Yaghi"
+        },
+        {
+          "id": "866fec668fe4b1ab",
+          "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+          "url": "https://www.nature.com/articles/d41586-026-03861-y",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03861-y Three papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.",
+          "author": "Sven Friedemann"
+        },
+        {
+          "id": "ff0b202ef634c5ea",
+          "title": "The Nature Podcast festive spectacular 2026",
+          "url": "https://www.nature.com/articles/d41586-026-04138-0",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04138-0 Our annual feast of games, songs and hearing about the people who helped shape science this year.",
+          "author": "Benjamin Thompson"
+        },
+        {
+          "id": "c7041233d0a2bb8f",
+          "title": "Superconductors achieve temperature milestone after decades",
+          "url": "https://www.nature.com/articles/d41586-026-04102-y",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04102-y Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under extreme pressures.",
+          "author": "Davide Castelvecchi"
+        },
+        {
+          "id": "5393d01f40273213",
+          "title": "Electron ‘ripples’ used to image altermagnetism",
+          "url": "https://www.nature.com/articles/d41586-026-03687-8",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03687-8 The magnetic structure of altermagnets, the unusual qualities of which make them attractive for controlling electrons, have been imaged with atomic-scale resolution.",
+          "author": "Moritz M. Hirschmann"
+        },
+        {
+          "id": "4a002d7723274dc5",
+          "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
+          "url": "https://www.nature.com/articles/d41586-026-03701-z",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03701-z The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids shows that they evolved slower than did other ecdy…",
+          "author": ""
+        },
+        {
+          "id": "8f073b92739bf683",
+          "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+          "url": "https://www.nature.com/articles/d41586-026-03857-8",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life.",
+          "author": "Greg Cooke"
         },
         {
           "id": "ca841ce78c766be5",
@@ -813,12 +869,36 @@
           "author": "Hengrui Liu"
         },
         {
+          "id": "cff5f2f50f71ccb0",
+          "title": "Why science needs a new deal with technology companies",
+          "url": "https://www.nature.com/articles/d41586-026-04047-2",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04047-2 As research partnerships between academia and social media platforms expand to include AI firms, scientists urgently need clear ground rules to protect scientific independence.",
+          "author": "J. Nathan Matias"
+        },
+        {
+          "id": "1056fdc6013c813b",
+          "title": "An atlas of connections in the mouse brain at a single-neuron resolution",
+          "url": "https://www.nature.com/articles/d41586-026-03690-z",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.",
+          "author": "Juan Antonio Moreno-Bravo"
+        },
+        {
           "id": "d4504f499c6a888c",
           "title": "The UN is in turmoil — here’s how that could harm science",
           "url": "https://www.nature.com/articles/d41586-026-04035-6",
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration.",
           "author": "Mariana Lenharo"
+        },
+        {
+          "id": "b565896d185c2271",
+          "title": "A mysterious mutational signature in humans arises from resolving DNA damage",
+          "url": "https://www.nature.com/articles/d41586-026-03936-w",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03936-w A mathematical model of mutation formation has been developed and its predictions tested using genomic data. It shows that one of the most common mutational signatures in human cells, SBS5, results from co…",
+          "author": ""
         },
         {
           "id": "611b4c5bf6f544cf",
@@ -829,188 +909,92 @@
           "author": "Mark S. Bailen"
         },
         {
-          "id": "74cecb4c556330ba",
-          "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
-          "url": "https://www.nature.com/articles/d41586-026-04088-7",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7 Power to the PhDs: early-career researchers must organize for greater research autonomy",
-          "author": "Vincent Straub"
+          "id": "150efb16888d35e0",
+          "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
+          "url": "https://www.nature.com/articles/d41586-026-04104-w",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04104-w The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria.",
+          "author": "Gemma Conroy"
         },
         {
-          "id": "aac3dee4c049f0e0",
-          "title": "Who gets trusted access to frontier AI during a disease outbreak?",
-          "url": "https://www.nature.com/articles/d41586-026-04086-9",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9 Who gets trusted access to frontier AI during a disease outbreak?",
-          "author": "Anthony Ruesta-Maijala"
-        },
-        {
-          "id": "cd03adcd0cf723ab",
-          "title": "Pay reviewers for quality, not just speed",
-          "url": "https://www.nature.com/articles/d41586-026-04089-6",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6 Pay reviewers for quality, not just speed",
-          "author": "Jiangwei Zhu"
-        },
-        {
-          "id": "477d5760c356c0c2",
-          "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
-          "url": "https://www.nature.com/articles/d41586-026-03728-2",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2 Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.",
+          "id": "0724430ec686bc33",
+          "title": "Gene therapy improves signs of a severe genetic form of autism in animal models",
+          "url": "https://www.nature.com/articles/d41586-026-03955-7",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy…",
           "author": ""
         },
         {
-          "id": "7400787d6b20720a",
-          "title": "AI data centres must account for seasonal water stress",
-          "url": "https://www.nature.com/articles/d41586-026-04087-8",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8 AI data centres must account for seasonal water stress",
-          "author": "Ran Xu"
+          "id": "2dd87974d7e3e7ec",
+          "title": "Heat and carbon stored in the ocean could take a shortcut towards the surface",
+          "url": "https://www.nature.com/articles/d41586-026-03856-9",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03856-9 The deep ocean is a sink for heat and carbon generated by human activity. But this water might be returning to the surface faster than previously thought.",
+          "author": "Laura Cimoli"
         },
         {
-          "id": "a676b085ac7d131c",
-          "title": "Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
-          "url": "https://www.nature.com/articles/s41586-026-11525-0",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice",
-          "author": "Kan Yang"
+          "id": "f482c96501eb69ec",
+          "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
+          "url": "https://www.nature.com/articles/s41586-026-11416-4",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11416-4 The WAPL-induced release from DNA of the chromosome-organizing complex, cohesin, is antagonized by highly conserved chromosomal factors, providing a mechanism for the control of chromosome folding in diffe…",
+          "author": "Joshua J. Graham"
         },
         {
-          "id": "b5e7e7f77847ffe9",
-          "title": "Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
-          "url": "https://www.nature.com/articles/s41586-026-11514-3",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11514-3 Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism",
-          "author": "Xuemei Yang"
+          "id": "7e5c2993b8af6dc4",
+          "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
+          "url": "https://www.nature.com/articles/s41586-026-11390-x",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11390-x Paired, externally positioned glands represent the ancestral condition in jawed vertebrates and evolved independently into fused internal structures several times, challenging conventional views of pituita…",
+          "author": "Valéria Vaškaninová"
         },
         {
-          "id": "07f78cdf01780187",
-          "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
-          "url": "https://www.nature.com/articles/d41586-026-04069-w",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04069-w We asked scientists at the world’s biggest AI research conference for their predictions.",
-          "author": "Elizabeth Gibney"
+          "id": "4c7e75c312643d26",
+          "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+          "url": "https://www.nature.com/articles/s41586-026-11395-6",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting disk-integrated spectra of exoplanets, with ocean glint serving as a detectable indicator of surface liquids and thus a p…",
+          "author": "A. A. Simon"
         },
         {
-          "id": "502fba792a6aedc6",
-          "title": "How I’m using AI to help biologists reinvent discovery",
-          "url": "https://www.nature.com/articles/d41586-026-04040-9",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04040-9 A coherent set of artificial-intelligence tools can enable researchers to spot breakthroughs, create hypotheses and work across sub-disciplines.",
-          "author": "Mihaela van der Schaar"
+          "id": "c63e729275371392",
+          "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
+          "url": "https://www.nature.com/articles/s41586-026-11430-6",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11430-6 Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes.",
+          "author": "Robert F. Stanley"
         },
         {
-          "id": "228df6f470efe946",
-          "title": "CRISPR was meant to transform medicine. What’s holding it back?",
-          "url": "https://www.nature.com/articles/d41586-026-04036-5",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04036-5 Researchers are confident that a new era of gene-editing therapies is imminent, but several hurdles stand in the way.",
-          "author": "Liam Drew"
+          "id": "ab368b3ffdb2060a",
+          "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+          "url": "https://www.nature.com/articles/s41586-026-11367-w",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11367-w An in situ fabrication and transfer process based on focused-ion-beam techniques is used to synthesize lanthanum–scandium hydrides at pressures of 240–260 GPa, and their near-room-temperature superconducti…",
+          "author": "Feng Du"
         },
         {
-          "id": "71b0cf1a0d200a7d",
-          "title": "Is biology AI’s biggest challenge?",
-          "url": "https://www.nature.com/articles/d41586-026-03979-z",
-          "published": "2026-12-15T00:00:00.000Z",
-          "summary": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.",
-          "author": ""
+          "id": "e42a218d3b6c37a8",
+          "title": "A shortcut in Atlantic overturning",
+          "url": "https://www.nature.com/articles/s41586-026-11426-2",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11426-2 Long-term tracer observations from the Brazil Basin Tracer Release Experiment show deep Antarctic waters rising more than 2,000 m through a mid-Atlantic fracture zone, revealing a shortcut in the Atlantic …",
+          "author": "Marie-José Messias"
         },
         {
-          "id": "b0cf6d014a3d9c08",
-          "title": "Author Correction: Mitochondrial origins of the pressure to sleep",
-          "url": "https://www.nature.com/articles/s41586-026-11527-y",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11527-y Author Correction: Mitochondrial origins of the pressure to sleep",
-          "author": "Raffaele Sarnataro"
+          "id": "cca8c452e1111307",
+          "title": "Computational design of a zero-radius proximity labelling enzyme",
+          "url": "https://www.nature.com/articles/s41586-026-11398-3",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11398-3 FlexID, a computationally engineered promiscuous ligase, enables zero-radius proximity labelling of endogenous proteins in living cells with diverse probes, providing high-resolution interactome and organe…",
+          "author": "Shizhong A. Dai"
         },
         {
-          "id": "b8e175578e3e9c07",
-          "title": "Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
-          "url": "https://www.nature.com/articles/s41586-026-11517-0",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/s41586-026-11517-0 Retraction Note: Release of a ubiquitin brake activates OsCERK1-triggered immunity in rice",
-          "author": "Gang Wang"
-        },
-        {
-          "id": "7067cab49e1a7d8d",
-          "title": "Is mathematics solved? How AI took over a field in four years",
-          "url": "https://www.nature.com/articles/d41586-026-04090-z",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04090-z And why it might be coming for your discipline next.",
-          "author": "Elizabeth Gibney"
-        },
-        {
-          "id": "02c00cb20b45c96e",
-          "title": "How the G20 can support disaster resilience",
-          "url": "https://www.nature.com/articles/d41586-026-04039-2",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04039-2 Developing a system for quantifying and assessing resilience can help investors to back effective adaptation projects to protect communities.",
-          "author": "Hussam Mahmoud"
-        },
-        {
-          "id": "f911ac8814f5c41b",
-          "title": "The best science images of 2026 — Nature ’s picks",
-          "url": "https://www.nature.com/articles/d41586-026-03984-2",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more.",
-          "author": "Emma Stoye"
-        },
-        {
-          "id": "8d8dbaeda0e03716",
-          "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
-          "url": "https://www.nature.com/articles/d41586-026-04079-8",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.",
-          "author": "Davide Castelvecchi"
-        },
-        {
-          "id": "280fbceaf6737370",
-          "title": "Eat, shoot or leave: how should we handle invasive species?",
-          "url": "https://www.nature.com/articles/d41586-026-04037-4",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.",
-          "author": "Dolly Jørgensen"
-        },
-        {
-          "id": "8d3a6d5928c10d74",
-          "title": "Daily briefing: What we learnt at the biggest AI conference in the world",
-          "url": "https://www.nature.com/articles/d41586-026-04108-6",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04108-6 Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.",
-          "author": "Elizabeth Gibney"
-        },
-        {
-          "id": "d6ac7d93142b3df0",
-          "title": "‘Unplug’ — the best way to resist the rise of the artificial state",
-          "url": "https://www.nature.com/articles/d41586-026-04038-3",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.",
-          "author": "Leslie Berlin"
-        },
-        {
-          "id": "0a88a5259d3b5042",
-          "title": "Measles must be eradicated globally — country-wide eliminations are too fragile",
-          "url": "https://www.nature.com/articles/d41586-026-04033-8",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04033-8 Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher.",
-          "author": "William Moss"
-        },
-        {
-          "id": "0bae61760d20d40e",
-          "title": "Beyond Marie Skłodowska-Curie: women in science need more than one role model",
-          "url": "https://www.nature.com/articles/d41586-026-03458-5",
-          "published": "2026-12-14T00:00:00.000Z",
-          "summary": "Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?",
-          "author": "Olivier Pourret"
-        },
-        {
-          "id": "e83c45c4ffff8185",
-          "title": "US lawmakers block controversial White House science overhaul",
-          "url": "https://www.nature.com/articles/d41586-026-04068-x",
-          "published": "2026-12-12T00:00:00.000Z",
-          "summary": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
-          "author": "Dan Garisto"
+          "id": "ed1167494f8475ba",
+          "title": "The neuronal circuit architecture of mouse brains",
+          "url": "https://www.nature.com/articles/s41586-026-11381-y",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11381-y The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificit…",
+          "author": "Partha P. Mitra"
         }
       ]
     },
@@ -1022,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:18.392Z",
+      "fetched": "2026-12-16T18:34:51.655Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:22.954Z",
+      "fetched": "2026-12-16T18:34:55.786Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:24.862Z",
+      "fetched": "2026-12-16T18:34:56.730Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:25.249Z",
+      "fetched": "2026-12-16T18:34:57.177Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:27.042Z",
+      "fetched": "2026-12-16T18:35:00.341Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T15:35:27.339Z",
+      "fetched": "2026-12-16T18:35:00.661Z",
       "count": 10,
       "items": [
         {
