@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T09:44:41.552Z",
+  "generated": "2026-12-16T12:43:20.144Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:26.821Z",
+      "fetched": "2026-12-16T12:43:03.016Z",
       "count": 30,
       "items": [
         {
           "id": "4db12d1854150199",
           "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
           "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T05:53:15.000Z",
-          "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+          "published": "2026-12-16T10:02:36.000Z",
+          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
           "author": ""
         },
         {
@@ -27,6 +27,14 @@
           "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T01:44:27.000Z",
           "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "author": ""
+        },
+        {
+          "id": "43c75544fa8d25b7",
+          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T11:36:02.000Z",
+          "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
           "author": ""
         },
         {
@@ -46,19 +54,19 @@
           "author": ""
         },
         {
-          "id": "cde2a1b2ad344116",
-          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T17:02:38.000Z",
-          "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-          "author": ""
-        },
-        {
           "id": "2375ed56578579fe",
           "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
           "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T19:32:53.000Z",
           "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+          "author": ""
+        },
+        {
+          "id": "a5ef816913e2b7e8",
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T17:02:38.000Z",
+          "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
           "author": ""
         },
         {
@@ -166,6 +174,22 @@
           "author": ""
         },
         {
+          "id": "b674af4382bdf6fd",
+          "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T11:44:47.000Z",
+          "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
+          "author": ""
+        },
+        {
+          "id": "dc71e05328a9f350",
+          "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T02:42:29.000Z",
+          "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+          "author": ""
+        },
+        {
           "id": "0bf4d7bb635dd27d",
           "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
           "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
@@ -179,30 +203,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T04:14:31.000Z",
           "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-          "author": ""
-        },
-        {
-          "id": "9734ffa59fdd3a33",
-          "title": "Massive search operation after mine explosion in West Bengal",
-          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:15:07.000Z",
-          "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-          "author": ""
-        },
-        {
-          "id": "0ac7e7e907c6681d",
-          "title": "'Some of them I do not like': Trump on G20 leaders",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T07:42:28.000Z",
-          "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-          "author": ""
-        },
-        {
-          "id": "e6173e6807c6139b",
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T21:38:18.000Z",
-          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
           "author": ""
         },
         {
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:27.233Z",
+      "fetched": "2026-12-16T12:43:03.410Z",
       "count": 30,
       "items": [
         {
@@ -388,9 +388,9 @@
         },
         {
           "id": "7f2fabfde96eac54",
-          "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+          "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
           "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-          "published": "2026-12-16T09:00:23.000Z",
+          "published": "2026-12-16T11:02:10.000Z",
           "summary": "In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyb…",
           "author": "Achol Arok and Krishani Dhanji"
         },
@@ -428,11 +428,27 @@
         },
         {
           "id": "8a92f3168e116330",
-          "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+          "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-          "published": "2026-12-16T09:21:51.000Z",
-          "summary": "The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a “great breakthrough” as he and Steve Witkoff arrived in Belarus on…",
+          "published": "2026-12-16T12:24:15.000Z",
+          "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday, the defence ministry said, after ⁠it scrambled several fighter j…",
           "author": "Jakub Krupa"
+        },
+        {
+          "id": "07c6cf5111d79625",
+          "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+          "url": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+          "published": "2026-12-16T12:14:12.000Z",
+          "summary": "Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after Marine Le Pen’s far-right National Rally (RN) insisted it would send representatives to a state tribute for a survivor of …",
+          "author": "Jon Henley in Paris"
+        },
+        {
+          "id": "7cc9fcfb722dc512",
+          "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+          "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
+          "published": "2026-12-16T11:18:18.000Z",
+          "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to ret…",
+          "author": "Sam Jones in Madrid"
         },
         {
           "id": "fecb92bb6a93b19d",
@@ -451,20 +467,12 @@
           "author": "Carmen Aguilar García, Ashley Kirk, Tural Ahmedzade and Patrick Barkham"
         },
         {
-          "id": "7fbac1e3ac9a2731",
-          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-          "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-          "published": "2026-12-15T21:00:08.000Z",
-          "summary": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasio…",
-          "author": "Andrew Roth Global affairs correspondent, Ben Doherty and Jessica Elgot in Miami"
-        },
-        {
-          "id": "7369daf13b34fe07",
-          "title": "New Israeli foreign minister promises to crack down on settler violence",
-          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-          "published": "2026-12-15T20:31:46.000Z",
-          "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government conti…",
-          "author": "Jennifer Rankin in Brussels and Emma Graham-Harrison in Jerusalem"
+          "id": "773dfe1bd2245fc1",
+          "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+          "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+          "published": "2026-12-16T11:00:37.000Z",
+          "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, a…",
+          "author": "Joseph Gedeon in Washington"
         },
         {
           "id": "194011f754599310",
@@ -497,14 +505,6 @@
           "published": "2026-12-14T16:13:50.000Z",
           "summary": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&A with its director, Yousef Alhelou A UK arts charity has apologised for cancelling the screening of a documentary about life in Gaza earlier this year. The Midlands Arts Centre …",
           "author": "Neha Gohil Midlands correspondent"
-        },
-        {
-          "id": "79e20bd8196fca43",
-          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-          "published": "2026-12-14T14:07:45.000Z",
-          "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Ne…",
-          "author": "Emma Graham-Harrison in Jerusalem"
         }
       ]
     },
@@ -516,16 +516,16 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:27.695Z",
+      "fetched": "2026-12-16T12:43:03.787Z",
       "count": 30,
       "items": [
         {
-          "id": "d81ecabe37cedf80",
-          "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
-          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "published": "2026-12-16T09:07:54.000Z",
-          "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
-          "author": "The New York Times"
+          "id": "c55fe878bbafd735",
+          "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+          "published": "2026-12-16T10:11:10.000Z",
+          "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
+          "author": "Mark Landler"
         },
         {
           "id": "8c0a22b64b51b1b1",
@@ -536,20 +536,60 @@
           "author": "Ed Augustin"
         },
         {
-          "id": "0e75ff9cd724deb1",
-          "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-          "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-          "published": "2026-12-15T10:02:23.000Z",
-          "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
-          "author": "David M. Halbfinger, Johnatan Reiss and Natan Odenheimer"
+          "id": "f4a850800698ab97",
+          "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+          "published": "2026-12-16T12:00:17.000Z",
+          "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
+          "author": "Erika Solomon and Sanam Mahoozi"
         },
         {
-          "id": "eba9386a472b6bc6",
-          "title": "Russia and Ukraine Swap Record Number of POWs",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-          "published": "2026-12-15T21:50:06.000Z",
-          "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-          "author": "Siobhán O’Grady"
+          "id": "f6a3693ee9fa0f1c",
+          "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+          "published": "2026-12-16T11:58:00.000Z",
+          "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
+          "author": "Isabel Kershner"
+        },
+        {
+          "id": "3216656b0793061a",
+          "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+          "published": "2026-12-16T12:04:02.000Z",
+          "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
+          "author": "Anton Troianovski"
+        },
+        {
+          "id": "718e94df4cf3efae",
+          "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+          "published": "2026-12-16T10:07:06.000Z",
+          "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
+          "author": "Jack Nicas"
+        },
+        {
+          "id": "27a03ac91ceea357",
+          "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+          "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+          "published": "2026-12-16T12:13:27.000Z",
+          "summary": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
+          "author": "Verena Hölzl"
+        },
+        {
+          "id": "648941d19e9e6735",
+          "title": "Italy Joins the List of Countries Trying to Keep Children Off Social Media",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
+          "published": "2026-12-16T11:21:08.000Z",
+          "summary": "Italy has barred anyone under 13 from using social media as other nations make similar efforts. Whether the bans will work is not yet clear.",
+          "author": "Elisabetta Povoledo and Amelia Nierenberg"
+        },
+        {
+          "id": "78ec82b3eb934723",
+          "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+          "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+          "published": "2026-12-16T04:44:01.000Z",
+          "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
+          "author": "Victoria Kim"
         },
         {
           "id": "459c63c9ec3edd87",
@@ -592,52 +632,20 @@
           "author": "Genevieve Glatsky and Isayen Herrera"
         },
         {
-          "id": "f5b2b849e5db777f",
-          "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
-          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
-          "published": "2026-12-15T21:01:20.000Z",
-          "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
-          "author": "Jin Yu Young"
+          "id": "e675ab42ac974a39",
+          "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+          "published": "2026-12-16T12:27:59.000Z",
+          "summary": "The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
+          "author": "Stephen Castle"
         },
         {
-          "id": "a563e743ee71838a",
-          "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-          "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
-          "published": "2026-12-14T19:59:00.000Z",
-          "summary": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
-          "author": "Zanele Mji and Carl van der Linde"
-        },
-        {
-          "id": "fb4bc534462680c0",
-          "title": "Earthquake in Northwest China Kills at Least 62",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-          "published": "2026-12-14T13:28:09.000Z",
-          "summary": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
-          "author": "Sui-Lee Wee and Li You"
-        },
-        {
-          "id": "d1ec197bd7e92b93",
-          "title": "Dozens of Miners Missing After Deadly Blast in India",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
-          "published": "2026-12-14T18:31:39.000Z",
-          "summary": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
-          "author": "Suhasini Raj and Pranav Baskar"
-        },
-        {
-          "id": "3c16516f7cc66234",
-          "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-          "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-          "published": "2026-12-15T00:22:51.000Z",
-          "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
-          "author": "Jeanna Smialek and Koba Ryckewaert"
-        },
-        {
-          "id": "f4a850800698ab97",
-          "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
-          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-          "published": "2026-12-16T05:01:07.000Z",
-          "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-          "author": "Erika Solomon and Sanam Mahoozi"
+          "id": "a50d919d4ad1814c",
+          "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
+          "published": "2026-12-16T12:14:46.000Z",
+          "summary": "Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.",
+          "author": "Ana Ionova"
         },
         {
           "id": "085f6b05744da0bb",
@@ -646,14 +654,6 @@
           "published": "2026-12-16T05:01:07.000Z",
           "summary": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
           "author": "Francesca Regalado and Hisako Ueno"
-        },
-        {
-          "id": "78ec82b3eb934723",
-          "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
-          "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
-          "published": "2026-12-16T04:44:01.000Z",
-          "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
-          "author": "Victoria Kim"
         },
         {
           "id": "a530095ed5a201b2",
@@ -696,12 +696,28 @@
           "author": "Claire Brown"
         },
         {
+          "id": "eba9386a472b6bc6",
+          "title": "Russia and Ukraine Swap Record Number of POWs",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "published": "2026-12-15T21:50:06.000Z",
+          "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+          "author": "Siobhán O’Grady"
+        },
+        {
           "id": "87000f74c76ed6f1",
           "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
           "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
           "published": "2026-12-15T19:56:31.000Z",
           "summary": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
           "author": "Edward Wong"
+        },
+        {
+          "id": "0e75ff9cd724deb1",
+          "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+          "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+          "published": "2026-12-15T10:02:23.000Z",
+          "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+          "author": "David M. Halbfinger, Johnatan Reiss and Natan Odenheimer"
         },
         {
           "id": "8d2e16a3541901d6",
@@ -720,6 +736,14 @@
           "author": "Jack Nicas, Alex Pena, Ben Laffin, Ed Augustin, Diana Karla Hernández and Dariel Pradas"
         },
         {
+          "id": "f5b2b849e5db777f",
+          "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+          "published": "2026-12-15T21:01:20.000Z",
+          "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
+          "author": "Jin Yu Young"
+        },
+        {
           "id": "5086de7b04db8b8f",
           "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
@@ -734,30 +758,6 @@
           "published": "2026-12-15T05:56:39.000Z",
           "summary": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
           "author": "Katrin Bennhold"
-        },
-        {
-          "id": "2cdef4f137427c77",
-          "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-          "published": "2026-12-14T23:23:24.000Z",
-          "summary": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
-          "author": "Seth Kugel and Lis Moriconi"
-        },
-        {
-          "id": "297e36749ced327a",
-          "title": "Japan’s Leader Seeks to Talk Defense With Trump",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
-          "published": "2026-12-14T15:58:08.000Z",
-          "summary": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.",
-          "author": "Javier C. Hernández"
-        },
-        {
-          "id": "8cce8ff31ef86345",
-          "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
-          "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
-          "published": "2026-12-14T15:54:59.000Z",
-          "summary": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
-          "author": "Tung Ngo and Damien Cave"
         }
       ]
     },
@@ -767,11 +767,43 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-16T06:45:42.714Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-16T12:43:04.264Z",
       "count": 30,
       "items": [
+        {
+          "id": "581b6ca14c79acc1",
+          "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3",
+          "url": "https://www.nature.com/articles/s41586-026-11526-z",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-z Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3",
+          "author": "Avi Shragai"
+        },
+        {
+          "id": "ca841ce78c766be5",
+          "title": "The UN loses a science-focused leader at a time of peril",
+          "url": "https://www.nature.com/articles/d41586-026-03982-4",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly challenging the body’s p…",
+          "author": ""
+        },
+        {
+          "id": "284ca73e5be7c9f5",
+          "title": "How the oil crisis is reshaping the electric-vehicle transition",
+          "url": "https://www.nature.com/articles/d41586-026-04032-9",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04032-9 Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition.",
+          "author": "Hengrui Liu"
+        },
+        {
+          "id": "d4504f499c6a888c",
+          "title": "The UN is in turmoil — here’s how that could harm science",
+          "url": "https://www.nature.com/articles/d41586-026-04035-6",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration.",
+          "author": "Mariana Lenharo"
+        },
         {
           "id": "74cecb4c556330ba",
           "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
@@ -979,38 +1011,6 @@
           "published": "2026-12-11T00:00:00.000Z",
           "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
           "author": "Benjamin Thompson"
-        },
-        {
-          "id": "5d077e932f7b0631",
-          "title": "Surge in delayed grant renewals at NIH linked to political screening",
-          "url": "https://www.nature.com/articles/d41586-026-04062-3",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.",
-          "author": "Max Kozlov"
-        },
-        {
-          "id": "a20e194f1755e37d",
-          "title": "Daily briefing: How immortal jellyfish wind back the clock",
-          "url": "https://www.nature.com/articles/d41586-026-04081-0",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04081-0 Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals. Plus, how tumour mutations can lead to cardiovascular symptoms and early evidence of elephant butchery.",
-          "author": "Flora Graham"
-        },
-        {
-          "id": "4118a8690e577e34",
-          "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-          "url": "https://www.nature.com/articles/d41586-026-03914-2",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2 Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
-          "author": "Davide Castelvecchi"
-        },
-        {
-          "id": "76178914cdfcacfd",
-          "title": "The last famous astronaut",
-          "url": "https://www.nature.com/articles/d41586-026-03530-0",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check.",
-          "author": "June Emerson Gray"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:29.341Z",
+      "fetched": "2026-12-16T12:43:04.724Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:35.814Z",
+      "fetched": "2026-12-16T12:43:15.109Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:36.961Z",
+      "fetched": "2026-12-16T12:43:15.947Z",
       "count": 1,
       "items": [
         {
@@ -1269,9 +1269,17 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:37.487Z",
+      "fetched": "2026-12-16T12:43:16.309Z",
       "count": 10,
       "items": [
+        {
+          "id": "831a885ecf3f3625",
+          "title": "Geographies of Poverty in China",
+          "url": "https://madeinchinajournal.com/2026/12/16/geographies-of-poverty-in-china/",
+          "published": "2026-12-16T09:40:42.000Z",
+          "summary": "In Geographies of Poverty in China: Power, Politics and the Rural Poor (Bristol University Press, 2026), Sarah Rogers offers a sharp and timely critique of Targeted Poverty Alleviation (精准扶贫) in contemporary China. Whereas official narratives, and much of the scholarship that fol…",
+          "author": "Sarah Rogers"
+        },
         {
           "id": "4a096ce0dcdf5ea4",
           "title": "Internet Vulgarities in China: A Conversation with Dino Ge Zhang and Jian Xu",
@@ -1343,14 +1351,6 @@
           "published": "2026-10-20T07:40:33.000Z",
           "summary": "Scholars have long debated whether the transition from the Mao Zedong era to Deng Xiaoping’s Reform and Opening Up was a moment of rupture or continuity. One influential view holds that the 1980s saw a rise of Western-influenced liberalism (Calhoun 1994) and Deng’s program marked…",
           "author": "Shao Jiang"
-        },
-        {
-          "id": "e4d74b58f5b76a4e",
-          "title": "Homesick Nation: A Conversation with Linda Qian",
-          "url": "https://madeinchinajournal.com/2026/10/13/homesick-nation-a-conversation-with-linda-qian/",
-          "published": "2026-10-13T09:26:31.000Z",
-          "summary": "Linda Qian’s Homesick Nation: Development, Migration and Yearning in Rural China (Cambridge University Press, 2026) examines rural development in contemporary China through the lens of 乡愁 xiangchou, a concept connoting homesickness and rural nostalgia. Centred on Heyang, a herita…",
-          "author": "Linda Qian"
         }
       ]
     },
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:40.957Z",
+      "fetched": "2026-12-16T12:43:19.529Z",
       "count": 10,
       "items": [
         {
@@ -1455,88 +1455,88 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T09:44:41.301Z",
+      "fetched": "2026-12-16T12:43:19.894Z",
       "count": 10,
       "items": [
         {
-          "id": "6ef882d2042fea4b",
-          "title": "Predicting the Unpredictable: 2027 Projections for College Athletics",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/15/projections-college-athletics-2027-opinion",
-          "published": "2026-12-15T14:33:00.000Z",
-          "summary": "From Division I to Division III, change and uncertainty are the constants.",
-          "author": "Elizabeth Redden"
+          "id": "5885d5da067d898a",
+          "title": "Rats Infest Georgetown Dorm",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/16/rats-infest-georgetown-dorm",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "Byline(s) Johanna Alonso",
+          "author": "Johanna Alonso"
         },
         {
-          "id": "5350c46a7672da36",
-          "title": "Missouri Debates College Funding Formulas With Huge Deficit Looming",
-          "url": "https://www.insidehighered.com/news/government/state-policy/2026/12/15/mo-debates-college-funding-formulas-deficit-looming",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "The state may raise billions of dollars less than its agencies are requesting. The governor is still pushing for tax cuts. Some fear a “double whammy” for higher ed budgets.",
-          "author": "Ryan Quinn"
-        },
-        {
-          "id": "95fd6a63a23ac420",
-          "title": "Purdue Global to Pay $680M to End Contract With Kaplan",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/purdue-global-pay-680m-end-kaplan-contract",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "Byline(s) Emma Whitford Purdue Global to Pay $680M to End Contract With Kaplan Emma Whitford Tue, 12/15/2026 - 03:00 AM",
-          "author": "Emma Whitford"
-        },
-        {
-          "id": "8a39a8569ee34411",
-          "title": "What Does AI Literacy Mean?",
-          "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/15/what-does-ai-literacy-mean",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "Researchers from Ithaka S+R asked that question to dozens of students and faculty at the California State University system. Their answers shared a practical core but varied in depth.",
-          "author": "kathryn.palmer@insidehighered.com"
-        },
-        {
-          "id": "af13361b934f1c6a",
-          "title": "The Student Success Outlook for 2027",
-          "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "Two experts discuss how colleges can translate institutional commitments into practice, in everything from advancing financial wellness to embedding career readiness.",
+          "id": "f9325b80a56252d9",
+          "title": "SUNY Moves to Protect Learning in the AI Era",
+          "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "Chancellor John B. King Jr. said new systemwide expectations aim to preserve foundational academic skills while preparing students for an AI-enabled workforce.",
           "author": "Joshua.Bay"
         },
         {
-          "id": "198fc4c03ba894c6",
-          "title": "ED Plans Changes to College Merger Regs and Other Topics",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/2027-ed-plans-changes-merger-regs-other-topics",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "Byline(s) Jessica Blake ED Plans Changes to College Merger Regs and Other Topics jessica.blake@… Tue, 12/15/2026 - 03:00 AM",
-          "author": "jessica.blake@insidehighered.com"
+          "id": "d05c7f8c98659557",
+          "title": "Higher Ed’s Year in 6 Charts",
+          "url": "https://www.insidehighered.com/news/students/2026/12/16/6-charts-tell-higher-ed-story-2026",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "Colleges wrestled with artificial intelligence, the Trump administration and questions about how best to prepare students for the changing world.",
+          "author": "Katherine Knott"
         },
         {
-          "id": "d82d86c2e05d81c1",
-          "title": "After ABA Lost Federal Recognition, Could Other Accreditors Be Next?",
-          "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/15/ed-axed-abas-recognition-could-other-accreditors-be-next",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "While a Trump official didn’t explicitly name other quality-assurance agencies on the chopping block, he did raise concerns about medical school accreditors.",
-          "author": "jessica.blake@insidehighered.com"
-        },
-        {
-          "id": "da330107cf82c20a",
-          "title": "SCOTUS Lets Stand Laws Requiring Ten Commandments in Classrooms",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/scotus-allows-laws-requiring-ten-commandments-classrooms",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "Byline(s) Emma Whitford SCOTUS Lets Stand Laws Requiring Ten Commandments in Classrooms Emma Whitford Tue, 12/15/2026 - 03:00 AM",
+          "id": "e10e7d9285ceb13b",
+          "title": "Wage Suppression Adds to Academic Gender Pay Gap",
+          "url": "https://www.insidehighered.com/news/faculty/diversity-equity/2026/12/16/wage-suppression-adds-academic-gender-pay-gap",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "New research shows that across the board, universities suppress professors’ wages, and women and humanities faculty are disproportionately affected.",
           "author": "Emma Whitford"
         },
         {
-          "id": "8177ebef5c48d1ae",
-          "title": "Certificates Surging",
-          "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/15/new-research-shows-surge-certificates",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "A new report shows certificate programs have rapidly proliferated over a 25-year period.",
+          "id": "a924746f6b3e7618",
+          "title": "Rutgers Faculty Union Demands ‘Human Instructors’ Only",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/16/rutgers-faculty-union-demands-human-instructors-only",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "Byline(s) Kathryn Palmer",
+          "author": "kathryn.palmer@insidehighered.com"
+        },
+        {
+          "id": "f787baf23c04aa0a",
+          "title": "Happy Higher Education Holidays",
+          "url": "https://www.insidehighered.com/opinion/columns/just-explain-it-me/2026/12/16/happy-higher-education-holidays",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "There hasn’t been much to celebrate this year, but here’s a riff on a familiar tune to provide a little holiday cheer from me to you. Have a restful winter break, my friends and colleagues.",
+          "author": "kjohnsonbowles@gmail.com"
+        },
+        {
+          "id": "785018f3a20ca1b6",
+          "title": "President of Diversity Officers’ Organization Steps Down",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/16/president-diversity-officers-organization-steps-down",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "Byline(s) Sara Weissman",
           "author": "Sara Weissman"
         },
         {
-          "id": "23619e860d6a3775",
-          "title": "3 Questions for Anant Agarwal",
-          "url": "https://www.insidehighered.com/opinion/columns/learning-innovation/2026/12/15/3-questions-anant-agarwal",
-          "published": "2026-12-15T08:00:00.000Z",
-          "summary": "A conversation with the MIT professor, founder of edX and CEO of Grady.",
-          "author": "joshua.m.kim@dartmouth.edu"
+          "id": "d9554c30b66de942",
+          "title": "3 Higher Ed Marketing Predictions for 2027",
+          "url": "https://www.insidehighered.com/opinion/columns/call-action/2026/12/16/3-higher-ed-marketing-predictions-2027",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "AI agents and steep tuition cuts will force colleges to change the way they reach and engage with their audiences.",
+          "author": "Kristine Maloney"
+        },
+        {
+          "id": "82a2ddc324b3a2ae",
+          "title": "Want to Prevent Campus Sexual Assault? Look at Driving",
+          "url": "https://www.insidehighered.com/opinion/views/2026/12/16/prevent-campus-sexual-assault-look-driving-opinion",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "We need to treat sexual assault as a public health crisis, one with many and multilayered solutions.",
+          "author": "Elizabeth Redden"
+        },
+        {
+          "id": "356fde6780ada1d7",
+          "title": "Why 2026 Was the Year of Sustained Disruption",
+          "url": "https://www.insidehighered.com/news/workplace/staff-issues/2026/12/16/2026-year-sustained-disruption-higher-ed",
+          "published": "2026-12-16T08:00:00.000Z",
+          "summary": "We break down the top signals from our leader, faculty and student surveys over the last 12 months.",
+          "author": "colleen.flaherty"
         }
       ]
     }
