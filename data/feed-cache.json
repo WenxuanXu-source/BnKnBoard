@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T22:04:14.440Z",
+  "generated": "2026-12-16T00:58:34.674Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:04.949Z",
-      "count": 25,
+      "fetched": "2026-12-16T00:58:22.255Z",
+      "count": 29,
       "items": [
         {
           "id": "849c312522310707",
@@ -30,11 +30,11 @@
           "author": ""
         },
         {
-          "id": "1f0dc788c94349b5",
-          "title": "Oklahoma town reels after police force quits following violent traffic stop",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:00:17.000Z",
-          "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+          "id": "3045234f535520bd",
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T18:02:43.000Z",
+          "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
           "author": ""
         },
         {
@@ -51,6 +51,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T19:32:53.000Z",
           "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+          "author": ""
+        },
+        {
+          "id": "9e250d23ee0b445e",
+          "title": "Israel and EU's top diplomats promise to repair strained relations",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T14:46:47.000Z",
+          "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+          "author": ""
+        },
+        {
+          "id": "35e6ec69c103efef",
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-15T11:00:17.000Z",
+          "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
           "author": ""
         },
         {
@@ -174,14 +190,6 @@
           "author": ""
         },
         {
-          "id": "11f1e2f1273eb259",
-          "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-          "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T23:08:01.000Z",
-          "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-          "author": ""
-        },
-        {
           "id": "677e128aa97d62df",
           "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
           "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
@@ -190,11 +198,35 @@
           "author": ""
         },
         {
+          "id": "f46efdf8355e00c3",
+          "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T00:23:55.000Z",
+          "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+          "author": ""
+        },
+        {
+          "id": "aa507a8811365dcc",
+          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T00:25:42.000Z",
+          "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+          "author": ""
+        },
+        {
           "id": "6e3d5629e42ab251",
           "title": "How India became the world's 'protest capital'",
           "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T00:31:52.000Z",
           "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+          "author": ""
+        },
+        {
+          "id": "11f1e2f1273eb259",
+          "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+          "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-14T23:08:01.000Z",
+          "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
           "author": ""
         },
         {
@@ -223,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:05.256Z",
+      "fetched": "2026-12-16T00:58:22.593Z",
       "count": 30,
       "items": [
         {
@@ -347,11 +379,19 @@
           "author": "Ollie Lewis for MetDesk"
         },
         {
+          "id": "541d31043f008d85",
+          "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+          "published": "2026-12-15T22:06:06.000Z",
+          "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email, free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee…",
+          "author": "Lisa Cox"
+        },
+        {
           "id": "ef9a1da9258c2d9f",
           "title": "Australia’s most complained about commercials revealed",
           "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
           "published": "2026-12-15T21:44:15.000Z",
-          "summary": "Lyka’s ad for dog food depicting a messy poo pick-up garnered the most individual complaints Australians do not want to see dog poo at dinner or laugh with a telco, according to newly-revealed viewer feedback. Commercials regulator Ad Standards received nearly 6,000 complaints th…",
+          "summary": "Lyka’s ad for dog food depicting a messy poo pickup garnered the most individual complaints Get our breaking news email, free app or daily news podcast Australians do not want to see dog poo at dinner or laugh with a telco, according to newly revealed viewer feedback. Commercials…",
           "author": "Australian Associated Press"
         },
         {
@@ -377,14 +417,6 @@
           "published": "2026-12-15T13:01:08.000Z",
           "summary": "Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes Get our breaking news email, free app or daily news podcast Perth and Brisbane’s house price declines have overtaken Sydney’s as Austral…",
           "author": "Luca Ittimani"
-        },
-        {
-          "id": "80f2542e9db2016b",
-          "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
-          "published": "2026-12-15T09:45:43.000Z",
-          "summary": "A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say Get our breaking news email, free app or daily news podcast Federal health agencies have issued a national safety warning after a number of reported hos…",
-          "author": "Achol Arok"
         },
         {
           "id": "7fbac1e3ac9a2731",
@@ -415,7 +447,7 @@
           "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
           "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
           "published": "2026-12-15T17:42:51.000Z",
-          "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for …",
+          "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision t…",
           "author": "Jessica Elgotin Miami and Emine Sinmaz"
         },
         {
@@ -476,15 +508,15 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:05.638Z",
+      "fetched": "2026-12-16T00:58:22.967Z",
       "count": 30,
       "items": [
         {
           "id": "d81ecabe37cedf80",
-          "title": "G20 Live Updates: Trump to Answer Questions After Summit Ends",
+          "title": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
           "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "published": "2026-12-15T22:01:01.000Z",
-          "summary": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.",
+          "published": "2026-12-16T00:30:26.000Z",
+          "summary": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
           "author": "The New York Times"
         },
         {
@@ -590,6 +622,22 @@
           "published": "2026-12-15T00:22:51.000Z",
           "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
           "author": "Jeanna Smialek and Koba Ryckewaert"
+        },
+        {
+          "id": "fd4d39ee6543f3bc",
+          "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+          "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+          "published": "2026-12-16T00:01:27.000Z",
+          "summary": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
+          "author": "Ephrat Livni and Hamed Aleaziz"
+        },
+        {
+          "id": "e40e652b510f0848",
+          "title": "When the Nazis Stole Our Photo Trove",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+          "published": "2026-12-15T22:16:13.000Z",
+          "summary": "Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.",
+          "author": "Anika Burgess"
         },
         {
           "id": "053600e545e380a9",
@@ -702,22 +750,6 @@
           "published": "2026-12-14T15:53:19.000Z",
           "summary": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
           "author": "Susan Dominus"
-        },
-        {
-          "id": "0c7d4c7cd802487c",
-          "title": "Born Into Yemen’s War",
-          "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
-          "published": "2026-12-14T11:29:13.000Z",
-          "summary": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay.",
-          "author": "Michael Anthony Adams, Alessandro Pavone, Ahmed Baider, Mark Boyer and Jon Hazell"
-        },
-        {
-          "id": "21fec0c7ac1adeaa",
-          "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
-          "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
-          "published": "2026-12-14T11:54:02.000Z",
-          "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
-          "author": "Remy Tumin"
         }
       ]
     },
@@ -729,7 +761,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:06.004Z",
+      "fetched": "2026-12-16T00:58:23.420Z",
       "count": 30,
       "items": [
         {
@@ -982,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:06.457Z",
+      "fetched": "2026-12-16T00:58:23.981Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:10.030Z",
+      "fetched": "2026-12-16T00:58:28.020Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:11.400Z",
+      "fetched": "2026-12-16T00:58:30.926Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:11.778Z",
+      "fetched": "2026-12-16T00:58:31.458Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:13.836Z",
+      "fetched": "2026-12-16T00:58:34.013Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-15T22:04:14.189Z",
+      "fetched": "2026-12-16T00:58:34.423Z",
       "count": 10,
       "items": [
         {
