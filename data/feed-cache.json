@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T12:43:20.144Z",
+  "generated": "2026-12-16T15:35:27.589Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:03.016Z",
+      "fetched": "2026-12-16T15:35:16.890Z",
       "count": 30,
       "items": [
         {
@@ -30,31 +30,71 @@
           "author": ""
         },
         {
+          "id": "752c5eeb6ffa2be3",
+          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T15:24:44.000Z",
+          "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+          "author": ""
+        },
+        {
           "id": "43c75544fa8d25b7",
-          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
           "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T11:36:02.000Z",
-          "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+          "published": "2026-12-16T14:22:58.000Z",
+          "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
           "author": ""
         },
         {
-          "id": "849c312522310707",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T21:32:38.000Z",
-          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "id": "605e4f833be78d1b",
+          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T07:38:40.000Z",
+          "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
           "author": ""
         },
         {
-          "id": "3045234f535520bd",
-          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T18:02:43.000Z",
-          "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+          "id": "fc75398044194da2",
+          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T13:27:46.000Z",
+          "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
           "author": ""
         },
         {
-          "id": "2375ed56578579fe",
+          "id": "35f5a32abf634969",
+          "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+          "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T05:41:11.000Z",
+          "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+          "author": ""
+        },
+        {
+          "id": "3858f7667ff9b15b",
+          "title": "Florida couple charged after pet raccoon kills baby at nursery",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T14:08:06.000Z",
+          "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+          "author": ""
+        },
+        {
+          "id": "a02197cb8565c619",
+          "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+          "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T14:21:56.000Z",
+          "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+          "author": ""
+        },
+        {
+          "id": "8c8ea700e89ccaa1",
+          "title": "US immigration agent charged with murder over Alex Pretti shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T00:07:01.000Z",
+          "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+          "author": ""
+        },
+        {
+          "id": "d34920eea0e05309",
           "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
           "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T19:32:53.000Z",
@@ -78,59 +118,11 @@
           "author": ""
         },
         {
-          "id": "9e250d23ee0b445e",
-          "title": "Israel and EU's top diplomats promise to repair strained relations",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T14:46:47.000Z",
-          "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-          "author": ""
-        },
-        {
           "id": "35e6ec69c103efef",
           "title": "Oklahoma town reels after police force quits following violent traffic stop",
           "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-15T11:00:17.000Z",
           "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-          "author": ""
-        },
-        {
-          "id": "e98329fef33134a6",
-          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T16:49:01.000Z",
-          "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-          "author": ""
-        },
-        {
-          "id": "d44af9420e33f63f",
-          "title": "Belgium confirms raids on houses linked to DR Congo president",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T16:49:17.000Z",
-          "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-          "author": ""
-        },
-        {
-          "id": "c4c94288e8faad80",
-          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T11:32:52.000Z",
-          "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-          "author": ""
-        },
-        {
-          "id": "b66b031001c7f155",
-          "title": "Three people injured after planes clip tails at JFK airport in New York",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T12:51:18.000Z",
-          "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-          "author": ""
-        },
-        {
-          "id": "4558e94e5ab8a54b",
-          "title": "UN decries Haiti raids that killed nearly 300 people",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T17:32:27.000Z",
-          "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
           "author": ""
         },
         {
@@ -206,6 +198,14 @@
           "author": ""
         },
         {
+          "id": "5f6d8dca3f2c043e",
+          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T06:09:13.000Z",
+          "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+          "author": ""
+        },
+        {
           "id": "f46efdf8355e00c3",
           "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
           "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:03.410Z",
+      "fetched": "2026-12-16T15:35:17.194Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,14 @@
           "author": "Jennifer Rankin in Brussels"
         },
         {
+          "id": "4b03d5f4900281e0",
+          "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+          "published": "2026-12-16T11:01:36.000Z",
+          "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit …",
+          "author": "Oliver Milman"
+        },
+        {
           "id": "690783908d41d493",
           "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
           "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
@@ -337,14 +345,6 @@
           "published": "2026-12-14T20:12:46.000Z",
           "summary": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenou…",
           "author": "Tiago Rogero in Rio de Janeiro"
-        },
-        {
-          "id": "91c54645f22cdfc7",
-          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-          "published": "2026-12-14T14:34:54.000Z",
-          "summary": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espri…",
-          "author": "Agence France-Presse"
         },
         {
           "id": "ff26d7419a970a2e",
@@ -387,6 +387,22 @@
           "author": "Justin McCurryin Tokyo"
         },
         {
+          "id": "823152b41f86edfb",
+          "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+          "published": "2026-12-16T14:00:41.000Z",
+          "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email, free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after v…",
+          "author": "Lisa Cox"
+        },
+        {
+          "id": "5c8dcc852031f2c7",
+          "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
+          "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
+          "published": "2026-12-16T14:00:40.000Z",
+          "summary": "Price of most categories of gifts rising at fraction of broader inflation – but for one big exception, driven by booming demand for memory chips Get our breaking news email, free app or daily news podcast This Christmas is a great time to reintroduce your children and loved ones …",
+          "author": "Patrick Commins Economics editor"
+        },
+        {
           "id": "7f2fabfde96eac54",
           "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
           "url": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
@@ -411,28 +427,20 @@
           "author": "Sian Cain"
         },
         {
-          "id": "1934e59c29c0b56f",
-          "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-          "published": "2026-12-16T01:36:31.000Z",
-          "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are a…",
-          "author": "Sian Cain"
-        },
-        {
-          "id": "541d31043f008d85",
-          "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-          "published": "2026-12-15T22:06:06.000Z",
-          "summary": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email, free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee…",
-          "author": "Lisa Cox"
-        },
-        {
           "id": "8a92f3168e116330",
-          "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron – Europe live",
+          "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
           "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-          "published": "2026-12-16T12:24:15.000Z",
-          "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a ‘great breakthrough’ Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday, the defence ministry said, after ⁠it scrambled several fighter j…",
+          "published": "2026-12-16T15:05:32.000Z",
+          "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday, the defence ministry said, after ⁠it scrambled several …",
           "author": "Jakub Krupa"
+        },
+        {
+          "id": "866d319153ac89bf",
+          "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+          "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+          "published": "2026-12-16T13:25:17.000Z",
+          "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipalit…",
+          "author": "Kaya Genç"
         },
         {
           "id": "07c6cf5111d79625",
@@ -459,12 +467,12 @@
           "author": "Jessica Elgot in Miami"
         },
         {
-          "id": "5bc5dc99f4534af1",
-          "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
-          "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-          "published": "2026-12-16T05:00:30.000Z",
-          "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decad…",
-          "author": "Carmen Aguilar García, Ashley Kirk, Tural Ahmedzade and Patrick Barkham"
+          "id": "18375a0a59249948",
+          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "published": "2026-12-16T14:40:45.000Z",
+          "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has …",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "773dfe1bd2245fc1",
@@ -497,14 +505,6 @@
           "published": "2026-12-15T06:00:12.000Z",
           "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perc…",
           "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "05487dfcad869161",
-          "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
-          "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
-          "published": "2026-12-14T16:13:50.000Z",
-          "summary": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&A with its director, Yousef Alhelou A UK arts charity has apologised for cancelling the screening of a documentary about life in Gaza earlier this year. The Midlands Arts Centre …",
-          "author": "Neha Gohil Midlands correspondent"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:03.787Z",
+      "fetched": "2026-12-16T15:35:17.488Z",
       "count": 30,
       "items": [
         {
@@ -537,9 +537,9 @@
         },
         {
           "id": "f4a850800698ab97",
-          "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+          "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
           "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-          "published": "2026-12-16T12:00:17.000Z",
+          "published": "2026-12-16T14:54:06.000Z",
           "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
           "author": "Erika Solomon and Sanam Mahoozi"
         },
@@ -547,7 +547,7 @@
           "id": "f6a3693ee9fa0f1c",
           "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
           "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-          "published": "2026-12-16T11:58:00.000Z",
+          "published": "2026-12-16T14:04:56.000Z",
           "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
           "author": "Isabel Kershner"
         },
@@ -555,17 +555,41 @@
           "id": "3216656b0793061a",
           "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
           "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-          "published": "2026-12-16T12:04:02.000Z",
+          "published": "2026-12-16T15:05:34.000Z",
           "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
           "author": "Anton Troianovski"
+        },
+        {
+          "id": "2dd926e94ef38fee",
+          "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+          "published": "2026-12-16T14:44:02.000Z",
+          "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
+          "author": "Michael D. Shear"
         },
         {
           "id": "718e94df4cf3efae",
           "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
           "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-          "published": "2026-12-16T10:07:06.000Z",
+          "published": "2026-12-16T14:13:20.000Z",
           "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
           "author": "Jack Nicas"
+        },
+        {
+          "id": "e675ab42ac974a39",
+          "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+          "published": "2026-12-16T13:32:31.000Z",
+          "summary": "The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
+          "author": "Stephen Castle"
+        },
+        {
+          "id": "a50d919d4ad1814c",
+          "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
+          "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
+          "published": "2026-12-16T12:14:46.000Z",
+          "summary": "Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.",
+          "author": "Ana Ionova"
         },
         {
           "id": "27a03ac91ceea357",
@@ -600,52 +624,12 @@
           "author": "Michael D. Shear"
         },
         {
-          "id": "c6b5430bcc6740dc",
-          "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
-          "published": "2026-12-15T21:15:38.000Z",
-          "summary": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
-          "author": "Maria Varenikova, Siobhán O’Grady and Andrew E. Kramer"
-        },
-        {
           "id": "4b050364a7e82ddf",
           "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
           "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
           "published": "2026-12-15T18:26:50.000Z",
           "summary": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
           "author": "Megha Rajagopalan"
-        },
-        {
-          "id": "bff01bcdce492fe1",
-          "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
-          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
-          "published": "2026-12-15T07:28:17.000Z",
-          "summary": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
-          "author": "Jin Yu Young"
-        },
-        {
-          "id": "6c4397690c1890b3",
-          "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
-          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
-          "published": "2026-12-15T16:20:26.000Z",
-          "summary": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
-          "author": "Genevieve Glatsky and Isayen Herrera"
-        },
-        {
-          "id": "e675ab42ac974a39",
-          "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
-          "published": "2026-12-16T12:27:59.000Z",
-          "summary": "The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
-          "author": "Stephen Castle"
-        },
-        {
-          "id": "a50d919d4ad1814c",
-          "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
-          "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
-          "published": "2026-12-16T12:14:46.000Z",
-          "summary": "Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.",
-          "author": "Ana Ionova"
         },
         {
           "id": "085f6b05744da0bb",
@@ -712,6 +696,22 @@
           "author": "Edward Wong"
         },
         {
+          "id": "c6b5430bcc6740dc",
+          "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+          "published": "2026-12-15T21:15:38.000Z",
+          "summary": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+          "author": "Maria Varenikova, Siobhán O’Grady and Andrew E. Kramer"
+        },
+        {
+          "id": "6c4397690c1890b3",
+          "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+          "published": "2026-12-15T16:20:26.000Z",
+          "summary": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+          "author": "Genevieve Glatsky and Isayen Herrera"
+        },
+        {
           "id": "0e75ff9cd724deb1",
           "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
           "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
@@ -744,20 +744,20 @@
           "author": "Jin Yu Young"
         },
         {
+          "id": "bff01bcdce492fe1",
+          "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+          "published": "2026-12-15T07:28:17.000Z",
+          "summary": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+          "author": "Jin Yu Young"
+        },
+        {
           "id": "5086de7b04db8b8f",
           "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
           "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
           "published": "2026-12-15T17:32:10.000Z",
           "summary": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
           "author": "Azam Ahmed and Meridith Kohut"
-        },
-        {
-          "id": "c8a28a0901c27fb5",
-          "title": "Egypt’s Journalists on Trial",
-          "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
-          "published": "2026-12-15T05:56:39.000Z",
-          "summary": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
-          "author": "Katrin Bennhold"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:04.264Z",
+      "fetched": "2026-12-16T15:35:17.775Z",
       "count": 30,
       "items": [
         {
@@ -781,12 +781,28 @@
           "author": "Avi Shragai"
         },
         {
+          "id": "bca3e124d7623cf5",
+          "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+          "url": "https://www.nature.com/articles/d41586-026-04137-1",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
+          "author": "Elizabeth Gibney"
+        },
+        {
           "id": "ca841ce78c766be5",
           "title": "The UN loses a science-focused leader at a time of peril",
           "url": "https://www.nature.com/articles/d41586-026-03982-4",
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly challenging the body’s p…",
           "author": ""
+        },
+        {
+          "id": "ec62117886bcf921",
+          "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
+          "url": "https://www.nature.com/articles/d41586-026-04044-5",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04044-5 Conscious or not, artificial-intelligence models could come to view some of their training and testing methods as torture. As they grow stronger, we shouldn’t expect them to tolerate it.",
+          "author": "Mikhail Belkin"
         },
         {
           "id": "284ca73e5be7c9f5",
@@ -803,6 +819,14 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration.",
           "author": "Mariana Lenharo"
+        },
+        {
+          "id": "611b4c5bf6f544cf",
+          "title": "The moon’s errant thief",
+          "url": "https://www.nature.com/articles/d41586-026-04052-5",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04052-5 A rare gift.",
+          "author": "Mark S. Bailen"
         },
         {
           "id": "74cecb4c556330ba",
@@ -987,30 +1011,6 @@
           "published": "2026-12-12T00:00:00.000Z",
           "summary": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
           "author": "Dan Garisto"
-        },
-        {
-          "id": "daec7f565a522c02",
-          "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
-          "url": "https://www.nature.com/articles/s41586-026-11528-x",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
-          "author": "Jian Zhao"
-        },
-        {
-          "id": "2789af3d6bae347b",
-          "title": "How humpback whales beat the heat in tropical waters",
-          "url": "https://www.nature.com/articles/d41586-026-03995-z",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.",
-          "author": ""
-        },
-        {
-          "id": "4a91347bff883c2f",
-          "title": "Briefing Chat: Live from the world’s biggest AI conference",
-          "url": "https://www.nature.com/articles/d41586-026-04071-2",
-          "published": "2026-12-11T00:00:00.000Z",
-          "summary": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
-          "author": "Benjamin Thompson"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:04.724Z",
+      "fetched": "2026-12-16T15:35:18.392Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:15.109Z",
+      "fetched": "2026-12-16T15:35:22.954Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:15.947Z",
+      "fetched": "2026-12-16T15:35:24.862Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:16.309Z",
+      "fetched": "2026-12-16T15:35:25.249Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:19.529Z",
+      "fetched": "2026-12-16T15:35:27.042Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T12:43:19.894Z",
+      "fetched": "2026-12-16T15:35:27.339Z",
       "count": 10,
       "items": [
         {
