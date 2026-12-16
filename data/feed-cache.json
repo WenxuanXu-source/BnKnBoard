@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:36:06.108Z",
+  "generated": "2026-12-16T06:45:54.572Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:35:47.716Z",
+      "fetched": "2026-12-16T06:45:41.519Z",
       "count": 30,
       "items": [
         {
           "id": "4db12d1854150199",
-          "title": "Trump closes G20 summit by defending relationship with Putin",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
           "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T02:34:59.000Z",
-          "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+          "published": "2026-12-16T05:53:15.000Z",
+          "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
           "author": ""
         },
         {
@@ -206,19 +206,19 @@
           "author": ""
         },
         {
-          "id": "677e128aa97d62df",
-          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T08:47:52.000Z",
-          "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-          "author": ""
-        },
-        {
           "id": "f46efdf8355e00c3",
           "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
           "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T00:23:55.000Z",
           "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+          "author": ""
+        },
+        {
+          "id": "b855d8a40db55adb",
+          "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T04:54:22.000Z",
+          "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
           "author": ""
         },
         {
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:35:48.049Z",
+      "fetched": "2026-12-16T06:45:41.919Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,14 @@
           "author": "Justin McCurryin Tokyo"
         },
         {
+          "id": "8247158bf6d80421",
+          "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+          "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+          "published": "2026-12-16T03:54:28.000Z",
+          "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criti…",
+          "author": "Sian Cain"
+        },
+        {
           "id": "1934e59c29c0b56f",
           "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
           "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
@@ -419,12 +427,12 @@
           "author": "Christopher Knaus and Ariel Bogle"
         },
         {
-          "id": "715270305b12faaf",
-          "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-          "published": "2026-12-15T14:00:03.000Z",
-          "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email, free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll findi…",
-          "author": "Josh Butler"
+          "id": "5bc5dc99f4534af1",
+          "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+          "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+          "published": "2026-12-16T05:00:30.000Z",
+          "summary": "Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decad…",
+          "author": "Carmen Aguilar García, Ashley Kirk, Tural Ahmedzade and Patrick Barkham"
         },
         {
           "id": "7fbac1e3ac9a2731",
@@ -457,14 +465,6 @@
           "published": "2026-12-15T17:42:51.000Z",
           "summary": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new Downing Street has launched a furious defence of Andy Burnham’s decision t…",
           "author": "Jessica Elgotin Miami and Emine Sinmaz"
-        },
-        {
-          "id": "f922f4bbd3629c6e",
-          "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-          "published": "2026-12-15T16:13:42.000Z",
-          "summary": "Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state Saxony-Anhalt’s far-right government moves to exit public broadcaster Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions Let’…",
-          "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
         },
         {
           "id": "0fe4f9d4e593e8b3",
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:35:48.400Z",
+      "fetched": "2026-12-16T06:45:42.319Z",
       "count": 30,
       "items": [
         {
           "id": "d81ecabe37cedf80",
           "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
           "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "published": "2026-12-16T03:05:43.000Z",
+          "published": "2026-12-16T06:32:18.000Z",
           "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
           "author": "The New York Times"
         },
@@ -632,6 +632,30 @@
           "author": "Jeanna Smialek and Koba Ryckewaert"
         },
         {
+          "id": "f4a850800698ab97",
+          "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+          "published": "2026-12-16T05:01:07.000Z",
+          "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
+          "author": "Erika Solomon and Sanam Mahoozi"
+        },
+        {
+          "id": "085f6b05744da0bb",
+          "title": "She Married in France. Will Japan Recognize Her Wife?",
+          "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+          "published": "2026-12-16T05:01:06.000Z",
+          "summary": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
+          "author": "Francesca Regalado and Hisako Ueno"
+        },
+        {
+          "id": "78ec82b3eb934723",
+          "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+          "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+          "published": "2026-12-16T04:44:01.000Z",
+          "summary": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
+          "author": "Victoria Kim"
+        },
+        {
           "id": "a530095ed5a201b2",
           "title": "5 Takeaways From the G20 Summit",
           "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
@@ -659,7 +683,7 @@
           "id": "053600e545e380a9",
           "title": "Why Modern Wars Last So Long",
           "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
-          "published": "2026-12-15T20:34:19.000Z",
+          "published": "2026-12-16T05:40:11.000Z",
           "summary": "Armed conflicts around the world aren’t just multiplying. They’re also lasting longer.",
           "author": "Katrin Bennhold"
         },
@@ -734,30 +758,6 @@
           "published": "2026-12-14T15:54:59.000Z",
           "summary": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
           "author": "Tung Ngo and Damien Cave"
-        },
-        {
-          "id": "ae74cab5ba1fa536",
-          "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-          "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-          "published": "2026-12-15T13:59:20.000Z",
-          "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
-          "author": "Claire Moses"
-        },
-        {
-          "id": "af434ad0d4c7f424",
-          "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-          "published": "2026-12-14T19:07:41.000Z",
-          "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-          "author": "David M. Halbfinger"
-        },
-        {
-          "id": "bd80e022b5b9cb45",
-          "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-          "published": "2026-12-14T10:24:59.000Z",
-          "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-          "author": "Aaron Boxerman"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:35:48.770Z",
+      "fetched": "2026-12-16T06:45:42.714Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:35:49.240Z",
+      "fetched": "2026-12-16T06:45:43.305Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:36:00.384Z",
+      "fetched": "2026-12-16T06:45:49.654Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:36:01.456Z",
+      "fetched": "2026-12-16T06:45:50.672Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:36:01.983Z",
+      "fetched": "2026-12-16T06:45:51.194Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:36:05.531Z",
+      "fetched": "2026-12-16T06:45:54.001Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-16T03:36:05.858Z",
+      "fetched": "2026-12-16T06:45:54.322Z",
       "count": 10,
       "items": [
         {
