@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:33:26.195Z",
+  "generated": "2026-12-17T21:30:24.105Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:16.685Z",
-      "count": 25,
+      "fetched": "2026-12-17T21:30:11.446Z",
+      "count": 26,
       "items": [
         {
           "id": "627f4f332427d073",
@@ -30,19 +30,19 @@
           "author": ""
         },
         {
+          "id": "ccab06edf71f3f35",
+          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T21:20:29.000Z",
+          "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+          "author": ""
+        },
+        {
           "id": "e527789b2bccec6c",
           "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
           "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T14:55:05.000Z",
           "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-          "author": ""
-        },
-        {
-          "id": "391cc39a0b2bc592",
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T14:03:48.000Z",
-          "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
           "author": ""
         },
         {
@@ -54,19 +54,11 @@
           "author": ""
         },
         {
-          "id": "d8d215ccac85b68d",
+          "id": "9eedbb323470a7b6",
           "title": "Five countries first to receive cash from UN loss and damage climate fund",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T16:38:34.000Z",
           "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "author": ""
-        },
-        {
-          "id": "fb442f5bfb6d1c3f",
-          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T13:52:29.000Z",
-          "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
           "author": ""
         },
         {
@@ -78,11 +70,27 @@
           "author": ""
         },
         {
+          "id": "fb442f5bfb6d1c3f",
+          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T13:52:29.000Z",
+          "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+          "author": ""
+        },
+        {
           "id": "ab9afbd97f7ad2f8",
           "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
           "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T10:12:48.000Z",
           "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+          "author": ""
+        },
+        {
+          "id": "eedc893f3917bd65",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T14:03:48.000Z",
+          "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
           "author": ""
         },
         {
@@ -174,11 +182,11 @@
           "author": ""
         },
         {
-          "id": "d1d7ab56ec91aa30",
-          "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T10:59:20.000Z",
-          "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+          "id": "60f694a92a5d628a",
+          "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T18:26:09.000Z",
+          "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
           "author": ""
         },
         {
@@ -223,7 +231,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:17.005Z",
+      "fetched": "2026-12-17T21:30:11.758Z",
       "count": 30,
       "items": [
         {
@@ -267,6 +275,14 @@
           "author": "Carlos Mureithi in Nairobi"
         },
         {
+          "id": "c33ceb0ac86e6dbd",
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "published": "2026-12-17T19:21:42.000Z",
+          "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly commi…",
+          "author": "Tiago Rogero South America correspondent"
+        },
+        {
           "id": "1c5e482335253408",
           "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
           "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
@@ -297,14 +313,6 @@
           "published": "2026-12-17T05:00:05.000Z",
           "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy compan…",
           "author": "Isabella Kaminski"
-        },
-        {
-          "id": "94a1a7d58abd568f",
-          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
-          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
-          "published": "2026-12-16T20:48:09.000Z",
-          "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, …",
-          "author": "Leyland Cecco in Toronto"
         },
         {
           "id": "a1c78b1674a29383",
@@ -476,7 +484,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:17.357Z",
+      "fetched": "2026-12-17T21:30:12.106Z",
       "count": 30,
       "items": [
         {
@@ -512,12 +520,28 @@
           "author": "Adam Rasgon"
         },
         {
+          "id": "f123205dcfdcae19",
+          "title": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
+          "published": "2026-12-17T21:05:10.000Z",
+          "summary": "Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.",
+          "author": "Ephrat Livni"
+        },
+        {
           "id": "604dc76c5271c58d",
           "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
           "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
           "published": "2026-12-17T17:34:05.000Z",
           "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
           "author": "Genevieve Glatsky"
+        },
+        {
+          "id": "76e55dd4fbc03634",
+          "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+          "published": "2026-12-17T20:35:57.000Z",
+          "summary": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
+          "author": "Binod Ghimire"
         },
         {
           "id": "3f2246ef3abfb584",
@@ -531,7 +555,7 @@
           "id": "4859c308597fa386",
           "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
           "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-          "published": "2026-12-17T17:09:09.000Z",
+          "published": "2026-12-17T20:57:09.000Z",
           "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
           "author": "Stephen Castle"
         },
@@ -576,20 +600,20 @@
           "author": "Zia ur-Rehman"
         },
         {
-          "id": "5776877e96744908",
-          "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
-          "published": "2026-12-17T12:16:40.000Z",
-          "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
-          "author": "Laura Chung"
+          "id": "6a59a98ca949063d",
+          "title": "Half a Century of Punk",
+          "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
+          "published": "2026-12-17T20:44:59.000Z",
+          "summary": "Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.",
+          "author": "Katrin Bennhold"
         },
         {
-          "id": "f4a850800698ab97",
-          "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-          "published": "2026-12-16T14:54:07.000Z",
-          "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-          "author": "Erika Solomon and Sanam Mahoozi"
+          "id": "d55fadde38eca45e",
+          "title": "How Polluters Have Gone Unpunished Under Trump",
+          "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
+          "published": "2026-12-17T20:22:33.000Z",
+          "summary": "The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.",
+          "author": "Maxine Joselow"
         },
         {
           "id": "c6f1603b14c2d769",
@@ -622,6 +646,14 @@
           "published": "2026-12-17T06:00:06.000Z",
           "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
           "author": "Lisa Friedman"
+        },
+        {
+          "id": "5776877e96744908",
+          "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+          "published": "2026-12-17T12:16:40.000Z",
+          "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
+          "author": "Laura Chung"
         },
         {
           "id": "e9ea5598c40f9a8e",
@@ -694,30 +726,6 @@
           "published": "2026-12-16T21:15:51.000Z",
           "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
           "author": "Adam Rasgon and Johnatan Reiss"
-        },
-        {
-          "id": "2dd926e94ef38fee",
-          "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
-          "published": "2026-12-16T14:44:03.000Z",
-          "summary": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "e675ab42ac974a39",
-          "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
-          "published": "2026-12-16T18:34:08.000Z",
-          "summary": "Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
-          "author": "Stephen Castle"
-        },
-        {
-          "id": "a50d919d4ad1814c",
-          "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
-          "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
-          "published": "2026-12-16T12:14:46.000Z",
-          "summary": "Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.",
-          "author": "Ana Ionova"
         }
       ]
     },
@@ -729,7 +737,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:17.686Z",
+      "fetched": "2026-12-17T21:30:12.428Z",
       "count": 30,
       "items": [
         {
@@ -741,12 +749,36 @@
           "author": ""
         },
         {
+          "id": "dcba168398258374",
+          "title": "Naked mole rats can breathe through their skin",
+          "url": "https://www.nature.com/articles/d41586-026-04132-6",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
+          "author": ""
+        },
+        {
+          "id": "e348d11f0cee5a68",
+          "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+          "url": "https://www.nature.com/articles/d41586-026-04022-x",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-x Researchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
+          "author": "Amber Dance"
+        },
+        {
           "id": "c9874a6ceee40ed6",
           "title": "What does Jason Arday’s death mean for sociology?",
           "url": "https://www.nature.com/articles/d41586-026-03873-8",
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8 Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
           "author": "Christine Ro"
+        },
+        {
+          "id": "534a9f510f9015f0",
+          "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+          "url": "https://www.nature.com/articles/d41586-026-04053-4",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04053-4 Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be implemented.",
+          "author": "Diana Kwon"
         },
         {
           "id": "7879b57dcae85ce6",
@@ -765,12 +797,28 @@
           "author": "Rachel Fieldhouse"
         },
         {
+          "id": "a877365620b2cdd2",
+          "title": "This Moon rock could be long-sought piece of lunar mantle",
+          "url": "https://www.nature.com/articles/d41586-026-04158-w",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.",
+          "author": "Jonathan O’Callaghan"
+        },
+        {
           "id": "b624c470ebd48276",
           "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
           "url": "https://www.nature.com/articles/d41586-026-03860-z",
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026.",
           "author": ""
+        },
+        {
+          "id": "25d45aef930a3293",
+          "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+          "url": "https://www.nature.com/articles/d41586-026-04156-y",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally.",
+          "author": "Elie Dolgin"
         },
         {
           "id": "7566996cf19a36e6",
@@ -931,46 +979,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.",
           "author": "Juan Antonio Moreno-Bravo"
-        },
-        {
-          "id": "d4504f499c6a888c",
-          "title": "The UN is in turmoil — here’s how that could harm science",
-          "url": "https://www.nature.com/articles/d41586-026-04035-6",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration.",
-          "author": "Mariana Lenharo"
-        },
-        {
-          "id": "b565896d185c2271",
-          "title": "A mysterious mutational signature in humans arises from resolving DNA damage",
-          "url": "https://www.nature.com/articles/d41586-026-03936-w",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03936-w A mathematical model of mutation formation has been developed and its predictions tested using genomic data. It shows that one of the most common mutational signatures in human cells, SBS5, results from co…",
-          "author": ""
-        },
-        {
-          "id": "611b4c5bf6f544cf",
-          "title": "The moon’s errant thief",
-          "url": "https://www.nature.com/articles/d41586-026-04052-5",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04052-5 A rare gift.",
-          "author": "Mark S. Bailen"
-        },
-        {
-          "id": "150efb16888d35e0",
-          "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
-          "url": "https://www.nature.com/articles/d41586-026-04104-w",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04104-w The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria.",
-          "author": "Gemma Conroy"
-        },
-        {
-          "id": "0724430ec686bc33",
-          "title": "Gene therapy improves signs of a severe genetic form of autism in animal models",
-          "url": "https://www.nature.com/articles/d41586-026-03955-7",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy…",
-          "author": ""
         }
       ]
     },
@@ -982,7 +990,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:18.069Z",
+      "fetched": "2026-12-17T21:30:12.836Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1123,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:21.554Z",
+      "fetched": "2026-12-17T21:30:19.124Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1216,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:22.891Z",
+      "fetched": "2026-12-17T21:30:20.086Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1237,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:23.278Z",
+      "fetched": "2026-12-17T21:30:20.543Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1330,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:25.572Z",
+      "fetched": "2026-12-17T21:30:23.526Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1423,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T18:33:25.946Z",
+      "fetched": "2026-12-17T21:30:23.854Z",
       "count": 10,
       "items": [
         {
