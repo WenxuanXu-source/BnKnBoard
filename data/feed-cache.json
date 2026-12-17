@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:39:39.495Z",
+  "generated": "2026-12-17T15:33:49.961Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,25 +10,9 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:27.125Z",
-      "count": 28,
+      "fetched": "2026-12-17T15:33:36.977Z",
+      "count": 26,
       "items": [
-        {
-          "id": "e6d59ba6f1f6b0fb",
-          "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T12:13:04.000Z",
-          "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-          "author": ""
-        },
-        {
-          "id": "62f68566ec4a5502",
-          "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T10:59:20.000Z",
-          "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-          "author": ""
-        },
         {
           "id": "627f4f332427d073",
           "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -38,35 +22,51 @@
           "author": ""
         },
         {
-          "id": "fcba26392cce52af",
-          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T06:22:05.000Z",
-          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-          "author": ""
-        },
-        {
           "id": "e527789b2bccec6c",
-          "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
           "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T10:58:14.000Z",
+          "published": "2026-12-17T14:55:05.000Z",
           "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
           "author": ""
         },
         {
-          "id": "39f1ad194befc628",
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T11:22:57.000Z",
-          "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+          "id": "661c9439f22d9eb8",
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T13:27:38.000Z",
+          "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
           "author": ""
         },
         {
           "id": "391cc39a0b2bc592",
           "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
           "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T12:29:05.000Z",
+          "published": "2026-12-17T14:03:48.000Z",
           "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+          "author": ""
+        },
+        {
+          "id": "fe8ec2bd01a7becc",
+          "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T12:55:51.000Z",
+          "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+          "author": ""
+        },
+        {
+          "id": "fb442f5bfb6d1c3f",
+          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T13:52:29.000Z",
+          "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+          "author": ""
+        },
+        {
+          "id": "ab9afbd97f7ad2f8",
+          "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T10:12:48.000Z",
+          "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
           "author": ""
         },
         {
@@ -75,6 +75,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T09:33:39.000Z",
           "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+          "author": ""
+        },
+        {
+          "id": "cc7e270271bb76dc",
+          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T14:42:20.000Z",
+          "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
           "author": ""
         },
         {
@@ -98,7 +106,15 @@
           "title": "Former Bachelor Australia star pleads guilty to strangling wife",
           "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T02:00:49.000Z",
-          "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+          "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
+          "author": ""
+        },
+        {
+          "id": "4fca7288effed67f",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T06:22:05.000Z",
+          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
           "author": ""
         },
         {
@@ -118,14 +134,6 @@
           "author": ""
         },
         {
-          "id": "8c29f461e23f468e",
-          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T04:43:02.000Z",
-          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-          "author": ""
-        },
-        {
           "id": "4418a9149379717a",
           "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
           "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
@@ -134,35 +142,11 @@
           "author": ""
         },
         {
-          "id": "5b0bd02f0d5929dd",
-          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T21:50:42.000Z",
-          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-          "author": ""
-        },
-        {
-          "id": "4ae2c8f205a280b3",
-          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T19:26:16.000Z",
-          "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-          "author": ""
-        },
-        {
-          "id": "52def918e55abd29",
-          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T17:45:34.000Z",
-          "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-          "author": ""
-        },
-        {
           "id": "6f10c97c3fca2a3c",
-          "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
           "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T07:52:54.000Z",
-          "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+          "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
           "author": ""
         },
         {
@@ -198,6 +182,22 @@
           "author": ""
         },
         {
+          "id": "d1d7ab56ec91aa30",
+          "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+          "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T10:59:20.000Z",
+          "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+          "author": ""
+        },
+        {
+          "id": "900fe28a3609ff7b",
+          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T00:30:57.000Z",
+          "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+          "author": ""
+        },
+        {
           "id": "38cdf7bc2b0311cd",
           "title": "Young Africans hired to play video games for Chinese players",
           "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
@@ -214,27 +214,11 @@
           "author": ""
         },
         {
-          "id": "900fe28a3609ff7b",
-          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T00:30:57.000Z",
-          "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-          "author": ""
-        },
-        {
           "id": "f46efdf8355e00c3",
           "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
           "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T00:23:55.000Z",
           "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-          "author": ""
-        },
-        {
-          "id": "b855d8a40db55adb",
-          "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-          "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T04:54:22.000Z",
-          "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
           "author": ""
         }
       ]
@@ -247,7 +231,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:27.427Z",
+      "fetched": "2026-12-17T15:33:37.307Z",
       "count": 30,
       "items": [
         {
@@ -291,6 +275,14 @@
           "author": "Carlos Mureithi in Nairobi"
         },
         {
+          "id": "1c5e482335253408",
+          "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+          "published": "2026-12-17T13:24:54.000Z",
+          "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity prot…",
+          "author": "Associated Press"
+        },
+        {
           "id": "e841bb93f8f7235c",
           "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
           "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
@@ -311,7 +303,7 @@
           "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
           "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
           "published": "2026-12-16T20:48:09.000Z",
-          "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the …",
+          "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, …",
           "author": "Leyland Cecco in Toronto"
         },
         {
@@ -323,18 +315,10 @@
           "author": "Oliver Milman"
         },
         {
-          "id": "690783908d41d493",
-          "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-          "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-          "published": "2026-12-15T17:31:49.000Z",
-          "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.…",
-          "author": "Oliver Milman"
-        },
-        {
           "id": "a1c78b1674a29383",
           "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
           "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-          "published": "2026-12-17T10:38:15.000Z",
+          "published": "2026-12-17T15:09:39.000Z",
           "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from…",
           "author": "Oliver Holmes"
         },
@@ -371,6 +355,30 @@
           "author": "Amy Hawkins in Beijing and agencies"
         },
         {
+          "id": "acdb7f0f1dbc6d0f",
+          "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+          "published": "2026-12-17T14:00:42.000Z",
+          "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email, free app or daily news podcast At a barbecue on Saturday afternoon, I had the sinking feeling of being…",
+          "author": "Tom McIlroy"
+        },
+        {
+          "id": "0a92f09904dee0cf",
+          "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
+          "published": "2026-12-17T14:00:41.000Z",
+          "summary": "Child safety department says ‘restrictive practices’ necessary as Office of the Public Guardian argues boy’s treatment amounts to ‘executive detention’ Get our breaking news email, free app or daily news podcast A Queensland tribunal has rejected a bid to end the indefinite confi…",
+          "author": "Ben Smee Queensland state correspondent"
+        },
+        {
+          "id": "d532b4f6293f5728",
+          "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+          "published": "2026-12-17T14:00:40.000Z",
+          "summary": "Exclusive: Transparency experts say Allan Doensen’s payments expose ‘massive loophole’ in state donation laws, which place no cap on candidates’ contributions to their own campaigns Victorian election results: map and seat counts Get our daily political email, free app or daily n…",
+          "author": "Henry Belot"
+        },
+        {
           "id": "74d9555b03e1c475",
           "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
           "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
@@ -387,28 +395,28 @@
           "author": "Kat Wong and Stephanie Convery"
         },
         {
-          "id": "717e3c8be08fca06",
-          "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-          "published": "2026-12-17T05:43:29.000Z",
-          "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your …",
-          "author": "Caitlin Cassidy"
+          "id": "98442ec8da02ee3a",
+          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+          "published": "2026-12-17T15:12:49.000Z",
+          "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Chri…",
+          "author": "Ashifa Kassam in Madrid"
         },
         {
-          "id": "862d2a5b13d7ea9b",
-          "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-          "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-          "published": "2026-12-17T05:32:49.000Z",
-          "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online out…",
-          "author": "Jonathan Barrett and Caitlin Cassidy"
+          "id": "167f26f67ca0f008",
+          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+          "published": "2026-12-17T14:54:44.000Z",
+          "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram, he welcomed the “important” decision to …",
+          "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
         },
         {
-          "id": "219d4723cf89a8d9",
-          "title": "Australian net migration figures fall to lowest point in four years",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
-          "published": "2026-12-17T05:18:05.000Z",
-          "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say Get our daily political email, free app or daily news podcast Net migration to Australia has fallen to its lowest level in four years, putting the Albanese government…",
-          "author": "Luca Ittimani"
+          "id": "5ccf6a43c21c8c87",
+          "title": "HSBC prevents AI agents from accessing customer accounts",
+          "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+          "published": "2026-12-17T13:33:05.000Z",
+          "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which h…",
+          "author": "Dan Milmo Global technology editor"
         },
         {
           "id": "7bceba4862426d3d",
@@ -419,36 +427,12 @@
           "author": "Miranda Bryant Nordic correspondent"
         },
         {
-          "id": "167f26f67ca0f008",
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "published": "2026-12-17T12:01:08.000Z",
-          "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram, he welcomed the “important” decision to …",
-          "author": "Tom Ambrose (now); Jakub Krupa (earlier)"
-        },
-        {
           "id": "815c374b7cf05033",
           "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
           "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
           "published": "2026-12-17T11:23:09.000Z",
           "summary": "Search comes as Vox seeks to form ruling coalition after successful election campaign focused on state corruption Europe live – latest updates EU anti-corruption prosecutors are searching the Madrid headquarters of Spain’s far-right Vox party as part of an investigation into poss…",
           "author": "Sam Jones in Madrid"
-        },
-        {
-          "id": "369cded4f63aa6f8",
-          "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
-          "url": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
-          "published": "2026-12-17T09:21:13.000Z",
-          "summary": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals Altria and Japan Tobacco, telling its investors that the bid “significantly undervalues” the cigaret…",
-          "author": "Lauren Almeida"
-        },
-        {
-          "id": "4a69782a8725183d",
-          "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-          "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-          "published": "2026-12-17T07:00:07.000Z",
-          "summary": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack. The pric…",
-          "author": "Charlotte Higgins Chief culture writer"
         },
         {
           "id": "35e16ff54002db3d",
@@ -500,23 +484,23 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:27.757Z",
+      "fetched": "2026-12-17T15:33:37.670Z",
       "count": 30,
       "items": [
         {
           "id": "9a0a200e0915a398",
           "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
           "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-          "published": "2026-12-17T12:10:00.000Z",
+          "published": "2026-12-17T14:01:48.000Z",
           "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
           "author": "Michael D. Shear and Stephen Castle"
         },
         {
-          "id": "bd74a2c9c444843d",
-          "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
-          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
-          "published": "2026-12-17T12:18:30.000Z",
-          "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of about 17 million people. But their efforts are faltering.",
+          "id": "f084e29c262d15d9",
+          "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+          "published": "2026-12-17T15:04:01.000Z",
+          "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
           "author": "Declan Walsh and Daniel Berehulak"
         },
         {
@@ -531,15 +515,23 @@
           "id": "55bdd37208813d61",
           "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
           "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-          "published": "2026-12-17T12:08:41.000Z",
+          "published": "2026-12-17T15:03:19.000Z",
           "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
           "author": "Adam Rasgon"
+        },
+        {
+          "id": "5c6a1e311906cf84",
+          "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+          "published": "2026-12-17T15:31:27.000Z",
+          "summary": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
+          "author": "Isabel Kershner"
         },
         {
           "id": "db88f5d93aa1283d",
           "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
           "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
-          "published": "2026-12-17T11:37:14.000Z",
+          "published": "2026-12-17T11:37:15.000Z",
           "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
           "author": "Mark Landler"
         },
@@ -547,8 +539,8 @@
           "id": "0e936836dce6821c",
           "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
           "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-          "published": "2026-12-17T09:59:35.000Z",
-          "summary": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.",
+          "published": "2026-12-17T13:18:10.000Z",
+          "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
           "author": "Verena Hölzl and Jason Gutierrez"
         },
         {
@@ -606,14 +598,6 @@
           "published": "2026-12-16T10:11:10.000Z",
           "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
           "author": "Mark Landler"
-        },
-        {
-          "id": "964b3a7e27f398bf",
-          "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-          "published": "2026-12-16T19:45:25.000Z",
-          "summary": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
-          "author": "Christopher F. Schuetze"
         },
         {
           "id": "c6f1603b14c2d769",
@@ -688,6 +672,14 @@
           "author": "Katrin Bennhold"
         },
         {
+          "id": "964b3a7e27f398bf",
+          "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+          "published": "2026-12-16T19:45:25.000Z",
+          "summary": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
+          "author": "Christopher F. Schuetze"
+        },
+        {
           "id": "cc1d353050109cbb",
           "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
           "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
@@ -734,14 +726,6 @@
           "published": "2026-12-17T05:01:57.000Z",
           "summary": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
           "author": "Verena Hölzl"
-        },
-        {
-          "id": "3216656b0793061a",
-          "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-          "published": "2026-12-16T23:18:04.000Z",
-          "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-          "author": "Anton Troianovski"
         }
       ]
     },
@@ -753,7 +737,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:28.058Z",
+      "fetched": "2026-12-17T15:33:38.208Z",
       "count": 30,
       "items": [
         {
@@ -763,6 +747,14 @@
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
           "author": ""
+        },
+        {
+          "id": "c9874a6ceee40ed6",
+          "title": "What does Jason Arday’s death mean for sociology?",
+          "url": "https://www.nature.com/articles/d41586-026-03873-8",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8 Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
+          "author": "Christine Ro"
         },
         {
           "id": "7879b57dcae85ce6",
@@ -777,7 +769,7 @@
           "title": "Gene-editing animal study retracted following death of child",
           "url": "https://www.nature.com/articles/d41586-026-04134-4",
           "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
           "author": "Rachel Fieldhouse"
         },
         {
@@ -787,6 +779,14 @@
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026.",
           "author": ""
+        },
+        {
+          "id": "6e927fdfabf534b4",
+          "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+          "url": "https://www.nature.com/articles/d41586-026-04116-6",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves.",
+          "author": "Miryam Naddaf"
         },
         {
           "id": "d8866866f03acd5a",
@@ -979,22 +979,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03856-9 The deep ocean is a sink for heat and carbon generated by human activity. But this water might be returning to the surface faster than previously thought.",
           "author": "Laura Cimoli"
-        },
-        {
-          "id": "3313624f27ed2013",
-          "title": "3D printing goes metal: the advance that could show up in your next smartphone or watch",
-          "url": "https://www.nature.com/articles/d41586-026-04111-x",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04111-x Research shows how it is now possible to manipulate the shape, size and atomic structure of metal objects at the microscopic level.",
-          "author": "Andy Extance"
-        },
-        {
-          "id": "f482c96501eb69ec",
-          "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
-          "url": "https://www.nature.com/articles/s41586-026-11416-4",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11416-4 The WAPL-induced release from DNA of the chromosome-organizing complex, cohesin, is antagonized by highly conserved chromosomal factors, providing a mechanism for the control of chromosome folding in diffe…",
-          "author": "Joshua J. Graham"
         }
       ]
     },
@@ -1006,7 +990,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:28.460Z",
+      "fetched": "2026-12-17T15:33:38.640Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1123,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:34.380Z",
+      "fetched": "2026-12-17T15:33:44.004Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1216,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:35.397Z",
+      "fetched": "2026-12-17T15:33:45.555Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1237,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:35.783Z",
+      "fetched": "2026-12-17T15:33:46.145Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1330,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:38.911Z",
+      "fetched": "2026-12-17T15:33:49.335Z",
       "count": 10,
       "items": [
         {
@@ -1439,87 +1423,87 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T12:39:39.244Z",
+      "fetched": "2026-12-17T15:33:49.711Z",
       "count": 10,
       "items": [
         {
-          "id": "9a83b9ba55f59f89",
-          "title": "Stockton Should Restore Segal’s Message",
-          "url": "https://www.insidehighered.com/opinion/letters/2026/12/16/stockton-should-restore-segals-message",
-          "published": "2026-12-16T19:12:00.000Z",
-          "summary": "The Raz Segal case is a failure of leadership to defend academic freedom in the face of donor criticism.",
-          "author": "sara.custer@insidehighered.com"
-        },
-        {
-          "id": "5885d5da067d898a",
-          "title": "Rats Infest Georgetown Dorm",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/16/rats-infest-georgetown-dorm",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "Byline(s) Johanna Alonso",
-          "author": "Johanna Alonso"
-        },
-        {
-          "id": "f9325b80a56252d9",
-          "title": "SUNY Moves to Protect Learning in the AI Era",
-          "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/16/suny-moves-protect-learning-ai-era",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "Chancellor John B. King Jr. said new systemwide expectations aim to preserve foundational academic skills while preparing students for an AI-enabled workforce.",
-          "author": "Joshua.Bay"
-        },
-        {
-          "id": "d05c7f8c98659557",
-          "title": "Higher Ed’s Year in 6 Charts",
-          "url": "https://www.insidehighered.com/news/students/2026/12/16/6-charts-tell-higher-ed-story-2026",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "Colleges wrestled with artificial intelligence, the Trump administration and questions about how best to prepare students for the changing world.",
+          "id": "cd3c6b5041ce9122",
+          "title": "College Sports Overhaul Passes the House",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/senate-eyes-college-sports-overhaul-after-house-vote",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "Byline(s) Jessica Blake College Sports Overhaul Passes the House Katherine Knott Thu, 12/17/2026 - 03:00 AM",
           "author": "Katherine Knott"
         },
         {
-          "id": "e10e7d9285ceb13b",
-          "title": "Wage Suppression Adds to Academic Gender Pay Gap",
-          "url": "https://www.insidehighered.com/news/faculty/diversity-equity/2026/12/16/wage-suppression-adds-academic-gender-pay-gap",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "New research shows that across the board, universities suppress professors’ wages, and women and humanities faculty are disproportionately affected.",
+          "id": "bb083588e8baf89a",
+          "title": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/americorps-union-settles-lawsuit-over-layoffs-grant-cuts",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "Byline(s) Jessica Blake AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts Katherine Knott Thu, 12/17/2026 - 03:00 AM",
+          "author": "Katherine Knott"
+        },
+        {
+          "id": "bbce1e624e492046",
+          "title": "UNC Aims to Decrease Number of Nonresident Freshmen",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/unc-aims-decrease-number-nonresident-freshmen",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "Byline(s) Johanna Alonso UNC Aims to Decrease Number of Nonresident Freshmen Johanna Alonso Thu, 12/17/2026 - 03:00 AM",
+          "author": "Johanna Alonso"
+        },
+        {
+          "id": "b3849686595260ee",
+          "title": "Where FIRE and the AAUP Align on Academic Freedom",
+          "url": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/17/where-fire-and-aaup-align-academic-freedom",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "The new FIRE statement on academic freedom splits with the AAUP’s legacy document in several key ways, including over tenure.",
           "author": "Emma Whitford"
         },
         {
-          "id": "a924746f6b3e7618",
-          "title": "Rutgers Faculty Union Demands ‘Human Instructors’ Only",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/16/rutgers-faculty-union-demands-human-instructors-only",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "Byline(s) Kathryn Palmer",
-          "author": "kathryn.palmer@insidehighered.com"
+          "id": "381911410eb4875d",
+          "title": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over",
+          "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/17/higher-ed-stories-won-me-over",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "The research, teaching and people across the sector that turned a professional skeptic into a believer in 2026.",
+          "author": "sara.custer@insidehighered.com"
         },
         {
-          "id": "f787baf23c04aa0a",
-          "title": "Happy Higher Education Holidays",
-          "url": "https://www.insidehighered.com/opinion/columns/just-explain-it-me/2026/12/16/happy-higher-education-holidays",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "There hasn’t been much to celebrate this year, but here’s a riff on a familiar tune to provide a little holiday cheer from me to you. Have a restful winter break, my friends and colleagues.",
-          "author": "kjohnsonbowles@gmail.com"
+          "id": "f5a7f580a3551443",
+          "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
+          "url": "https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "New model of research-intensive institutions could prove to be a “new paradigm” in China, but experts say success will depend on whether founders are committed to the long haul.",
+          "author": "Susan H. Greenberg"
         },
         {
-          "id": "785018f3a20ca1b6",
-          "title": "President of Diversity Officers’ Organization Steps Down",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/16/president-diversity-officers-organization-steps-down",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "Byline(s) Sara Weissman",
+          "id": "b96e5498aae22e3e",
+          "title": "Evaluating Workforce Pell’s First Months",
+          "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "Lawmakers are happy with the rollout of the aid program over all, though some Congress members and experts described growing pains.",
           "author": "Sara Weissman"
         },
         {
-          "id": "d9554c30b66de942",
-          "title": "3 Higher Ed Marketing Predictions for 2027",
-          "url": "https://www.insidehighered.com/opinion/columns/call-action/2026/12/16/3-higher-ed-marketing-predictions-2027",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "AI agents and steep tuition cuts will force colleges to change the way they reach and engage with their audiences.",
-          "author": "Kristine Maloney"
+          "id": "0a34e792d36c0656",
+          "title": "The Year in Photos: 2026",
+          "url": "https://www.insidehighered.com/news/2026/12/17/2026-year-photos",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "Looking back at the year through images that shaped it.",
+          "author": "justin.morrison@insidehighered.com"
         },
         {
-          "id": "82a2ddc324b3a2ae",
-          "title": "Want to Prevent Campus Sexual Assault? Look at Driving",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/16/prevent-campus-sexual-assault-look-driving-opinion",
-          "published": "2026-12-16T08:00:00.000Z",
-          "summary": "We need to treat sexual assault as a public health crisis, one with many and multilayered solutions.",
+          "id": "58bedc6463f754b4",
+          "title": "Mansfield Campus Closure Vote Postponed After Governor Intervenes",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/mansfield-closure-vote-postponed-after-governor-intervenes",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "Byline(s) Ryan Quinn Mansfield Campus Closure Vote Postponed After Governor Intervenes Ryan Quinn Thu, 12/17/2026 - 03:00 AM",
+          "author": "Ryan Quinn"
+        },
+        {
+          "id": "001493ff76d61145",
+          "title": "More Like a Business?",
+          "url": "https://www.insidehighered.com/opinion/views/2026/12/17/university-governance-and-nvidia-opinion",
+          "published": "2026-12-17T08:00:00.000Z",
+          "summary": "The Nvidia scandal should make us think twice about what works for university governance.",
           "author": "Elizabeth Redden"
         }
       ]
