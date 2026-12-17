@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T00:44:27.621Z",
+  "generated": "2026-12-17T03:33:45.625Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:15.231Z",
+      "fetched": "2026-12-17T03:33:33.784Z",
       "count": 28,
       "items": [
         {
           "id": "4aba327cda031e7a",
           "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T20:46:34.000Z",
+          "published": "2026-12-17T01:00:52.000Z",
           "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
           "author": ""
         },
@@ -27,6 +27,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T14:22:58.000Z",
           "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+          "author": ""
+        },
+        {
+          "id": "a8addce432fe5d82",
+          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T00:59:09.000Z",
+          "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
           "author": ""
         },
         {
@@ -62,7 +70,7 @@
           "author": ""
         },
         {
-          "id": "375ee3235edbd54a",
+          "id": "3858f7667ff9b15b",
           "title": "Florida couple charged after pet raccoon kills baby at nursery",
           "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T17:46:06.000Z",
@@ -134,11 +142,11 @@
           "author": ""
         },
         {
-          "id": "8c8ea700e89ccaa1",
-          "title": "US immigration agent charged with murder over Alex Pretti shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T00:07:01.000Z",
-          "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+          "id": "95f9e43ecd783585",
+          "title": "Two catchy songs, one familiar tune and a $10m dispute",
+          "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T01:51:07.000Z",
+          "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
           "author": ""
         },
         {
@@ -174,11 +182,27 @@
           "author": ""
         },
         {
-          "id": "dc71e05328a9f350",
-          "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-          "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T02:42:29.000Z",
-          "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+          "id": "38cdf7bc2b0311cd",
+          "title": "Young Africans hired to play video games for Chinese players",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T01:28:36.000Z",
+          "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+          "author": ""
+        },
+        {
+          "id": "bb5efa112b74200c",
+          "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T01:42:43.000Z",
+          "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+          "author": ""
+        },
+        {
+          "id": "900fe28a3609ff7b",
+          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T00:30:57.000Z",
+          "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
           "author": ""
         },
         {
@@ -212,30 +236,6 @@
           "published": "2026-12-16T00:25:42.000Z",
           "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
           "author": ""
-        },
-        {
-          "id": "6e3d5629e42ab251",
-          "title": "How India became the world's 'protest capital'",
-          "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T00:31:52.000Z",
-          "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-          "author": ""
-        },
-        {
-          "id": "11f1e2f1273eb259",
-          "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-          "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-14T23:08:01.000Z",
-          "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-          "author": ""
-        },
-        {
-          "id": "7bf1e734a11b3dee",
-          "title": "Will the Nvidia scandal help rival chip makers?",
-          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-15T00:03:13.000Z",
-          "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-          "author": ""
         }
       ]
     },
@@ -247,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:15.605Z",
+      "fetched": "2026-12-17T03:33:34.110Z",
       "count": 30,
       "items": [
         {
@@ -371,44 +371,44 @@
           "author": "Justin McCurryin Tokyo"
         },
         {
+          "id": "862d2a5b13d7ea9b",
+          "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+          "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+          "published": "2026-12-17T03:12:57.000Z",
+          "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks Get our breaking news email, free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks compromised millions of customer records and crippled its internal sys…",
+          "author": "Jonathan Barrett"
+        },
+        {
+          "id": "717e3c8be08fca06",
+          "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+          "published": "2026-12-17T03:07:49.000Z",
+          "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what…",
+          "author": "Caitlin Cassidy"
+        },
+        {
           "id": "ceca558dea9b55b7",
-          "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
+          "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
           "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-          "published": "2026-12-16T23:43:47.000Z",
-          "summary": "Follow the latest news about data breaches Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma, who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply wa…",
-          "author": "Kat Wong"
+          "published": "2026-12-17T03:04:38.000Z",
+          "summary": "Follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma, who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of sup…",
+          "author": "Kat Wong and Stephanie Convery"
         },
         {
-          "id": "74d9555b03e1c475",
-          "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-          "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-          "published": "2026-12-16T23:09:10.000Z",
-          "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email, free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe co…",
-          "author": "Graham Readfearn"
+          "id": "7fcd5b22403464c4",
+          "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+          "published": "2026-12-17T02:05:08.000Z",
+          "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email, free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursd…",
+          "author": "Josh Butler and Agence France-Presse"
         },
         {
-          "id": "b8df8c2523dab289",
-          "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-          "published": "2026-12-16T22:50:11.000Z",
-          "summary": "Liberals and Nationals fall short of 21 seats needed for upper house majority as results for Legislative Council declared Victorian election results: map and seat counts See all our Victoria state election coverage The Victorian Coalition government will need support from One Nat…",
-          "author": "Benita Kolovos Victorian state correspondent"
-        },
-        {
-          "id": "823152b41f86edfb",
-          "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-          "published": "2026-12-16T14:00:41.000Z",
-          "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email, free app or daily news podcast Residents near a New South Wales goldmine have called for an independent investigation after v…",
-          "author": "Lisa Cox Environment and climate correspondent"
-        },
-        {
-          "id": "5c8dcc852031f2c7",
-          "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-          "url": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-          "published": "2026-12-16T14:00:40.000Z",
-          "summary": "Price of most categories of gifts rising at fraction of broader inflation – apart from one big exception, driven by booming demand for memory chips Get our breaking news email, free app or daily news podcast This Christmas is a great time to reintroduce your children and loved on…",
-          "author": "Patrick Commins Economics editor"
+          "id": "530a454d90f0797e",
+          "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
+          "published": "2026-12-17T01:11:01.000Z",
+          "summary": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa Get our breaking news email, free app or daily news podcast Former Bachelor star Sam Wood has pleaded guilty to strangling and assaulting his…",
+          "author": "Ben Smee"
         },
         {
           "id": "d78920a9a10e2367",
@@ -500,14 +500,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:15.978Z",
+      "fetched": "2026-12-17T03:33:34.403Z",
       "count": 30,
       "items": [
         {
           "id": "f4a850800698ab97",
           "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
           "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-          "published": "2026-12-16T14:54:06.000Z",
+          "published": "2026-12-16T14:54:07.000Z",
           "summary": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
           "author": "Erika Solomon and Sanam Mahoozi"
         },
@@ -515,7 +515,7 @@
           "id": "f6a3693ee9fa0f1c",
           "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
           "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-          "published": "2026-12-16T14:04:56.000Z",
+          "published": "2026-12-17T03:24:27.000Z",
           "summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
           "author": "Isabel Kershner"
         },
@@ -555,7 +555,7 @@
           "id": "9e05274ea14db530",
           "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
           "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-          "published": "2026-12-16T21:15:50.000Z",
+          "published": "2026-12-16T21:15:51.000Z",
           "summary": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
           "author": "Adam Rasgon and Johnatan Reiss"
         },
@@ -563,7 +563,7 @@
           "id": "3216656b0793061a",
           "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
           "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-          "published": "2026-12-16T23:18:03.000Z",
+          "published": "2026-12-16T23:18:04.000Z",
           "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
           "author": "Anton Troianovski"
         },
@@ -627,7 +627,7 @@
           "id": "87124eecfabc9798",
           "title": "Witnessing a Russia-Ukraine Prisoner Swap",
           "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-          "published": "2026-12-16T23:36:22.000Z",
+          "published": "2026-12-17T03:04:41.000Z",
           "summary": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
           "author": "Anton Troianovski, Rebecca Suner, Nikolay Nikolov, Joey Sendaydiego and James Hill"
         },
@@ -731,7 +731,7 @@
           "id": "eba9386a472b6bc6",
           "title": "Russia and Ukraine Swap Record Number of POWs",
           "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-          "published": "2026-12-15T21:50:06.000Z",
+          "published": "2026-12-17T02:52:25.000Z",
           "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
           "author": "Siobhán O’Grady"
         },
@@ -751,8 +751,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-17T00:44:16.387Z",
       "count": 30,
       "items": [
@@ -1006,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:17.092Z",
+      "fetched": "2026-12-17T03:33:35.628Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:22.181Z",
+      "fetched": "2026-12-17T03:33:41.189Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:23.522Z",
+      "fetched": "2026-12-17T03:33:42.101Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:24.047Z",
+      "fetched": "2026-12-17T03:33:42.464Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:27.017Z",
+      "fetched": "2026-12-17T03:33:45.054Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T00:44:27.371Z",
+      "fetched": "2026-12-17T03:33:45.375Z",
       "count": 10,
       "items": [
         {
