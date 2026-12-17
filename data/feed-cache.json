@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T03:33:45.625Z",
+  "generated": "2026-12-17T06:45:57.329Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,22 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:33.784Z",
+      "fetched": "2026-12-17T06:45:43.338Z",
       "count": 28,
       "items": [
+        {
+          "id": "e6d59ba6f1f6b0fb",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T06:10:50.000Z",
+          "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+          "author": ""
+        },
         {
           "id": "4aba327cda031e7a",
           "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T01:00:52.000Z",
+          "published": "2026-12-17T04:43:02.000Z",
           "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
           "author": ""
         },
@@ -54,7 +62,15 @@
           "author": ""
         },
         {
-          "id": "a6cf88181585ae7c",
+          "id": "fe68f378a308e37b",
+          "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T02:00:49.000Z",
+          "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+          "author": ""
+        },
+        {
+          "id": "4ae2c8f205a280b3",
           "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
           "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T19:26:16.000Z",
@@ -62,7 +78,7 @@
           "author": ""
         },
         {
-          "id": "207232025939b547",
+          "id": "52def918e55abd29",
           "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
           "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T17:45:34.000Z",
@@ -123,22 +139,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T16:02:12.000Z",
           "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-          "author": ""
-        },
-        {
-          "id": "3d5e52724e3190a4",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T10:02:36.000Z",
-          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-          "author": ""
-        },
-        {
-          "id": "6f4a4b3bc2249b54",
-          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T07:38:40.000Z",
-          "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
           "author": ""
         },
         {
@@ -247,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:34.110Z",
+      "fetched": "2026-12-17T06:45:43.626Z",
       "count": 30,
       "items": [
         {
@@ -291,6 +291,14 @@
           "author": "Mohamed Gabobe in Mogadishu"
         },
         {
+          "id": "eb30d5422191c68e",
+          "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+          "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+          "published": "2026-12-17T05:00:05.000Z",
+          "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy compan…",
+          "author": "Isabella Kaminski"
+        },
+        {
           "id": "94a1a7d58abd568f",
           "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
           "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
@@ -323,12 +331,12 @@
           "author": "Agence France-Presse"
         },
         {
-          "id": "f2dccf0b8e2f7204",
-          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-          "published": "2026-12-15T13:52:00.000Z",
-          "summary": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two weeks ago, and announced…",
-          "author": "Tiago Rogero South America correspondent"
+          "id": "fbea2c65e8d4fb16",
+          "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+          "published": "2026-12-17T04:40:14.000Z",
+          "summary": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misrepresented Donald Tru…",
+          "author": "Amy Hawkins in Beijing"
         },
         {
           "id": "ff26d7419a970a2e",
@@ -363,52 +371,52 @@
           "author": "Raphael Rashid in Seoul, Amy Hawkins in Beijing and Angelique Chrisafis in Paris"
         },
         {
-          "id": "09385ac2e8fd10c5",
-          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-          "published": "2026-12-11T10:32:12.000Z",
-          "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old…",
-          "author": "Justin McCurryin Tokyo"
-        },
-        {
-          "id": "862d2a5b13d7ea9b",
-          "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-          "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-          "published": "2026-12-17T03:12:57.000Z",
-          "summary": "Amanda Bardwell says it will take weeks to restore systems after cyber-attacks Get our breaking news email, free app or daily news podcast Woolworths has shed more than $7bn in market value after cyber-attacks compromised millions of customer records and crippled its internal sys…",
-          "author": "Jonathan Barrett"
+          "id": "ceca558dea9b55b7",
+          "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
+          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+          "published": "2026-12-17T05:51:47.000Z",
+          "summary": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email, free app or daily news podcast Parliamentary inquiry weighing up Australia’s prepare…",
+          "author": "Kat Wong and Stephanie Convery"
         },
         {
           "id": "717e3c8be08fca06",
           "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
           "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-          "published": "2026-12-17T03:07:49.000Z",
-          "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what…",
+          "published": "2026-12-17T05:43:29.000Z",
+          "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies LIVE: Australia cyber-attack –latest news and updates Reader callout: tell us your …",
           "author": "Caitlin Cassidy"
         },
         {
-          "id": "ceca558dea9b55b7",
-          "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
-          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-          "published": "2026-12-17T03:04:38.000Z",
-          "summary": "Follow the latest news about data breaches today Parliamentary inquiry weighing up Australia’s preparedness in face of crises Liberal senator Dave Sharma, who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of sup…",
-          "author": "Kat Wong and Stephanie Convery"
+          "id": "862d2a5b13d7ea9b",
+          "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+          "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+          "published": "2026-12-17T05:32:49.000Z",
+          "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online out…",
+          "author": "Jonathan Barrett and Caitlin Cassidy"
         },
         {
-          "id": "7fcd5b22403464c4",
-          "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-          "published": "2026-12-17T02:05:08.000Z",
-          "summary": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email, free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursd…",
-          "author": "Josh Butler and Agence France-Presse"
+          "id": "219d4723cf89a8d9",
+          "title": "Australian net migration figures fall to lowest point in four years",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+          "published": "2026-12-17T05:18:05.000Z",
+          "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say Get our daily political email, free app or daily news podcast Net migration to Australia has fallen to its lowest level in four years, putting the Albanese government…",
+          "author": "Luca Ittimani"
         },
         {
-          "id": "530a454d90f0797e",
-          "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
-          "published": "2026-12-17T01:11:01.000Z",
-          "summary": "Former Bachelor star has been in custody since being charged with two domestic violence offences while the couple were on holiday in Noosa Get our breaking news email, free app or daily news podcast Former Bachelor star Sam Wood has pleaded guilty to strangling and assaulting his…",
-          "author": "Ben Smee"
+          "id": "f12a6412b61105b8",
+          "title": "Queensland health service apologises after wrong body buried due to hospital mix-up",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/queensland-health-service-apologises-after-wrong-body-buried-due-to-hospital-mix-up",
+          "published": "2026-12-17T04:35:14.000Z",
+          "summary": "Urgent review into how Logan hospital incorrectly identified deceased patient ordered by health minister Get our breaking news email, free app or daily news podcast A Queensland health service has apologised and the state government has ordered an urgent investigation after it wa…",
+          "author": "Joe Hinchliffe"
+        },
+        {
+          "id": "b293a97ec32a4acc",
+          "title": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
+          "published": "2026-12-17T06:01:05.000Z",
+          "summary": "In newly released 2004 note PM is urged to tell Gerry Adams and Martin McGuinness ‘the game is up’ for paramilitaries Tony Blair was advised to tell Irish republicans he had “turned a blind eye” to IRA activities for the good of the Northern Ireland peace process, newly released …",
+          "author": "Caroline Davies and Kevin Rawlinson"
         },
         {
           "id": "d78920a9a10e2367",
@@ -441,14 +449,6 @@
           "published": "2026-12-16T15:43:40.000Z",
           "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday, the defence ministry said, after ⁠it scrambled several …",
           "author": "Jakub Krupa"
-        },
-        {
-          "id": "4bca9398f0aa870e",
-          "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
-          "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
-          "published": "2026-12-16T15:25:41.000Z",
-          "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Mar…",
-          "author": "Ajit Niranjan, Europe environment correspondent"
         },
         {
           "id": "a77301422c4e33d9",
@@ -500,7 +500,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:34.403Z",
+      "fetched": "2026-12-17T06:45:43.916Z",
       "count": 30,
       "items": [
         {
@@ -611,9 +611,33 @@
           "id": "27a03ac91ceea357",
           "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
           "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
-          "published": "2026-12-16T12:13:27.000Z",
+          "published": "2026-12-17T05:01:57.000Z",
           "summary": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
           "author": "Verena Hölzl"
+        },
+        {
+          "id": "e071959311c1f6b2",
+          "title": "Iran War Pushed Global Coal Use to a Record High",
+          "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+          "published": "2026-12-17T06:00:06.000Z",
+          "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+          "author": "Lisa Friedman"
+        },
+        {
+          "id": "5776877e96744908",
+          "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+          "published": "2026-12-17T05:01:04.000Z",
+          "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
+          "author": "Laura Chung"
+        },
+        {
+          "id": "634ddf7bcee22801",
+          "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+          "published": "2026-12-17T05:01:04.000Z",
+          "summary": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.",
+          "author": "Zia ur-Rehman"
         },
         {
           "id": "e9ea5598c40f9a8e",
@@ -651,7 +675,7 @@
           "id": "26ffabc01dd0a356",
           "title": "The Resurgence of Hamas",
           "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-          "published": "2026-12-16T20:52:50.000Z",
+          "published": "2026-12-17T05:41:12.000Z",
           "summary": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
           "author": "Katrin Bennhold"
         },
@@ -718,30 +742,6 @@
           "published": "2026-12-15T21:45:47.000Z",
           "summary": "The Trump administration has halted assistance to Minnesota, and more news.",
           "author": "Claire Brown"
-        },
-        {
-          "id": "459c63c9ec3edd87",
-          "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
-          "published": "2026-12-15T18:50:11.000Z",
-          "summary": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "eba9386a472b6bc6",
-          "title": "Russia and Ukraine Swap Record Number of POWs",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-          "published": "2026-12-17T02:52:25.000Z",
-          "summary": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-          "author": "Siobhán O’Grady"
-        },
-        {
-          "id": "87000f74c76ed6f1",
-          "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
-          "published": "2026-12-15T19:56:31.000Z",
-          "summary": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
-          "author": "Edward Wong"
         }
       ]
     },
@@ -751,11 +751,27 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-17T00:44:16.387Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-17T06:45:44.214Z",
       "count": 30,
       "items": [
+        {
+          "id": "cf535d7c874e14da",
+          "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+          "url": "https://www.nature.com/articles/d41586-026-04072-1",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
+          "author": ""
+        },
+        {
+          "id": "a7b3cf1ffdf4ae5b",
+          "title": "Gene-editing animal study retracted following death of child",
+          "url": "https://www.nature.com/articles/d41586-026-04134-4",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
+          "author": "Rachel Fieldhouse"
+        },
         {
           "id": "d8866866f03acd5a",
           "title": "Light from a lonely planet hints at a trio of exomoons",
@@ -979,22 +995,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting disk-integrated spectra of exoplanets, with ocean glint serving as a detectable indicator of surface liquids and thus a p…",
           "author": "A. A. Simon"
-        },
-        {
-          "id": "c63e729275371392",
-          "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes",
-          "url": "https://www.nature.com/articles/s41586-026-11430-6",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11430-6 Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes.",
-          "author": "Robert F. Stanley"
-        },
-        {
-          "id": "ab368b3ffdb2060a",
-          "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
-          "url": "https://www.nature.com/articles/s41586-026-11367-w",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11367-w An in situ fabrication and transfer process based on focused-ion-beam techniques is used to synthesize lanthanum–scandium hydrides at pressures of 240–260 GPa, and their near-room-temperature superconducti…",
-          "author": "Feng Du"
         }
       ]
     },
@@ -1006,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:35.628Z",
+      "fetched": "2026-12-17T06:45:44.788Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:41.189Z",
+      "fetched": "2026-12-17T06:45:52.450Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:42.101Z",
+      "fetched": "2026-12-17T06:45:53.867Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:42.464Z",
+      "fetched": "2026-12-17T06:45:54.218Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:45.054Z",
+      "fetched": "2026-12-17T06:45:56.763Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T03:33:45.375Z",
+      "fetched": "2026-12-17T06:45:57.080Z",
       "count": 10,
       "items": [
         {
