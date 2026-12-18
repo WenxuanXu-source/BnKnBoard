@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T03:39:06.635Z",
+  "generated": "2026-12-18T06:44:52.121Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:38:55.372Z",
+      "fetched": "2026-12-18T06:44:38.083Z",
       "count": 29,
       "items": [
         {
           "id": "c3bfb2bde5e0300b",
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T23:57:19.000Z",
+          "published": "2026-12-18T05:44:39.000Z",
           "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
           "author": ""
         },
@@ -39,7 +39,7 @@
         },
         {
           "id": "147318ea0ab89733",
-          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
           "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T00:32:48.000Z",
           "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
@@ -255,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:38:55.774Z",
+      "fetched": "2026-12-18T06:44:38.492Z",
       "count": 30,
       "items": [
         {
@@ -379,44 +379,60 @@
           "author": "Eva Corlett in Wellington"
         },
         {
+          "id": "534497f67475ba1d",
+          "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+          "published": "2026-12-18T05:48:48.000Z",
+          "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email, free app or daily news podcast Conservationists have accused the South Aust…",
+          "author": "Lisa Cox Environment and climate correspondent"
+        },
+        {
+          "id": "1338751e034f575c",
+          "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+          "published": "2026-12-18T05:31:04.000Z",
+          "summary": "Federal opposition criticises antisemitism and social cohesion report recommendations although he says some are ‘clearly sensible’ The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including that no recommendatio…",
+          "author": "Henry Belot and Caitlin Cassidy"
+        },
+        {
+          "id": "6f7cf242fca5320e",
+          "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+          "published": "2026-12-18T04:55:49.000Z",
+          "summary": "Unnamed MP being investigated over report of historical sexual assault dating back almost two decades Get our breaking news email, free app or daily news podcast Victoria police are investigating allegations a newly elected Victorian Liberal MP groomed a teenager. The allegations…",
+          "author": "Benita Kolovos Victorian state correspondent"
+        },
+        {
+          "id": "ab31146f96f5fc72",
+          "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+          "published": "2026-12-18T04:22:24.000Z",
+          "summary": "Tourist bitten by juvenile saltwater crocodile at Welcome Bay on Thursday, leaving tourism industry uneasy Get our breaking news email, free app or daily news podcast A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism indust…",
+          "author": "Petra Stock"
+        },
+        {
           "id": "549a28cd4871d03b",
           "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
           "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-          "published": "2026-12-18T03:18:18.000Z",
+          "published": "2026-12-18T04:02:24.000Z",
           "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths…",
           "author": "Stephanie Convery and Luca Ittimani"
         },
         {
-          "id": "4b2ddd264f6d2857",
-          "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-          "published": "2026-12-18T03:04:53.000Z",
-          "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email, free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wa…",
-          "author": "Luca Ittimani and Stephanie Convery"
+          "id": "b131be5cf8949bfb",
+          "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+          "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+          "published": "2026-12-18T05:00:03.000Z",
+          "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier app…",
+          "author": "Kate Connolly in Berlin"
         },
         {
-          "id": "445a968e8d8c482b",
-          "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-          "published": "2026-12-18T03:03:05.000Z",
-          "summary": "Virginia Bell’s report into antisemitism and social cohesion makes series of recommendations, including that all police forces establish armed rapid-response capacity Get our breaking news email, free app or daily news podcast The royal commission into antisemitism says failures …",
-          "author": "Tom McIlroy and Henry Belot"
-        },
-        {
-          "id": "fa5ae41114072099",
-          "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
-          "published": "2026-12-18T03:02:25.000Z",
-          "summary": "Natalie Suleyman named deputy leader as party of just nine MPs seeks to rebuild Get our breaking news email, free app or daily news podcast The former Victorian deputy premier, Gabrielle Williams, has been elected to lead the Labor party following its crushing state election loss…",
-          "author": "Benita Kolovos Victorian state correspondent"
-        },
-        {
-          "id": "acdb7f0f1dbc6d0f",
-          "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-          "published": "2026-12-17T14:00:42.000Z",
-          "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email, free app or daily news podcast At a barbecue on Saturday afternoon, I had the sinking feeling of being…",
-          "author": "Tom McIlroy"
+          "id": "8b383800c9a6f79d",
+          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+          "published": "2026-12-18T05:00:03.000Z",
+          "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Rus…",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "62fae11ff5e6e748",
@@ -441,22 +457,6 @@
           "published": "2026-12-17T15:12:49.000Z",
           "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Chri…",
           "author": "Ashifa Kassam in Madrid"
-        },
-        {
-          "id": "167f26f67ca0f008",
-          "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-          "published": "2026-12-17T14:54:44.000Z",
-          "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram, he welcomed the “important” decision to …",
-          "author": "Jakub Krupa (now) and Tom Ambrose (earlier)"
-        },
-        {
-          "id": "5ccf6a43c21c8c87",
-          "title": "HSBC prevents AI agents from accessing customer accounts",
-          "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-          "published": "2026-12-17T13:33:05.000Z",
-          "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading British bank, which h…",
-          "author": "Dan Milmo Global technology editor"
         },
         {
           "id": "0fece30f6562192f",
@@ -508,7 +508,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:38:56.130Z",
+      "fetched": "2026-12-18T06:44:38.997Z",
       "count": 30,
       "items": [
         {
@@ -624,6 +624,30 @@
           "author": "Zia ur-Rehman"
         },
         {
+          "id": "3f827104124603fc",
+          "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+          "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+          "published": "2026-12-18T06:16:21.000Z",
+          "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+          "author": "Victoria Kim"
+        },
+        {
+          "id": "328ff3d1a6c4a844",
+          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+          "published": "2026-12-18T05:01:12.000Z",
+          "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+          "author": "Michael D. Shear and Adam Rasgon"
+        },
+        {
+          "id": "79c8800e1a4e7862",
+          "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+          "published": "2026-12-18T05:00:17.000Z",
+          "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+          "author": "Jim Tankersley and Christopher F. Schuetze"
+        },
+        {
           "id": "65fb9618f7566bf1",
           "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
           "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
@@ -726,30 +750,6 @@
           "published": "2026-12-17T05:41:12.000Z",
           "summary": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
           "author": "Katrin Bennhold"
-        },
-        {
-          "id": "964b3a7e27f398bf",
-          "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-          "published": "2026-12-16T19:45:25.000Z",
-          "summary": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
-          "author": "Christopher F. Schuetze"
-        },
-        {
-          "id": "b5740feaa2ed6253",
-          "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-          "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-          "published": "2026-12-16T20:51:08.000Z",
-          "summary": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
-          "author": "André Paultre, David C. Adams and Frances Robles"
-        },
-        {
-          "id": "cc1d353050109cbb",
-          "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
-          "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
-          "published": "2026-12-16T19:04:18.000Z",
-          "summary": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
-          "author": "Frances Robles"
         }
       ]
     },
@@ -761,7 +761,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:38:56.474Z",
+      "fetched": "2026-12-18T06:44:39.416Z",
       "count": 30,
       "items": [
         {
@@ -1014,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:38:57.084Z",
+      "fetched": "2026-12-18T06:44:40.186Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:39:01.975Z",
+      "fetched": "2026-12-18T06:44:47.110Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:39:03.422Z",
+      "fetched": "2026-12-18T06:44:48.457Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:39:03.796Z",
+      "fetched": "2026-12-18T06:44:48.895Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:39:06.047Z",
+      "fetched": "2026-12-18T06:44:51.477Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T03:39:06.385Z",
+      "fetched": "2026-12-18T06:44:51.871Z",
       "count": 10,
       "items": [
         {
