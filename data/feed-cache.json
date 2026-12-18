@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:40:20.146Z",
+  "generated": "2026-12-18T12:40:22.382Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:01.841Z",
+      "fetched": "2026-12-18T12:40:08.022Z",
       "count": 22,
       "items": [
         {
           "id": "c3bfb2bde5e0300b",
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T05:44:39.000Z",
+          "published": "2026-12-18T10:44:25.000Z",
           "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
           "author": ""
         },
@@ -33,8 +33,8 @@
           "id": "ee9002637701d00a",
           "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T09:30:56.000Z",
-          "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+          "published": "2026-12-18T10:55:10.000Z",
+          "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
           "author": ""
         },
         {
@@ -46,11 +46,11 @@
           "author": ""
         },
         {
-          "id": "147318ea0ab89733",
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T00:32:48.000Z",
-          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+          "id": "17f9b55506888726",
+          "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T11:57:00.000Z",
+          "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
           "author": ""
         },
         {
@@ -151,10 +151,18 @@
         },
         {
           "id": "60f694a92a5d628a",
-          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
           "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T02:38:57.000Z",
           "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+          "author": ""
+        },
+        {
+          "id": "1ebae95adc138526",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T11:56:13.000Z",
+          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
           "author": ""
         },
         {
@@ -180,14 +188,6 @@
           "published": "2026-12-18T00:17:57.000Z",
           "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
           "author": ""
-        },
-        {
-          "id": "900fe28a3609ff7b",
-          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T00:30:57.000Z",
-          "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
-          "author": ""
         }
       ]
     },
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:02.191Z",
+      "fetched": "2026-12-18T12:40:08.346Z",
       "count": 30,
       "items": [
         {
@@ -283,6 +283,30 @@
           "author": "Isabella Kaminski"
         },
         {
+          "id": "f5c77444862d53f6",
+          "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+          "published": "2026-12-18T11:17:06.000Z",
+          "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The Na…",
+          "author": "Matt Andrews for MetDesk"
+        },
+        {
+          "id": "2f91465ed727dce0",
+          "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+          "published": "2026-12-18T11:00:06.000Z",
+          "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research abou…",
+          "author": "Michelle R Smith"
+        },
+        {
+          "id": "695024f76e93ae09",
+          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+          "published": "2026-12-18T10:14:12.000Z",
+          "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and rene…",
+          "author": "Justin McCurry in Tokyo and agencies"
+        },
+        {
           "id": "3fa1941bb68cdf50",
           "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
           "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
@@ -297,30 +321,6 @@
           "published": "2026-12-17T22:51:33.000Z",
           "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email, free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States …",
           "author": "Josh Butler and Agence France-Presse"
-        },
-        {
-          "id": "a1c78b1674a29383",
-          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-          "published": "2026-12-17T15:09:39.000Z",
-          "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her from…",
-          "author": "Oliver Holmes"
-        },
-        {
-          "id": "fbea2c65e8d4fb16",
-          "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-          "published": "2026-12-17T04:40:14.000Z",
-          "summary": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misrepresented Donald Tru…",
-          "author": "Amy Hawkins in Beijing"
-        },
-        {
-          "id": "ff26d7419a970a2e",
-          "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-          "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
-          "published": "2026-12-16T01:50:29.000Z",
-          "summary": "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-att…",
-          "author": "Eva Corlett in Wellington"
         },
         {
           "id": "a8ed566bcaf79cf4",
@@ -363,6 +363,14 @@
           "author": "Kat Wong"
         },
         {
+          "id": "6cb05697a1570b0e",
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "published": "2026-12-18T11:22:10.000Z",
+          "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the par…",
+          "author": "Dan Sabbagh and agency"
+        },
+        {
           "id": "b131be5cf8949bfb",
           "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
           "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
@@ -393,14 +401,6 @@
           "published": "2026-12-17T15:49:29.000Z",
           "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware a…",
           "author": "Kim Willsher in Paris"
-        },
-        {
-          "id": "98442ec8da02ee3a",
-          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
-          "published": "2026-12-17T15:12:49.000Z",
-          "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Chri…",
-          "author": "Ashifa Kassam in Madrid"
         },
         {
           "id": "0fece30f6562192f",
@@ -452,14 +452,54 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:02.525Z",
+      "fetched": "2026-12-18T12:40:08.684Z",
       "count": 30,
       "items": [
+        {
+          "id": "b13220dac94458d8",
+          "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+          "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+          "published": "2026-12-18T10:27:39.000Z",
+          "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
+          "author": "Christina Goldbaum"
+        },
+        {
+          "id": "af3ad2bcbd071620",
+          "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+          "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+          "published": "2026-12-18T12:25:59.000Z",
+          "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+          "author": "Emma Bubola, Muriel Alarcón and Cristóbal Olivares"
+        },
+        {
+          "id": "79c8800e1a4e7862",
+          "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+          "published": "2026-12-18T09:02:25.000Z",
+          "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+          "author": "Jim Tankersley and Christopher F. Schuetze"
+        },
+        {
+          "id": "56e8673175f631bc",
+          "title": "Why Europe Struggles to Stop Russia’s Shadow War",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+          "published": "2026-12-18T09:41:58.000Z",
+          "summary": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
+          "author": "Lara Jakes"
+        },
+        {
+          "id": "5872747ad319fe1b",
+          "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+          "published": "2026-12-18T09:59:30.000Z",
+          "summary": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
+          "author": "Michael Schwirtz and Adam Goldman"
+        },
         {
           "id": "af293fec043b5d99",
           "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
           "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-          "published": "2026-12-18T08:15:18.000Z",
+          "published": "2026-12-18T10:57:16.000Z",
           "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
           "author": "Javier C. Hernández"
         },
@@ -478,14 +518,6 @@
           "published": "2026-12-18T06:16:22.000Z",
           "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
           "author": "Victoria Kim"
-        },
-        {
-          "id": "79c8800e1a4e7862",
-          "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-          "published": "2026-12-18T09:02:25.000Z",
-          "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
-          "author": "Jim Tankersley and Christopher F. Schuetze"
         },
         {
           "id": "328ff3d1a6c4a844",
@@ -536,36 +568,28 @@
           "author": "Ephrat Livni"
         },
         {
-          "id": "604dc76c5271c58d",
-          "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
-          "published": "2026-12-17T17:34:05.000Z",
-          "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
-          "author": "Genevieve Glatsky"
+          "id": "36ceffb064f7a187",
+          "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+          "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+          "published": "2026-12-18T10:02:05.000Z",
+          "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
+          "author": "Christina Goldbaum, Leila Medina, Rebecca Suner and Joey Sendaydiego"
         },
         {
-          "id": "76e55dd4fbc03634",
-          "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-          "published": "2026-12-17T20:35:57.000Z",
-          "summary": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
-          "author": "Binod Ghimire"
+          "id": "96aa7f8dbe976874",
+          "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+          "published": "2026-12-18T11:52:58.000Z",
+          "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+          "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         },
         {
-          "id": "3f2246ef3abfb584",
-          "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-          "published": "2026-12-17T17:33:46.000Z",
-          "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-          "author": "Siobhán O’Grady"
-        },
-        {
-          "id": "4859c308597fa386",
-          "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-          "published": "2026-12-17T20:57:09.000Z",
-          "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
-          "author": "Stephen Castle"
+          "id": "d276e40e2817eb1f",
+          "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+          "published": "2026-12-18T10:00:16.000Z",
+          "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+          "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         },
         {
           "id": "65fb9618f7566bf1",
@@ -590,6 +614,38 @@
           "published": "2026-12-17T20:22:33.000Z",
           "summary": "The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.",
           "author": "Maxine Joselow"
+        },
+        {
+          "id": "76e55dd4fbc03634",
+          "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+          "published": "2026-12-17T20:35:57.000Z",
+          "summary": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
+          "author": "Binod Ghimire"
+        },
+        {
+          "id": "604dc76c5271c58d",
+          "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+          "published": "2026-12-17T17:34:05.000Z",
+          "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
+          "author": "Genevieve Glatsky"
+        },
+        {
+          "id": "3f2246ef3abfb584",
+          "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+          "published": "2026-12-17T17:33:46.000Z",
+          "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
+          "author": "Siobhán O’Grady"
+        },
+        {
+          "id": "4859c308597fa386",
+          "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+          "published": "2026-12-17T20:57:09.000Z",
+          "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
+          "author": "Stephen Castle"
         },
         {
           "id": "5c6a1e311906cf84",
@@ -638,62 +694,6 @@
           "published": "2026-12-17T16:35:25.000Z",
           "summary": "Declan Walsh, our chief Africa correspondent, visited the Congolese town of Bafwasende where the ebola response effectively collapsed after a nurse was killed and the new treatment center firebombed. With aid workers and medical staff gone and suspected patients being turned away…",
           "author": "Declan Walsh, Daniel Berehulak, Rebecca Suner, Leila Medina and Joey Sendaydiego"
-        },
-        {
-          "id": "0e936836dce6821c",
-          "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-          "published": "2026-12-18T02:06:54.000Z",
-          "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-          "author": "Verena Hölzl and Jason Gutierrez"
-        },
-        {
-          "id": "e071959311c1f6b2",
-          "title": "Iran War Pushed Global Coal Use to a Record High",
-          "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-          "published": "2026-12-17T06:00:06.000Z",
-          "summary": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-          "author": "Lisa Friedman"
-        },
-        {
-          "id": "5776877e96744908",
-          "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
-          "published": "2026-12-17T12:16:40.000Z",
-          "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
-          "author": "Laura Chung"
-        },
-        {
-          "id": "634ddf7bcee22801",
-          "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
-          "published": "2026-12-17T05:01:05.000Z",
-          "summary": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.",
-          "author": "Zia ur-Rehman"
-        },
-        {
-          "id": "e9ea5598c40f9a8e",
-          "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
-          "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
-          "published": "2026-12-17T00:08:28.000Z",
-          "summary": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
-          "author": "Ian Austen"
-        },
-        {
-          "id": "87124eecfabc9798",
-          "title": "Witnessing a Russia-Ukraine Prisoner Swap",
-          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-          "published": "2026-12-17T17:02:13.000Z",
-          "summary": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
-          "author": "Anton Troianovski, Rebecca Suner, Nikolay Nikolov, Joey Sendaydiego and James Hill"
-        },
-        {
-          "id": "457e7f1c7f5106db",
-          "title": "World Leaders Push Back on Trump Policies at G20 Summit",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
-          "published": "2026-12-16T22:41:31.000Z",
-          "summary": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
-          "author": "David E. Sanger, Matina Stevis-Gridneff and Alan Rappeport"
         }
       ]
     },
@@ -703,11 +703,43 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-18T06:44:39.416Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-18T12:40:09.043Z",
       "count": 30,
       "items": [
+        {
+          "id": "59d1ed3758fc2e79",
+          "title": "Magical leaves and dug-up poetry: Books in brief",
+          "url": "https://www.nature.com/articles/d41586-026-04046-3",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.",
+          "author": "Andrew Robinson"
+        },
+        {
+          "id": "ae4a5e6ad32b62a3",
+          "title": "The nostalgia trap",
+          "url": "https://www.nature.com/articles/d41586-026-04091-y",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04091-y Better by design.",
+          "author": "M. J. Pettit"
+        },
+        {
+          "id": "9b6e2c34a778ee04",
+          "title": "Developing your grant-proposal playbook",
+          "url": "https://www.nature.com/articles/d41586-026-03778-6",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6 Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+          "author": "N. G. Boeck"
+        },
+        {
+          "id": "26ffedc2da7b2eaf",
+          "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+          "url": "https://www.nature.com/articles/d41586-026-04106-8",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.",
+          "author": "Mohana Basu"
+        },
         {
           "id": "cf535d7c874e14da",
           "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
@@ -723,6 +755,14 @@
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6 A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
           "author": ""
+        },
+        {
+          "id": "d93f135efc77b794",
+          "title": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+          "url": "https://www.nature.com/articles/d41586-026-04168-8",
+          "published": "2026-12-17T00:00:00.000Z",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04168-8 An oddly shaped molecule targets the bacterium that causes tuberculosis. Plus, a milestone in superconductivity and the morality of creating ‘digital hells’.",
+          "author": "Jacob Smith"
         },
         {
           "id": "e348d11f0cee5a68",
@@ -825,7 +865,7 @@
           "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
           "url": "https://www.nature.com/articles/d41586-026-04137-1",
           "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 The region depends heavily on NASA to fly astronauts to space — now it has decided to end its reliance on partners.",
           "author": "Elizabeth Gibney"
         },
         {
@@ -885,6 +925,14 @@
           "author": "Moritz M. Hirschmann"
         },
         {
+          "id": "0678d5322d22f06d",
+          "title": "Daily briefing: What’s holding back CRISPR?",
+          "url": "https://www.nature.com/articles/d41586-026-04159-9",
+          "published": "2026-12-16T00:00:00.000Z",
+          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04159-9 The technology has the potential to transform medicine — so why hasn’t it? Plus, Europe wants to launch its own crewed space missions and a United Nations after António Guterres.",
+          "author": "Flora Graham"
+        },
+        {
           "id": "2008e8e9557d0404",
           "title": "Old blood stem cells act young again after a course of a natural peptide",
           "url": "https://www.nature.com/articles/d41586-026-04074-z",
@@ -899,54 +947,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03701-z The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids shows that they evolved slower than did other ecdy…",
           "author": ""
-        },
-        {
-          "id": "8f073b92739bf683",
-          "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-          "url": "https://www.nature.com/articles/d41586-026-03857-8",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life.",
-          "author": "Greg Cooke"
-        },
-        {
-          "id": "ca841ce78c766be5",
-          "title": "The UN loses a science-focused leader at a time of peril",
-          "url": "https://www.nature.com/articles/d41586-026-03982-4",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly challenging the body’s p…",
-          "author": ""
-        },
-        {
-          "id": "ec62117886bcf921",
-          "title": "Beware of creating digital hells: why decent treatment of AI matters for human safety",
-          "url": "https://www.nature.com/articles/d41586-026-04044-5",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04044-5 Conscious or not, artificial-intelligence models could come to view some of their training and testing methods as torture. As they grow stronger, we shouldn’t expect them to tolerate it.",
-          "author": "Mikhail Belkin"
-        },
-        {
-          "id": "284ca73e5be7c9f5",
-          "title": "How the oil crisis is reshaping the electric-vehicle transition",
-          "url": "https://www.nature.com/articles/d41586-026-04032-9",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04032-9 Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition.",
-          "author": "Hengrui Liu"
-        },
-        {
-          "id": "cff5f2f50f71ccb0",
-          "title": "Why science needs a new deal with technology companies",
-          "url": "https://www.nature.com/articles/d41586-026-04047-2",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04047-2 As research partnerships between academia and social media platforms expand to include AI firms, scientists urgently need clear ground rules to protect scientific independence.",
-          "author": "J. Nathan Matias"
-        },
-        {
-          "id": "1056fdc6013c813b",
-          "title": "An atlas of connections in the mouse brain at a single-neuron resolution",
-          "url": "https://www.nature.com/articles/d41586-026-03690-z",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.",
-          "author": "Juan Antonio Moreno-Bravo"
         }
       ]
     },
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:03.850Z",
+      "fetched": "2026-12-18T12:40:09.447Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:15.085Z",
+      "fetched": "2026-12-18T12:40:17.322Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:16.052Z",
+      "fetched": "2026-12-18T12:40:18.290Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:16.402Z",
+      "fetched": "2026-12-18T12:40:18.656Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:19.573Z",
+      "fetched": "2026-12-18T12:40:21.800Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T09:40:19.896Z",
+      "fetched": "2026-12-18T12:40:22.132Z",
       "count": 10,
       "items": [
         {
