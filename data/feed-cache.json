@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T21:30:24.105Z",
+  "generated": "2026-12-18T00:42:36.080Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:11.446Z",
-      "count": 26,
+      "fetched": "2026-12-18T00:42:20.823Z",
+      "count": 29,
       "items": [
+        {
+          "id": "c3bfb2bde5e0300b",
+          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T23:57:19.000Z",
+          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+          "author": ""
+        },
         {
           "id": "627f4f332427d073",
           "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
@@ -30,23 +38,39 @@
           "author": ""
         },
         {
+          "id": "9eedbb323470a7b6",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T16:38:34.000Z",
+          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+          "author": ""
+        },
+        {
           "id": "ccab06edf71f3f35",
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
           "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T21:20:29.000Z",
-          "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+          "published": "2026-12-17T23:22:33.000Z",
+          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
           "author": ""
         },
         {
-          "id": "e527789b2bccec6c",
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T14:55:05.000Z",
-          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "id": "20946895f962f3ae",
+          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T22:13:02.000Z",
+          "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
           "author": ""
         },
         {
-          "id": "383ea42f0600999c",
+          "id": "3757a4046d85712e",
+          "title": "At least 13 killed by mudslide in Peruvian Andes",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T20:51:07.000Z",
+          "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+          "author": ""
+        },
+        {
+          "id": "0e47656b023d7658",
           "title": "Sicily to offer €500 a month to stop young people leaving",
           "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T15:54:00.000Z",
@@ -54,11 +78,11 @@
           "author": ""
         },
         {
-          "id": "9eedbb323470a7b6",
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T16:38:34.000Z",
-          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+          "id": "0a19dcd60af4fbf8",
+          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T14:55:05.000Z",
+          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
           "author": ""
         },
         {
@@ -182,6 +206,14 @@
           "author": ""
         },
         {
+          "id": "b6564670a216d513",
+          "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T00:17:57.000Z",
+          "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+          "author": ""
+        },
+        {
           "id": "60f694a92a5d628a",
           "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
           "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
@@ -212,14 +244,6 @@
           "published": "2026-12-17T01:42:43.000Z",
           "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
           "author": ""
-        },
-        {
-          "id": "f46efdf8355e00c3",
-          "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T00:23:55.000Z",
-          "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-          "author": ""
         }
       ]
     },
@@ -231,9 +255,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:11.758Z",
+      "fetched": "2026-12-18T00:42:21.243Z",
       "count": 30,
       "items": [
+        {
+          "id": "59162ba423dde4f3",
+          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+          "published": "2026-12-17T21:58:47.000Z",
+          "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board sa…",
+          "author": "Reuters"
+        },
         {
           "id": "5215486aa913d7e8",
           "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
@@ -265,14 +297,6 @@
           "published": "2026-12-14T22:54:23.000Z",
           "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​betw…",
           "author": "Reuters"
-        },
-        {
-          "id": "ba15ded7cffb8389",
-          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-          "published": "2026-12-14T13:33:39.000Z",
-          "summary": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairob…",
-          "author": "Carlos Mureithi in Nairobi"
         },
         {
           "id": "c33ceb0ac86e6dbd",
@@ -315,6 +339,14 @@
           "author": "Isabella Kaminski"
         },
         {
+          "id": "7fcd5b22403464c4",
+          "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+          "published": "2026-12-17T22:51:33.000Z",
+          "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email, free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States …",
+          "author": "Josh Butler and Agence France-Presse"
+        },
+        {
           "id": "a1c78b1674a29383",
           "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
           "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
@@ -347,12 +379,20 @@
           "author": "Guardian staff and agencies in Tokyo"
         },
         {
-          "id": "dacb67ee407e7b13",
-          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "published": "2026-12-14T12:09:25.000Z",
-          "summary": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state …",
-          "author": "Amy Hawkins in Beijing and agencies"
+          "id": "549a28cd4871d03b",
+          "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+          "published": "2026-12-18T00:18:36.000Z",
+          "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths…",
+          "author": "Stephanie Convery and Luca Ittimani"
+        },
+        {
+          "id": "445a968e8d8c482b",
+          "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+          "published": "2026-12-17T23:59:05.000Z",
+          "summary": "Virginia Bell’s report into antisemitism makes series of recommendations, including calls for all police forces to establish armed rapid-response capacity Get our breaking news email, free app or daily news podcast The royal commission into antisemitism and social cohesion says f…",
+          "author": "Tom McIlroyand Henry Belot"
         },
         {
           "id": "acdb7f0f1dbc6d0f",
@@ -377,22 +417,6 @@
           "published": "2026-12-17T14:00:40.000Z",
           "summary": "Exclusive: Transparency experts say Allan Doensen’s payments expose ‘massive loophole’ in state donation laws, which place no cap on candidates’ contributions to their own campaigns Victorian election results: map and seat counts Get our daily political email, free app or daily n…",
           "author": "Henry Belot"
-        },
-        {
-          "id": "74d9555b03e1c475",
-          "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-          "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-          "published": "2026-12-17T06:45:48.000Z",
-          "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email, free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe co…",
-          "author": "Graham Readfearn"
-        },
-        {
-          "id": "ceca558dea9b55b7",
-          "title": "Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages – as it happened",
-          "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-          "published": "2026-12-17T05:51:47.000Z",
-          "summary": "This blog is now closed Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email, free app or daily news podcast Parliamentary inquiry weighing up Australia’s prepare…",
-          "author": "Kat Wong and Stephanie Convery"
         },
         {
           "id": "62fae11ff5e6e748",
@@ -484,14 +508,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:12.106Z",
+      "fetched": "2026-12-18T00:42:21.588Z",
       "count": 30,
       "items": [
         {
           "id": "9a0a200e0915a398",
           "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
           "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-          "published": "2026-12-17T17:53:11.000Z",
+          "published": "2026-12-17T22:44:53.000Z",
           "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
           "author": "Michael D. Shear and Stephen Castle"
         },
@@ -499,7 +523,7 @@
           "id": "f084e29c262d15d9",
           "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
           "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-          "published": "2026-12-17T15:04:01.000Z",
+          "published": "2026-12-17T21:42:03.000Z",
           "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
           "author": "Declan Walsh and Daniel Berehulak"
         },
@@ -563,7 +587,7 @@
           "id": "5c6a1e311906cf84",
           "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
           "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
-          "published": "2026-12-17T15:31:27.000Z",
+          "published": "2026-12-17T22:05:02.000Z",
           "summary": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
           "author": "Isabel Kershner"
         },
@@ -737,7 +761,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:12.428Z",
+      "fetched": "2026-12-18T00:42:21.939Z",
       "count": 30,
       "items": [
         {
@@ -990,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:12.836Z",
+      "fetched": "2026-12-18T00:42:22.695Z",
       "count": 15,
       "items": [
         {
@@ -1123,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:19.124Z",
+      "fetched": "2026-12-18T00:42:30.756Z",
       "count": 10,
       "items": [
         {
@@ -1216,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:20.086Z",
+      "fetched": "2026-12-18T00:42:31.930Z",
       "count": 1,
       "items": [
         {
@@ -1237,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:20.543Z",
+      "fetched": "2026-12-18T00:42:32.321Z",
       "count": 10,
       "items": [
         {
@@ -1330,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:23.526Z",
+      "fetched": "2026-12-18T00:42:35.506Z",
       "count": 10,
       "items": [
         {
@@ -1423,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-17T21:30:23.854Z",
+      "fetched": "2026-12-18T00:42:35.830Z",
       "count": 10,
       "items": [
         {
