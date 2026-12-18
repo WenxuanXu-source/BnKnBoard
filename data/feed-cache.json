@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:44:52.121Z",
+  "generated": "2026-12-18T09:40:20.146Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:38.083Z",
-      "count": 29,
+      "fetched": "2026-12-18T09:40:01.841Z",
+      "count": 22,
       "items": [
         {
           "id": "c3bfb2bde5e0300b",
@@ -22,7 +22,63 @@
           "author": ""
         },
         {
-          "id": "2d5f771e93a96002",
+          "id": "12af6508bceedb5a",
+          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T08:22:27.000Z",
+          "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+          "author": ""
+        },
+        {
+          "id": "ee9002637701d00a",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T09:30:56.000Z",
+          "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+          "author": ""
+        },
+        {
+          "id": "e8488efbf1d4d89f",
+          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T03:13:59.000Z",
+          "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+          "author": ""
+        },
+        {
+          "id": "147318ea0ab89733",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T00:32:48.000Z",
+          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+          "author": ""
+        },
+        {
+          "id": "ff252d3c7428beb6",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T07:48:21.000Z",
+          "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+          "author": ""
+        },
+        {
+          "id": "9963daa2f2f39f03",
+          "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T07:06:04.000Z",
+          "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "author": ""
+        },
+        {
+          "id": "8ea2961602afebe0",
+          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T07:05:36.000Z",
+          "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+          "author": ""
+        },
+        {
+          "id": "3a221267c955392c",
           "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
           "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T02:02:10.000Z",
@@ -30,31 +86,7 @@
           "author": ""
         },
         {
-          "id": "ccab06edf71f3f35",
-          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T23:22:33.000Z",
-          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-          "author": ""
-        },
-        {
-          "id": "147318ea0ab89733",
-          "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T00:32:48.000Z",
-          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-          "author": ""
-        },
-        {
-          "id": "9eedbb323470a7b6",
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T16:38:34.000Z",
-          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "author": ""
-        },
-        {
-          "id": "20946895f962f3ae",
+          "id": "c1a8d9904ceeeca3",
           "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
           "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T22:13:02.000Z",
@@ -62,107 +94,19 @@
           "author": ""
         },
         {
-          "id": "627f4f332427d073",
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T11:20:14.000Z",
-          "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+          "id": "8bd5e76420bb3f2d",
+          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T01:30:09.000Z",
+          "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
           "author": ""
         },
         {
-          "id": "da4550640863c143",
-          "title": "At least 13 killed by mudslide in Peruvian Andes",
-          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T20:51:07.000Z",
-          "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-          "author": ""
-        },
-        {
-          "id": "0e47656b023d7658",
-          "title": "Sicily to offer €500 a month to stop young people leaving",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T15:54:00.000Z",
-          "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-          "author": ""
-        },
-        {
-          "id": "0a19dcd60af4fbf8",
-          "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T14:55:05.000Z",
-          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-          "author": ""
-        },
-        {
-          "id": "3a4441e2d01cf5a5",
-          "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T12:55:51.000Z",
-          "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-          "author": ""
-        },
-        {
-          "id": "fb442f5bfb6d1c3f",
-          "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-          "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T13:52:29.000Z",
-          "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-          "author": ""
-        },
-        {
-          "id": "ab9afbd97f7ad2f8",
-          "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T10:12:48.000Z",
-          "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-          "author": ""
-        },
-        {
-          "id": "eedc893f3917bd65",
-          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T14:03:48.000Z",
-          "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-          "author": ""
-        },
-        {
-          "id": "cc7e270271bb76dc",
-          "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T14:42:20.000Z",
-          "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-          "author": ""
-        },
-        {
-          "id": "21fe896931bb728d",
-          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T17:46:04.000Z",
-          "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-          "author": ""
-        },
-        {
-          "id": "b930e61b53b18a81",
-          "title": "Former fighter pilot extradited from Australia to face charges in US",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T06:05:08.000Z",
-          "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-          "author": ""
-        },
-        {
-          "id": "177a00f64e6d4726",
-          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T07:58:48.000Z",
-          "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-          "author": ""
-        },
-        {
-          "id": "5453e5387e415ec9",
-          "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T02:00:49.000Z",
-          "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
+          "id": "f988bb092f834082",
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T08:12:12.000Z",
+          "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
           "author": ""
         },
         {
@@ -171,6 +115,14 @@
           "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T07:52:54.000Z",
           "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+          "author": ""
+        },
+        {
+          "id": "218c35dfbc62a078",
+          "title": "Watch: Why is the US population growing at its lowest rate in history?",
+          "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T22:41:04.000Z",
+          "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
           "author": ""
         },
         {
@@ -198,11 +150,11 @@
           "author": ""
         },
         {
-          "id": "c38275397fdfdf95",
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T01:44:27.000Z",
-          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "id": "60f694a92a5d628a",
+          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T02:38:57.000Z",
+          "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
           "author": ""
         },
         {
@@ -230,14 +182,6 @@
           "author": ""
         },
         {
-          "id": "60f694a92a5d628a",
-          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T02:38:57.000Z",
-          "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-          "author": ""
-        },
-        {
           "id": "900fe28a3609ff7b",
           "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
           "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
@@ -255,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:38.492Z",
+      "fetched": "2026-12-18T09:40:02.191Z",
       "count": 30,
       "items": [
         {
@@ -379,44 +323,44 @@
           "author": "Eva Corlett in Wellington"
         },
         {
-          "id": "534497f67475ba1d",
-          "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
-          "published": "2026-12-18T05:48:48.000Z",
-          "summary": "Advocates say state took ‘quite extreme steps’ to bypass heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email, free app or daily news podcast Conservationists have accused the South Aust…",
-          "author": "Lisa Cox Environment and climate correspondent"
-        },
-        {
-          "id": "1338751e034f575c",
-          "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
-          "published": "2026-12-18T05:31:04.000Z",
-          "summary": "Federal opposition criticises antisemitism and social cohesion report recommendations although he says some are ‘clearly sensible’ The federal opposition has criticised several aspects of the royal commission into antisemitism as “not good enough”, including that no recommendatio…",
-          "author": "Henry Belot and Caitlin Cassidy"
+          "id": "a8ed566bcaf79cf4",
+          "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
+          "published": "2026-12-18T08:30:13.000Z",
+          "summary": "Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March Get our breaking news email, free app or daily news podcast Former broadcaster Alan Jones is free to travel around the country during a months-long wait for a verdi…",
+          "author": "Australian Associated Press"
         },
         {
           "id": "6f7cf242fca5320e",
-          "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
+          "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
           "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-          "published": "2026-12-18T04:55:49.000Z",
-          "summary": "Unnamed MP being investigated over report of historical sexual assault dating back almost two decades Get our breaking news email, free app or daily news podcast Victoria police are investigating allegations a newly elected Victorian Liberal MP groomed a teenager. The allegations…",
-          "author": "Benita Kolovos Victorian state correspondent"
+          "published": "2026-12-18T08:18:30.000Z",
+          "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email, free app or daily news podcast The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs …",
+          "author": "Benita Kolovos and Achol Arok"
         },
         {
-          "id": "ab31146f96f5fc72",
-          "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
-          "published": "2026-12-18T04:22:24.000Z",
-          "summary": "Tourist bitten by juvenile saltwater crocodile at Welcome Bay on Thursday, leaving tourism industry uneasy Get our breaking news email, free app or daily news podcast A woman is recovering in hospital after being bitten by a crocodile at Fitzroy Island, in what the tourism indust…",
-          "author": "Petra Stock"
+          "id": "3fd85b3eb7946b0b",
+          "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
+          "published": "2026-12-18T08:00:04.000Z",
+          "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote…",
+          "author": "Donna Ferguson"
         },
         {
-          "id": "549a28cd4871d03b",
-          "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-          "published": "2026-12-18T04:02:24.000Z",
-          "summary": "Supermarket says ‘Christmas shopping experience may look different’ after Woolworths hack, as NAB says online banking issue unrelated to cyber-attacks on Australian businesses Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths…",
-          "author": "Stephanie Convery and Luca Ittimani"
+          "id": "62f10b0c7dd5a7a5",
+          "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+          "published": "2026-12-18T07:31:00.000Z",
+          "summary": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs Get our breaking news email, free app or daily news podcast The independent MP Helen Haines has described her recovery and rehabilitation after she was hit by…",
+          "author": "Krishani Dhanji"
+        },
+        {
+          "id": "403468dc2c92e820",
+          "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
+          "published": "2026-12-18T06:58:38.000Z",
+          "summary": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email, free app or daily news podcast Adelaide University is investigating more than 300 files concernin…",
+          "author": "Kat Wong"
         },
         {
           "id": "b131be5cf8949bfb",
@@ -508,9 +452,49 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:38.997Z",
+      "fetched": "2026-12-18T09:40:02.525Z",
       "count": 30,
       "items": [
+        {
+          "id": "af293fec043b5d99",
+          "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+          "published": "2026-12-18T08:15:18.000Z",
+          "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
+          "author": "Javier C. Hernández"
+        },
+        {
+          "id": "dad65b168e321501",
+          "title": "What to Know About the Air India Flight 171 Crash Investigation",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+          "published": "2026-12-18T06:48:20.000Z",
+          "summary": "More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.",
+          "author": "Pranav Baskar and Suhasini Raj"
+        },
+        {
+          "id": "3f827104124603fc",
+          "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+          "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+          "published": "2026-12-18T06:16:22.000Z",
+          "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+          "author": "Victoria Kim"
+        },
+        {
+          "id": "79c8800e1a4e7862",
+          "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+          "published": "2026-12-18T09:02:25.000Z",
+          "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+          "author": "Jim Tankersley and Christopher F. Schuetze"
+        },
+        {
+          "id": "328ff3d1a6c4a844",
+          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+          "published": "2026-12-18T05:01:12.000Z",
+          "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+          "author": "Michael D. Shear and Adam Rasgon"
+        },
         {
           "id": "9a0a200e0915a398",
           "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
@@ -584,6 +568,30 @@
           "author": "Stephen Castle"
         },
         {
+          "id": "65fb9618f7566bf1",
+          "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+          "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+          "published": "2026-12-18T01:38:31.000Z",
+          "summary": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
+          "author": "Zane Irwin and Jewel Bright"
+        },
+        {
+          "id": "6a59a98ca949063d",
+          "title": "Half a Century of Punk",
+          "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
+          "published": "2026-12-18T06:43:41.000Z",
+          "summary": "Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.",
+          "author": "Katrin Bennhold"
+        },
+        {
+          "id": "d55fadde38eca45e",
+          "title": "How Polluters Have Gone Unpunished Under Trump",
+          "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
+          "published": "2026-12-17T20:22:33.000Z",
+          "summary": "The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.",
+          "author": "Maxine Joselow"
+        },
+        {
           "id": "5c6a1e311906cf84",
           "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
           "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
@@ -598,78 +606,6 @@
           "published": "2026-12-17T11:37:15.000Z",
           "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
           "author": "Mark Landler"
-        },
-        {
-          "id": "0e936836dce6821c",
-          "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-          "published": "2026-12-18T02:06:54.000Z",
-          "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-          "author": "Verena Hölzl and Jason Gutierrez"
-        },
-        {
-          "id": "1082632faa2a9c85",
-          "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
-          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-          "published": "2026-12-17T17:01:47.000Z",
-          "summary": "Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.",
-          "author": "Jo Becker"
-        },
-        {
-          "id": "634ddf7bcee22801",
-          "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
-          "published": "2026-12-17T05:01:05.000Z",
-          "summary": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.",
-          "author": "Zia ur-Rehman"
-        },
-        {
-          "id": "3f827104124603fc",
-          "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-          "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-          "published": "2026-12-18T06:16:21.000Z",
-          "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-          "author": "Victoria Kim"
-        },
-        {
-          "id": "328ff3d1a6c4a844",
-          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-          "published": "2026-12-18T05:01:12.000Z",
-          "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
-          "author": "Michael D. Shear and Adam Rasgon"
-        },
-        {
-          "id": "79c8800e1a4e7862",
-          "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-          "published": "2026-12-18T05:00:17.000Z",
-          "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
-          "author": "Jim Tankersley and Christopher F. Schuetze"
-        },
-        {
-          "id": "65fb9618f7566bf1",
-          "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
-          "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
-          "published": "2026-12-18T01:38:31.000Z",
-          "summary": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
-          "author": "Zane Irwin and Jewel Bright"
-        },
-        {
-          "id": "6a59a98ca949063d",
-          "title": "Half a Century of Punk",
-          "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
-          "published": "2026-12-17T20:44:59.000Z",
-          "summary": "Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.",
-          "author": "Katrin Bennhold"
-        },
-        {
-          "id": "d55fadde38eca45e",
-          "title": "How Polluters Have Gone Unpunished Under Trump",
-          "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
-          "published": "2026-12-17T20:22:33.000Z",
-          "summary": "The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.",
-          "author": "Maxine Joselow"
         },
         {
           "id": "c6f1603b14c2d769",
@@ -688,12 +624,28 @@
           "author": "Emily Anthes"
         },
         {
+          "id": "1082632faa2a9c85",
+          "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+          "published": "2026-12-17T17:01:47.000Z",
+          "summary": "Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.",
+          "author": "Jo Becker"
+        },
+        {
           "id": "bb5b9f2521a96ef1",
           "title": "How the Ebola Response Collapsed in This Congolese Town",
           "url": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
           "published": "2026-12-17T16:35:25.000Z",
           "summary": "Declan Walsh, our chief Africa correspondent, visited the Congolese town of Bafwasende where the ebola response effectively collapsed after a nurse was killed and the new treatment center firebombed. With aid workers and medical staff gone and suspected patients being turned away…",
           "author": "Declan Walsh, Daniel Berehulak, Rebecca Suner, Leila Medina and Joey Sendaydiego"
+        },
+        {
+          "id": "0e936836dce6821c",
+          "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+          "published": "2026-12-18T02:06:54.000Z",
+          "summary": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+          "author": "Verena Hölzl and Jason Gutierrez"
         },
         {
           "id": "e071959311c1f6b2",
@@ -710,6 +662,14 @@
           "published": "2026-12-17T12:16:40.000Z",
           "summary": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
           "author": "Laura Chung"
+        },
+        {
+          "id": "634ddf7bcee22801",
+          "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+          "published": "2026-12-17T05:01:05.000Z",
+          "summary": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.",
+          "author": "Zia ur-Rehman"
         },
         {
           "id": "e9ea5598c40f9a8e",
@@ -734,22 +694,6 @@
           "published": "2026-12-16T22:41:31.000Z",
           "summary": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
           "author": "David E. Sanger, Matina Stevis-Gridneff and Alan Rappeport"
-        },
-        {
-          "id": "9d89bc2dbe5ee2c6",
-          "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
-          "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-          "published": "2026-12-16T22:23:28.000Z",
-          "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
-          "author": "Jane Bradley"
-        },
-        {
-          "id": "26ffabc01dd0a356",
-          "title": "The Resurgence of Hamas",
-          "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-          "published": "2026-12-17T05:41:12.000Z",
-          "summary": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
-          "author": "Katrin Bennhold"
         }
       ]
     },
@@ -759,8 +703,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-18T06:44:39.416Z",
       "count": 30,
       "items": [
@@ -1014,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:40.186Z",
+      "fetched": "2026-12-18T09:40:03.850Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:47.110Z",
+      "fetched": "2026-12-18T09:40:15.085Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:48.457Z",
+      "fetched": "2026-12-18T09:40:16.052Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:48.895Z",
+      "fetched": "2026-12-18T09:40:16.402Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:51.477Z",
+      "fetched": "2026-12-18T09:40:19.573Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T06:44:51.871Z",
+      "fetched": "2026-12-18T09:40:19.896Z",
       "count": 10,
       "items": [
         {
