@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T18:37:03.306Z",
+  "generated": "2026-12-18T21:33:14.051Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:36:51.820Z",
+      "fetched": "2026-12-18T21:33:02.995Z",
       "count": 21,
       "items": [
         {
@@ -22,6 +22,30 @@
           "author": ""
         },
         {
+          "id": "938f2ce04b0ee027",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T19:55:02.000Z",
+          "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+          "author": ""
+        },
+        {
+          "id": "5c6fd88823bd1e34",
+          "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T20:23:54.000Z",
+          "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+          "author": ""
+        },
+        {
+          "id": "a4a07042c79a1404",
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T21:18:24.000Z",
+          "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+          "author": ""
+        },
+        {
           "id": "ff59751dff9cdc02",
           "title": "Justin Timberlake tells documentary he was abused as a toddler",
           "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
@@ -30,7 +54,15 @@
           "author": ""
         },
         {
-          "id": "33ad5b29dfdcad01",
+          "id": "7a3755a0dabf29cd",
+          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T19:57:35.000Z",
+          "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+          "author": ""
+        },
+        {
+          "id": "5c906e59396fa1a3",
           "title": "German states back commission to assess possible ban on far-right AfD",
           "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T15:51:58.000Z",
@@ -38,35 +70,19 @@
           "author": ""
         },
         {
-          "id": "12af6508bceedb5a",
-          "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T08:22:27.000Z",
-          "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-          "author": ""
-        },
-        {
-          "id": "17f9b55506888726",
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T16:24:32.000Z",
-          "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-          "author": ""
-        },
-        {
-          "id": "006bb1bf2de7bbb3",
+          "id": "4cd123957464a205",
           "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
           "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T18:08:12.000Z",
+          "published": "2026-12-18T19:09:26.000Z",
           "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
           "author": ""
         },
         {
-          "id": "71f9517067e1f7f2",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T07:48:21.000Z",
-          "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+          "id": "6926b1be5d0d2ac3",
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T16:24:32.000Z",
+          "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
           "author": ""
         },
         {
@@ -83,22 +99,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T12:34:50.000Z",
           "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-          "author": ""
-        },
-        {
-          "id": "8bd5e76420bb3f2d",
-          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T01:30:09.000Z",
-          "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-          "author": ""
-        },
-        {
-          "id": "8ea2961602afebe0",
-          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T07:05:36.000Z",
-          "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
           "author": ""
         },
         {
@@ -191,9 +191,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:36:52.238Z",
+      "fetched": "2026-12-18T21:33:03.371Z",
       "count": 30,
       "items": [
+        {
+          "id": "28e62d104ec57f93",
+          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+          "published": "2026-12-18T20:06:26.000Z",
+          "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts s…",
+          "author": "Associated Press"
+        },
         {
           "id": "59162ba423dde4f3",
           "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -227,12 +235,20 @@
           "author": "Stefanie Glinski"
         },
         {
-          "id": "dd7cf473816cbc65",
-          "title": "Morocco appoints first ambassador to Israel to deepen ties",
-          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-          "published": "2026-12-14T22:54:23.000Z",
-          "summary": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​betw…",
-          "author": "Reuters"
+          "id": "44121b5aa4b92c02",
+          "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+          "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+          "published": "2026-12-18T20:48:02.000Z",
+          "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday …",
+          "author": "Adrian Horton"
+        },
+        {
+          "id": "0b331cbd9d9932cf",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "published": "2026-12-18T19:23:13.000Z",
+          "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly…",
+          "author": "Tiago Rogero South America correspondent"
         },
         {
           "id": "806a92014b91ac3d",
@@ -259,20 +275,12 @@
           "author": "Associated Press"
         },
         {
-          "id": "8e29c1947710cfba",
-          "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-          "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-          "published": "2026-12-17T16:38:44.000Z",
-          "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The oppositi…",
-          "author": "Leyland Cecco in Toronto"
-        },
-        {
-          "id": "e841bb93f8f7235c",
-          "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-          "published": "2026-12-17T11:00:40.000Z",
-          "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a…",
-          "author": "Natricia Duncan in Kingston and Dale Elliott in Castries"
+          "id": "8e3a432cd69e9be8",
+          "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "published": "2026-12-18T19:13:43.000Z",
+          "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an…",
+          "author": "Priya Bharadia"
         },
         {
           "id": "171c3d76cd56042c",
@@ -305,14 +313,6 @@
           "published": "2026-12-18T10:14:12.000Z",
           "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and rene…",
           "author": "Justin McCurry in Tokyo and agencies"
-        },
-        {
-          "id": "3fa1941bb68cdf50",
-          "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-          "published": "2026-12-18T03:33:59.000Z",
-          "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After …",
-          "author": "Amy Hawkins in Beijing"
         },
         {
           "id": "b893d1a57873db08",
@@ -355,6 +355,14 @@
           "author": "Krishani Dhanji"
         },
         {
+          "id": "57b0b1510db00d55",
+          "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+          "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+          "published": "2026-12-18T19:16:22.000Z",
+          "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks t…",
+          "author": "Jakub Krupa"
+        },
+        {
           "id": "55f0034f48655ad8",
           "title": "German states appoint working group to examine possible AfD ban",
           "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
@@ -385,14 +393,6 @@
           "published": "2026-12-18T05:00:03.000Z",
           "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier app…",
           "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "8b383800c9a6f79d",
-          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-          "published": "2026-12-18T05:00:03.000Z",
-          "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Rus…",
-          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "0fcd70223249932e",
@@ -444,7 +444,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:36:52.700Z",
+      "fetched": "2026-12-18T21:33:03.764Z",
       "count": 30,
       "items": [
         {
@@ -459,7 +459,7 @@
           "id": "af3ad2bcbd071620",
           "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
           "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-          "published": "2026-12-18T16:55:02.000Z",
+          "published": "2026-12-18T19:23:25.000Z",
           "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
           "author": "Emma Bubola, Muriel Alarcón and Cristóbal Olivares"
         },
@@ -488,10 +488,18 @@
           "author": "Lara Jakes"
         },
         {
+          "id": "48e9e9dff7c77420",
+          "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+          "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+          "published": "2026-12-18T19:21:27.000Z",
+          "summary": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
+          "author": "Paulina Villegas"
+        },
+        {
           "id": "e848524d430ee341",
           "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-          "published": "2026-12-18T18:16:29.000Z",
+          "published": "2026-12-18T18:49:14.000Z",
           "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
           "author": "Christopher F. Schuetze"
         },
@@ -515,7 +523,7 @@
           "id": "af293fec043b5d99",
           "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
           "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-          "published": "2026-12-18T10:57:16.000Z",
+          "published": "2026-12-18T18:51:46.000Z",
           "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
           "author": "Javier C. Hernández"
         },
@@ -531,7 +539,7 @@
           "id": "3f827104124603fc",
           "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
           "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-          "published": "2026-12-18T06:16:22.000Z",
+          "published": "2026-12-18T20:46:49.000Z",
           "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
           "author": "Victoria Kim"
         },
@@ -552,12 +560,12 @@
           "author": "Michael D. Shear and Stephen Castle"
         },
         {
-          "id": "e834685f878d791c",
-          "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-          "published": "2026-12-17T17:17:26.000Z",
-          "summary": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
-          "author": "Jo Becker, Yeganeh Torbati, Justin Scheck and James O’Toole"
+          "id": "678218a7a3efb071",
+          "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+          "published": "2026-12-18T21:07:30.000Z",
+          "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
+          "author": "Francesca Regalado"
         },
         {
           "id": "1a52fa9c994fbd36",
@@ -678,14 +686,6 @@
           "published": "2026-12-17T11:37:15.000Z",
           "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
           "author": "Mark Landler"
-        },
-        {
-          "id": "c6f1603b14c2d769",
-          "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
-          "url": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
-          "published": "2026-12-17T10:04:18.000Z",
-          "summary": "Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.",
-          "author": "Karla Adam"
         }
       ]
     },
@@ -695,11 +695,19 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-18T15:32:04.260Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-18T21:33:04.177Z",
       "count": 30,
       "items": [
+        {
+          "id": "8bddda53fa8b4894",
+          "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+          "url": "https://www.nature.com/articles/s41586-026-11216-w",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+          "author": "Olga Martins de Brito"
+        },
         {
           "id": "59d1ed3758fc2e79",
           "title": "Magical leaves and dug-up poetry: Books in brief",
@@ -707,6 +715,22 @@
           "published": "2026-12-18T00:00:00.000Z",
           "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.",
           "author": "Andrew Robinson"
+        },
+        {
+          "id": "2396d06cc137a4a3",
+          "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+          "url": "https://www.nature.com/articles/s41586-026-11410-w",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+          "author": "Zexu Li"
+        },
+        {
+          "id": "6e401170b1a58bf5",
+          "title": "Briefing Chat: What's in store for AI in 2027?",
+          "url": "https://www.nature.com/articles/d41586-026-04172-y",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.",
+          "author": "Benjamin Thompson"
         },
         {
           "id": "ae4a5e6ad32b62a3",
@@ -717,12 +741,28 @@
           "author": "M. J. Pettit"
         },
         {
+          "id": "d5a04fc1bb8ebfee",
+          "title": "The setbacks that catapulted these 14 scientists to career success",
+          "url": "https://www.nature.com/articles/d41586-026-04073-0",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0 Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
+          "author": "Nada Soufi"
+        },
+        {
           "id": "9b6e2c34a778ee04",
           "title": "Developing your grant-proposal playbook",
           "url": "https://www.nature.com/articles/d41586-026-03778-6",
           "published": "2026-12-18T00:00:00.000Z",
           "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6 Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
           "author": "N. G. Boeck"
+        },
+        {
+          "id": "def6434388338dcf",
+          "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
+          "url": "https://www.nature.com/articles/d41586-026-03912-4",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4 Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.",
+          "author": "Elliot Yates"
         },
         {
           "id": "322242b41c5e153f",
@@ -849,7 +889,7 @@
           "title": "AI flags hundreds of papers with data seemingly created by random number generators",
           "url": "https://www.nature.com/articles/d41586-026-04116-6",
           "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves.",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered literature searches have raised concerns about both the integrity of research and the methods used to audit studies.",
           "author": "Miryam Naddaf"
         },
         {
@@ -899,46 +939,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6 In a world in which almost anything seems possible, people need to learn how to make the most effective choices.",
           "author": "Omar M. Yaghi"
-        },
-        {
-          "id": "866fec668fe4b1ab",
-          "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-          "url": "https://www.nature.com/articles/d41586-026-03861-y",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03861-y Three papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.",
-          "author": "Sven Friedemann"
-        },
-        {
-          "id": "ff0b202ef634c5ea",
-          "title": "The Nature Podcast festive spectacular 2026",
-          "url": "https://www.nature.com/articles/d41586-026-04138-0",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04138-0 Our annual feast of games, songs and hearing about the people who helped shape science this year.",
-          "author": "Benjamin Thompson"
-        },
-        {
-          "id": "c7041233d0a2bb8f",
-          "title": "Superconductors achieve temperature milestone after decades",
-          "url": "https://www.nature.com/articles/d41586-026-04102-y",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04102-y Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under extreme pressures.",
-          "author": "Davide Castelvecchi"
-        },
-        {
-          "id": "5393d01f40273213",
-          "title": "Electron ‘ripples’ used to image altermagnetism",
-          "url": "https://www.nature.com/articles/d41586-026-03687-8",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03687-8 The magnetic structure of altermagnets, the unusual qualities of which make them attractive for controlling electrons, have been imaged with atomic-scale resolution.",
-          "author": "Moritz M. Hirschmann"
-        },
-        {
-          "id": "0678d5322d22f06d",
-          "title": "Daily briefing: What’s holding back CRISPR?",
-          "url": "https://www.nature.com/articles/d41586-026-04159-9",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04159-9 The technology has the potential to transform medicine — so why hasn’t it? Plus, Europe wants to launch its own crewed space missions and a United Nations after António Guterres.",
-          "author": "Flora Graham"
         }
       ]
     },
@@ -950,7 +950,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:36:54.217Z",
+      "fetched": "2026-12-18T21:33:04.775Z",
       "count": 15,
       "items": [
         {
@@ -1083,7 +1083,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:36:58.225Z",
+      "fetched": "2026-12-18T21:33:09.075Z",
       "count": 10,
       "items": [
         {
@@ -1176,7 +1176,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:36:59.467Z",
+      "fetched": "2026-12-18T21:33:10.228Z",
       "count": 1,
       "items": [
         {
@@ -1197,7 +1197,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:37:00.166Z",
+      "fetched": "2026-12-18T21:33:10.769Z",
       "count": 10,
       "items": [
         {
@@ -1290,7 +1290,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:37:02.707Z",
+      "fetched": "2026-12-18T21:33:13.452Z",
       "count": 10,
       "items": [
         {
@@ -1383,7 +1383,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T18:37:03.055Z",
+      "fetched": "2026-12-18T21:33:13.801Z",
       "count": 10,
       "items": [
         {
