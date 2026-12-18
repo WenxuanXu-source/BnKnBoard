@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:40:22.382Z",
+  "generated": "2026-12-18T15:32:13.674Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:08.022Z",
-      "count": 22,
+      "fetched": "2026-12-18T15:32:03.302Z",
+      "count": 21,
       "items": [
         {
-          "id": "c3bfb2bde5e0300b",
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T10:44:25.000Z",
-          "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+          "id": "ee9002637701d00a",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T15:16:26.000Z",
+          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "author": ""
+        },
+        {
+          "id": "ff59751dff9cdc02",
+          "title": "Justin Timberlake tells documentary he was abused as a toddler",
+          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T12:49:23.000Z",
+          "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+          "author": ""
+        },
+        {
+          "id": "33ad5b29dfdcad01",
+          "title": "German states back commission to assess possible ban on far-right AfD",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T14:01:45.000Z",
+          "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
           "author": ""
         },
         {
@@ -30,19 +46,11 @@
           "author": ""
         },
         {
-          "id": "ee9002637701d00a",
-          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T10:55:10.000Z",
-          "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-          "author": ""
-        },
-        {
-          "id": "e8488efbf1d4d89f",
-          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T03:13:59.000Z",
-          "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+          "id": "ff252d3c7428beb6",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T07:48:21.000Z",
+          "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
           "author": ""
         },
         {
@@ -54,19 +62,27 @@
           "author": ""
         },
         {
-          "id": "ff252d3c7428beb6",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T07:48:21.000Z",
-          "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+          "id": "7904697183d9fe9f",
+          "title": "US man who faced nine execution dates told by judge he can walk free from court",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T14:43:54.000Z",
+          "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
           "author": ""
         },
         {
-          "id": "9963daa2f2f39f03",
+          "id": "942e81ec19dc019c",
           "title": "Anthropic unveils hundreds of potential biological AI discoveries",
           "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T07:06:04.000Z",
           "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "author": ""
+        },
+        {
+          "id": "df52b7944bbd792e",
+          "title": "Eight people die as floods hit Tanzania's main city",
+          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T12:34:50.000Z",
+          "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
           "author": ""
         },
         {
@@ -78,22 +94,6 @@
           "author": ""
         },
         {
-          "id": "3a221267c955392c",
-          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T02:02:10.000Z",
-          "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-          "author": ""
-        },
-        {
-          "id": "c1a8d9904ceeeca3",
-          "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T22:13:02.000Z",
-          "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-          "author": ""
-        },
-        {
           "id": "8bd5e76420bb3f2d",
           "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
           "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
@@ -102,19 +102,19 @@
           "author": ""
         },
         {
-          "id": "f988bb092f834082",
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T08:12:12.000Z",
-          "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-          "author": ""
-        },
-        {
           "id": "6f10c97c3fca2a3c",
           "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
           "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T07:52:54.000Z",
           "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+          "author": ""
+        },
+        {
+          "id": "103345c80e8a4fec",
+          "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T14:21:37.000Z",
+          "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
           "author": ""
         },
         {
@@ -139,14 +139,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-16T21:30:21.000Z",
           "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-          "author": ""
-        },
-        {
-          "id": "41e576f120e1cedc",
-          "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-          "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T21:19:43.000Z",
-          "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
           "author": ""
         },
         {
@@ -199,7 +191,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:08.346Z",
+      "fetched": "2026-12-18T15:32:03.604Z",
       "count": 30,
       "items": [
         {
@@ -323,6 +315,14 @@
           "author": "Josh Butler and Agence France-Presse"
         },
         {
+          "id": "b893d1a57873db08",
+          "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
+          "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
+          "published": "2026-12-18T14:00:08.000Z",
+          "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email, free app or daily news podcast Australians using expensive weight-loss drugs to manage obesity will have to continue doing so at…",
+          "author": "Tess Ikonomou"
+        },
+        {
           "id": "a8ed566bcaf79cf4",
           "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
           "url": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
@@ -355,20 +355,28 @@
           "author": "Krishani Dhanji"
         },
         {
-          "id": "403468dc2c92e820",
-          "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-          "published": "2026-12-18T06:58:38.000Z",
-          "summary": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal court Get our breaking news email, free app or daily news podcast Adelaide University is investigating more than 300 files concernin…",
-          "author": "Kat Wong"
+          "id": "55f0034f48655ad8",
+          "title": "German states appoint working group to examine banning the AfD",
+          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+          "published": "2026-12-18T14:39:08.000Z",
+          "summary": "Twelve of the 16 federal states vote in the Bundesrat to explore constitutional grounds for a prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such…",
+          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "6cb05697a1570b0e",
           "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
           "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-          "published": "2026-12-18T11:22:10.000Z",
+          "published": "2026-12-18T13:22:23.000Z",
           "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the par…",
-          "author": "Dan Sabbagh and agency"
+          "author": "Dan Sabbagh Defence and security editor"
+        },
+        {
+          "id": "31b0bec5236709d2",
+          "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
+          "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+          "published": "2026-12-18T12:57:51.000Z",
+          "summary": "Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a magnificent theatre and aqueduct in Mérida, a rare fou…",
+          "author": "Sam Jones in Madrid"
         },
         {
           "id": "b131be5cf8949bfb",
@@ -387,20 +395,12 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "62fae11ff5e6e748",
-          "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-          "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-          "published": "2026-12-17T16:09:50.000Z",
-          "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a st…",
-          "author": "Jon Henley in Paris"
-        },
-        {
-          "id": "b0824f1809e06a55",
-          "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-          "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-          "published": "2026-12-17T15:49:29.000Z",
-          "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware a…",
-          "author": "Kim Willsher in Paris"
+          "id": "0fcd70223249932e",
+          "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+          "published": "2026-12-18T13:06:17.000Z",
+          "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza fr…",
+          "author": "Lorenzo Tondo"
         },
         {
           "id": "0fece30f6562192f",
@@ -433,14 +433,6 @@
           "published": "2026-12-16T19:45:50.000Z",
           "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and given official status to three “outposts”, the wildcat settl…",
           "author": "Emma Graham-Harrison in Jerusalem"
-        },
-        {
-          "id": "866d319153ac89bf",
-          "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-          "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-          "published": "2026-12-16T13:25:17.000Z",
-          "summary": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’s filming, the Kurdish film-maker Yılmaz Güney walked into the restaurant section of the Municipalit…",
-          "author": "Kaya Genç"
         }
       ]
     },
@@ -452,7 +444,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:08.684Z",
+      "fetched": "2026-12-18T15:32:03.944Z",
       "count": 30,
       "items": [
         {
@@ -473,9 +465,9 @@
         },
         {
           "id": "79c8800e1a4e7862",
-          "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+          "title": "Germany Gives Vast New Powers to Intelligence Agencies",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-          "published": "2026-12-18T09:02:25.000Z",
+          "published": "2026-12-18T13:58:02.000Z",
           "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
           "author": "Jim Tankersley and Christopher F. Schuetze"
         },
@@ -489,7 +481,7 @@
         },
         {
           "id": "5872747ad319fe1b",
-          "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+          "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
           "published": "2026-12-18T09:59:30.000Z",
           "summary": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
@@ -579,15 +571,15 @@
           "id": "96aa7f8dbe976874",
           "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
           "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-          "published": "2026-12-18T11:52:58.000Z",
+          "published": "2026-12-18T14:25:59.000Z",
           "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         },
         {
           "id": "d276e40e2817eb1f",
-          "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+          "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
           "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-          "published": "2026-12-18T10:00:16.000Z",
+          "published": "2026-12-18T15:26:18.000Z",
           "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         },
@@ -705,7 +697,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:09.043Z",
+      "fetched": "2026-12-18T15:32:04.260Z",
       "count": 30,
       "items": [
         {
@@ -733,12 +725,28 @@
           "author": "N. G. Boeck"
         },
         {
+          "id": "322242b41c5e153f",
+          "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere",
+          "url": "https://www.nature.com/articles/d41586-026-04094-9",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.",
+          "author": "James Dinneen"
+        },
+        {
           "id": "26ffedc2da7b2eaf",
           "title": "Five AI discoveries from the world’s biggest machine-learning conference",
           "url": "https://www.nature.com/articles/d41586-026-04106-8",
           "published": "2026-12-18T00:00:00.000Z",
           "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.",
           "author": "Mohana Basu"
+        },
+        {
+          "id": "a3c6f3ae66376056",
+          "title": "Speed up retractions — or slow down publication",
+          "url": "https://www.nature.com/articles/d41586-026-04144-2",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04144-2 Journals are quick to promise rapid publication times. What if they had to do the same for corrections?",
+          "author": "Adam Marcus"
         },
         {
           "id": "cf535d7c874e14da",
@@ -931,22 +939,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04159-9 The technology has the potential to transform medicine — so why hasn’t it? Plus, Europe wants to launch its own crewed space missions and a United Nations after António Guterres.",
           "author": "Flora Graham"
-        },
-        {
-          "id": "2008e8e9557d0404",
-          "title": "Old blood stem cells act young again after a course of a natural peptide",
-          "url": "https://www.nature.com/articles/d41586-026-04074-z",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04074-z A molecule made by pain-sensing nerves restores youthful function in aged blood stem cells.",
-          "author": "Heidi Ledford"
-        },
-        {
-          "id": "4a002d7723274dc5",
-          "title": "Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes",
-          "url": "https://www.nature.com/articles/d41586-026-03701-z",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03701-z The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids shows that they evolved slower than did other ecdy…",
-          "author": ""
         }
       ]
     },
@@ -958,9 +950,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:09.447Z",
+      "fetched": "2026-12-18T15:32:04.777Z",
       "count": 15,
       "items": [
+        {
+          "id": "346a6038dae28f02",
+          "title": "Evidence stacks up: researchers detail some of the universe’s first stars",
+          "url": "https://www.cam.ac.uk/research/news/evidence-stacks-up-researchers-detail-some-of-the-universes-first-stars",
+          "published": "2026-12-18T13:00:00.000Z",
+          "summary": "An international team of astronomers, including researchers from the University of Cambridge, may have provided the first look at some of the earliest stars to form in the universe — ‘pristine’ stars without elements heavier than hydrogen and helium. Researchers have long waited …",
+          "author": "Sarah Collins"
+        },
         {
           "id": "d31458e55ca608a0",
           "title": "AI agents help Cambridge researchers top cosmology competition – but only with human ‘steering’",
@@ -1072,14 +1072,6 @@
           "published": "2026-12-03T08:30:30.000Z",
           "summary": "Writers, artists and performers in the UK still have little or no idea how their work is being used to train generative AI, with the vast majority yet to grant permission or receive fair – if any – payment, a new Cambridge University report suggests. Professionals from the creati…",
           "author": "Fred Lewsey"
-        },
-        {
-          "id": "181300a39d98a455",
-          "title": "Women with high blood pressure disorders during pregnancy twice as likely to have heart attack or stroke in later life",
-          "url": "https://www.cam.ac.uk/research/news/women-with-high-blood-pressure-disorders-during-pregnancy-twice-as-likely-to-have-heart-attack-or",
-          "published": "2026-12-01T19:00:00.000Z",
-          "summary": "The findings, published in PLOS Medicine, show that women from all ethnic groups face increased risks, but South Asian women and Black African and Caribbean women are most affected. High blood pressure problems – known as hypertensive disorders - during pregnancy occur in almost …",
-          "author": "Craig Brierley"
         }
       ]
     },
@@ -1091,7 +1083,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:17.322Z",
+      "fetched": "2026-12-18T15:32:08.816Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1176,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:18.290Z",
+      "fetched": "2026-12-18T15:32:09.968Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1197,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:18.656Z",
+      "fetched": "2026-12-18T15:32:10.331Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1290,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:21.800Z",
+      "fetched": "2026-12-18T15:32:13.073Z",
       "count": 10,
       "items": [
         {
@@ -1391,88 +1383,88 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T12:40:22.132Z",
+      "fetched": "2026-12-18T15:32:13.424Z",
       "count": 10,
       "items": [
         {
-          "id": "17f9b17846eb647e",
-          "title": "College Transparency Act Passes the Senate",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "Byline(s) Jessica Blake College Transparency Act Passes the Senate jessica.blake@… Thu, 12/17/2026 - 03:00 AM",
+          "id": "c5dc188f23e02867",
+          "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
+          "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "Inside Higher Ed spoke with the adjunct named in a New York Times opinion piece about AI agents and education. She said she thinks the author was unethical.",
+          "author": "kathryn.palmer@insidehighered.com"
+        },
+        {
+          "id": "cf1d8540a01ebf4e",
+          "title": "Congress Opens Up GI Bill to Online, For-Profit Technical Programs",
+          "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/18/congress-opens-gi-bill-online-profit-trade-programs",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "Student veteran advocates warn that it creates a loophole for “bad-actor” for-profit institutions. But the for-profit association says the bill puts up guardrails and expands opportunities for vets.",
           "author": "jessica.blake@insidehighered.com"
         },
         {
-          "id": "ba6ad0347a1d4a25",
-          "title": "7 Student Success Predictions for 2027",
-          "url": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/17/7-student-success-predictions-2027",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "A look back at the trends that shaped student success in 2026 and what they could mean for higher education in 2027.",
-          "author": "Joshua.Bay"
-        },
-        {
-          "id": "cd3c6b5041ce9122",
-          "title": "College Sports Overhaul Passes the House",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/senate-eyes-college-sports-overhaul-after-house-vote",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "Byline(s) Jessica Blake College Sports Overhaul Passes the House Katherine Knott Thu, 12/17/2026 - 03:00 AM",
-          "author": "Katherine Knott"
-        },
-        {
-          "id": "bb083588e8baf89a",
-          "title": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/americorps-union-settles-lawsuit-over-layoffs-grant-cuts",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "Byline(s) Jessica Blake AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts Katherine Knott Thu, 12/17/2026 - 03:00 AM",
-          "author": "Katherine Knott"
-        },
-        {
-          "id": "bbce1e624e492046",
-          "title": "UNC Aims to Decrease Number of Nonresident Freshmen",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/unc-aims-decrease-number-nonresident-freshmen",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "Byline(s) Johanna Alonso UNC Aims to Decrease Number of Nonresident Freshmen Johanna Alonso Thu, 12/17/2026 - 03:00 AM",
-          "author": "Johanna Alonso"
-        },
-        {
-          "id": "b3849686595260ee",
-          "title": "Where FIRE and the AAUP Align on Academic Freedom",
-          "url": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/17/where-fire-and-aaup-align-academic-freedom",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "The new FIRE statement on academic freedom splits with the AAUP’s legacy document in several key ways, including over tenure.",
+          "id": "ec1902e38338096c",
+          "title": "State Says Florida Colleges Must Remain Neutral on Politics, Social Issues",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "Byline(s) Emma Whitford State Says Florida Colleges Must Remain Neutral on Politics, Social Issues Emma Whitford Fri, 12/18/2026 - 03:00 AM",
           "author": "Emma Whitford"
         },
         {
-          "id": "381911410eb4875d",
-          "title": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over",
-          "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/17/higher-ed-stories-won-me-over",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "The research, teaching and people across the sector that turned a professional skeptic into a believer in 2026.",
-          "author": "sara.custer@insidehighered.com"
+          "id": "23f2e407fe278532",
+          "title": "Graduate Student Borrowing Drops After Loan Caps Take Effect",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/how-loan-limits-are-affecting-graduate-student-borrowing",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "Byline(s) Katherine Knott Graduate Student Borrowing Drops After Loan Caps Take Effect Katherine Knott Fri, 12/18/2026 - 03:00 AM",
+          "author": "Katherine Knott"
         },
         {
-          "id": "f5a7f580a3551443",
-          "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
-          "url": "https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "New model of research-intensive institutions could prove to be a “new paradigm” in China, but experts say success will depend on whether founders are committed to the long haul.",
-          "author": "Susan H. Greenberg"
+          "id": "f2c62a0ca2aa2fe8",
+          "title": "The IHE Newsroom’s Favorite Stories of the Year",
+          "url": "https://www.insidehighered.com/news/institutions/2026/12/18/ihe-reporters-and-editors-share-favorite-stories-2026",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "Of all the articles we produced this year, these are the ones that stuck with us the most—for the questions they raised, the people they profiled and the higher ed trends they illuminated.",
+          "author": "Johanna Alonso"
         },
         {
-          "id": "b96e5498aae22e3e",
-          "title": "Evaluating Workforce Pell’s First Months",
-          "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "Lawmakers are happy with the rollout of the aid program over all, though some Congress members and experts described growing pains.",
-          "author": "Sara Weissman"
+          "id": "0accfacd3d8b6130",
+          "title": "2026 College Holiday Greetings Are Creative, Funny and Heartfelt",
+          "url": "https://www.insidehighered.com/news/students/2026/12/18/year-end-higher-ed-videos-bring-holiday-cheer",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "From a faux documentary on Penn State’s Nittany Lion mascot to a retrospective on Carleton College’s arboretum, 2026’s holiday videos bring laughs and reflection on the past year.",
+          "author": "Johanna Alonso"
         },
         {
-          "id": "0a34e792d36c0656",
-          "title": "The Year in Photos: 2026",
-          "url": "https://www.insidehighered.com/news/2026/12/17/2026-year-photos",
-          "published": "2026-12-17T08:00:00.000Z",
-          "summary": "Looking back at the year through images that shaped it.",
-          "author": "justin.morrison@insidehighered.com"
+          "id": "e53c94639a885760",
+          "title": "U of Maine Presque Isle President’s Death Ruled a Suicide",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/u-maine-presque-isle-presidents-death-ruled-suicide",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "Byline(s) Josh Moody U of Maine Presque Isle President’s Death Ruled a Suicide Josh Moody Fri, 12/18/2026 - 03:00 AM",
+          "author": "Josh Moody"
+        },
+        {
+          "id": "2cf39ad318610ce0",
+          "title": "‘Confiscation With a Signature Line’: One State’s War on Race-Based Scholarships",
+          "url": "https://www.insidehighered.com/news/diversity/2026/12/18/suits-uofl-foundation-misled-didnt-contact-donors-families",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "Lawsuits allege the University of Louisville and its foundation misled or didn’t contact scholarship donors or their families before changing who could receive their gifts. It’s part of a fight across Kentucky.",
+          "author": "Ryan Quinn"
+        },
+        {
+          "id": "3227c8bff478f04d",
+          "title": "Don’t Shoot the Messenger",
+          "url": "https://www.insidehighered.com/opinion/views/2026/12/18/walz-essay-makes-ai-cheating-harder-ignore-opinion",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "It’s not as if Riley Walz is the only person outsourcing his education to a bot. His essay, unwelcome as it may be, makes it harder for higher ed to ignore a serious problem.",
+          "author": "Elizabeth Redden"
+        },
+        {
+          "id": "e1c0ddf997578406",
+          "title": "Friday Fragments",
+          "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/18/friday-fragments",
+          "published": "2026-12-18T08:00:00.000Z",
+          "summary": "The Mansfield saga continues, and The Girl gets a job.",
+          "author": "Sara Brady"
         }
       ]
     }
