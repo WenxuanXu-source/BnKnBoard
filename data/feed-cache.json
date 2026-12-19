@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T18:29:08.379Z",
+  "generated": "2026-12-19T21:24:08.489Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,8 +10,8 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:28:57.848Z",
-      "count": 26,
+      "fetched": "2026-12-19T21:23:58.508Z",
+      "count": 22,
       "items": [
         {
           "id": "e99fba48956f5f0c",
@@ -19,6 +19,14 @@
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T17:22:40.000Z",
           "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "author": ""
+        },
+        {
+          "id": "706ff3f24ee1d592",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T19:12:38.000Z",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
           "author": ""
         },
         {
@@ -30,27 +38,11 @@
           "author": ""
         },
         {
-          "id": "e5ee638db81042cf",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T23:54:54.000Z",
-          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-          "author": ""
-        },
-        {
-          "id": "ee9002637701d00a",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T05:13:33.000Z",
-          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-          "author": ""
-        },
-        {
-          "id": "d490e5487944b491",
-          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T13:01:23.000Z",
-          "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+          "id": "382082a3a89e7c87",
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T19:07:20.000Z",
+          "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
           "author": ""
         },
         {
@@ -62,6 +54,14 @@
           "author": ""
         },
         {
+          "id": "2583e50012f8ee84",
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T04:47:47.000Z",
+          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+          "author": ""
+        },
+        {
           "id": "8c8daba969fefeb1",
           "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
           "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
@@ -70,19 +70,27 @@
           "author": ""
         },
         {
-          "id": "302c11c22165c94c",
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T04:47:47.000Z",
-          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+          "id": "b5255bb1a0ead127",
+          "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T20:38:17.000Z",
+          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
           "author": ""
         },
         {
-          "id": "0afe42f0eab06d79",
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T19:55:02.000Z",
-          "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+          "id": "57ec49af219feb36",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T05:13:33.000Z",
+          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "author": ""
+        },
+        {
+          "id": "847dc6c286c33a3e",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T13:01:23.000Z",
+          "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
           "author": ""
         },
         {
@@ -94,51 +102,11 @@
           "author": ""
         },
         {
-          "id": "fa8ba4de7278814e",
-          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T03:33:24.000Z",
-          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-          "author": ""
-        },
-        {
           "id": "da4860455c414fad",
           "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
           "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T01:13:58.000Z",
           "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-          "author": ""
-        },
-        {
-          "id": "fd2ee3d481e4cb69",
-          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T03:10:23.000Z",
-          "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-          "author": ""
-        },
-        {
-          "id": "34ada80dcf8440b1",
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:33:50.000Z",
-          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-          "author": ""
-        },
-        {
-          "id": "d3bfef28ec196d72",
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T19:57:35.000Z",
-          "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-          "author": ""
-        },
-        {
-          "id": "3b5f928afcabfdf7",
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T21:18:24.000Z",
-          "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
           "author": ""
         },
         {
@@ -214,11 +182,11 @@
           "author": ""
         },
         {
-          "id": "60f694a92a5d628a",
-          "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T02:38:57.000Z",
-          "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+          "id": "23b05f96c7f9dbcc",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T03:33:24.000Z",
+          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
           "author": ""
         }
       ]
@@ -231,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:28:58.197Z",
+      "fetched": "2026-12-19T21:23:58.784Z",
       "count": 30,
       "items": [
         {
@@ -275,6 +243,14 @@
           "author": "Stefanie Glinski"
         },
         {
+          "id": "9351c25e7aa91191",
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "published": "2026-12-19T18:33:08.000Z",
+          "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president…",
+          "author": "Associated Press in Quito"
+        },
+        {
           "id": "a1c47ceb4d6ed69a",
           "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
           "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
@@ -305,14 +281,6 @@
           "published": "2026-12-18T17:18:16.000Z",
           "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profil…",
           "author": "Leyland Cecco in Toronto"
-        },
-        {
-          "id": "c33ceb0ac86e6dbd",
-          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "published": "2026-12-17T19:21:42.000Z",
-          "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly commi…",
-          "author": "Tiago Rogero South America correspondent"
         },
         {
           "id": "310cbeae85b1befc",
@@ -355,6 +323,14 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "23e932975cf21912",
+          "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+          "published": "2026-12-19T19:00:45.000Z",
+          "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they …",
+          "author": "Graham Readfearn"
+        },
+        {
           "id": "22bed83126e080da",
           "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
           "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
@@ -387,12 +363,20 @@
           "author": "Tess Ikonomou"
         },
         {
-          "id": "a8ed566bcaf79cf4",
-          "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
-          "published": "2026-12-18T08:30:13.000Z",
-          "summary": "Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March Get our breaking news email, free app or daily news podcast Former broadcaster Alan Jones is free to travel around the country during a months-long wait for a verdi…",
-          "author": "Australian Associated Press"
+          "id": "9e5d392ee53aed30",
+          "title": "Police and courts crack down on France’s pre-Christmas protests",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+          "published": "2026-12-19T19:19:10.000Z",
+          "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a cr…",
+          "author": "AFP in Paris"
+        },
+        {
+          "id": "b2e727c7e14fdd44",
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+          "published": "2026-12-19T18:33:48.000Z",
+          "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three othe…",
+          "author": "AP in Kyiv"
         },
         {
           "id": "1ccfbf2ed340bcae",
@@ -417,22 +401,6 @@
           "published": "2026-12-19T05:00:28.000Z",
           "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regula…",
           "author": "Shaun Walker"
-        },
-        {
-          "id": "57b0b1510db00d55",
-          "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-          "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
-          "published": "2026-12-18T19:16:22.000Z",
-          "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks t…",
-          "author": "Jakub Krupa"
-        },
-        {
-          "id": "55f0034f48655ad8",
-          "title": "German states appoint working group to examine possible AfD ban",
-          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-          "published": "2026-12-18T14:39:08.000Z",
-          "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move co…",
-          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "8e3429be2992a690",
@@ -484,15 +452,15 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:28:58.564Z",
+      "fetched": "2026-12-19T21:23:59.053Z",
       "count": 30,
       "items": [
         {
           "id": "0849bd3541d579f6",
           "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
           "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-          "published": "2026-12-19T18:04:48.000Z",
-          "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+          "published": "2026-12-19T20:04:12.000Z",
+          "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
           "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous"
         },
         {
@@ -515,8 +483,8 @@
           "id": "6889f6850840a198",
           "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
           "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "published": "2026-12-19T14:13:35.000Z",
-          "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+          "published": "2026-12-19T19:21:33.000Z",
+          "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
           "author": "Mark Landler"
         },
         {
@@ -737,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:28:58.943Z",
+      "fetched": "2026-12-19T21:23:59.328Z",
       "count": 30,
       "items": [
         {
@@ -990,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:28:59.368Z",
+      "fetched": "2026-12-19T21:23:59.728Z",
       "count": 15,
       "items": [
         {
@@ -1123,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:29:03.707Z",
+      "fetched": "2026-12-19T21:24:03.876Z",
       "count": 10,
       "items": [
         {
@@ -1216,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:29:04.549Z",
+      "fetched": "2026-12-19T21:24:05.095Z",
       "count": 1,
       "items": [
         {
@@ -1237,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:29:04.940Z",
+      "fetched": "2026-12-19T21:24:05.412Z",
       "count": 10,
       "items": [
         {
@@ -1330,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:29:07.797Z",
+      "fetched": "2026-12-19T21:24:07.952Z",
       "count": 10,
       "items": [
         {
@@ -1423,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T18:29:08.128Z",
+      "fetched": "2026-12-19T21:24:08.239Z",
       "count": 10,
       "items": [
         {
