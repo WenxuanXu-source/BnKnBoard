@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:29:55.888Z",
+  "generated": "2026-12-19T12:35:02.758Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:46.344Z",
+      "fetched": "2026-12-19T12:34:31.406Z",
       "count": 22,
       "items": [
         {
@@ -23,9 +23,9 @@
         },
         {
           "id": "8c8daba969fefeb1",
-          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
           "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T08:04:25.000Z",
+          "published": "2026-12-19T11:55:10.000Z",
           "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
           "author": ""
         },
@@ -55,7 +55,7 @@
         },
         {
           "id": "899a1f39add6a8b7",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T00:12:39.000Z",
           "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
@@ -79,7 +79,7 @@
         },
         {
           "id": "fa8ba4de7278814e",
-          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
           "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T03:33:24.000Z",
           "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
@@ -159,7 +159,7 @@
         },
         {
           "id": "2466deaf8773eb5e",
-          "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+          "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
           "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T23:01:59.000Z",
           "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:46.695Z",
+      "fetched": "2026-12-19T12:34:31.715Z",
       "count": 30,
       "items": [
         {
@@ -243,6 +243,14 @@
           "author": "Stefanie Glinski"
         },
         {
+          "id": "a1c47ceb4d6ed69a",
+          "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+          "published": "2026-12-19T11:00:36.000Z",
+          "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous …",
+          "author": "Tiago Rogero in Rio de Janeiro"
+        },
+        {
           "id": "0b331cbd9d9932cf",
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
@@ -273,14 +281,6 @@
           "published": "2026-12-17T19:21:42.000Z",
           "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly commi…",
           "author": "Tiago Rogero South America correspondent"
-        },
-        {
-          "id": "1c5e482335253408",
-          "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-          "published": "2026-12-17T17:52:54.000Z",
-          "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he shoul…",
-          "author": "Associated Press"
         },
         {
           "id": "310cbeae85b1befc",
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:47.025Z",
+      "fetched": "2026-12-19T12:34:32.122Z",
       "count": 30,
       "items": [
         {
@@ -568,6 +568,22 @@
           "author": "Michael D. Shear and Adam Rasgon"
         },
         {
+          "id": "5a2056b442fadabf",
+          "title": "Short Story",
+          "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+          "published": "2026-12-19T11:23:10.000Z",
+          "summary": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
+          "author": "Melissa Kirsch"
+        },
+        {
+          "id": "acc125882bab43c5",
+          "title": "The Canadian Books We Loved in 2026",
+          "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+          "published": "2026-12-19T11:00:08.000Z",
+          "summary": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
+          "author": "Shawna Richer"
+        },
+        {
           "id": "6b4fcc360fc3e1f6",
           "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
@@ -678,22 +694,6 @@
           "published": "2026-12-17T17:33:46.000Z",
           "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
           "author": "Siobhán O’Grady"
-        },
-        {
-          "id": "4859c308597fa386",
-          "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-          "published": "2026-12-17T20:57:09.000Z",
-          "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
-          "author": "Stephen Castle"
-        },
-        {
-          "id": "5c6a1e311906cf84",
-          "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
-          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
-          "published": "2026-12-17T22:05:02.000Z",
-          "summary": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
-          "author": "Isabel Kershner"
         }
       ]
     },
@@ -703,8 +703,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-19T09:29:47.398Z",
       "count": 30,
       "items": [
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:47.904Z",
+      "fetched": "2026-12-19T12:34:33.700Z",
       "count": 15,
       "items": [
         {
@@ -1091,9 +1091,17 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:51.552Z",
+      "fetched": "2026-12-19T12:34:58.221Z",
       "count": 10,
       "items": [
+        {
+          "id": "6b806f45bb06aa80",
+          "title": "甲骨試綴第十六～二十則【沈駿杰】",
+          "url": "https://www.xianqin.org/blog/archives/30488.html",
+          "published": "2026-12-19T11:23:23.000Z",
+          "summary": "甲骨試綴第十六～二十則 沈駿杰 政大中文系碩士 第十六則 一、著錄號 A：《上博》2426.300（《合》10...",
+          "author": "muztach"
+        },
         {
           "id": "fb8a8aadb0333185",
           "title": "甲骨試綴第十四～十五則【沈駿杰】",
@@ -1165,14 +1173,6 @@
           "published": "2026-11-21T01:37:45.000Z",
           "summary": "卜旬甲骨綴合六組 李愛輝 首都師範大學甲骨文研究中心 第一組：合集16824+合集16869 第二組：合集26...",
           "author": "hui"
-        },
-        {
-          "id": "fc44ef13807b02d3",
-          "title": "甲骨試綴第106則【秦楓】",
-          "url": "https://www.xianqin.org/blog/archives/27784.html",
-          "published": "2026-11-18T12:06:14.000Z",
-          "summary": "甲骨試綴第106則 秦楓 政治大學中文系博士生 A： 冬279(合集04662、南無249) B：上博1764...",
-          "author": "muztach"
         }
       ]
     },
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:52.748Z",
+      "fetched": "2026-12-19T12:34:59.614Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:53.146Z",
+      "fetched": "2026-12-19T12:34:59.986Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:55.301Z",
+      "fetched": "2026-12-19T12:35:02.151Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T09:29:55.638Z",
+      "fetched": "2026-12-19T12:35:02.508Z",
       "count": 10,
       "items": [
         {
