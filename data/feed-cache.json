@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T21:33:14.051Z",
+  "generated": "2026-12-19T00:42:29.982Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,30 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:02.995Z",
-      "count": 21,
+      "fetched": "2026-12-19T00:42:19.169Z",
+      "count": 22,
       "items": [
+        {
+          "id": "e5ee638db81042cf",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T23:54:54.000Z",
+          "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+          "author": ""
+        },
+        {
+          "id": "899a1f39add6a8b7",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:12:39.000Z",
+          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "author": ""
+        },
         {
           "id": "ee9002637701d00a",
           "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T18:22:59.000Z",
+          "published": "2026-12-18T21:45:15.000Z",
           "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
           "author": ""
         },
@@ -31,10 +47,10 @@
         },
         {
           "id": "5c6fd88823bd1e34",
-          "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
           "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T20:23:54.000Z",
-          "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+          "published": "2026-12-19T00:33:50.000Z",
+          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
           "author": ""
         },
         {
@@ -46,19 +62,19 @@
           "author": ""
         },
         {
-          "id": "ff59751dff9cdc02",
-          "title": "Justin Timberlake tells documentary he was abused as a toddler",
-          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T12:49:23.000Z",
-          "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-          "author": ""
-        },
-        {
           "id": "7a3755a0dabf29cd",
           "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
           "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T19:57:35.000Z",
           "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+          "author": ""
+        },
+        {
+          "id": "b3689aa099207ca9",
+          "title": "Justin Timberlake tells documentary he was abused as a toddler",
+          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T12:49:23.000Z",
+          "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
           "author": ""
         },
         {
@@ -94,11 +110,11 @@
           "author": ""
         },
         {
-          "id": "df52b7944bbd792e",
-          "title": "Eight people die as floods hit Tanzania's main city",
-          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T12:34:50.000Z",
-          "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+          "id": "1bc326880166f269",
+          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:16:22.000Z",
+          "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
           "author": ""
         },
         {
@@ -134,11 +150,27 @@
           "author": ""
         },
         {
-          "id": "0db52672f20687ff",
-          "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-          "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-16T21:30:21.000Z",
-          "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+          "id": "2466deaf8773eb5e",
+          "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T23:01:59.000Z",
+          "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+          "author": ""
+        },
+        {
+          "id": "ddde2b206915043d",
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:28:59.000Z",
+          "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+          "author": ""
+        },
+        {
+          "id": "1e7e5c91248db4ed",
+          "title": "A little boy's thank you letter takes this Indian film to Oscars",
+          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:01:55.000Z",
+          "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
           "author": ""
         },
         {
@@ -156,30 +188,6 @@
           "published": "2026-12-18T16:25:48.000Z",
           "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
           "author": ""
-        },
-        {
-          "id": "ac702b7e4926cfd1",
-          "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T00:34:48.000Z",
-          "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-          "author": ""
-        },
-        {
-          "id": "a377499c67be8e8e",
-          "title": "Amazon versus Walmart – the race for faster delivery",
-          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T00:02:50.000Z",
-          "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-          "author": ""
-        },
-        {
-          "id": "b6564670a216d513",
-          "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T00:17:57.000Z",
-          "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-          "author": ""
         }
       ]
     },
@@ -191,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:03.371Z",
+      "fetched": "2026-12-19T00:42:19.569Z",
       "count": 30,
       "items": [
         {
@@ -315,6 +323,14 @@
           "author": "Justin McCurry in Tokyo and agencies"
         },
         {
+          "id": "3a2602c4690e5bea",
+          "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+          "published": "2026-12-19T00:16:00.000Z",
+          "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email, free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian…",
+          "author": "Guardian staff"
+        },
+        {
           "id": "b893d1a57873db08",
           "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
           "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
@@ -345,14 +361,6 @@
           "published": "2026-12-18T08:00:04.000Z",
           "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote…",
           "author": "Donna Ferguson"
-        },
-        {
-          "id": "62f10b0c7dd5a7a5",
-          "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
-          "published": "2026-12-18T07:31:00.000Z",
-          "summary": "The federal member for Indi thanked emergency services and said she was ‘thankful to be alive’ after losing both her legs Get our breaking news email, free app or daily news podcast The independent MP Helen Haines has described her recovery and rehabilitation after she was hit by…",
-          "author": "Krishani Dhanji"
         },
         {
           "id": "57b0b1510db00d55",
@@ -444,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:03.764Z",
+      "fetched": "2026-12-19T00:42:19.929Z",
       "count": 30,
       "items": [
         {
@@ -560,10 +568,18 @@
           "author": "Michael D. Shear and Stephen Castle"
         },
         {
+          "id": "6b4fcc360fc3e1f6",
+          "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
+          "published": "2026-12-18T23:02:44.000Z",
+          "summary": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.",
+          "author": "Zane Irwin and Sarah Lyall"
+        },
+        {
           "id": "678218a7a3efb071",
           "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-          "published": "2026-12-18T21:07:30.000Z",
+          "published": "2026-12-18T22:33:12.000Z",
           "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
           "author": "Francesca Regalado"
         },
@@ -571,7 +587,7 @@
           "id": "1a52fa9c994fbd36",
           "title": "2026 in Pictures",
           "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-          "published": "2026-12-18T17:11:59.000Z",
+          "published": "2026-12-18T22:04:04.000Z",
           "summary": "New York Times photographers showcase some of their most powerful images of 2026.",
           "author": "David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters"
         },
@@ -595,7 +611,7 @@
           "id": "d276e40e2817eb1f",
           "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
           "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-          "published": "2026-12-18T15:35:20.000Z",
+          "published": "2026-12-18T22:19:43.000Z",
           "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         },
@@ -678,14 +694,6 @@
           "published": "2026-12-17T15:03:20.000Z",
           "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
           "author": "Adam Rasgon"
-        },
-        {
-          "id": "db88f5d93aa1283d",
-          "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
-          "published": "2026-12-17T11:37:15.000Z",
-          "summary": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
-          "author": "Mark Landler"
         }
       ]
     },
@@ -697,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:04.177Z",
+      "fetched": "2026-12-19T00:42:20.364Z",
       "count": 30,
       "items": [
         {
@@ -731,6 +739,14 @@
           "published": "2026-12-18T00:00:00.000Z",
           "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.",
           "author": "Benjamin Thompson"
+        },
+        {
+          "id": "3277476ca6d11b40",
+          "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+          "url": "https://www.nature.com/articles/d41586-026-04162-0",
+          "published": "2026-12-18T00:00:00.000Z",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
+          "author": "Mohammed El-Said"
         },
         {
           "id": "ae4a5e6ad32b62a3",
@@ -931,14 +947,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5 Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.",
           "author": ""
-        },
-        {
-          "id": "12c97273309009f9",
-          "title": "Why we need a science of selection",
-          "url": "https://www.nature.com/articles/d41586-026-04043-6",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6 In a world in which almost anything seems possible, people need to learn how to make the most effective choices.",
-          "author": "Omar M. Yaghi"
         }
       ]
     },
@@ -950,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:04.775Z",
+      "fetched": "2026-12-19T00:42:20.860Z",
       "count": 15,
       "items": [
         {
@@ -1083,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:09.075Z",
+      "fetched": "2026-12-19T00:42:24.996Z",
       "count": 10,
       "items": [
         {
@@ -1176,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:10.228Z",
+      "fetched": "2026-12-19T00:42:25.885Z",
       "count": 1,
       "items": [
         {
@@ -1197,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:10.769Z",
+      "fetched": "2026-12-19T00:42:26.243Z",
       "count": 10,
       "items": [
         {
@@ -1290,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:13.452Z",
+      "fetched": "2026-12-19T00:42:29.407Z",
       "count": 10,
       "items": [
         {
@@ -1383,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-18T21:33:13.801Z",
+      "fetched": "2026-12-19T00:42:29.733Z",
       "count": 10,
       "items": [
         {
