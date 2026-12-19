@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T00:42:29.982Z",
+  "generated": "2026-12-19T03:32:52.536Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:19.169Z",
+      "fetched": "2026-12-19T03:32:42.393Z",
       "count": 22,
       "items": [
         {
@@ -150,11 +150,19 @@
           "author": ""
         },
         {
+          "id": "b6839d4e2bfbb3cc",
+          "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T01:58:10.000Z",
+          "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+          "author": ""
+        },
+        {
           "id": "2466deaf8773eb5e",
           "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
           "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T23:01:59.000Z",
-          "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+          "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
           "author": ""
         },
         {
@@ -180,14 +188,6 @@
           "published": "2026-12-18T02:38:57.000Z",
           "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
           "author": ""
-        },
-        {
-          "id": "1ebae95adc138526",
-          "title": "We have never seen this many cyber-attacks. This is why they're happening",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T16:25:48.000Z",
-          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-          "author": ""
         }
       ]
     },
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:19.569Z",
+      "fetched": "2026-12-19T03:32:42.671Z",
       "count": 30,
       "items": [
         {
@@ -283,6 +283,14 @@
           "author": "Associated Press"
         },
         {
+          "id": "310cbeae85b1befc",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published": "2026-12-19T01:17:07.000Z",
+          "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade defi…",
+          "author": "Guardian staff and agencies"
+        },
+        {
           "id": "8e3a432cd69e9be8",
           "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
           "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
@@ -313,14 +321,6 @@
           "published": "2026-12-18T11:00:06.000Z",
           "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 …",
           "author": "Michelle R Smith"
-        },
-        {
-          "id": "695024f76e93ae09",
-          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-          "published": "2026-12-18T10:14:12.000Z",
-          "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and rene…",
-          "author": "Justin McCurry in Tokyo and agencies"
         },
         {
           "id": "3a2602c4690e5bea",
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:19.929Z",
+      "fetched": "2026-12-19T03:32:42.940Z",
       "count": 30,
       "items": [
         {
@@ -467,7 +467,7 @@
           "id": "af3ad2bcbd071620",
           "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
           "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-          "published": "2026-12-18T19:23:25.000Z",
+          "published": "2026-12-19T03:25:47.000Z",
           "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
           "author": "Emma Bubola, Muriel Alarcón and Cristóbal Olivares"
         },
@@ -483,7 +483,7 @@
           "id": "505ea8f096ebf43e",
           "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-          "published": "2026-12-18T16:34:16.000Z",
+          "published": "2026-12-18T16:34:17.000Z",
           "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
           "author": "Michael D. Shear"
         },
@@ -507,7 +507,7 @@
           "id": "e848524d430ee341",
           "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-          "published": "2026-12-18T18:49:14.000Z",
+          "published": "2026-12-18T18:49:15.000Z",
           "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
           "author": "Christopher F. Schuetze"
         },
@@ -587,7 +587,7 @@
           "id": "1a52fa9c994fbd36",
           "title": "2026 in Pictures",
           "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-          "published": "2026-12-18T22:04:04.000Z",
+          "published": "2026-12-19T01:51:33.000Z",
           "summary": "New York Times photographers showcase some of their most powerful images of 2026.",
           "author": "David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters"
         },
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:20.364Z",
+      "fetched": "2026-12-19T03:32:43.215Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:20.860Z",
+      "fetched": "2026-12-19T03:32:43.590Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:24.996Z",
+      "fetched": "2026-12-19T03:32:47.843Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:25.885Z",
+      "fetched": "2026-12-19T03:32:49.083Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:26.243Z",
+      "fetched": "2026-12-19T03:32:49.418Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:29.407Z",
+      "fetched": "2026-12-19T03:32:52.009Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T00:42:29.733Z",
+      "fetched": "2026-12-19T03:32:52.285Z",
       "count": 10,
       "items": [
         {
