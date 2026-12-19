@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T06:37:58.429Z",
+  "generated": "2026-12-19T09:29:55.888Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:46.160Z",
+      "fetched": "2026-12-19T09:29:46.344Z",
       "count": 22,
       "items": [
         {
@@ -22,11 +22,19 @@
           "author": ""
         },
         {
-          "id": "899a1f39add6a8b7",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:12:39.000Z",
-          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "id": "8c8daba969fefeb1",
+          "title": "Chinese premiere of Dune: Part Three cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T08:04:25.000Z",
+          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "author": ""
+        },
+        {
+          "id": "b6f55b5abb60d0b5",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T07:27:23.000Z",
+          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
           "author": ""
         },
         {
@@ -38,22 +46,6 @@
           "author": ""
         },
         {
-          "id": "fdae088c6284ef8d",
-          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T03:33:24.000Z",
-          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-          "author": ""
-        },
-        {
-          "id": "938f2ce04b0ee027",
-          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T19:55:02.000Z",
-          "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-          "author": ""
-        },
-        {
           "id": "5c6fd88823bd1e34",
           "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
           "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -62,11 +54,35 @@
           "author": ""
         },
         {
-          "id": "a4a07042c79a1404",
-          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T21:18:24.000Z",
-          "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+          "id": "899a1f39add6a8b7",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:12:39.000Z",
+          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "author": ""
+        },
+        {
+          "id": "2583e50012f8ee84",
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T04:47:47.000Z",
+          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+          "author": ""
+        },
+        {
+          "id": "0afe42f0eab06d79",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T19:55:02.000Z",
+          "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+          "author": ""
+        },
+        {
+          "id": "fa8ba4de7278814e",
+          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T03:33:24.000Z",
+          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
           "author": ""
         },
         {
@@ -78,14 +94,6 @@
           "author": ""
         },
         {
-          "id": "302c11c22165c94c",
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T04:47:47.000Z",
-          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-          "author": ""
-        },
-        {
           "id": "d3bfef28ec196d72",
           "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
           "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
@@ -94,19 +102,11 @@
           "author": ""
         },
         {
-          "id": "b3689aa099207ca9",
-          "title": "Justin Timberlake tells documentary he was abused as a toddler",
-          "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T12:49:23.000Z",
-          "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-          "author": ""
-        },
-        {
-          "id": "5c906e59396fa1a3",
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T15:51:58.000Z",
-          "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+          "id": "3b5f928afcabfdf7",
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T21:18:24.000Z",
+          "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
           "author": ""
         },
         {
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:46.558Z",
+      "fetched": "2026-12-19T09:29:46.695Z",
       "count": 30,
       "items": [
         {
@@ -246,8 +246,8 @@
           "id": "0b331cbd9d9932cf",
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "published": "2026-12-19T05:08:46.000Z",
-          "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly un…",
+          "published": "2026-12-19T06:49:56.000Z",
+          "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly und…",
           "author": "Tiago Rogero South America correspondent"
         },
         {
@@ -372,7 +372,7 @@
         },
         {
           "id": "3f2f7d9c16bf3fc4",
-          "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
           "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
           "published": "2026-12-19T05:00:28.000Z",
           "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regula…",
@@ -452,9 +452,25 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:46.913Z",
+      "fetched": "2026-12-19T09:29:47.025Z",
       "count": 30,
       "items": [
+        {
+          "id": "01e003fb15f680fa",
+          "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+          "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+          "published": "2026-12-19T05:01:13.000Z",
+          "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+          "author": "Pragati K.B. and Anindito Mukherjee"
+        },
+        {
+          "id": "6889f6850840a198",
+          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "published": "2026-12-19T05:01:06.000Z",
+          "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+          "author": "Mark Landler"
+        },
         {
           "id": "b13220dac94458d8",
           "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
@@ -544,44 +560,12 @@
           "author": "Pranav Baskar and Suhasini Raj"
         },
         {
-          "id": "3f827104124603fc",
-          "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-          "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-          "published": "2026-12-18T20:46:49.000Z",
-          "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-          "author": "Victoria Kim"
-        },
-        {
           "id": "328ff3d1a6c4a844",
           "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
           "published": "2026-12-18T05:01:12.000Z",
           "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
           "author": "Michael D. Shear and Adam Rasgon"
-        },
-        {
-          "id": "9a0a200e0915a398",
-          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-          "published": "2026-12-17T22:44:53.000Z",
-          "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-          "author": "Michael D. Shear and Stephen Castle"
-        },
-        {
-          "id": "01e003fb15f680fa",
-          "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-          "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-          "published": "2026-12-19T05:01:13.000Z",
-          "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
-          "author": "Pragati K.B. and Anindito Mukherjee"
-        },
-        {
-          "id": "6889f6850840a198",
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "published": "2026-12-19T05:01:06.000Z",
-          "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
-          "author": "Mark Landler"
         },
         {
           "id": "6b4fcc360fc3e1f6",
@@ -595,7 +579,7 @@
           "id": "678218a7a3efb071",
           "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-          "published": "2026-12-18T22:33:12.000Z",
+          "published": "2026-12-19T08:25:08.000Z",
           "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
           "author": "Francesca Regalado"
         },
@@ -630,6 +614,14 @@
           "published": "2026-12-18T22:19:43.000Z",
           "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
+        },
+        {
+          "id": "3f827104124603fc",
+          "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+          "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+          "published": "2026-12-18T20:46:49.000Z",
+          "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
+          "author": "Victoria Kim"
         },
         {
           "id": "65fb9618f7566bf1",
@@ -694,6 +686,14 @@
           "published": "2026-12-17T20:57:09.000Z",
           "summary": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
           "author": "Stephen Castle"
+        },
+        {
+          "id": "5c6a1e311906cf84",
+          "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+          "published": "2026-12-17T22:05:02.000Z",
+          "summary": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
+          "author": "Isabel Kershner"
         }
       ]
     },
@@ -703,9 +703,9 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-19T03:32:43.215Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-19T09:29:47.398Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:48.565Z",
+      "fetched": "2026-12-19T09:29:47.904Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:53.965Z",
+      "fetched": "2026-12-19T09:29:51.552Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:55.253Z",
+      "fetched": "2026-12-19T09:29:52.748Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:55.639Z",
+      "fetched": "2026-12-19T09:29:53.146Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:57.789Z",
+      "fetched": "2026-12-19T09:29:55.301Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T06:37:58.179Z",
+      "fetched": "2026-12-19T09:29:55.638Z",
       "count": 10,
       "items": [
         {
