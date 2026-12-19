@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:35:02.758Z",
+  "generated": "2026-12-19T15:26:09.336Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,31 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:34:31.406Z",
-      "count": 22,
+      "fetched": "2026-12-19T15:25:59.280Z",
+      "count": 25,
       "items": [
+        {
+          "id": "e99fba48956f5f0c",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T15:05:05.000Z",
+          "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+          "author": ""
+        },
         {
           "id": "e5ee638db81042cf",
           "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
           "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T23:54:54.000Z",
           "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-          "author": ""
-        },
-        {
-          "id": "8c8daba969fefeb1",
-          "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T11:55:10.000Z",
-          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-          "author": ""
-        },
-        {
-          "id": "b6f55b5abb60d0b5",
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T07:27:23.000Z",
-          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
           "author": ""
         },
         {
@@ -46,23 +38,39 @@
           "author": ""
         },
         {
-          "id": "5c6fd88823bd1e34",
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:33:50.000Z",
-          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+          "id": "d490e5487944b491",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T13:01:23.000Z",
+          "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
           "author": ""
         },
         {
-          "id": "899a1f39add6a8b7",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:12:39.000Z",
-          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "id": "b6f55b5abb60d0b5",
+          "title": "US says thousands of Somali refugees could be deported",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T07:27:23.000Z",
+          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
           "author": ""
         },
         {
-          "id": "2583e50012f8ee84",
+          "id": "fdae088c6284ef8d",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T03:33:24.000Z",
+          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+          "author": ""
+        },
+        {
+          "id": "8c8daba969fefeb1",
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T12:37:58.000Z",
+          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "author": ""
+        },
+        {
+          "id": "302c11c22165c94c",
           "title": "Fiji extends state of disaster as El Niño fuels severe drought",
           "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T04:47:47.000Z",
@@ -78,11 +86,11 @@
           "author": ""
         },
         {
-          "id": "fa8ba4de7278814e",
-          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T03:33:24.000Z",
-          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+          "id": "1582d18c9edcefcf",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:12:39.000Z",
+          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
           "author": ""
         },
         {
@@ -91,6 +99,22 @@
           "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T03:10:23.000Z",
           "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+          "author": ""
+        },
+        {
+          "id": "da4860455c414fad",
+          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T01:13:58.000Z",
+          "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+          "author": ""
+        },
+        {
+          "id": "34ada80dcf8440b1",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:33:50.000Z",
+          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
           "author": ""
         },
         {
@@ -159,7 +183,7 @@
         },
         {
           "id": "2466deaf8773eb5e",
-          "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
+          "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
           "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T23:01:59.000Z",
           "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
@@ -199,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:34:31.715Z",
+      "fetched": "2026-12-19T15:25:59.578Z",
       "count": 30,
       "items": [
         {
@@ -323,6 +347,22 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "22bed83126e080da",
+          "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+          "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+          "published": "2026-12-19T15:00:40.000Z",
+          "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addic…",
+          "author": "Denis Campbell Health policy editor"
+        },
+        {
+          "id": "32ac74e81ae5520a",
+          "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+          "published": "2026-12-19T14:00:38.000Z",
+          "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals pu…",
+          "author": "Tom McIlroy Political editor"
+        },
+        {
           "id": "3a2602c4690e5bea",
           "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
           "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
@@ -347,19 +387,11 @@
           "author": "Australian Associated Press"
         },
         {
-          "id": "6f7cf242fca5320e",
-          "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-          "published": "2026-12-18T08:18:30.000Z",
-          "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email, free app or daily news podcast The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs …",
-          "author": "Benita Kolovos and Achol Arok"
-        },
-        {
-          "id": "3fd85b3eb7946b0b",
-          "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
-          "published": "2026-12-18T08:00:04.000Z",
-          "summary": "Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote…",
+          "id": "1ccfbf2ed340bcae",
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+          "published": "2026-12-19T15:12:04.000Z",
+          "summary": "Former military chief Valerii Zaluzhnyi was shown to be President Zelenskyy’s leading political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomat…",
           "author": "Donna Ferguson"
         },
         {
@@ -393,14 +425,6 @@
           "published": "2026-12-18T14:39:08.000Z",
           "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move co…",
           "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "6cb05697a1570b0e",
-          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-          "published": "2026-12-18T13:22:23.000Z",
-          "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the par…",
-          "author": "Dan Sabbagh Defence and security editor"
         },
         {
           "id": "0fcd70223249932e",
@@ -452,7 +476,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:34:32.122Z",
+      "fetched": "2026-12-19T15:25:59.866Z",
       "count": 30,
       "items": [
         {
@@ -467,7 +491,7 @@
           "id": "6889f6850840a198",
           "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
           "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "published": "2026-12-19T05:01:06.000Z",
+          "published": "2026-12-19T14:13:35.000Z",
           "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
           "author": "Mark Landler"
         },
@@ -560,14 +584,6 @@
           "author": "Pranav Baskar and Suhasini Raj"
         },
         {
-          "id": "328ff3d1a6c4a844",
-          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-          "published": "2026-12-18T05:01:12.000Z",
-          "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
-          "author": "Michael D. Shear and Adam Rasgon"
-        },
-        {
           "id": "5a2056b442fadabf",
           "title": "Short Story",
           "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
@@ -611,7 +627,7 @@
           "id": "36ceffb064f7a187",
           "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
           "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-          "published": "2026-12-18T10:02:05.000Z",
+          "published": "2026-12-19T14:20:43.000Z",
           "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
           "author": "Christina Goldbaum, Leila Medina, Rebecca Suner and Joey Sendaydiego"
         },
@@ -638,6 +654,14 @@
           "published": "2026-12-18T20:46:49.000Z",
           "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
           "author": "Victoria Kim"
+        },
+        {
+          "id": "328ff3d1a6c4a844",
+          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+          "published": "2026-12-18T05:01:12.000Z",
+          "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+          "author": "Michael D. Shear and Adam Rasgon"
         },
         {
           "id": "65fb9618f7566bf1",
@@ -703,9 +727,9 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "error",
-      "error": "not an RSS/Atom document",
-      "fetched": "2026-12-19T09:29:47.398Z",
+      "status": "ok",
+      "error": "",
+      "fetched": "2026-12-19T15:26:00.165Z",
       "count": 30,
       "items": [
         {
@@ -889,7 +913,7 @@
           "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
           "url": "https://www.nature.com/articles/d41586-026-04156-y",
           "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally.",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence that have not yet been confirmed experimentally.",
           "author": "Elie Dolgin"
         },
         {
@@ -958,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:34:33.700Z",
+      "fetched": "2026-12-19T15:26:00.641Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:34:58.221Z",
+      "fetched": "2026-12-19T15:26:04.455Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:34:59.614Z",
+      "fetched": "2026-12-19T15:26:06.373Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:34:59.986Z",
+      "fetched": "2026-12-19T15:26:06.721Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:35:02.151Z",
+      "fetched": "2026-12-19T15:26:08.784Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T12:35:02.508Z",
+      "fetched": "2026-12-19T15:26:09.086Z",
       "count": 10,
       "items": [
         {
