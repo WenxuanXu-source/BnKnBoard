@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T15:26:09.336Z",
+  "generated": "2026-12-19T18:29:08.379Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:25:59.280Z",
-      "count": 25,
+      "fetched": "2026-12-19T18:28:57.848Z",
+      "count": 26,
       "items": [
         {
           "id": "e99fba48956f5f0c",
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T15:05:05.000Z",
-          "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+          "published": "2026-12-19T17:22:40.000Z",
+          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "author": ""
+        },
+        {
+          "id": "f0e31b66f734fac5",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T15:59:59.000Z",
+          "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
           "author": ""
         },
         {
@@ -54,14 +62,6 @@
           "author": ""
         },
         {
-          "id": "fdae088c6284ef8d",
-          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T03:33:24.000Z",
-          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-          "author": ""
-        },
-        {
           "id": "8c8daba969fefeb1",
           "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
           "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
@@ -94,11 +94,11 @@
           "author": ""
         },
         {
-          "id": "fd2ee3d481e4cb69",
-          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T03:10:23.000Z",
-          "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+          "id": "fa8ba4de7278814e",
+          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T03:33:24.000Z",
+          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
           "author": ""
         },
         {
@@ -107,6 +107,14 @@
           "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T01:13:58.000Z",
           "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+          "author": ""
+        },
+        {
+          "id": "fd2ee3d481e4cb69",
+          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T03:10:23.000Z",
+          "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
           "author": ""
         },
         {
@@ -223,7 +231,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:25:59.578Z",
+      "fetched": "2026-12-19T18:28:58.197Z",
       "count": 30,
       "items": [
         {
@@ -268,7 +276,7 @@
         },
         {
           "id": "a1c47ceb4d6ed69a",
-          "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
           "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
           "published": "2026-12-19T11:00:36.000Z",
           "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous …",
@@ -390,8 +398,8 @@
           "id": "1ccfbf2ed340bcae",
           "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
           "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-          "published": "2026-12-19T15:12:04.000Z",
-          "summary": "Former military chief Valerii Zaluzhnyi was shown to be President Zelenskyy’s leading political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomat…",
+          "published": "2026-12-19T15:44:06.000Z",
+          "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role…",
           "author": "Donna Ferguson"
         },
         {
@@ -427,6 +435,14 @@
           "author": "Kate Connolly in Berlin"
         },
         {
+          "id": "8e3429be2992a690",
+          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "published": "2026-12-19T15:55:16.000Z",
+          "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Frid…",
+          "author": "Reuters"
+        },
+        {
           "id": "0fcd70223249932e",
           "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
           "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
@@ -457,14 +473,6 @@
           "published": "2026-12-18T01:34:24.000Z",
           "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convic…",
           "author": "Guardian staff and agencies"
-        },
-        {
-          "id": "35e16ff54002db3d",
-          "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-          "published": "2026-12-17T10:00:10.000Z",
-          "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged. Ton…",
-          "author": "Kevin Rawlinson and Caroline Davies"
         }
       ]
     },
@@ -476,14 +484,30 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:25:59.866Z",
+      "fetched": "2026-12-19T18:28:58.564Z",
       "count": 30,
       "items": [
+        {
+          "id": "0849bd3541d579f6",
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "published": "2026-12-19T18:04:48.000Z",
+          "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+          "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous"
+        },
+        {
+          "id": "21e36ddf71185609",
+          "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+          "published": "2026-12-19T18:17:53.000Z",
+          "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+          "author": "Andrew Higgins"
+        },
         {
           "id": "01e003fb15f680fa",
           "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
           "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-          "published": "2026-12-19T05:01:13.000Z",
+          "published": "2026-12-19T15:37:06.000Z",
           "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
           "author": "Pragati K.B. and Anindito Mukherjee"
         },
@@ -560,28 +584,12 @@
           "author": "Mark Landler"
         },
         {
-          "id": "5872747ad319fe1b",
-          "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-          "published": "2026-12-18T09:59:30.000Z",
-          "summary": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
-          "author": "Michael Schwirtz and Adam Goldman"
-        },
-        {
           "id": "af293fec043b5d99",
           "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
           "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
           "published": "2026-12-18T18:51:46.000Z",
           "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
           "author": "Javier C. Hernández"
-        },
-        {
-          "id": "dad65b168e321501",
-          "title": "What to Know About the Air India Flight 171 Crash Investigation",
-          "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
-          "published": "2026-12-18T06:48:20.000Z",
-          "summary": "More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.",
-          "author": "Pranav Baskar and Suhasini Raj"
         },
         {
           "id": "5a2056b442fadabf",
@@ -611,8 +619,8 @@
           "id": "678218a7a3efb071",
           "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-          "published": "2026-12-19T08:25:08.000Z",
-          "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
+          "published": "2026-12-19T16:53:49.000Z",
+          "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.",
           "author": "Francesca Regalado"
         },
         {
@@ -646,6 +654,22 @@
           "published": "2026-12-18T22:19:43.000Z",
           "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
+        },
+        {
+          "id": "5872747ad319fe1b",
+          "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+          "published": "2026-12-18T09:59:30.000Z",
+          "summary": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
+          "author": "Michael Schwirtz and Adam Goldman"
+        },
+        {
+          "id": "dad65b168e321501",
+          "title": "What to Know About the Air India Flight 171 Crash Investigation",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+          "published": "2026-12-18T06:48:20.000Z",
+          "summary": "More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.",
+          "author": "Pranav Baskar and Suhasini Raj"
         },
         {
           "id": "3f827104124603fc",
@@ -702,22 +726,6 @@
           "published": "2026-12-17T20:35:57.000Z",
           "summary": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
           "author": "Binod Ghimire"
-        },
-        {
-          "id": "604dc76c5271c58d",
-          "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
-          "published": "2026-12-17T17:34:05.000Z",
-          "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
-          "author": "Genevieve Glatsky"
-        },
-        {
-          "id": "3f2246ef3abfb584",
-          "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-          "published": "2026-12-17T17:33:46.000Z",
-          "summary": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-          "author": "Siobhán O’Grady"
         }
       ]
     },
@@ -729,9 +737,17 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:26:00.165Z",
+      "fetched": "2026-12-19T18:28:58.943Z",
       "count": 30,
       "items": [
+        {
+          "id": "0996ee094716657a",
+          "title": "100 Years of Attenborough: a festive song by Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04164-y",
+          "published": "2026-12-19T00:00:00.000Z",
+          "summary": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+          "author": "Nick Petrić Howe"
+        },
         {
           "id": "8bddda53fa8b4894",
           "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
@@ -963,14 +979,6 @@
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-x Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.",
           "author": ""
-        },
-        {
-          "id": "1c5a33bd7c877b7d",
-          "title": "How 3D printing could reduce humanity’s ‘material footprint’",
-          "url": "https://www.nature.com/articles/d41586-026-03981-5",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5 Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.",
-          "author": ""
         }
       ]
     },
@@ -982,7 +990,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:26:00.641Z",
+      "fetched": "2026-12-19T18:28:59.368Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1123,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:26:04.455Z",
+      "fetched": "2026-12-19T18:29:03.707Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1216,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:26:06.373Z",
+      "fetched": "2026-12-19T18:29:04.549Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1237,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:26:06.721Z",
+      "fetched": "2026-12-19T18:29:04.940Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1330,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:26:08.784Z",
+      "fetched": "2026-12-19T18:29:07.797Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1423,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T15:26:09.086Z",
+      "fetched": "2026-12-19T18:29:08.128Z",
       "count": 10,
       "items": [
         {
