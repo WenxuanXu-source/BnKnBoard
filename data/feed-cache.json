@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T03:32:26.969Z",
+  "generated": "2026-12-20T06:40:26.723Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,39 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:14.212Z",
-      "count": 22,
+      "fetched": "2026-12-20T06:40:14.125Z",
+      "count": 23,
       "items": [
         {
-          "id": "e99fba48956f5f0c",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T17:22:40.000Z",
-          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "id": "584e4c7fddfe07c6",
+          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T05:48:41.000Z",
+          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "author": ""
+        },
+        {
+          "id": "2db12a0c6b699791",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T02:00:53.000Z",
+          "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "author": ""
+        },
+        {
+          "id": "75093a3764a51222",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T05:26:43.000Z",
+          "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+          "author": ""
+        },
+        {
+          "id": "6edf00a007ec8bff",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T04:15:07.000Z",
+          "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
           "author": ""
         },
         {
@@ -27,6 +51,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T19:12:38.000Z",
           "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+          "author": ""
+        },
+        {
+          "id": "e99fba48956f5f0c",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T17:22:40.000Z",
+          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
           "author": ""
         },
         {
@@ -46,7 +78,7 @@
           "author": ""
         },
         {
-          "id": "b6f55b5abb60d0b5",
+          "id": "2252ec60e1575faa",
           "title": "US says thousands of Somali refugees could be deported",
           "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T07:27:23.000Z",
@@ -54,19 +86,11 @@
           "author": ""
         },
         {
-          "id": "2583e50012f8ee84",
+          "id": "302c11c22165c94c",
           "title": "Fiji extends state of disaster as El Niño fuels severe drought",
           "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T04:47:47.000Z",
           "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-          "author": ""
-        },
-        {
-          "id": "8c8daba969fefeb1",
-          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T12:37:58.000Z",
-          "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
           "author": ""
         },
         {
@@ -94,19 +118,11 @@
           "author": ""
         },
         {
-          "id": "1582d18c9edcefcf",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:12:39.000Z",
-          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-          "author": ""
-        },
-        {
-          "id": "da4860455c414fad",
-          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T01:13:58.000Z",
-          "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+          "id": "d30e9959896dd9fc",
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T00:16:54.000Z",
+          "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
           "author": ""
         },
         {
@@ -139,14 +155,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T22:41:04.000Z",
           "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
-          "author": ""
-        },
-        {
-          "id": "95f9e43ecd783585",
-          "title": "Two catchy songs, one familiar tune and a $10m dispute",
-          "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T01:51:07.000Z",
-          "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
           "author": ""
         },
         {
@@ -199,9 +207,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:14.606Z",
+      "fetched": "2026-12-20T06:40:14.441Z",
       "count": 30,
       "items": [
+        {
+          "id": "b97dc10c15e14ff0",
+          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+          "published": "2026-12-20T06:00:59.000Z",
+          "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say th…",
+          "author": "Rebecca Ratcliffe"
+        },
         {
           "id": "28e62d104ec57f93",
           "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -233,14 +249,6 @@
           "published": "2026-12-16T16:31:39.000Z",
           "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has …",
           "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "ca7a0bbfb941145a",
-          "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-          "published": "2026-12-15T05:00:12.000Z",
-          "summary": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed and herded them int…",
-          "author": "Stefanie Glinski"
         },
         {
           "id": "9351c25e7aa91191",
@@ -323,11 +331,19 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "838805d12c2bf1e4",
+          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "published": "2026-12-20T05:14:36.000Z",
+          "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks cont…",
+          "author": "Kat Wong and Josh Taylor"
+        },
+        {
           "id": "16469a492481606c",
           "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
           "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
           "published": "2026-12-20T03:19:54.000Z",
-          "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which cover about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-ru…",
+          "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-r…",
           "author": "Australian Associated Press"
         },
         {
@@ -347,20 +363,20 @@
           "author": "Josh Taylor"
         },
         {
-          "id": "838805d12c2bf1e4",
-          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "published": "2026-12-20T00:29:45.000Z",
-          "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue…",
-          "author": "Kat Wong and Josh Taylor"
-        },
-        {
           "id": "23e932975cf21912",
           "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
           "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
           "published": "2026-12-19T23:43:01.000Z",
           "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even t…",
           "author": "Graham Readfearn"
+        },
+        {
+          "id": "bea47ba0944d3231",
+          "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
+          "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+          "published": "2026-12-20T06:00:59.000Z",
+          "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government coul…",
+          "author": "Ashifa Kassam European community affairs correspondent"
         },
         {
           "id": "9e5d392ee53aed30",
@@ -393,14 +409,6 @@
           "published": "2026-12-19T06:00:29.000Z",
           "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, a…",
           "author": "Lisa O’Carroll Senior correspondent"
-        },
-        {
-          "id": "3f2f7d9c16bf3fc4",
-          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-          "published": "2026-12-19T05:00:28.000Z",
-          "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regula…",
-          "author": "Shaun Walker"
         },
         {
           "id": "55970da510807ced",
@@ -452,9 +460,25 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:15.061Z",
+      "fetched": "2026-12-20T06:40:14.842Z",
       "count": 30,
       "items": [
+        {
+          "id": "f74653949c27e9ed",
+          "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+          "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+          "published": "2026-12-20T06:00:07.000Z",
+          "summary": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.",
+          "author": "Suhasini Raj and Pranav Baskar"
+        },
+        {
+          "id": "cfc40a9016624bcb",
+          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "published": "2026-12-20T00:59:35.000Z",
+          "summary": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+          "author": "Aaron Boxerman"
+        },
         {
           "id": "0849bd3541d579f6",
           "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
@@ -483,7 +507,7 @@
           "id": "6889f6850840a198",
           "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
           "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "published": "2026-12-19T19:21:33.000Z",
+          "published": "2026-12-19T19:21:34.000Z",
           "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
           "author": "Mark Landler"
         },
@@ -560,6 +584,14 @@
           "author": "Javier C. Hernández"
         },
         {
+          "id": "d9f15046a3e4a4c4",
+          "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+          "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+          "published": "2026-12-20T05:01:06.000Z",
+          "summary": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
+          "author": "John Eligon"
+        },
+        {
           "id": "58c3e4b319e815a8",
           "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
           "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
@@ -574,14 +606,6 @@
           "published": "2026-12-19T23:59:51.000Z",
           "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
           "author": "Alex Williams"
-        },
-        {
-          "id": "cfc40a9016624bcb",
-          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-          "published": "2026-12-20T00:59:35.000Z",
-          "summary": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
-          "author": "Aaron Boxerman"
         },
         {
           "id": "5a2056b442fadabf",
@@ -678,22 +702,6 @@
           "published": "2026-12-18T05:01:12.000Z",
           "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
           "author": "Michael D. Shear and Adam Rasgon"
-        },
-        {
-          "id": "65fb9618f7566bf1",
-          "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
-          "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
-          "published": "2026-12-18T01:38:31.000Z",
-          "summary": "Aging infrastructure and low electricity output have hit lower-income areas the hardest, but outages are a daily reality for many in the country.",
-          "author": "Zane Irwin and Jewel Bright"
-        },
-        {
-          "id": "f123205dcfdcae19",
-          "title": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
-          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
-          "published": "2026-12-17T21:05:10.000Z",
-          "summary": "Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.",
-          "author": "Ephrat Livni"
         }
       ]
     },
@@ -705,7 +713,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:15.482Z",
+      "fetched": "2026-12-20T06:40:15.168Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +966,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:16.182Z",
+      "fetched": "2026-12-20T06:40:15.885Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1099,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:22.010Z",
+      "fetched": "2026-12-20T06:40:21.804Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1192,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:22.994Z",
+      "fetched": "2026-12-20T06:40:23.223Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1213,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:23.397Z",
+      "fetched": "2026-12-20T06:40:23.617Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1306,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:26.357Z",
+      "fetched": "2026-12-20T06:40:26.107Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1399,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T03:32:26.719Z",
+      "fetched": "2026-12-20T06:40:26.473Z",
       "count": 10,
       "items": [
         {
