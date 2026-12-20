@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T00:34:50.044Z",
+  "generated": "2026-12-20T03:32:26.969Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:39.208Z",
+      "fetched": "2026-12-20T03:32:14.212Z",
       "count": 22,
       "items": [
         {
@@ -71,7 +71,7 @@
         },
         {
           "id": "b5255bb1a0ead127",
-          "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T20:38:17.000Z",
           "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
@@ -158,6 +158,22 @@
           "author": ""
         },
         {
+          "id": "ecef8f407ddd2870",
+          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T01:15:27.000Z",
+          "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+          "author": ""
+        },
+        {
+          "id": "8469591de9a68bd2",
+          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T00:49:44.000Z",
+          "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+          "author": ""
+        },
+        {
           "id": "b6839d4e2bfbb3cc",
           "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
           "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -172,22 +188,6 @@
           "published": "2026-12-18T23:01:59.000Z",
           "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
           "author": ""
-        },
-        {
-          "id": "ddde2b206915043d",
-          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:28:59.000Z",
-          "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-          "author": ""
-        },
-        {
-          "id": "1e7e5c91248db4ed",
-          "title": "A little boy's thank you letter takes this Indian film to Oscars",
-          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:01:55.000Z",
-          "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-          "author": ""
         }
       ]
     },
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:39.592Z",
+      "fetched": "2026-12-20T03:32:14.606Z",
       "count": 30,
       "items": [
         {
@@ -323,44 +323,44 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "16469a492481606c",
+          "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+          "published": "2026-12-20T03:19:54.000Z",
+          "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which cover about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-ru…",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "e41ad6c89e6a45ef",
+          "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+          "published": "2026-12-20T03:07:36.000Z",
+          "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Syd…",
+          "author": "Australian Associated Press and Kat Wong"
+        },
+        {
+          "id": "9c7b65623b8c2408",
+          "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+          "published": "2026-12-20T02:27:23.000Z",
+          "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day …",
+          "author": "Josh Taylor"
+        },
+        {
+          "id": "838805d12c2bf1e4",
+          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "published": "2026-12-20T00:29:45.000Z",
+          "summary": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue…",
+          "author": "Kat Wong and Josh Taylor"
+        },
+        {
           "id": "23e932975cf21912",
           "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
           "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
           "published": "2026-12-19T23:43:01.000Z",
           "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even t…",
           "author": "Graham Readfearn"
-        },
-        {
-          "id": "e41ad6c89e6a45ef",
-          "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-          "published": "2026-12-19T23:39:51.000Z",
-          "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize, the prestigious environmental awar…",
-          "author": "Australian Associated Press"
-        },
-        {
-          "id": "22bed83126e080da",
-          "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-          "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-          "published": "2026-12-19T15:00:40.000Z",
-          "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addic…",
-          "author": "Denis Campbell Health policy editor"
-        },
-        {
-          "id": "32ac74e81ae5520a",
-          "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-          "published": "2026-12-19T14:00:38.000Z",
-          "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals pu…",
-          "author": "Tom McIlroy Political editor"
-        },
-        {
-          "id": "3a2602c4690e5bea",
-          "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-          "published": "2026-12-19T00:16:00.000Z",
-          "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email, free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian…",
-          "author": "Guardian staff"
         },
         {
           "id": "9e5d392ee53aed30",
@@ -407,7 +407,7 @@
           "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
           "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
           "published": "2026-12-19T22:46:48.000Z",
-          "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and 20 rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv a…",
+          "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv agai…",
           "author": "AFP in Tel Aviv"
         },
         {
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:39.978Z",
+      "fetched": "2026-12-20T03:32:15.061Z",
       "count": 30,
       "items": [
         {
@@ -560,6 +560,14 @@
           "author": "Javier C. Hernández"
         },
         {
+          "id": "58c3e4b319e815a8",
+          "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+          "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+          "published": "2026-12-20T01:07:41.000Z",
+          "summary": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+          "author": "Mark Colley"
+        },
+        {
           "id": "449844b9dda349d7",
           "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
           "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
@@ -571,7 +579,7 @@
           "id": "cfc40a9016624bcb",
           "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
           "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-          "published": "2026-12-19T23:53:20.000Z",
+          "published": "2026-12-20T00:59:35.000Z",
           "summary": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
           "author": "Aaron Boxerman"
         },
@@ -686,14 +694,6 @@
           "published": "2026-12-17T21:05:10.000Z",
           "summary": "Zineb Bentahila, a longtime diplomat who helped advance relations between the two nations, will lead Morocco’s first embassy in Israel.",
           "author": "Ephrat Livni"
-        },
-        {
-          "id": "6a59a98ca949063d",
-          "title": "Half a Century of Punk",
-          "url": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
-          "published": "2026-12-18T06:43:41.000Z",
-          "summary": "Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.",
-          "author": "Katrin Bennhold"
         }
       ]
     },
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:40.320Z",
+      "fetched": "2026-12-20T03:32:15.482Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:41.009Z",
+      "fetched": "2026-12-20T03:32:16.182Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:44.953Z",
+      "fetched": "2026-12-20T03:32:22.010Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:46.382Z",
+      "fetched": "2026-12-20T03:32:22.994Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:46.780Z",
+      "fetched": "2026-12-20T03:32:23.397Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:49.443Z",
+      "fetched": "2026-12-20T03:32:26.357Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T00:34:49.795Z",
+      "fetched": "2026-12-20T03:32:26.719Z",
       "count": 10,
       "items": [
         {
