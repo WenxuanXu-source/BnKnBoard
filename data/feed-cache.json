@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T09:29:13.250Z",
+  "generated": "2026-12-20T12:36:26.952Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:28:59.905Z",
-      "count": 22,
+      "fetched": "2026-12-20T12:36:15.625Z",
+      "count": 24,
       "items": [
         {
           "id": "584e4c7fddfe07c6",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
           "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T09:24:29.000Z",
+          "published": "2026-12-20T11:14:22.000Z",
           "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
           "author": ""
         },
@@ -30,11 +30,11 @@
           "author": ""
         },
         {
-          "id": "75093a3764a51222",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T05:26:43.000Z",
-          "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+          "id": "345baa56a67dcb25",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T11:32:25.000Z",
+          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
           "author": ""
         },
         {
@@ -46,6 +46,22 @@
           "author": ""
         },
         {
+          "id": "75093a3764a51222",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T05:26:43.000Z",
+          "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+          "author": ""
+        },
+        {
+          "id": "b7dc228f64ed4538",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T09:37:08.000Z",
+          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+          "author": ""
+        },
+        {
           "id": "706ff3f24ee1d592",
           "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
           "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
@@ -54,19 +70,19 @@
           "author": ""
         },
         {
-          "id": "e99fba48956f5f0c",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T17:22:40.000Z",
-          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-          "author": ""
-        },
-        {
-          "id": "739ac9d2f4bef9dc",
+          "id": "b5255bb1a0ead127",
           "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T20:38:17.000Z",
           "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+          "author": ""
+        },
+        {
+          "id": "d66be35a196a81d4",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T17:22:40.000Z",
+          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
           "author": ""
         },
         {
@@ -199,7 +215,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:00.211Z",
+      "fetched": "2026-12-20T12:36:15.963Z",
       "count": 30,
       "items": [
         {
@@ -403,11 +419,19 @@
           "author": "Lisa O’Carroll Senior correspondent"
         },
         {
+          "id": "36da345e9f8b2ec1",
+          "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+          "published": "2026-12-20T12:18:54.000Z",
+          "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth the former prime minister has called for and he’s urged supporters to turn out again next week to “…",
+          "author": "Frances Mao"
+        },
+        {
           "id": "45f5fb5f3f685ed3",
-          "title": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
+          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
           "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
           "published": "2026-12-20T08:58:49.000Z",
-          "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his gover…",
+          "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturda…",
           "author": "Staff and agencies"
         },
         {
@@ -433,14 +457,6 @@
           "published": "2026-12-18T17:51:44.000Z",
           "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza fr…",
           "author": "Lorenzo Tondo"
-        },
-        {
-          "id": "7925875c57a4d4ef",
-          "title": "Miliband warns US against renewing hostilities against Iran",
-          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-          "published": "2026-12-18T17:17:44.000Z",
-          "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an a…",
-          "author": "Patrick Wintour Diplomatic editor"
         }
       ]
     },
@@ -452,9 +468,25 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:00.543Z",
+      "fetched": "2026-12-20T12:36:16.312Z",
       "count": 30,
       "items": [
+        {
+          "id": "6780814aab58b7b7",
+          "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+          "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+          "published": "2026-12-20T10:00:16.000Z",
+          "summary": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+          "author": "Hannah Beech, Sajal Pradhan and Binod Ghimire"
+        },
+        {
+          "id": "8ad052dd77504dc6",
+          "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "published": "2026-12-20T11:34:16.000Z",
+          "summary": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
+          "author": "Abdi Latif Dahir and Hwaida Saad"
+        },
         {
           "id": "f74653949c27e9ed",
           "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
@@ -536,20 +568,12 @@
           "author": "Michael D. Shear"
         },
         {
-          "id": "e848524d430ee341",
-          "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-          "published": "2026-12-18T18:49:15.000Z",
-          "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
-          "author": "Christopher F. Schuetze"
-        },
-        {
-          "id": "c1a2389cbceb66cc",
-          "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
-          "published": "2026-12-18T16:21:49.000Z",
-          "summary": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
-          "author": "Mark Landler"
+          "id": "f97629593f73828d",
+          "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+          "published": "2026-12-20T10:05:08.000Z",
+          "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+          "author": "Robert Jimison"
         },
         {
           "id": "58c3e4b319e815a8",
@@ -608,12 +632,28 @@
           "author": "Paulina Villegas"
         },
         {
+          "id": "e848524d430ee341",
+          "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+          "published": "2026-12-18T18:49:15.000Z",
+          "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
+          "author": "Christopher F. Schuetze"
+        },
+        {
           "id": "1a52fa9c994fbd36",
           "title": "2026 in Pictures",
           "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
           "published": "2026-12-19T01:51:33.000Z",
           "summary": "New York Times photographers showcase some of their most powerful images of 2026.",
           "author": "David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters"
+        },
+        {
+          "id": "c1a2389cbceb66cc",
+          "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
+          "published": "2026-12-18T16:21:49.000Z",
+          "summary": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
+          "author": "Mark Landler"
         },
         {
           "id": "36ceffb064f7a187",
@@ -670,30 +710,6 @@
           "published": "2026-12-18T18:51:46.000Z",
           "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
           "author": "Javier C. Hernández"
-        },
-        {
-          "id": "dad65b168e321501",
-          "title": "What to Know About the Air India Flight 171 Crash Investigation",
-          "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
-          "published": "2026-12-18T06:48:20.000Z",
-          "summary": "More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon.",
-          "author": "Pranav Baskar and Suhasini Raj"
-        },
-        {
-          "id": "3f827104124603fc",
-          "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-          "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-          "published": "2026-12-18T20:46:49.000Z",
-          "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure.",
-          "author": "Victoria Kim"
-        },
-        {
-          "id": "328ff3d1a6c4a844",
-          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-          "published": "2026-12-18T05:01:12.000Z",
-          "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
-          "author": "Michael D. Shear and Adam Rasgon"
         }
       ]
     },
@@ -705,7 +721,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:00.926Z",
+      "fetched": "2026-12-20T12:36:16.716Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +974,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:01.539Z",
+      "fetched": "2026-12-20T12:36:17.183Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1107,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:08.336Z",
+      "fetched": "2026-12-20T12:36:21.913Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1200,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:09.147Z",
+      "fetched": "2026-12-20T12:36:23.037Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1221,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:09.498Z",
+      "fetched": "2026-12-20T12:36:23.522Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1314,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:12.687Z",
+      "fetched": "2026-12-20T12:36:26.353Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1407,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T09:29:12.999Z",
+      "fetched": "2026-12-20T12:36:26.702Z",
       "count": 10,
       "items": [
         {
