@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T15:29:59.291Z",
+  "generated": "2026-12-20T18:40:31.433Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:44.651Z",
+      "fetched": "2026-12-20T18:40:20.422Z",
       "count": 22,
       "items": [
         {
           "id": "df065e52eba415a6",
           "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
           "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T14:38:23.000Z",
+          "published": "2026-12-20T17:57:08.000Z",
           "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
           "author": ""
         },
@@ -25,13 +25,13 @@
           "id": "56e82cfd7951999b",
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T14:42:11.000Z",
+          "published": "2026-12-20T15:50:30.000Z",
           "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "author": ""
         },
         {
           "id": "584e4c7fddfe07c6",
-          "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
           "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20T11:14:22.000Z",
           "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
@@ -54,11 +54,11 @@
           "author": ""
         },
         {
-          "id": "75093a3764a51222",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T05:26:43.000Z",
-          "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+          "id": "345baa56a67dcb25",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T11:32:25.000Z",
+          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
           "author": ""
         },
         {
@@ -70,19 +70,19 @@
           "author": ""
         },
         {
-          "id": "b7594c6322ab32c8",
-          "title": "Jordan executes three men over deadly church shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T11:32:25.000Z",
-          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-          "author": ""
-        },
-        {
           "id": "223fd7320de24534",
           "title": "Vance calls out hecklers as he's booed at conservative conference",
           "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20T15:29:13.000Z",
           "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "author": ""
+        },
+        {
+          "id": "2b2d2f49c869d19c",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T05:26:43.000Z",
+          "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
           "author": ""
         },
         {
@@ -97,8 +97,8 @@
           "id": "b5255bb1a0ead127",
           "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T20:38:17.000Z",
-          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+          "published": "2026-12-20T17:12:28.000Z",
+          "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
           "author": ""
         },
         {
@@ -107,6 +107,14 @@
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T17:22:40.000Z",
           "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "author": ""
+        },
+        {
+          "id": "2d4160ee5ec5bac5",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T16:23:27.000Z",
+          "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
           "author": ""
         },
         {
@@ -139,14 +147,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-18T14:21:37.000Z",
           "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-          "author": ""
-        },
-        {
-          "id": "218c35dfbc62a078",
-          "title": "Watch: Why is the US population growing at its lowest rate in history?",
-          "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T22:41:04.000Z",
-          "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
           "author": ""
         },
         {
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:44.990Z",
+      "fetched": "2026-12-20T18:40:20.751Z",
       "count": 30,
       "items": [
         {
@@ -366,7 +366,7 @@
           "id": "a941ab7bdbacf275",
           "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
           "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-          "published": "2026-12-20T13:30:12.000Z",
+          "published": "2026-12-20T15:28:15.000Z",
           "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Eur…",
           "author": "Kate Connolly in Berlin and agencies"
         },
@@ -404,9 +404,9 @@
         },
         {
           "id": "36da345e9f8b2ec1",
-          "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
+          "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-          "published": "2026-12-20T15:11:13.000Z",
+          "published": "2026-12-20T15:52:00.000Z",
           "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stu…",
           "author": "Frances Mao"
         },
@@ -415,7 +415,7 @@
           "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
           "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
           "published": "2026-12-20T14:31:02.000Z",
-          "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturda…",
+          "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his gover…",
           "author": "Frances Mao and agencies"
         },
         {
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:45.432Z",
+      "fetched": "2026-12-20T18:40:21.124Z",
       "count": 30,
       "items": [
         {
@@ -464,20 +464,28 @@
           "author": "Hannah Beech, Sajal Pradhan and Binod Ghimire"
         },
         {
-          "id": "d26c4bc17b74554e",
-          "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-          "published": "2026-12-20T13:17:00.000Z",
-          "summary": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
-          "author": "Aaron Boxerman"
+          "id": "132ee63ec1e46428",
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+          "published": "2026-12-20T16:54:43.000Z",
+          "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+          "author": "Andrew E. Kramer"
         },
         {
           "id": "8ad052dd77504dc6",
           "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-          "published": "2026-12-20T11:34:16.000Z",
-          "summary": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
+          "published": "2026-12-20T17:45:26.000Z",
+          "summary": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
           "author": "Abdi Latif Dahir and Hwaida Saad"
+        },
+        {
+          "id": "d26c4bc17b74554e",
+          "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "published": "2026-12-20T16:34:34.000Z",
+          "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+          "author": "Aaron Boxerman and Heedo Abu Laban"
         },
         {
           "id": "f74653949c27e9ed",
@@ -491,7 +499,7 @@
           "id": "d9f15046a3e4a4c4",
           "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
           "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
-          "published": "2026-12-20T05:01:06.000Z",
+          "published": "2026-12-20T05:01:07.000Z",
           "summary": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
           "author": "John Eligon"
         },
@@ -553,9 +561,9 @@
         },
         {
           "id": "f97629593f73828d",
-          "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+          "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
           "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-          "published": "2026-12-20T14:30:55.000Z",
+          "published": "2026-12-20T16:23:06.000Z",
           "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
           "author": "Robert Jimison and Charlie Savage"
         },
@@ -595,7 +603,7 @@
           "id": "6b4fcc360fc3e1f6",
           "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
-          "published": "2026-12-18T23:02:44.000Z",
+          "published": "2026-12-20T17:24:19.000Z",
           "summary": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.",
           "author": "Zane Irwin and Sarah Lyall"
         },
@@ -686,14 +694,6 @@
           "published": "2026-12-18T09:59:30.000Z",
           "summary": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
           "author": "Michael Schwirtz and Adam Goldman"
-        },
-        {
-          "id": "56e8673175f631bc",
-          "title": "Why Europe Struggles to Stop Russia’s Shadow War",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-          "published": "2026-12-18T09:41:58.000Z",
-          "summary": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
-          "author": "Lara Jakes"
         }
       ]
     },
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:45.869Z",
+      "fetched": "2026-12-20T18:40:21.612Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:46.445Z",
+      "fetched": "2026-12-20T18:40:22.211Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:53.321Z",
+      "fetched": "2026-12-20T18:40:26.230Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:54.538Z",
+      "fetched": "2026-12-20T18:40:27.423Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:55.083Z",
+      "fetched": "2026-12-20T18:40:27.989Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:58.682Z",
+      "fetched": "2026-12-20T18:40:30.823Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T15:29:59.041Z",
+      "fetched": "2026-12-20T18:40:31.184Z",
       "count": 10,
       "items": [
         {
