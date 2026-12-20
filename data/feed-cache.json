@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T21:24:08.489Z",
+  "generated": "2026-12-20T00:34:50.044Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:23:58.508Z",
+      "fetched": "2026-12-20T00:34:39.208Z",
       "count": 22,
       "items": [
         {
@@ -150,6 +150,14 @@
           "author": ""
         },
         {
+          "id": "ac3158d0e5ea0213",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T23:05:29.000Z",
+          "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+          "author": ""
+        },
+        {
           "id": "b6839d4e2bfbb3cc",
           "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
           "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -180,14 +188,6 @@
           "published": "2026-12-19T00:01:55.000Z",
           "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
           "author": ""
-        },
-        {
-          "id": "23b05f96c7f9dbcc",
-          "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T03:33:24.000Z",
-          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-          "author": ""
         }
       ]
     },
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:23:58.784Z",
+      "fetched": "2026-12-20T00:34:39.592Z",
       "count": 30,
       "items": [
         {
@@ -324,11 +324,19 @@
         },
         {
           "id": "23e932975cf21912",
-          "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+          "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
           "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-          "published": "2026-12-19T19:00:45.000Z",
-          "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they …",
+          "published": "2026-12-19T23:43:01.000Z",
+          "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even t…",
           "author": "Graham Readfearn"
+        },
+        {
+          "id": "e41ad6c89e6a45ef",
+          "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+          "published": "2026-12-19T23:39:51.000Z",
+          "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Sydney has been revealed as the 2027 host city for the Earthshot prize, the prestigious environmental awar…",
+          "author": "Australian Associated Press"
         },
         {
           "id": "22bed83126e080da",
@@ -353,14 +361,6 @@
           "published": "2026-12-19T00:16:00.000Z",
           "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email, free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian…",
           "author": "Guardian staff"
-        },
-        {
-          "id": "b893d1a57873db08",
-          "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-          "url": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-          "published": "2026-12-18T14:00:08.000Z",
-          "summary": "Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’ Get our breaking news email, free app or daily news podcast Australians using expensive weight-loss drugs to manage obesity will have to continue doing so at…",
-          "author": "Tess Ikonomou"
         },
         {
           "id": "9e5d392ee53aed30",
@@ -403,6 +403,14 @@
           "author": "Shaun Walker"
         },
         {
+          "id": "55970da510807ced",
+          "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+          "published": "2026-12-19T22:46:48.000Z",
+          "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and 20 rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv a…",
+          "author": "AFP in Tel Aviv"
+        },
+        {
           "id": "8e3429be2992a690",
           "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
           "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
@@ -433,14 +441,6 @@
           "published": "2026-12-18T17:00:44.000Z",
           "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian ci…",
           "author": "Emma Graham-Harrison in Jerusalem"
-        },
-        {
-          "id": "0fece30f6562192f",
-          "title": "Two Iranian men jailed for spying on UK-based journalists",
-          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-          "published": "2026-12-18T01:34:24.000Z",
-          "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convic…",
-          "author": "Guardian staff and agencies"
         }
       ]
     },
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:23:59.053Z",
+      "fetched": "2026-12-20T00:34:39.978Z",
       "count": 30,
       "items": [
         {
@@ -558,6 +558,22 @@
           "published": "2026-12-18T18:51:46.000Z",
           "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
           "author": "Javier C. Hernández"
+        },
+        {
+          "id": "449844b9dda349d7",
+          "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+          "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+          "published": "2026-12-19T23:59:51.000Z",
+          "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
+          "author": "Alex Williams"
+        },
+        {
+          "id": "cfc40a9016624bcb",
+          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "published": "2026-12-19T23:53:20.000Z",
+          "summary": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+          "author": "Aaron Boxerman"
         },
         {
           "id": "5a2056b442fadabf",
@@ -678,22 +694,6 @@
           "published": "2026-12-18T06:43:41.000Z",
           "summary": "Here’s a glimpse of how the genre spread worldwide, sometimes decades after the original acts emerged.",
           "author": "Katrin Bennhold"
-        },
-        {
-          "id": "d55fadde38eca45e",
-          "title": "How Polluters Have Gone Unpunished Under Trump",
-          "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
-          "published": "2026-12-17T20:22:33.000Z",
-          "summary": "The Trump administration has brought far fewer cases against companies accused of violating key environmental laws, a tense G20 summit and other news.",
-          "author": "Maxine Joselow"
-        },
-        {
-          "id": "76e55dd4fbc03634",
-          "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-          "published": "2026-12-17T20:35:57.000Z",
-          "summary": "Nepal’s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force.",
-          "author": "Binod Ghimire"
         }
       ]
     },
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:23:59.328Z",
+      "fetched": "2026-12-20T00:34:40.320Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:23:59.728Z",
+      "fetched": "2026-12-20T00:34:41.009Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:24:03.876Z",
+      "fetched": "2026-12-20T00:34:44.953Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:24:05.095Z",
+      "fetched": "2026-12-20T00:34:46.382Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:24:05.412Z",
+      "fetched": "2026-12-20T00:34:46.780Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:24:07.952Z",
+      "fetched": "2026-12-20T00:34:49.443Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-19T21:24:08.239Z",
+      "fetched": "2026-12-20T00:34:49.795Z",
       "count": 10,
       "items": [
         {
