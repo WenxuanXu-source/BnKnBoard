@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T12:36:26.952Z",
+  "generated": "2026-12-20T15:29:59.291Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,25 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:15.625Z",
-      "count": 24,
+      "fetched": "2026-12-20T15:29:44.651Z",
+      "count": 22,
       "items": [
+        {
+          "id": "df065e52eba415a6",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T14:38:23.000Z",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "author": ""
+        },
+        {
+          "id": "56e82cfd7951999b",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T14:42:11.000Z",
+          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "author": ""
+        },
         {
           "id": "584e4c7fddfe07c6",
           "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
@@ -30,19 +46,11 @@
           "author": ""
         },
         {
-          "id": "345baa56a67dcb25",
-          "title": "Jordan executes three men over deadly church shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T11:32:25.000Z",
-          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-          "author": ""
-        },
-        {
-          "id": "6edf00a007ec8bff",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T04:15:07.000Z",
-          "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "id": "48d78ca1f11acc78",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T13:11:23.000Z",
+          "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
           "author": ""
         },
         {
@@ -62,7 +70,23 @@
           "author": ""
         },
         {
-          "id": "706ff3f24ee1d592",
+          "id": "b7594c6322ab32c8",
+          "title": "Jordan executes three men over deadly church shooting",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T11:32:25.000Z",
+          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+          "author": ""
+        },
+        {
+          "id": "223fd7320de24534",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T15:29:13.000Z",
+          "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "author": ""
+        },
+        {
+          "id": "62aaf97b39274c3d",
           "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
           "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T19:12:38.000Z",
@@ -83,46 +107,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T17:22:40.000Z",
           "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-          "author": ""
-        },
-        {
-          "id": "7532f1428335c5c0",
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T15:59:59.000Z",
-          "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-          "author": ""
-        },
-        {
-          "id": "75e0a20f362b064e",
-          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T19:07:20.000Z",
-          "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-          "author": ""
-        },
-        {
-          "id": "847dc6c286c33a3e",
-          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T13:01:23.000Z",
-          "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-          "author": ""
-        },
-        {
-          "id": "2252ec60e1575faa",
-          "title": "US says thousands of Somali refugees could be deported",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T07:27:23.000Z",
-          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-          "author": ""
-        },
-        {
-          "id": "302c11c22165c94c",
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T04:47:47.000Z",
-          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
           "author": ""
         },
         {
@@ -215,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:15.963Z",
+      "fetched": "2026-12-20T15:29:44.990Z",
       "count": 30,
       "items": [
         {
@@ -259,6 +243,14 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
+          "id": "41e8d17bf5400958",
+          "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+          "published": "2026-12-20T14:09:17.000Z",
+          "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly s…",
+          "author": "Melody Schreiber"
+        },
+        {
           "id": "9351c25e7aa91191",
           "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
           "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
@@ -289,14 +281,6 @@
           "published": "2026-12-18T20:48:02.000Z",
           "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday …",
           "author": "Adrian Horton"
-        },
-        {
-          "id": "806a92014b91ac3d",
-          "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-          "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-          "published": "2026-12-18T17:18:16.000Z",
-          "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profil…",
-          "author": "Leyland Cecco in Toronto"
         },
         {
           "id": "310cbeae85b1befc",
@@ -339,6 +323,14 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "ac6e1a1f65a7aed1",
+          "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+          "published": "2026-12-20T14:00:10.000Z",
+          "summary": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email, free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on-the-nose with voters.…",
+          "author": "Josh Bulter"
+        },
+        {
           "id": "838805d12c2bf1e4",
           "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
           "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
@@ -371,12 +363,12 @@
           "author": "Josh Taylor"
         },
         {
-          "id": "23e932975cf21912",
-          "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-          "published": "2026-12-19T23:43:01.000Z",
-          "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email, free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even t…",
-          "author": "Graham Readfearn"
+          "id": "a941ab7bdbacf275",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+          "published": "2026-12-20T13:30:12.000Z",
+          "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Eur…",
+          "author": "Kate Connolly in Berlin and agencies"
         },
         {
           "id": "bea47ba0944d3231",
@@ -411,28 +403,20 @@
           "author": "Donna Ferguson"
         },
         {
-          "id": "feb3e51d5257e906",
-          "title": "British man deported from Sweden ended up sleeping rough in UK",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-          "published": "2026-12-19T06:00:29.000Z",
-          "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles, a…",
-          "author": "Lisa O’Carroll Senior correspondent"
-        },
-        {
           "id": "36da345e9f8b2ec1",
-          "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+          "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
           "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-          "published": "2026-12-20T12:18:54.000Z",
-          "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth the former prime minister has called for and he’s urged supporters to turn out again next week to “…",
+          "published": "2026-12-20T15:11:13.000Z",
+          "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stu…",
           "author": "Frances Mao"
         },
         {
           "id": "45f5fb5f3f685ed3",
-          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
           "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-          "published": "2026-12-20T08:58:49.000Z",
+          "published": "2026-12-20T14:31:02.000Z",
           "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ Israel protests - latest updates The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturda…",
-          "author": "Staff and agencies"
+          "author": "Frances Mao and agencies"
         },
         {
           "id": "55970da510807ced",
@@ -468,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:16.312Z",
+      "fetched": "2026-12-20T15:29:45.432Z",
       "count": 30,
       "items": [
         {
@@ -480,6 +464,14 @@
           "author": "Hannah Beech, Sajal Pradhan and Binod Ghimire"
         },
         {
+          "id": "d26c4bc17b74554e",
+          "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "published": "2026-12-20T13:17:00.000Z",
+          "summary": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
+          "author": "Aaron Boxerman"
+        },
+        {
           "id": "8ad052dd77504dc6",
           "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
@@ -489,10 +481,10 @@
         },
         {
           "id": "f74653949c27e9ed",
-          "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
+          "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
           "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-          "published": "2026-12-20T06:00:07.000Z",
-          "summary": "More than 40 people were killed in the explosion this month, and many other missing workers are feared dead. Miners told The New York Times they had warned their bosses for weeks about dangerous conditions.",
+          "published": "2026-12-20T14:15:27.000Z",
+          "summary": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
           "author": "Suhasini Raj and Pranav Baskar"
         },
         {
@@ -544,14 +536,6 @@
           "author": "Mark Landler"
         },
         {
-          "id": "b13220dac94458d8",
-          "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
-          "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
-          "published": "2026-12-18T10:27:39.000Z",
-          "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
-          "author": "Christina Goldbaum"
-        },
-        {
           "id": "79c8800e1a4e7862",
           "title": "Germany Gives Vast New Powers to Intelligence Agencies",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
@@ -571,9 +555,9 @@
           "id": "f97629593f73828d",
           "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
           "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-          "published": "2026-12-20T10:05:08.000Z",
+          "published": "2026-12-20T14:30:55.000Z",
           "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
-          "author": "Robert Jimison"
+          "author": "Robert Jimison and Charlie Savage"
         },
         {
           "id": "58c3e4b319e815a8",
@@ -656,6 +640,14 @@
           "author": "Mark Landler"
         },
         {
+          "id": "b13220dac94458d8",
+          "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+          "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+          "published": "2026-12-18T10:27:39.000Z",
+          "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
+          "author": "Christina Goldbaum"
+        },
+        {
           "id": "36ceffb064f7a187",
           "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
           "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
@@ -702,14 +694,6 @@
           "published": "2026-12-18T09:41:58.000Z",
           "summary": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
           "author": "Lara Jakes"
-        },
-        {
-          "id": "af293fec043b5d99",
-          "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-          "published": "2026-12-18T18:51:46.000Z",
-          "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
-          "author": "Javier C. Hernández"
         }
       ]
     },
@@ -721,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:16.716Z",
+      "fetched": "2026-12-20T15:29:45.869Z",
       "count": 30,
       "items": [
         {
@@ -974,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:17.183Z",
+      "fetched": "2026-12-20T15:29:46.445Z",
       "count": 15,
       "items": [
         {
@@ -1107,9 +1091,17 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:21.913Z",
+      "fetched": "2026-12-20T15:29:53.321Z",
       "count": 10,
       "items": [
+        {
+          "id": "9b594155b487420b",
+          "title": "甲骨試綴第五十二、五十三則【丁澤佳】",
+          "url": "https://www.xianqin.org/blog/archives/30518.html",
+          "published": "2026-12-20T13:10:05.000Z",
+          "summary": "甲骨試綴第五十二、五十三則 丁澤佳 26級博士研究生 首都師範大學甲骨文研究中心...",
+          "author": "dingzejia"
+        },
         {
           "id": "6b806f45bb06aa80",
           "title": "甲骨試綴第十六～二十則【沈駿杰】",
@@ -1181,14 +1173,6 @@
           "published": "2026-11-21T08:37:55.000Z",
           "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第178則...",
           "author": "鎔燁 姚"
-        },
-        {
-          "id": "ed0c6ef18fc42f68",
-          "title": "卜旬甲骨綴合六組【李愛輝】",
-          "url": "https://www.xianqin.org/blog/archives/27801.html",
-          "published": "2026-11-21T01:37:45.000Z",
-          "summary": "卜旬甲骨綴合六組 李愛輝 首都師範大學甲骨文研究中心 第一組：合集16824+合集16869 第二組：合集26...",
-          "author": "hui"
         }
       ]
     },
@@ -1200,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:23.037Z",
+      "fetched": "2026-12-20T15:29:54.538Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:23.522Z",
+      "fetched": "2026-12-20T15:29:55.083Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:26.353Z",
+      "fetched": "2026-12-20T15:29:58.682Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T12:36:26.702Z",
+      "fetched": "2026-12-20T15:29:59.041Z",
       "count": 10,
       "items": [
         {
