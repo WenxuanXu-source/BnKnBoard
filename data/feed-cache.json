@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T18:40:31.433Z",
+  "generated": "2026-12-20T21:39:57.853Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:20.422Z",
+      "fetched": "2026-12-20T21:39:46.840Z",
       "count": 22,
       "items": [
         {
@@ -74,7 +74,7 @@
           "title": "Vance calls out hecklers as he's booed at conservative conference",
           "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20T15:29:13.000Z",
-          "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+          "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
           "author": ""
         },
         {
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:20.751Z",
+      "fetched": "2026-12-20T21:39:47.215Z",
       "count": 30,
       "items": [
         {
@@ -323,20 +323,36 @@
           "author": "Michelle R Smith"
         },
         {
-          "id": "ac6e1a1f65a7aed1",
-          "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-          "published": "2026-12-20T14:00:10.000Z",
-          "summary": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email, free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on-the-nose with voters.…",
-          "author": "Josh Bulter"
+          "id": "9d23b9c508488212",
+          "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+          "published": "2026-12-20T19:53:55.000Z",
+          "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issue…",
+          "author": "Australian Associated Press"
         },
         {
           "id": "838805d12c2bf1e4",
           "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
           "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "published": "2026-12-20T05:14:36.000Z",
+          "published": "2026-12-20T19:07:28.000Z",
           "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks cont…",
           "author": "Kat Wong and Josh Taylor"
+        },
+        {
+          "id": "ac6e1a1f65a7aed1",
+          "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+          "published": "2026-12-20T14:00:10.000Z",
+          "summary": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email, free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on the nose with voters.…",
+          "author": "Josh Butler"
+        },
+        {
+          "id": "72166b958dc92014",
+          "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+          "published": "2026-12-20T14:00:09.000Z",
+          "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email, free app or daily news podcast Betty Zhang began working in a university neuroscience lab at the age of 15, an…",
+          "author": "Krishani Dhanji"
         },
         {
           "id": "16469a492481606c",
@@ -345,22 +361,6 @@
           "published": "2026-12-20T03:19:54.000Z",
           "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-r…",
           "author": "Australian Associated Press"
-        },
-        {
-          "id": "e41ad6c89e6a45ef",
-          "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-          "published": "2026-12-20T03:07:36.000Z",
-          "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email, free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Syd…",
-          "author": "Australian Associated Press and Kat Wong"
-        },
-        {
-          "id": "9c7b65623b8c2408",
-          "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-          "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-          "published": "2026-12-20T02:27:23.000Z",
-          "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day …",
-          "author": "Josh Taylor"
         },
         {
           "id": "a941ab7bdbacf275",
@@ -452,14 +452,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:21.124Z",
+      "fetched": "2026-12-20T21:39:47.598Z",
       "count": 30,
       "items": [
         {
           "id": "6780814aab58b7b7",
           "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
           "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-          "published": "2026-12-20T10:00:16.000Z",
+          "published": "2026-12-20T18:41:30.000Z",
           "summary": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
           "author": "Hannah Beech, Sajal Pradhan and Binod Ghimire"
         },
@@ -560,10 +560,18 @@
           "author": "Michael D. Shear"
         },
         {
+          "id": "37329a038b8097c3",
+          "title": "A Deadly Virus Nears a Megacity",
+          "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+          "published": "2026-12-20T20:22:25.000Z",
+          "summary": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+          "author": ""
+        },
+        {
           "id": "f97629593f73828d",
           "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
           "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-          "published": "2026-12-20T16:23:06.000Z",
+          "published": "2026-12-20T16:23:07.000Z",
           "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
           "author": "Robert Jimison and Charlie Savage"
         },
@@ -571,7 +579,7 @@
           "id": "58c3e4b319e815a8",
           "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
           "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-          "published": "2026-12-20T01:07:41.000Z",
+          "published": "2026-12-20T01:07:42.000Z",
           "summary": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
           "author": "Mark Colley"
         },
@@ -579,7 +587,7 @@
           "id": "449844b9dda349d7",
           "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
           "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
-          "published": "2026-12-19T23:59:51.000Z",
+          "published": "2026-12-20T18:45:50.000Z",
           "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
           "author": "Alex Williams"
         },
@@ -686,14 +694,6 @@
           "published": "2026-12-18T22:19:43.000Z",
           "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
-        },
-        {
-          "id": "5872747ad319fe1b",
-          "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-          "published": "2026-12-18T09:59:30.000Z",
-          "summary": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
-          "author": "Michael Schwirtz and Adam Goldman"
         }
       ]
     },
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:21.612Z",
+      "fetched": "2026-12-20T21:39:47.950Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:22.211Z",
+      "fetched": "2026-12-20T21:39:48.638Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:26.230Z",
+      "fetched": "2026-12-20T21:39:52.845Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:27.423Z",
+      "fetched": "2026-12-20T21:39:53.898Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:27.989Z",
+      "fetched": "2026-12-20T21:39:54.286Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:30.823Z",
+      "fetched": "2026-12-20T21:39:57.251Z",
       "count": 10,
       "items": [
         {
@@ -1391,9 +1391,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T18:40:31.184Z",
+      "fetched": "2026-12-20T21:39:57.603Z",
       "count": 10,
       "items": [
+        {
+          "id": "bac3f27273055c26",
+          "title": "College Sports Overhaul Passes Congress, Ushering in New Era",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-college-sports-overhaul",
+          "published": "2026-12-20T17:23:00.000Z",
+          "summary": "Byline(s) Katherine Knott College Sports Overhaul Passes Congress, Ushering in New Era Katherine Knott Sun, 12/20/2026 - 12:23 PM",
+          "author": "Katherine Knott"
+        },
         {
           "id": "c5dc188f23e02867",
           "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
@@ -1465,14 +1473,6 @@
           "published": "2026-12-18T08:00:00.000Z",
           "summary": "It’s not as if Riley Walz is the only person outsourcing his education to a bot. His essay, unwelcome as it may be, makes it harder for higher ed to ignore a serious problem.",
           "author": "Elizabeth Redden"
-        },
-        {
-          "id": "e1c0ddf997578406",
-          "title": "Friday Fragments",
-          "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/18/friday-fragments",
-          "published": "2026-12-18T08:00:00.000Z",
-          "summary": "The Mansfield saga continues, and The Girl gets a job.",
-          "author": "Sara Brady"
         }
       ]
     }
