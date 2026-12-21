@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:42:11.901Z",
+  "generated": "2026-12-21T18:38:46.201Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:41:58.427Z",
+      "fetched": "2026-12-21T18:38:35.018Z",
       "count": 30,
       "items": [
         {
           "id": "a80de896faef621e",
           "title": "China vows measures against US laws to restrict AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T14:30:59.000Z",
+          "published": "2026-12-21T15:54:41.000Z",
           "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
           "author": ""
         },
@@ -70,11 +70,11 @@
           "author": ""
         },
         {
-          "id": "22e454eceb34dfdd",
-          "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T15:23:05.000Z",
-          "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+          "id": "e476a1f786f0e7fa",
+          "title": "Greenland's PM says plan made in case he was seized by US",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T16:47:35.000Z",
+          "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
           "author": ""
         },
         {
@@ -83,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T13:01:36.000Z",
           "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+          "author": ""
+        },
+        {
+          "id": "22e454eceb34dfdd",
+          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T15:23:05.000Z",
+          "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
           "author": ""
         },
         {
@@ -111,10 +119,10 @@
         },
         {
           "id": "21cdfd03760a50ad",
-          "title": "US braces for storm that could bring Christmas travel disruption",
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T12:46:25.000Z",
-          "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+          "published": "2026-12-21T17:47:35.000Z",
+          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "author": ""
         },
         {
@@ -242,15 +250,7 @@
           "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
           "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T00:28:22.000Z",
-          "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
-          "author": ""
-        },
-        {
-          "id": "ac3158d0e5ea0213",
-          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T23:05:29.000Z",
-          "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+          "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
           "author": ""
         }
       ]
@@ -263,15 +263,15 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:41:58.713Z",
+      "fetched": "2026-12-21T18:38:35.451Z",
       "count": 30,
       "items": [
         {
           "id": "11034cdd7b9734d2",
           "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
           "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-          "published": "2026-12-21T11:31:55.000Z",
-          "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian cultur…",
+          "published": "2026-12-21T16:37:32.000Z",
+          "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, …",
           "author": "Associated Press in Cairo"
         },
         {
@@ -307,20 +307,20 @@
           "author": "Reuters"
         },
         {
+          "id": "1cdb2331d281e093",
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "published": "2026-12-21T16:32:03.000Z",
+          "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed…",
+          "author": "Rob Davies and Associated Press"
+        },
+        {
           "id": "1a51297f471d4c1e",
           "title": "Escalating US threats against Cuba raise fears of surprise attack",
           "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
           "published": "2026-12-21T10:00:31.000Z",
           "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday …",
           "author": "Andrew Roth in Washington"
-        },
-        {
-          "id": "1cdb2331d281e093",
-          "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "published": "2026-12-21T04:51:16.000Z",
-          "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered…",
-          "author": "Associated Press"
         },
         {
           "id": "bdb8fc3853436585",
@@ -431,7 +431,7 @@
           "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
           "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
           "published": "2026-12-21T15:07:24.000Z",
-          "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend upcoming tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperate…",
+          "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed…",
           "author": "Lisa O’Carroll Senior correspondent"
         },
         {
@@ -463,8 +463,16 @@
           "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
           "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
           "published": "2026-12-21T08:31:35.000Z",
-          "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been hit by a cyber-attack days before Chris…",
+          "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack o…",
           "author": "Lauren Almeida"
+        },
+        {
+          "id": "43a3ee8e703ec131",
+          "title": "Israel increases security minister’s protection after violent rightwing protests",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+          "published": "2026-12-21T16:50:44.000Z",
+          "summary": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by opposition politicians prompt…",
+          "author": "Emma Graham-Harrison in Jerusalem"
         },
         {
           "id": "d4ebf5ddd2b7be28",
@@ -497,14 +505,6 @@
           "published": "2026-12-20T15:52:00.000Z",
           "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stu…",
           "author": "Frances Mao"
-        },
-        {
-          "id": "45f5fb5f3f685ed3",
-          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
-          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-          "published": "2026-12-20T14:31:02.000Z",
-          "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his gover…",
-          "author": "Frances Mao and agencies"
         }
       ]
     },
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:41:59.055Z",
+      "fetched": "2026-12-21T18:38:35.822Z",
       "count": 30,
       "items": [
         {
           "id": "f8d3dcff359f2f95",
           "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-          "published": "2026-12-21T10:10:48.000Z",
+          "published": "2026-12-21T17:47:53.000Z",
           "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
           "author": "Yeganeh Torbati"
         },
@@ -561,10 +561,10 @@
         },
         {
           "id": "9b9d7c825677ea83",
-          "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+          "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
           "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-          "published": "2026-12-21T14:52:19.000Z",
-          "summary": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
+          "published": "2026-12-21T17:38:13.000Z",
+          "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
           "author": "Michael D. Shear"
         },
         {
@@ -649,9 +649,9 @@
         },
         {
           "id": "c60ac3553e6f83cd",
-          "title": "What If Dark Matter Doesn’t Actually Exist?",
+          "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
           "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-          "published": "2026-12-21T14:24:14.000Z",
+          "published": "2026-12-21T18:23:44.000Z",
           "summary": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
           "author": "Katrina Miller"
         },
@@ -667,7 +667,7 @@
           "id": "e372633b5b233689",
           "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-          "published": "2026-12-20T23:39:24.000Z",
+          "published": "2026-12-20T23:39:25.000Z",
           "summary": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
           "author": "Ephrat Livni"
         },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:41:59.369Z",
+      "fetched": "2026-12-21T18:38:36.257Z",
       "count": 30,
       "items": [
         {
@@ -781,12 +781,28 @@
           "author": "Kwang-Soo Kim"
         },
         {
+          "id": "fe046c07d44892d5",
+          "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+          "url": "https://www.nature.com/articles/d41586-026-04166-w",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.",
+          "author": "Maren Hunsberger"
+        },
+        {
           "id": "2db0fa0e5e38f4a9",
           "title": "US NSF pushes for fast-track PhDs for science students",
           "url": "https://www.nature.com/articles/d41586-026-04133-5",
           "published": "2026-12-21T00:00:00.000Z",
           "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
           "author": "Kaia Glickman"
+        },
+        {
+          "id": "b3475a18407d1a9b",
+          "title": "How to spot the career wins sitting in your inbox",
+          "url": "https://www.nature.com/articles/d41586-026-03968-2",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
+          "author": "Claire Hart"
         },
         {
           "id": "28c5611bf42af5f2",
@@ -803,6 +819,14 @@
           "published": "2026-12-21T00:00:00.000Z",
           "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
           "author": "Henry Farrell"
+        },
+        {
+          "id": "ba804ba85efe678c",
+          "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
+          "url": "https://www.nature.com/articles/d41586-026-03477-2",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03477-2 Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit.",
+          "author": "Marta Tufet Bayona"
         },
         {
           "id": "084b639a7287abff",
@@ -987,30 +1011,6 @@
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.",
           "author": "Jonathan O’Callaghan"
-        },
-        {
-          "id": "b624c470ebd48276",
-          "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
-          "url": "https://www.nature.com/articles/d41586-026-03860-z",
-          "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News & Views published in 2026.",
-          "author": ""
-        },
-        {
-          "id": "25d45aef930a3293",
-          "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-          "url": "https://www.nature.com/articles/d41586-026-04156-y",
-          "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence that have not yet been confirmed experimentally.",
-          "author": "Elie Dolgin"
-        },
-        {
-          "id": "7566996cf19a36e6",
-          "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
-          "url": "https://www.nature.com/articles/s41586-026-11536-x",
-          "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/s41586-026-11536-x Descriptor-guided coordination engineering for perovskite–CIGS tandems",
-          "author": "Zhongyang Zhang"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:41:59.907Z",
+      "fetched": "2026-12-21T18:38:36.920Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:42:06.354Z",
+      "fetched": "2026-12-21T18:38:41.258Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:42:07.514Z",
+      "fetched": "2026-12-21T18:38:42.367Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:42:08.069Z",
+      "fetched": "2026-12-21T18:38:42.993Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:42:11.352Z",
+      "fetched": "2026-12-21T18:38:45.593Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T15:42:11.651Z",
+      "fetched": "2026-12-21T18:38:45.950Z",
       "count": 10,
       "items": [
         {
