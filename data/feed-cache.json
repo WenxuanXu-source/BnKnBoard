@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T12:48:13.813Z",
+  "generated": "2026-12-21T15:42:11.901Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:00.279Z",
-      "count": 29,
+      "fetched": "2026-12-21T15:41:58.427Z",
+      "count": 30,
       "items": [
         {
           "id": "a80de896faef621e",
-          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "title": "China vows measures against US laws to restrict AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T12:40:14.000Z",
+          "published": "2026-12-21T14:30:59.000Z",
           "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
           "author": ""
         },
@@ -25,7 +25,7 @@
           "id": "62a1d600446a6ed5",
           "title": "Four Seasons singer Frankie Valli dies aged 92",
           "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T05:35:00.000Z",
+          "published": "2026-12-21T13:26:08.000Z",
           "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
           "author": ""
         },
@@ -33,7 +33,7 @@
           "id": "96766181ac1751a0",
           "title": "European investigators to help Serbia establish cause of deadly explosion",
           "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T12:27:07.000Z",
+          "published": "2026-12-21T13:08:30.000Z",
           "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
           "author": ""
         },
@@ -65,24 +65,32 @@
           "id": "fd933d9b582eabfa",
           "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T10:22:56.000Z",
+          "published": "2026-12-21T14:53:39.000Z",
           "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
           "author": ""
         },
         {
-          "id": "f5e3f97589ad69e7",
-          "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-          "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T10:43:28.000Z",
-          "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+          "id": "22e454eceb34dfdd",
+          "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T15:23:05.000Z",
+          "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
           "author": ""
         },
         {
-          "id": "9e64100a103ae71f",
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T03:20:39.000Z",
-          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "id": "40d359a4cb35598a",
+          "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T13:01:36.000Z",
+          "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+          "author": ""
+        },
+        {
+          "id": "0a7e5383fd99a9c3",
+          "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T12:47:35.000Z",
+          "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
           "author": ""
         },
         {
@@ -94,11 +102,27 @@
           "author": ""
         },
         {
+          "id": "f5e3f97589ad69e7",
+          "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+          "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T10:43:28.000Z",
+          "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+          "author": ""
+        },
+        {
           "id": "21cdfd03760a50ad",
           "title": "US braces for storm that could bring Christmas travel disruption",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T12:46:25.000Z",
           "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+          "author": ""
+        },
+        {
+          "id": "9e64100a103ae71f",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T03:20:39.000Z",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
           "author": ""
         },
         {
@@ -228,22 +252,6 @@
           "published": "2026-12-19T23:05:29.000Z",
           "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
           "author": ""
-        },
-        {
-          "id": "8469591de9a68bd2",
-          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T00:49:44.000Z",
-          "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-          "author": ""
-        },
-        {
-          "id": "2dfc2163c4f0d399",
-          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T01:13:58.000Z",
-          "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-          "author": ""
         }
       ]
     },
@@ -255,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:00.633Z",
+      "fetched": "2026-12-21T15:41:58.713Z",
       "count": 30,
       "items": [
         {
@@ -379,6 +387,22 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "ed9b8b31070957a5",
+          "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "published": "2026-12-21T14:00:39.000Z",
+          "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email, free app or daily news podcast Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring te…",
+          "author": "Graham Readfearn Environment and climate correspondent"
+        },
+        {
+          "id": "1090d8b626ba4682",
+          "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+          "published": "2026-12-21T14:00:38.000Z",
+          "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email, free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, J…",
+          "author": "Benita Kolovos Victorian state correspondent"
+        },
+        {
           "id": "52db2a7a51535124",
           "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
           "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
@@ -403,20 +427,28 @@
           "author": "Nick Visser"
         },
         {
-          "id": "4b2ddd264f6d2857",
-          "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-          "published": "2026-12-21T05:45:55.000Z",
-          "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email, free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wa…",
-          "author": "Luca Ittimani, Stephanie Convery and Caitlin Cassidy"
+          "id": "4a0dd9baf5cf50ee",
+          "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+          "published": "2026-12-21T15:07:24.000Z",
+          "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend upcoming tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperate…",
+          "author": "Lisa O’Carroll Senior correspondent"
         },
         {
-          "id": "b8f6048e606b2fc3",
-          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-          "published": "2026-12-21T04:07:50.000Z",
-          "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp su…",
-          "author": "Cait Kelly and Benita Kolovos"
+          "id": "57c0a54f976ba0f2",
+          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+          "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+          "published": "2026-12-21T13:49:18.000Z",
+          "summary": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peni…",
+          "author": "Pjotr Sauer"
+        },
+        {
+          "id": "41284f46a61b3530",
+          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+          "published": "2026-12-21T12:49:50.000Z",
+          "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant, as Brussels says it is “deeply concerne…",
+          "author": "Jon Henley in Paris"
         },
         {
           "id": "fbcdc8340da06985",
@@ -435,28 +467,12 @@
           "author": "Lauren Almeida"
         },
         {
-          "id": "27a4d7dc14e6eda0",
-          "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-          "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-          "published": "2026-12-21T06:00:26.000Z",
-          "summary": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russians would bomb the city’s elegant early 2…",
-          "author": "Charlotte Higgins Chief culture writer; photographs by Julia Kochetova"
-        },
-        {
-          "id": "a941ab7bdbacf275",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-          "published": "2026-12-20T15:28:15.000Z",
-          "summary": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Eur…",
-          "author": "Kate Connolly in Berlin and agencies"
-        },
-        {
-          "id": "bea47ba0944d3231",
-          "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
-          "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
-          "published": "2026-12-20T06:00:59.000Z",
-          "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government coul…",
-          "author": "Ashifa Kassam European community affairs correspondent"
+          "id": "d4ebf5ddd2b7be28",
+          "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+          "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+          "published": "2026-12-21T14:31:15.000Z",
+          "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to …",
+          "author": "Emma Graham-Harrison in Jerusalem and Lorenzo Tondo"
         },
         {
           "id": "3723709b0256cf28",
@@ -489,14 +505,6 @@
           "published": "2026-12-20T14:31:02.000Z",
           "summary": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his gover…",
           "author": "Frances Mao and agencies"
-        },
-        {
-          "id": "55970da510807ced",
-          "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
-          "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
-          "published": "2026-12-19T22:46:48.000Z",
-          "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv agai…",
-          "author": "AFP in Tel Aviv"
         }
       ]
     },
@@ -508,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:01.026Z",
+      "fetched": "2026-12-21T15:41:59.055Z",
       "count": 30,
       "items": [
         {
@@ -528,12 +536,12 @@
           "author": "Michael Schwirtz and Adam Goldman"
         },
         {
-          "id": "6978fde5de5130ea",
-          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
-          "published": "2026-12-21T08:45:38.000Z",
-          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
-          "author": "Jeanna Smialek"
+          "id": "aa5deefe41e3214d",
+          "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+          "published": "2026-12-21T13:33:52.000Z",
+          "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
+          "author": "Aaron Boxerman"
         },
         {
           "id": "8ca083b008d23449",
@@ -552,12 +560,20 @@
           "author": "Yeganeh Torbati"
         },
         {
-          "id": "50fa3b92343b39ce",
-          "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-          "published": "2026-12-21T10:52:00.000Z",
-          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
-          "author": "Megan Specia"
+          "id": "9b9d7c825677ea83",
+          "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+          "published": "2026-12-21T14:52:19.000Z",
+          "summary": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
+          "author": "Michael D. Shear"
+        },
+        {
+          "id": "6978fde5de5130ea",
+          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+          "published": "2026-12-21T08:45:38.000Z",
+          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+          "author": "Jeanna Smialek"
         },
         {
           "id": "6780814aab58b7b7",
@@ -574,6 +590,14 @@
           "published": "2026-12-21T10:14:39.000Z",
           "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
           "author": "Andrew E. Kramer"
+        },
+        {
+          "id": "50fa3b92343b39ce",
+          "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+          "published": "2026-12-21T10:52:00.000Z",
+          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
+          "author": "Megan Specia"
         },
         {
           "id": "8ad052dd77504dc6",
@@ -608,22 +632,6 @@
           "author": "John Eligon"
         },
         {
-          "id": "cfc40a9016624bcb",
-          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-          "published": "2026-12-20T08:53:31.000Z",
-          "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "0849bd3541d579f6",
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-          "published": "2026-12-19T20:04:12.000Z",
-          "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-          "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous"
-        },
-        {
           "id": "ad4ad981861c22ca",
           "title": "The Irreplaceable Eyewitness",
           "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
@@ -643,7 +651,7 @@
           "id": "c60ac3553e6f83cd",
           "title": "What If Dark Matter Doesn’t Actually Exist?",
           "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-          "published": "2026-12-21T10:00:07.000Z",
+          "published": "2026-12-21T14:24:14.000Z",
           "summary": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
           "author": "Katrina Miller"
         },
@@ -696,12 +704,28 @@
           "author": "Alex Williams"
         },
         {
+          "id": "cfc40a9016624bcb",
+          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+          "published": "2026-12-20T08:53:31.000Z",
+          "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+          "author": "Aaron Boxerman"
+        },
+        {
           "id": "21e36ddf71185609",
           "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
           "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
           "published": "2026-12-19T18:17:53.000Z",
           "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
           "author": "Andrew Higgins"
+        },
+        {
+          "id": "0849bd3541d579f6",
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "published": "2026-12-19T20:04:12.000Z",
+          "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+          "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous"
         },
         {
           "id": "5a2056b442fadabf",
@@ -734,22 +758,6 @@
           "published": "2026-12-19T19:21:34.000Z",
           "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
           "author": "Mark Landler"
-        },
-        {
-          "id": "6b4fcc360fc3e1f6",
-          "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
-          "published": "2026-12-21T10:02:34.000Z",
-          "summary": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.",
-          "author": "Zane Irwin and Sarah Lyall"
-        },
-        {
-          "id": "678218a7a3efb071",
-          "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-          "published": "2026-12-19T16:53:49.000Z",
-          "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.",
-          "author": "Francesca Regalado"
         }
       ]
     },
@@ -761,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:01.441Z",
+      "fetched": "2026-12-21T15:41:59.369Z",
       "count": 30,
       "items": [
         {
@@ -771,6 +779,14 @@
           "published": "2026-12-21T00:00:00.000Z",
           "summary": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
           "author": "Kwang-Soo Kim"
+        },
+        {
+          "id": "2db0fa0e5e38f4a9",
+          "title": "US NSF pushes for fast-track PhDs for science students",
+          "url": "https://www.nature.com/articles/d41586-026-04133-5",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
+          "author": "Kaia Glickman"
         },
         {
           "id": "28c5611bf42af5f2",
@@ -787,6 +803,14 @@
           "published": "2026-12-21T00:00:00.000Z",
           "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
           "author": "Henry Farrell"
+        },
+        {
+          "id": "084b639a7287abff",
+          "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
+          "url": "https://www.nature.com/articles/d41586-026-04135-3",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04135-3 Those who participate in trials of cell and gene therapies — especially children — need better protection.",
+          "author": "Jiayou Shi"
         },
         {
           "id": "0996ee094716657a",
@@ -987,22 +1011,6 @@
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/s41586-026-11536-x Descriptor-guided coordination engineering for perovskite–CIGS tandems",
           "author": "Zhongyang Zhang"
-        },
-        {
-          "id": "6e927fdfabf534b4",
-          "title": "AI flags hundreds of papers with data seemingly created by random number generators",
-          "url": "https://www.nature.com/articles/d41586-026-04116-6",
-          "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale literature searches powered by artificial intelligence have raised concerns about both the integrity of research and the methods used to audit studies.",
-          "author": "Miryam Naddaf"
-        },
-        {
-          "id": "d8866866f03acd5a",
-          "title": "Light from a lonely planet hints at a trio of exomoons",
-          "url": "https://www.nature.com/articles/d41586-026-04075-y",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-y Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
-          "author": ""
         }
       ]
     },
@@ -1014,9 +1022,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:02.195Z",
+      "fetched": "2026-12-21T15:41:59.907Z",
       "count": 15,
       "items": [
+        {
+          "id": "e2e3cb2b90251d98",
+          "title": "Philanthropist Jennifer Gross gives £2m to support sustainability mission at Cambridge’s Whittle Laboratory",
+          "url": "https://www.cam.ac.uk/news/philanthropist-jennifer-gross-gives-ps2m-to-support-sustainability-mission-at-cambridges-whittle",
+          "published": "2026-12-21T12:51:48.000Z",
+          "summary": "The gift, from the William, Jeff and Jennifer Gross Family Foundation, comes just days after Jennifer Gross signed The Harmony Covenant in the presence of HM King Charles at Windsor Castle, a pledge by philanthropists to put their capital behind economic prosperity, societal well…",
+          "author": "Anonymous"
+        },
         {
           "id": "a52fca76c37e660d",
           "title": "Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds",
@@ -1114,14 +1130,6 @@
           "author": "Sarah Collins"
         },
         {
-          "id": "e8771716c2319636",
-          "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
-          "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
-          "published": "2026-12-04T10:00:00.000Z",
-          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost 9 in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early det…",
-          "author": "Craig Brierley"
-        },
-        {
           "id": "5e63b9dd479eab89",
           "title": "AI points researchers to novel coronaviruses in museum’s frozen bats",
           "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
@@ -1130,12 +1138,12 @@
           "author": "Jacqueline Garget"
         },
         {
-          "id": "52ed97548bcadda8",
-          "title": "AI could widen gender gap in finance unless bosses act, report warns",
-          "url": "https://www.cam.ac.uk/research/news/ai-could-widen-gender-gap-in-finance-unless-bosses-act-report-warns",
-          "published": "2026-12-03T10:48:09.000Z",
-          "summary": "The refreshed Women in Finance Charter Blueprint, developed by researchers at Cambridge Judge Business School with Bain & Company and Nationwide, and supported by HM Treasury, says decisions on how AI is deployed should be non-delegable CEO decisions to ensure women are present i…",
-          "author": "Sarah Collins"
+          "id": "e8771716c2319636",
+          "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
+          "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+          "published": "2026-12-04T10:00:00.000Z",
+          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost 9 in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early det…",
+          "author": "Craig Brierley"
         }
       ]
     },
@@ -1147,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:09.111Z",
+      "fetched": "2026-12-21T15:42:06.354Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:10.188Z",
+      "fetched": "2026-12-21T15:42:07.514Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:10.670Z",
+      "fetched": "2026-12-21T15:42:08.069Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:13.210Z",
+      "fetched": "2026-12-21T15:42:11.352Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T12:48:13.564Z",
+      "fetched": "2026-12-21T15:42:11.651Z",
       "count": 10,
       "items": [
         {
