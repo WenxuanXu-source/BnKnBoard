@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T21:39:57.853Z",
+  "generated": "2026-12-21T01:02:28.997Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:46.840Z",
+      "fetched": "2026-12-21T01:02:17.207Z",
       "count": 22,
       "items": [
         {
@@ -25,7 +25,7 @@
           "id": "56e82cfd7951999b",
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T15:50:30.000Z",
+          "published": "2026-12-20T22:19:15.000Z",
           "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "author": ""
         },
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:47.215Z",
+      "fetched": "2026-12-21T01:02:17.558Z",
       "count": 30,
       "items": [
         {
@@ -243,6 +243,14 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
+          "id": "bdb8fc3853436585",
+          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+          "published": "2026-12-20T23:07:02.000Z",
+          "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an …",
+          "author": "Robert Mackey"
+        },
+        {
           "id": "41e8d17bf5400958",
           "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
@@ -275,12 +283,12 @@
           "author": "Tiago Rogero South America correspondent"
         },
         {
-          "id": "44121b5aa4b92c02",
-          "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-          "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-          "published": "2026-12-18T20:48:02.000Z",
-          "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday …",
-          "author": "Adrian Horton"
+          "id": "8790e5e1ef03d6ae",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published": "2026-12-21T00:19:42.000Z",
+          "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a …",
+          "author": "Reuters"
         },
         {
           "id": "310cbeae85b1befc",
@@ -315,20 +323,20 @@
           "author": "Matt Andrews for MetDesk"
         },
         {
-          "id": "2f91465ed727dce0",
-          "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-          "published": "2026-12-18T11:00:06.000Z",
-          "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 …",
-          "author": "Michelle R Smith"
-        },
-        {
           "id": "9d23b9c508488212",
           "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
           "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-          "published": "2026-12-20T19:53:55.000Z",
+          "published": "2026-12-21T00:09:06.000Z",
           "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issue…",
           "author": "Australian Associated Press"
+        },
+        {
+          "id": "b8f6048e606b2fc3",
+          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+          "published": "2026-12-20T23:32:03.000Z",
+          "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast Thousands of protesters have gathered outside Victoria’s parliament on the first sitting day of …",
+          "author": "Benita Kolovos and AAP"
         },
         {
           "id": "838805d12c2bf1e4",
@@ -353,14 +361,6 @@
           "published": "2026-12-20T14:00:09.000Z",
           "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email, free app or daily news podcast Betty Zhang began working in a university neuroscience lab at the age of 15, an…",
           "author": "Krishani Dhanji"
-        },
-        {
-          "id": "16469a492481606c",
-          "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-          "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-          "published": "2026-12-20T03:19:54.000Z",
-          "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email, free app or daily news podcast Some Qantas flights over the Christmas break are being cancelled due to a long-r…",
-          "author": "Australian Associated Press"
         },
         {
           "id": "a941ab7bdbacf275",
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:47.598Z",
+      "fetched": "2026-12-21T01:02:17.949Z",
       "count": 30,
       "items": [
         {
@@ -483,7 +483,7 @@
           "id": "d26c4bc17b74554e",
           "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-          "published": "2026-12-20T16:34:34.000Z",
+          "published": "2026-12-20T16:34:35.000Z",
           "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
           "author": "Aaron Boxerman and Heedo Abu Laban"
         },
@@ -558,6 +558,14 @@
           "published": "2026-12-18T16:34:17.000Z",
           "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
           "author": "Michael D. Shear"
+        },
+        {
+          "id": "e372633b5b233689",
+          "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+          "published": "2026-12-20T23:39:24.000Z",
+          "summary": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
+          "author": "Ephrat Livni"
         },
         {
           "id": "37329a038b8097c3",
@@ -686,14 +694,6 @@
           "published": "2026-12-18T15:35:06.000Z",
           "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
-        },
-        {
-          "id": "d276e40e2817eb1f",
-          "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-          "published": "2026-12-18T22:19:43.000Z",
-          "summary": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
-          "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         }
       ]
     },
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:47.950Z",
+      "fetched": "2026-12-21T01:02:18.254Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:48.638Z",
+      "fetched": "2026-12-21T01:02:18.651Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:52.845Z",
+      "fetched": "2026-12-21T01:02:23.705Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:53.898Z",
+      "fetched": "2026-12-21T01:02:24.736Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:54.286Z",
+      "fetched": "2026-12-21T01:02:25.117Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:57.251Z",
+      "fetched": "2026-12-21T01:02:28.439Z",
       "count": 10,
       "items": [
         {
@@ -1391,13 +1391,13 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-20T21:39:57.603Z",
+      "fetched": "2026-12-21T01:02:28.747Z",
       "count": 10,
       "items": [
         {
-          "id": "bac3f27273055c26",
+          "id": "66160800b0058e56",
           "title": "College Sports Overhaul Passes Congress, Ushering in New Era",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-college-sports-overhaul",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul",
           "published": "2026-12-20T17:23:00.000Z",
           "summary": "Byline(s) Katherine Knott College Sports Overhaul Passes Congress, Ushering in New Era Katherine Knott Sun, 12/20/2026 - 12:23 PM",
           "author": "Katherine Knott"
