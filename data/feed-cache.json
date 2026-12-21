@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T03:48:36.886Z",
+  "generated": "2026-12-21T07:06:26.808Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:25.320Z",
+      "fetched": "2026-12-21T07:06:13.808Z",
       "count": 22,
       "items": [
         {
           "id": "56e82cfd7951999b",
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T22:19:15.000Z",
+          "published": "2026-12-21T06:32:34.000Z",
           "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "author": ""
         },
@@ -55,10 +55,10 @@
         },
         {
           "id": "0d04bcaeaf53e54c",
-          "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
           "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T03:07:43.000Z",
-          "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+          "published": "2026-12-21T04:56:57.000Z",
+          "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
           "author": ""
         },
         {
@@ -110,6 +110,14 @@
           "author": ""
         },
         {
+          "id": "eed27ce492e35592",
+          "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+          "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T06:24:40.000Z",
+          "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+          "author": ""
+        },
+        {
           "id": "2d4160ee5ec5bac5",
           "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
           "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
@@ -139,14 +147,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-17T07:52:54.000Z",
           "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-          "author": ""
-        },
-        {
-          "id": "103345c80e8a4fec",
-          "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18T14:21:37.000Z",
-          "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
           "author": ""
         },
         {
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:25.603Z",
+      "fetched": "2026-12-21T07:06:14.168Z",
       "count": 30,
       "items": [
         {
@@ -243,6 +243,14 @@
           "author": "Patrick Wintour Diplomatic editor"
         },
         {
+          "id": "1cdb2331d281e093",
+          "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+          "published": "2026-12-21T04:51:16.000Z",
+          "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered…",
+          "author": "Associated Press"
+        },
+        {
           "id": "bdb8fc3853436585",
           "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
@@ -275,12 +283,12 @@
           "author": "Tiago Rogero in Rio de Janeiro"
         },
         {
-          "id": "0b331cbd9d9932cf",
-          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "published": "2026-12-19T06:49:56.000Z",
-          "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly und…",
-          "author": "Tiago Rogero South America correspondent"
+          "id": "9d243df076d9330f",
+          "title": "China confirms first Mers virus cases since 2015, including one death",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+          "published": "2026-12-21T05:58:56.000Z",
+          "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in U…",
+          "author": "Agence France-Presse"
         },
         {
           "id": "8790e5e1ef03d6ae",
@@ -315,12 +323,36 @@
           "author": "Michelle R Smith"
         },
         {
-          "id": "f5c77444862d53f6",
-          "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-          "published": "2026-12-18T11:17:06.000Z",
-          "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The Na…",
-          "author": "Matt Andrews for MetDesk"
+          "id": "9d23b9c508488212",
+          "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+          "published": "2026-12-21T06:12:59.000Z",
+          "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast A third major heatwave of the summer has created catastrophic bushfire conditions in parts of the count…",
+          "author": "Graham Readfearn and Australian Associated Press"
+        },
+        {
+          "id": "eae7a3dbbb934b6a",
+          "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+          "published": "2026-12-21T06:02:24.000Z",
+          "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email, free app or daily news podcast Should Australia crack down on so-called “headphone dodgers”? We asked, and readers answer…",
+          "author": "Nick Visser"
+        },
+        {
+          "id": "4b2ddd264f6d2857",
+          "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+          "published": "2026-12-21T05:45:55.000Z",
+          "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email, free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wa…",
+          "author": "Luca Ittimani and Stephanie Convery"
+        },
+        {
+          "id": "b8f6048e606b2fc3",
+          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+          "published": "2026-12-21T04:07:50.000Z",
+          "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp su…",
+          "author": "Cait Kelly and Benita Kolovos"
         },
         {
           "id": "52db2a7a51535124",
@@ -331,36 +363,12 @@
           "author": "Australian Associated Press"
         },
         {
-          "id": "b8f6048e606b2fc3",
-          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-          "published": "2026-12-21T01:18:53.000Z",
-          "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, t…",
-          "author": "Cait Kelly and Benita Kolovos"
-        },
-        {
-          "id": "9d23b9c508488212",
-          "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-          "published": "2026-12-21T00:09:06.000Z",
-          "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issue…",
-          "author": "Graham Readfearn and Australian Associated Press"
-        },
-        {
-          "id": "5111437f490c2125",
-          "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-          "published": "2026-12-20T23:31:20.000Z",
-          "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email, free app or daily news podcast More than 12 years after three-year-old Willi…",
-          "author": "Kat Wong"
-        },
-        {
-          "id": "838805d12c2bf1e4",
-          "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-          "published": "2026-12-20T19:07:28.000Z",
-          "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks cont…",
-          "author": "Kat Wong and Josh Taylor"
+          "id": "27a4d7dc14e6eda0",
+          "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+          "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+          "published": "2026-12-21T06:00:26.000Z",
+          "summary": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russians would bomb the city’s elegant early 2…",
+          "author": "Charlotte Higgins Chief culture writer; photographs by Julia Kochetova"
         },
         {
           "id": "a941ab7bdbacf275",
@@ -393,14 +401,6 @@
           "published": "2026-12-19T18:33:48.000Z",
           "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three othe…",
           "author": "AP in Kyiv"
-        },
-        {
-          "id": "1ccfbf2ed340bcae",
-          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-          "published": "2026-12-19T15:44:06.000Z",
-          "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role…",
-          "author": "Donna Ferguson"
         },
         {
           "id": "279cfa7ef0d0a8d1",
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:26.052Z",
+      "fetched": "2026-12-21T07:06:14.527Z",
       "count": 30,
       "items": [
         {
@@ -560,6 +560,30 @@
           "author": "Michael D. Shear"
         },
         {
+          "id": "c3a5f0014cd02403",
+          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+          "published": "2026-12-21T05:01:15.000Z",
+          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+          "author": "Jeanna Smialek"
+        },
+        {
+          "id": "50fa3b92343b39ce",
+          "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+          "published": "2026-12-21T05:01:09.000Z",
+          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But the British authorities say drug-facilitated sexual offending is more widespread than previously thought.",
+          "author": "Megan Specia"
+        },
+        {
+          "id": "8ca083b008d23449",
+          "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+          "published": "2026-12-21T05:01:06.000Z",
+          "summary": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
+          "author": "Zane Irwin"
+        },
+        {
           "id": "e372633b5b233689",
           "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
@@ -571,7 +595,7 @@
           "id": "37329a038b8097c3",
           "title": "A Deadly Virus Nears a Megacity",
           "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-          "published": "2026-12-20T20:22:25.000Z",
+          "published": "2026-12-21T06:39:23.000Z",
           "summary": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
           "author": ""
         },
@@ -670,30 +694,6 @@
           "published": "2026-12-18T10:27:39.000Z",
           "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
           "author": "Christina Goldbaum"
-        },
-        {
-          "id": "36ceffb064f7a187",
-          "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
-          "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-          "published": "2026-12-19T14:20:43.000Z",
-          "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
-          "author": "Christina Goldbaum, Leila Medina, Rebecca Suner and Joey Sendaydiego"
-        },
-        {
-          "id": "af3ad2bcbd071620",
-          "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
-          "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-          "published": "2026-12-19T03:25:47.000Z",
-          "summary": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
-          "author": "Emma Bubola, Muriel Alarcón and Cristóbal Olivares"
-        },
-        {
-          "id": "96aa7f8dbe976874",
-          "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-          "published": "2026-12-18T15:35:07.000Z",
-          "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
-          "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         }
       ]
     },
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:26.332Z",
+      "fetched": "2026-12-21T07:06:14.894Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:27.010Z",
+      "fetched": "2026-12-21T07:06:15.296Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:32.042Z",
+      "fetched": "2026-12-21T07:06:21.886Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:32.887Z",
+      "fetched": "2026-12-21T07:06:22.845Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:33.243Z",
+      "fetched": "2026-12-21T07:06:23.232Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:36.351Z",
+      "fetched": "2026-12-21T07:06:26.225Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T03:48:36.637Z",
+      "fetched": "2026-12-21T07:06:26.559Z",
       "count": 10,
       "items": [
         {
