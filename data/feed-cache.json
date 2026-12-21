@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T09:50:44.487Z",
+  "generated": "2026-12-21T12:48:13.813Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:33.666Z",
-      "count": 25,
+      "fetched": "2026-12-21T12:48:00.279Z",
+      "count": 29,
       "items": [
+        {
+          "id": "a80de896faef621e",
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T12:40:14.000Z",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "author": ""
+        },
         {
           "id": "62a1d600446a6ed5",
           "title": "Four Seasons singer Frankie Valli dies aged 92",
@@ -25,13 +33,13 @@
           "id": "96766181ac1751a0",
           "title": "European investigators to help Serbia establish cause of deadly explosion",
           "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T05:14:59.000Z",
+          "published": "2026-12-21T12:27:07.000Z",
           "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
           "author": ""
         },
         {
           "id": "56e82cfd7951999b",
-          "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T09:41:29.000Z",
           "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
@@ -47,14 +55,30 @@
         },
         {
           "id": "8090638f7ae6d1a9",
-          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "title": "Many at Stanford want to know why a student charged with rape returned to class",
           "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T02:48:47.000Z",
           "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
           "author": ""
         },
         {
-          "id": "df065e52eba415a6",
+          "id": "fd933d9b582eabfa",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T10:22:56.000Z",
+          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "author": ""
+        },
+        {
+          "id": "f5e3f97589ad69e7",
+          "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+          "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T10:43:28.000Z",
+          "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+          "author": ""
+        },
+        {
+          "id": "9e64100a103ae71f",
           "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
           "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T03:20:39.000Z",
@@ -62,18 +86,18 @@
           "author": ""
         },
         {
-          "id": "7392ab0f3ef9b8b7",
-          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T09:28:34.000Z",
-          "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+          "id": "ec4196ba27172fa5",
+          "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T12:15:31.000Z",
+          "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
           "author": ""
         },
         {
           "id": "21cdfd03760a50ad",
           "title": "US braces for storm that could bring Christmas travel disruption",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T02:09:25.000Z",
+          "published": "2026-12-21T12:46:25.000Z",
           "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "author": ""
         },
@@ -91,6 +115,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T05:06:46.000Z",
           "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+          "author": ""
+        },
+        {
+          "id": "707148b60461a0bb",
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T09:28:34.000Z",
+          "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
           "author": ""
         },
         {
@@ -134,6 +166,14 @@
           "author": ""
         },
         {
+          "id": "f8ff7e0a23d5a91c",
+          "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+          "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T12:31:25.000Z",
+          "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+          "author": ""
+        },
+        {
           "id": "eed27ce492e35592",
           "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
           "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
@@ -163,14 +203,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19T00:16:22.000Z",
           "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-          "author": ""
-        },
-        {
-          "id": "6f10c97c3fca2a3c",
-          "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17T07:52:54.000Z",
-          "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
           "author": ""
         },
         {
@@ -223,15 +255,23 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:33.952Z",
+      "fetched": "2026-12-21T12:48:00.633Z",
       "count": 30,
       "items": [
         {
+          "id": "11034cdd7b9734d2",
+          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+          "published": "2026-12-21T11:31:55.000Z",
+          "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian cultur…",
+          "author": "Associated Press in Cairo"
+        },
+        {
           "id": "b3bbef48e4582808",
-          "title": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+          "title": "Storm Diane batters Spain with 20-metre waves",
           "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
           "published": "2026-12-21T09:28:17.000Z",
-          "summary": "Dar es Salaam suffers a deluge and Galicia sees 100mph winds. Plus, temperatures due to plunge in the western United States Much of the western coastline of Spain and Portugal has been in a red warning over the weekend, as the passing of Storm Diane brought strong winds and high …",
+          "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high …",
           "author": "Megan Davies for MetDesk"
         },
         {
@@ -259,12 +299,12 @@
           "author": "Reuters"
         },
         {
-          "id": "5215486aa913d7e8",
-          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-          "published": "2026-12-17T09:45:09.000Z",
-          "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-g…",
-          "author": "Samuel Okiror in Kampala"
+          "id": "1a51297f471d4c1e",
+          "title": "Escalating US threats against Cuba raise fears of surprise attack",
+          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+          "published": "2026-12-21T10:00:31.000Z",
+          "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday …",
+          "author": "Andrew Roth in Washington"
         },
         {
           "id": "1cdb2331d281e093",
@@ -297,14 +337,6 @@
           "published": "2026-12-19T18:33:08.000Z",
           "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president…",
           "author": "Associated Press in Quito"
-        },
-        {
-          "id": "a1c47ceb4d6ed69a",
-          "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-          "published": "2026-12-19T11:00:36.000Z",
-          "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous …",
-          "author": "Tiago Rogero in Rio de Janeiro"
         },
         {
           "id": "9d243df076d9330f",
@@ -387,6 +419,14 @@
           "author": "Cait Kelly and Benita Kolovos"
         },
         {
+          "id": "fbcdc8340da06985",
+          "title": "Sicily approves €500-a-month grants for young people who stay on the island",
+          "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+          "published": "2026-12-21T10:39:38.000Z",
+          "summary": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic d…",
+          "author": "Lorenzo Tondo in Palermo"
+        },
+        {
           "id": "94587281e5d89a3e",
           "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
           "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
@@ -419,12 +459,12 @@
           "author": "Ashifa Kassam European community affairs correspondent"
         },
         {
-          "id": "9e5d392ee53aed30",
-          "title": "Police and courts crack down on France’s pre-Christmas protests",
-          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-          "published": "2026-12-19T19:19:10.000Z",
-          "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a cr…",
-          "author": "AFP in Paris"
+          "id": "3723709b0256cf28",
+          "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+          "published": "2026-12-21T10:34:37.000Z",
+          "summary": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the Briti…",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "279cfa7ef0d0a8d1",
@@ -457,14 +497,6 @@
           "published": "2026-12-19T22:46:48.000Z",
           "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv agai…",
           "author": "AFP in Tel Aviv"
-        },
-        {
-          "id": "8e3429be2992a690",
-          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-          "published": "2026-12-19T15:55:16.000Z",
-          "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Frid…",
-          "author": "Reuters"
         }
       ]
     },
@@ -476,9 +508,33 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:34.335Z",
+      "fetched": "2026-12-21T12:48:01.026Z",
       "count": 30,
       "items": [
+        {
+          "id": "f8d3dcff359f2f95",
+          "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+          "published": "2026-12-21T10:10:48.000Z",
+          "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+          "author": "Yeganeh Torbati"
+        },
+        {
+          "id": "e73485a7fd93225f",
+          "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+          "published": "2026-12-21T10:01:18.000Z",
+          "summary": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+          "author": "Michael Schwirtz and Adam Goldman"
+        },
+        {
+          "id": "6978fde5de5130ea",
+          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+          "published": "2026-12-21T08:45:38.000Z",
+          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+          "author": "Jeanna Smialek"
+        },
         {
           "id": "8ca083b008d23449",
           "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
@@ -488,19 +544,19 @@
           "author": "Zane Irwin"
         },
         {
-          "id": "c3a5f0014cd02403",
-          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-          "published": "2026-12-21T08:45:38.000Z",
-          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
-          "author": "Jeanna Smialek"
+          "id": "f1efb68882fc2f25",
+          "title": "What We Know About Iran’s Military Budget",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+          "published": "2026-12-21T10:11:10.000Z",
+          "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+          "author": "Yeganeh Torbati"
         },
         {
           "id": "50fa3b92343b39ce",
           "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
           "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-          "published": "2026-12-21T05:01:09.000Z",
-          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But the British authorities say drug-facilitated sexual offending is more widespread than previously thought.",
+          "published": "2026-12-21T10:52:00.000Z",
+          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
           "author": "Megan Specia"
         },
         {
@@ -513,9 +569,9 @@
         },
         {
           "id": "132ee63ec1e46428",
-          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
           "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-          "published": "2026-12-21T02:50:08.000Z",
+          "published": "2026-12-21T10:14:39.000Z",
           "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
           "author": "Andrew E. Kramer"
         },
@@ -568,20 +624,36 @@
           "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous"
         },
         {
-          "id": "21e36ddf71185609",
-          "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-          "published": "2026-12-19T18:17:53.000Z",
-          "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-          "author": "Andrew Higgins"
+          "id": "ad4ad981861c22ca",
+          "title": "The Irreplaceable Eyewitness",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
+          "published": "2026-12-21T10:03:09.000Z",
+          "summary": "As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.",
+          "author": "Joseph Kahn"
         },
         {
-          "id": "01e003fb15f680fa",
-          "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-          "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-          "published": "2026-12-19T15:37:06.000Z",
-          "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
-          "author": "Pragati K.B. and Anindito Mukherjee"
+          "id": "7e4d19141718c3f6",
+          "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+          "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
+          "published": "2026-12-21T10:00:21.000Z",
+          "summary": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
+          "author": "Kenneth Chang, Katrina Miller and K. R. Callaway"
+        },
+        {
+          "id": "c60ac3553e6f83cd",
+          "title": "What If Dark Matter Doesn’t Actually Exist?",
+          "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+          "published": "2026-12-21T10:00:07.000Z",
+          "summary": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
+          "author": "Katrina Miller"
+        },
+        {
+          "id": "a2682200d37d1434",
+          "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+          "published": "2026-12-21T09:46:24.000Z",
+          "summary": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
+          "author": "Tiffany May"
         },
         {
           "id": "e372633b5b233689",
@@ -624,6 +696,14 @@
           "author": "Alex Williams"
         },
         {
+          "id": "21e36ddf71185609",
+          "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+          "published": "2026-12-19T18:17:53.000Z",
+          "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+          "author": "Andrew Higgins"
+        },
+        {
           "id": "5a2056b442fadabf",
           "title": "Short Story",
           "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
@@ -640,6 +720,14 @@
           "author": "Shawna Richer"
         },
         {
+          "id": "01e003fb15f680fa",
+          "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+          "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+          "published": "2026-12-19T15:37:06.000Z",
+          "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+          "author": "Pragati K.B. and Anindito Mukherjee"
+        },
+        {
           "id": "6889f6850840a198",
           "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
           "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
@@ -651,7 +739,7 @@
           "id": "6b4fcc360fc3e1f6",
           "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
-          "published": "2026-12-20T17:24:19.000Z",
+          "published": "2026-12-21T10:02:34.000Z",
           "summary": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.",
           "author": "Zane Irwin and Sarah Lyall"
         },
@@ -662,62 +750,6 @@
           "published": "2026-12-19T16:53:49.000Z",
           "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.",
           "author": "Francesca Regalado"
-        },
-        {
-          "id": "48e9e9dff7c77420",
-          "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
-          "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
-          "published": "2026-12-18T19:21:27.000Z",
-          "summary": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
-          "author": "Paulina Villegas"
-        },
-        {
-          "id": "e848524d430ee341",
-          "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-          "published": "2026-12-18T18:49:15.000Z",
-          "summary": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
-          "author": "Christopher F. Schuetze"
-        },
-        {
-          "id": "1a52fa9c994fbd36",
-          "title": "2026 in Pictures",
-          "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-          "published": "2026-12-19T01:51:33.000Z",
-          "summary": "New York Times photographers showcase some of their most powerful images of 2026.",
-          "author": "David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters"
-        },
-        {
-          "id": "c1a2389cbceb66cc",
-          "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
-          "published": "2026-12-18T16:21:49.000Z",
-          "summary": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
-          "author": "Mark Landler"
-        },
-        {
-          "id": "505ea8f096ebf43e",
-          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-          "published": "2026-12-18T16:34:17.000Z",
-          "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "b13220dac94458d8",
-          "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
-          "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
-          "published": "2026-12-18T10:27:39.000Z",
-          "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
-          "author": "Christina Goldbaum"
-        },
-        {
-          "id": "36ceffb064f7a187",
-          "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
-          "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
-          "published": "2026-12-19T14:20:43.000Z",
-          "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
-          "author": "Christina Goldbaum, Leila Medina, Rebecca Suner and Joey Sendaydiego"
         }
       ]
     },
@@ -729,9 +761,33 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:34.617Z",
+      "fetched": "2026-12-21T12:48:01.441Z",
       "count": 30,
       "items": [
+        {
+          "id": "6e0524e04c37196f",
+          "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+          "url": "https://www.nature.com/articles/s41586-026-11555-8",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+          "author": "Kwang-Soo Kim"
+        },
+        {
+          "id": "28c5611bf42af5f2",
+          "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+          "url": "https://www.nature.com/articles/s41586-026-11551-y",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents",
+          "author": "Dyke Ferber"
+        },
+        {
+          "id": "342305ac704d87a1",
+          "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
+          "url": "https://www.nature.com/articles/d41586-026-04045-4",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
+          "author": "Henry Farrell"
+        },
         {
           "id": "0996ee094716657a",
           "title": "100 Years of Attenborough: a festive song by Nature",
@@ -777,7 +833,7 @@
           "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
           "url": "https://www.nature.com/articles/d41586-026-04162-0",
           "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
+          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating whether they migrated from Africa.",
           "author": "Mohammed El-Said"
         },
         {
@@ -937,7 +993,7 @@
           "title": "AI flags hundreds of papers with data seemingly created by random number generators",
           "url": "https://www.nature.com/articles/d41586-026-04116-6",
           "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered literature searches have raised concerns about both the integrity of research and the methods used to audit studies.",
+          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale literature searches powered by artificial intelligence have raised concerns about both the integrity of research and the methods used to audit studies.",
           "author": "Miryam Naddaf"
         },
         {
@@ -946,30 +1002,6 @@
           "url": "https://www.nature.com/articles/d41586-026-04075-y",
           "published": "2026-12-16T00:00:00.000Z",
           "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-y Young, star-forming regions might be a good place to detect elusive extrasolar satellites.",
-          "author": ""
-        },
-        {
-          "id": "581b6ca14c79acc1",
-          "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3",
-          "url": "https://www.nature.com/articles/s41586-026-11526-z",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-z Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3",
-          "author": "Avi Shragai"
-        },
-        {
-          "id": "bca3e124d7623cf5",
-          "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
-          "url": "https://www.nature.com/articles/d41586-026-04137-1",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 The region depends heavily on NASA to fly astronauts to space — now it has decided to end its reliance on partners.",
-          "author": "Elizabeth Gibney"
-        },
-        {
-          "id": "62a7ffc6a1072ce5",
-          "title": "Tyres on the road going round and round darken distant ice and snow",
-          "url": "https://www.nature.com/articles/d41586-026-04076-x",
-          "published": "2026-12-16T00:00:00.000Z",
-          "summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-x Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.",
           "author": ""
         }
       ]
@@ -982,9 +1014,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:35.071Z",
+      "fetched": "2026-12-21T12:48:02.195Z",
       "count": 15,
       "items": [
+        {
+          "id": "a52fca76c37e660d",
+          "title": "Brain adapts to robotic ‘Third Thumb’ almost instantly, study finds",
+          "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+          "published": "2026-12-21T10:00:00.000Z",
+          "summary": "Researchers at the University of Cambridge had more than 100 participants wear a 3D-printed robotic thumb, and found the brain could quickly interpret touch signals coming through it – even though the robotic thumb contains no touch sensors and participants were all beginners at …",
+          "author": "Sarah Collins"
+        },
         {
           "id": "346a6038dae28f02",
           "title": "Evidence stacks up: researchers detail some of the universe’s first stars",
@@ -1074,14 +1114,6 @@
           "author": "Sarah Collins"
         },
         {
-          "id": "5e63b9dd479eab89",
-          "title": "AI points researchers to novel coronaviruses in museum’s frozen bats",
-          "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
-          "published": "2026-12-04T10:00:18.000Z",
-          "summary": "In a study led by the University of Cambridge, 16 coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three seque…",
-          "author": "Jacqueline Garget"
-        },
-        {
           "id": "e8771716c2319636",
           "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
           "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
@@ -1090,20 +1122,20 @@
           "author": "Craig Brierley"
         },
         {
+          "id": "5e63b9dd479eab89",
+          "title": "AI points researchers to novel coronaviruses in museum’s frozen bats",
+          "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
+          "published": "2026-12-04T10:00:18.000Z",
+          "summary": "In a study led by the University of Cambridge, 16 coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three seque…",
+          "author": "Jacqueline Garget"
+        },
+        {
           "id": "52ed97548bcadda8",
           "title": "AI could widen gender gap in finance unless bosses act, report warns",
           "url": "https://www.cam.ac.uk/research/news/ai-could-widen-gender-gap-in-finance-unless-bosses-act-report-warns",
           "published": "2026-12-03T10:48:09.000Z",
           "summary": "The refreshed Women in Finance Charter Blueprint, developed by researchers at Cambridge Judge Business School with Bain & Company and Nationwide, and supported by HM Treasury, says decisions on how AI is deployed should be non-delegable CEO decisions to ensure women are present i…",
           "author": "Sarah Collins"
-        },
-        {
-          "id": "b00e29396a359e44",
-          "title": "Force AI firms to reveal training data, creative industries tell UK government – report",
-          "url": "https://www.cam.ac.uk/research/news/force-ai-firms-to-reveal-training-data-creative-industries-tell-uk-government-report",
-          "published": "2026-12-03T08:30:30.000Z",
-          "summary": "Writers, artists and performers in the UK still have little or no idea how their work is being used to train generative AI, with the vast majority yet to grant permission or receive fair – if any – payment, a new Cambridge University report suggests. Professionals from the creati…",
-          "author": "Fred Lewsey"
         }
       ]
     },
@@ -1115,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:39.539Z",
+      "fetched": "2026-12-21T12:48:09.111Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:40.518Z",
+      "fetched": "2026-12-21T12:48:10.188Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:40.869Z",
+      "fetched": "2026-12-21T12:48:10.670Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:43.927Z",
+      "fetched": "2026-12-21T12:48:13.210Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T09:50:44.237Z",
+      "fetched": "2026-12-21T12:48:13.564Z",
       "count": 10,
       "items": [
         {
