@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:38:46.201Z",
+  "generated": "2026-12-21T21:32:32.284Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,39 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:35.018Z",
+      "fetched": "2026-12-21T21:32:21.286Z",
       "count": 30,
       "items": [
+        {
+          "id": "259256c66d574b8f",
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T18:35:49.000Z",
+          "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+          "author": ""
+        },
         {
           "id": "a80de896faef621e",
           "title": "China vows measures against US laws to restrict AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T15:54:41.000Z",
           "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "author": ""
+        },
+        {
+          "id": "ae2b3bc9c0a26054",
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T17:59:27.000Z",
+          "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+          "author": ""
+        },
+        {
+          "id": "31af8437ec8ebe29",
+          "title": "Two polar bears killed in Iceland after rare sighting in country",
+          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T18:58:37.000Z",
+          "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
           "author": ""
         },
         {
@@ -30,22 +54,6 @@
           "author": ""
         },
         {
-          "id": "96766181ac1751a0",
-          "title": "European investigators to help Serbia establish cause of deadly explosion",
-          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T13:08:30.000Z",
-          "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-          "author": ""
-        },
-        {
-          "id": "56e82cfd7951999b",
-          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T09:41:29.000Z",
-          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-          "author": ""
-        },
-        {
           "id": "0682f69230f8e2f8",
           "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
           "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
@@ -54,15 +62,15 @@
           "author": ""
         },
         {
-          "id": "8090638f7ae6d1a9",
-          "title": "Many at Stanford want to know why a student charged with rape returned to class",
-          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T02:48:47.000Z",
-          "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+          "id": "cfd3fe334d7d316a",
+          "title": "Greenland's PM says plan made in case he was seized by US",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T16:47:35.000Z",
+          "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
           "author": ""
         },
         {
-          "id": "fd933d9b582eabfa",
+          "id": "7087b76241164d8c",
           "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T14:53:39.000Z",
@@ -70,11 +78,19 @@
           "author": ""
         },
         {
-          "id": "e476a1f786f0e7fa",
-          "title": "Greenland's PM says plan made in case he was seized by US",
-          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T16:47:35.000Z",
-          "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+          "id": "d51436725c59908e",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T13:08:30.000Z",
+          "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+          "author": ""
+        },
+        {
+          "id": "07cc7394cc137826",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T09:41:29.000Z",
+          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "author": ""
         },
         {
@@ -121,7 +137,7 @@
           "id": "21cdfd03760a50ad",
           "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T17:47:35.000Z",
+          "published": "2026-12-21T19:12:03.000Z",
           "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "author": ""
         },
@@ -236,22 +252,6 @@
           "published": "2026-12-19T00:16:22.000Z",
           "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
           "author": ""
-        },
-        {
-          "id": "9ebf38db64d796df",
-          "title": "We're optimistic about the new Spanish government",
-          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T00:27:51.000Z",
-          "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-          "author": ""
-        },
-        {
-          "id": "d2125471951226bb",
-          "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T00:28:22.000Z",
-          "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:35.451Z",
+      "fetched": "2026-12-21T21:32:21.605Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,14 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "4f074c61e5c2e022",
+          "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+          "published": "2026-12-21T20:43:50.000Z",
+          "summary": "Police allege the boy suffered head injury following incident at Seven Hills home Get our breaking news email, free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were call…",
+          "author": "Guardian staff"
+        },
+        {
           "id": "ed9b8b31070957a5",
           "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
           "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
@@ -417,14 +425,6 @@
           "published": "2026-12-21T06:12:59.000Z",
           "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast A third major heatwave of the summer has created catastrophic bushfire conditions in parts of the count…",
           "author": "Graham Readfearn and Australian Associated Press"
-        },
-        {
-          "id": "eae7a3dbbb934b6a",
-          "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
-          "published": "2026-12-21T06:02:24.000Z",
-          "summary": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email, free app or daily news podcast Should Australia crack down on so-called “headphone dodgers”? We asked, and readers answer…",
-          "author": "Nick Visser"
         },
         {
           "id": "4a0dd9baf5cf50ee",
@@ -468,10 +468,10 @@
         },
         {
           "id": "43a3ee8e703ec131",
-          "title": "Israel increases security minister’s protection after violent rightwing protests",
+          "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
           "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
           "published": "2026-12-21T16:50:44.000Z",
-          "summary": "Yair Golan says ‘elected officials are under attack’ and warns Benjamin Netanyahu is ‘working to undermine’ government Israel has increased protection for the security minister, Yair Golan, after a week of violent rightwing protests and incitement by opposition politicians prompt…",
+          "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politician…",
           "author": "Emma Graham-Harrison in Jerusalem"
         },
         {
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:35.822Z",
+      "fetched": "2026-12-21T21:32:21.948Z",
       "count": 30,
       "items": [
         {
@@ -552,6 +552,14 @@
           "author": "Zane Irwin"
         },
         {
+          "id": "0bc1e137655a6251",
+          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+          "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+          "published": "2026-12-21T20:59:09.000Z",
+          "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+          "author": "Ephrat Livni"
+        },
+        {
           "id": "f1efb68882fc2f25",
           "title": "What We Know About Iran’s Military Budget",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
@@ -563,9 +571,17 @@
           "id": "9b9d7c825677ea83",
           "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
           "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-          "published": "2026-12-21T17:38:13.000Z",
+          "published": "2026-12-21T18:45:22.000Z",
           "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
           "author": "Michael D. Shear"
+        },
+        {
+          "id": "74e4ee1abbd71899",
+          "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+          "published": "2026-12-21T20:26:17.000Z",
+          "summary": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
+          "author": "Aaron Boxerman"
         },
         {
           "id": "6978fde5de5130ea",
@@ -595,7 +611,7 @@
           "id": "50fa3b92343b39ce",
           "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
           "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-          "published": "2026-12-21T10:52:00.000Z",
+          "published": "2026-12-21T21:03:49.000Z",
           "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
           "author": "Megan Specia"
         },
@@ -616,20 +632,12 @@
           "author": "Aaron Boxerman and Heedo Abu Laban"
         },
         {
-          "id": "f74653949c27e9ed",
-          "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
-          "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-          "published": "2026-12-20T14:15:27.000Z",
-          "summary": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
-          "author": "Suhasini Raj and Pranav Baskar"
-        },
-        {
-          "id": "d9f15046a3e4a4c4",
-          "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
-          "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
-          "published": "2026-12-20T05:01:07.000Z",
-          "summary": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
-          "author": "John Eligon"
+          "id": "f9c8c9a748470c84",
+          "title": "America’s New Grip on Cuba",
+          "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+          "published": "2026-12-21T21:01:43.000Z",
+          "summary": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
+          "author": "Jack Nicas"
         },
         {
           "id": "ad4ad981861c22ca",
@@ -659,7 +667,7 @@
           "id": "a2682200d37d1434",
           "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
           "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-          "published": "2026-12-21T09:46:24.000Z",
+          "published": "2026-12-21T09:46:25.000Z",
           "summary": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
           "author": "Tiffany May"
         },
@@ -686,6 +694,22 @@
           "published": "2026-12-20T16:23:07.000Z",
           "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
           "author": "Robert Jimison and Charlie Savage"
+        },
+        {
+          "id": "f74653949c27e9ed",
+          "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+          "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+          "published": "2026-12-20T14:15:27.000Z",
+          "summary": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
+          "author": "Suhasini Raj and Pranav Baskar"
+        },
+        {
+          "id": "d9f15046a3e4a4c4",
+          "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+          "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+          "published": "2026-12-20T05:01:07.000Z",
+          "summary": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
+          "author": "John Eligon"
         },
         {
           "id": "58c3e4b319e815a8",
@@ -734,30 +758,6 @@
           "published": "2026-12-19T11:23:11.000Z",
           "summary": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
           "author": "Melissa Kirsch"
-        },
-        {
-          "id": "acc125882bab43c5",
-          "title": "The Canadian Books We Loved in 2026",
-          "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
-          "published": "2026-12-19T11:00:08.000Z",
-          "summary": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
-          "author": "Shawna Richer"
-        },
-        {
-          "id": "01e003fb15f680fa",
-          "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-          "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-          "published": "2026-12-19T15:37:06.000Z",
-          "summary": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
-          "author": "Pragati K.B. and Anindito Mukherjee"
-        },
-        {
-          "id": "6889f6850840a198",
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "published": "2026-12-19T19:21:34.000Z",
-          "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
-          "author": "Mark Landler"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:36.257Z",
+      "fetched": "2026-12-21T21:32:22.366Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:36.920Z",
+      "fetched": "2026-12-21T21:32:23.061Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:41.258Z",
+      "fetched": "2026-12-21T21:32:27.253Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:42.367Z",
+      "fetched": "2026-12-21T21:32:28.255Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:42.993Z",
+      "fetched": "2026-12-21T21:32:28.690Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:45.593Z",
+      "fetched": "2026-12-21T21:32:31.653Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T18:38:45.950Z",
+      "fetched": "2026-12-21T21:32:32.035Z",
       "count": 10,
       "items": [
         {
