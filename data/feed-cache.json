@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T01:02:28.997Z",
+  "generated": "2026-12-21T03:48:36.886Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,17 +10,9 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:17.207Z",
+      "fetched": "2026-12-21T03:48:25.320Z",
       "count": 22,
       "items": [
-        {
-          "id": "df065e52eba415a6",
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T17:57:08.000Z",
-          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-          "author": ""
-        },
         {
           "id": "56e82cfd7951999b",
           "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -30,67 +22,83 @@
           "author": ""
         },
         {
-          "id": "584e4c7fddfe07c6",
-          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T11:14:22.000Z",
-          "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "id": "df065e52eba415a6",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T03:20:39.000Z",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
           "author": ""
         },
         {
-          "id": "2db12a0c6b699791",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T02:00:53.000Z",
-          "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "id": "8090638f7ae6d1a9",
+          "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T02:48:47.000Z",
+          "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
           "author": ""
         },
         {
-          "id": "48d78ca1f11acc78",
-          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T13:11:23.000Z",
-          "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+          "id": "624384a1f5a34bfa",
+          "title": "US braces for storm that could bring Christmas travel disruption",
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T02:09:25.000Z",
+          "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "author": ""
         },
         {
-          "id": "345baa56a67dcb25",
+          "id": "7392ab0f3ef9b8b7",
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T21:06:14.000Z",
+          "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+          "author": ""
+        },
+        {
+          "id": "0d04bcaeaf53e54c",
+          "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T03:07:43.000Z",
+          "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+          "author": ""
+        },
+        {
+          "id": "01b502b62dd25b06",
+          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+          "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T02:10:32.000Z",
+          "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+          "author": ""
+        },
+        {
+          "id": "412358f526707602",
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T00:12:22.000Z",
+          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "author": ""
+        },
+        {
+          "id": "6f17034030764049",
+          "title": "Storm to cause 'problems with Christmas travel' in the US",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T18:20:30.000Z",
+          "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+          "author": ""
+        },
+        {
+          "id": "5a6045798f1e109f",
+          "title": "'Dunesday' helps smash US box office record with $465m weekend",
+          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T20:05:13.000Z",
+          "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+          "author": ""
+        },
+        {
+          "id": "b7594c6322ab32c8",
           "title": "Jordan executes three men over deadly church shooting",
           "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20T11:32:25.000Z",
           "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-          "author": ""
-        },
-        {
-          "id": "b7dc228f64ed4538",
-          "title": "Iran bans sale of GTA 6 over violence and nudity",
-          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T09:37:08.000Z",
-          "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-          "author": ""
-        },
-        {
-          "id": "223fd7320de24534",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T15:29:13.000Z",
-          "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-          "author": ""
-        },
-        {
-          "id": "2b2d2f49c869d19c",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T05:26:43.000Z",
-          "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-          "author": ""
-        },
-        {
-          "id": "62aaf97b39274c3d",
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T19:12:38.000Z",
-          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
           "author": ""
         },
         {
@@ -99,14 +107,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20T17:12:28.000Z",
           "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-          "author": ""
-        },
-        {
-          "id": "d66be35a196a81d4",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T17:22:40.000Z",
-          "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
           "author": ""
         },
         {
@@ -150,6 +150,22 @@
           "author": ""
         },
         {
+          "id": "9ebf38db64d796df",
+          "title": "We're optimistic about the new Spanish government",
+          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T00:27:51.000Z",
+          "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+          "author": ""
+        },
+        {
+          "id": "d2125471951226bb",
+          "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T00:28:22.000Z",
+          "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+          "author": ""
+        },
+        {
           "id": "ac3158d0e5ea0213",
           "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
           "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
@@ -158,27 +174,11 @@
           "author": ""
         },
         {
-          "id": "ecef8f407ddd2870",
-          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T01:15:27.000Z",
-          "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-          "author": ""
-        },
-        {
           "id": "8469591de9a68bd2",
           "title": "This family share a home with young offenders - and say it's tougher than regular prison",
           "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20T00:49:44.000Z",
           "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-          "author": ""
-        },
-        {
-          "id": "b6839d4e2bfbb3cc",
-          "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T01:58:10.000Z",
-          "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
           "author": ""
         },
         {
@@ -199,7 +199,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:17.558Z",
+      "fetched": "2026-12-21T03:48:25.603Z",
       "count": 30,
       "items": [
         {
@@ -323,20 +323,36 @@
           "author": "Matt Andrews for MetDesk"
         },
         {
-          "id": "9d23b9c508488212",
-          "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-          "published": "2026-12-21T00:09:06.000Z",
-          "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issue…",
+          "id": "52db2a7a51535124",
+          "title": "Mick Gatto charged with fraud and weapons offences",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+          "published": "2026-12-21T02:38:07.000Z",
+          "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email, free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria…",
           "author": "Australian Associated Press"
         },
         {
           "id": "b8f6048e606b2fc3",
           "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
           "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-          "published": "2026-12-20T23:32:03.000Z",
-          "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast Thousands of protesters have gathered outside Victoria’s parliament on the first sitting day of …",
-          "author": "Benita Kolovos and AAP"
+          "published": "2026-12-21T01:18:53.000Z",
+          "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email, free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, t…",
+          "author": "Cait Kelly and Benita Kolovos"
+        },
+        {
+          "id": "9d23b9c508488212",
+          "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+          "published": "2026-12-21T00:09:06.000Z",
+          "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issue…",
+          "author": "Graham Readfearn and Australian Associated Press"
+        },
+        {
+          "id": "5111437f490c2125",
+          "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+          "published": "2026-12-20T23:31:20.000Z",
+          "summary": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email, free app or daily news podcast More than 12 years after three-year-old Willi…",
+          "author": "Kat Wong"
         },
         {
           "id": "838805d12c2bf1e4",
@@ -345,22 +361,6 @@
           "published": "2026-12-20T19:07:28.000Z",
           "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email, free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks cont…",
           "author": "Kat Wong and Josh Taylor"
-        },
-        {
-          "id": "ac6e1a1f65a7aed1",
-          "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-          "published": "2026-12-20T14:00:10.000Z",
-          "summary": "One year ago, the government held an election-winning lead. If votes were cast today, Anthony Albanese would be packing his bags Get our breaking news email, free app or daily news podcast Anthony Albanese and his Labor government end the year bruised and on the nose with voters.…",
-          "author": "Josh Butler"
-        },
-        {
-          "id": "72166b958dc92014",
-          "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
-          "published": "2026-12-20T14:00:09.000Z",
-          "summary": "Critics warn cuts across key research funding programs will undermine Australia’s capacity to innovate, create jobs and build new industries Get our breaking news email, free app or daily news podcast Betty Zhang began working in a university neuroscience lab at the age of 15, an…",
-          "author": "Krishani Dhanji"
         },
         {
           "id": "a941ab7bdbacf275",
@@ -403,6 +403,14 @@
           "author": "Donna Ferguson"
         },
         {
+          "id": "279cfa7ef0d0a8d1",
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "published": "2026-12-21T02:00:16.000Z",
+          "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central B…",
+          "author": "Agence France-Presse"
+        },
+        {
           "id": "36da345e9f8b2ec1",
           "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
@@ -433,14 +441,6 @@
           "published": "2026-12-19T15:55:16.000Z",
           "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Frid…",
           "author": "Reuters"
-        },
-        {
-          "id": "0fcd70223249932e",
-          "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-          "published": "2026-12-18T17:51:44.000Z",
-          "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza fr…",
-          "author": "Lorenzo Tondo"
         }
       ]
     },
@@ -452,7 +452,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:17.949Z",
+      "fetched": "2026-12-21T03:48:26.052Z",
       "count": 30,
       "items": [
         {
@@ -467,7 +467,7 @@
           "id": "132ee63ec1e46428",
           "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
           "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-          "published": "2026-12-20T16:54:43.000Z",
+          "published": "2026-12-21T02:50:08.000Z",
           "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
           "author": "Andrew E. Kramer"
         },
@@ -603,7 +603,7 @@
           "id": "5a2056b442fadabf",
           "title": "Short Story",
           "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-          "published": "2026-12-19T11:23:10.000Z",
+          "published": "2026-12-19T11:23:11.000Z",
           "summary": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
           "author": "Melissa Kirsch"
         },
@@ -691,7 +691,7 @@
           "id": "96aa7f8dbe976874",
           "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
           "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-          "published": "2026-12-18T15:35:06.000Z",
+          "published": "2026-12-18T15:35:07.000Z",
           "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         }
@@ -705,7 +705,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:18.254Z",
+      "fetched": "2026-12-21T03:48:26.332Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:18.651Z",
+      "fetched": "2026-12-21T03:48:27.010Z",
       "count": 15,
       "items": [
         {
@@ -1091,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:23.705Z",
+      "fetched": "2026-12-21T03:48:32.042Z",
       "count": 10,
       "items": [
         {
@@ -1184,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:24.736Z",
+      "fetched": "2026-12-21T03:48:32.887Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:25.117Z",
+      "fetched": "2026-12-21T03:48:33.243Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:28.439Z",
+      "fetched": "2026-12-21T03:48:36.351Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T01:02:28.747Z",
+      "fetched": "2026-12-21T03:48:36.637Z",
       "count": 10,
       "items": [
         {
