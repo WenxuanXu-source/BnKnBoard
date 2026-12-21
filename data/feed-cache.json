@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T07:06:26.808Z",
+  "generated": "2026-12-21T09:50:44.487Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,39 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:13.808Z",
-      "count": 22,
+      "fetched": "2026-12-21T09:50:33.666Z",
+      "count": 25,
       "items": [
         {
+          "id": "62a1d600446a6ed5",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T05:35:00.000Z",
+          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+          "author": ""
+        },
+        {
+          "id": "96766181ac1751a0",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T05:14:59.000Z",
+          "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+          "author": ""
+        },
+        {
           "id": "56e82cfd7951999b",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
           "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T06:32:34.000Z",
+          "published": "2026-12-21T09:41:29.000Z",
           "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "author": ""
         },
         {
-          "id": "df065e52eba415a6",
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T03:20:39.000Z",
-          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "id": "0682f69230f8e2f8",
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T00:12:22.000Z",
+          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
           "author": ""
         },
         {
@@ -38,7 +54,23 @@
           "author": ""
         },
         {
-          "id": "624384a1f5a34bfa",
+          "id": "df065e52eba415a6",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T03:20:39.000Z",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "author": ""
+        },
+        {
+          "id": "7392ab0f3ef9b8b7",
+          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T09:28:34.000Z",
+          "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+          "author": ""
+        },
+        {
+          "id": "21cdfd03760a50ad",
           "title": "US braces for storm that could bring Christmas travel disruption",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T02:09:25.000Z",
@@ -46,15 +78,23 @@
           "author": ""
         },
         {
-          "id": "7392ab0f3ef9b8b7",
-          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T21:06:14.000Z",
-          "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+          "id": "cd6632ffc695b9b5",
+          "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+          "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T06:10:07.000Z",
+          "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
           "author": ""
         },
         {
-          "id": "0d04bcaeaf53e54c",
+          "id": "8252796f75cddf5f",
+          "title": "China detains 60 people in diseased pork scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T05:06:46.000Z",
+          "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+          "author": ""
+        },
+        {
+          "id": "2fb74c2f15be5272",
           "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
           "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T04:56:57.000Z",
@@ -62,19 +102,19 @@
           "author": ""
         },
         {
-          "id": "01b502b62dd25b06",
-          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-          "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T02:10:32.000Z",
-          "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+          "id": "bc744e0fdcedecc8",
+          "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T05:29:11.000Z",
+          "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
           "author": ""
         },
         {
-          "id": "412358f526707602",
-          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T00:12:22.000Z",
-          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "id": "5459d277f52ad93b",
+          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+          "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T07:25:04.000Z",
+          "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
           "author": ""
         },
         {
@@ -91,22 +131,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20T20:05:13.000Z",
           "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-          "author": ""
-        },
-        {
-          "id": "b7594c6322ab32c8",
-          "title": "Jordan executes three men over deadly church shooting",
-          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T11:32:25.000Z",
-          "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-          "author": ""
-        },
-        {
-          "id": "b5255bb1a0ead127",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T17:12:28.000Z",
-          "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
           "author": ""
         },
         {
@@ -199,9 +223,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:14.168Z",
+      "fetched": "2026-12-21T09:50:33.952Z",
       "count": 30,
       "items": [
+        {
+          "id": "b3bbef48e4582808",
+          "title": "Storm Diane hits Spain and Portugal with 20-metre waves while Tanzania flooding kills eight",
+          "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+          "published": "2026-12-21T09:28:17.000Z",
+          "summary": "Dar es Salaam suffers a deluge and Galicia sees 100mph winds. Plus, temperatures due to plunge in the western United States Much of the western coastline of Spain and Portugal has been in a red warning over the weekend, as the passing of Storm Diane brought strong winds and high …",
+          "author": "Megan Davies for MetDesk"
+        },
         {
           "id": "b97dc10c15e14ff0",
           "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
@@ -233,14 +265,6 @@
           "published": "2026-12-17T09:45:09.000Z",
           "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-g…",
           "author": "Samuel Okiror in Kampala"
-        },
-        {
-          "id": "18375a0a59249948",
-          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-          "published": "2026-12-16T16:31:39.000Z",
-          "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has …",
-          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "1cdb2331d281e093",
@@ -323,6 +347,14 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "52db2a7a51535124",
+          "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+          "published": "2026-12-21T08:42:47.000Z",
+          "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email, free app or daily news podcast Well-known Melbourne identity Mick Gatto has denied any wrongdoing a…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "9d23b9c508488212",
           "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
           "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
@@ -344,7 +376,7 @@
           "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
           "published": "2026-12-21T05:45:55.000Z",
           "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email, free app or daily news podcast Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wa…",
-          "author": "Luca Ittimani and Stephanie Convery"
+          "author": "Luca Ittimani, Stephanie Convery and Caitlin Cassidy"
         },
         {
           "id": "b8f6048e606b2fc3",
@@ -355,12 +387,12 @@
           "author": "Cait Kelly and Benita Kolovos"
         },
         {
-          "id": "52db2a7a51535124",
-          "title": "Mick Gatto charged with fraud and weapons offences",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-          "published": "2026-12-21T02:38:07.000Z",
-          "summary": "Victoria police will allege Gatto and his wife ‘dishonestly reduced debts owed to a government agency’ Get our breaking news email, free app or daily news podcast The underworld figure Mick Gatto and his wife have been charged with fraud and weapons offences as part of a Victoria…",
-          "author": "Australian Associated Press"
+          "id": "94587281e5d89a3e",
+          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+          "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+          "published": "2026-12-21T08:31:35.000Z",
+          "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Business live – latest updates Eurostar has been hit by a cyber-attack days before Chris…",
+          "author": "Lauren Almeida"
         },
         {
           "id": "27a4d7dc14e6eda0",
@@ -393,14 +425,6 @@
           "published": "2026-12-19T19:19:10.000Z",
           "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a cr…",
           "author": "AFP in Paris"
-        },
-        {
-          "id": "b2e727c7e14fdd44",
-          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-          "published": "2026-12-19T18:33:48.000Z",
-          "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three othe…",
-          "author": "AP in Kyiv"
         },
         {
           "id": "279cfa7ef0d0a8d1",
@@ -452,9 +476,33 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:14.527Z",
+      "fetched": "2026-12-21T09:50:34.335Z",
       "count": 30,
       "items": [
+        {
+          "id": "8ca083b008d23449",
+          "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+          "published": "2026-12-21T05:01:06.000Z",
+          "summary": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
+          "author": "Zane Irwin"
+        },
+        {
+          "id": "c3a5f0014cd02403",
+          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+          "published": "2026-12-21T08:45:38.000Z",
+          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+          "author": "Jeanna Smialek"
+        },
+        {
+          "id": "50fa3b92343b39ce",
+          "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+          "published": "2026-12-21T05:01:09.000Z",
+          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But the British authorities say drug-facilitated sexual offending is more widespread than previously thought.",
+          "author": "Megan Specia"
+        },
         {
           "id": "6780814aab58b7b7",
           "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
@@ -536,54 +584,6 @@
           "author": "Pragati K.B. and Anindito Mukherjee"
         },
         {
-          "id": "6889f6850840a198",
-          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "published": "2026-12-19T19:21:34.000Z",
-          "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
-          "author": "Mark Landler"
-        },
-        {
-          "id": "79c8800e1a4e7862",
-          "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-          "published": "2026-12-18T13:58:02.000Z",
-          "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
-          "author": "Jim Tankersley and Christopher F. Schuetze"
-        },
-        {
-          "id": "505ea8f096ebf43e",
-          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-          "published": "2026-12-18T16:34:17.000Z",
-          "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "c3a5f0014cd02403",
-          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-          "published": "2026-12-21T05:01:15.000Z",
-          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
-          "author": "Jeanna Smialek"
-        },
-        {
-          "id": "50fa3b92343b39ce",
-          "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-          "published": "2026-12-21T05:01:09.000Z",
-          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But the British authorities say drug-facilitated sexual offending is more widespread than previously thought.",
-          "author": "Megan Specia"
-        },
-        {
-          "id": "8ca083b008d23449",
-          "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-          "published": "2026-12-21T05:01:06.000Z",
-          "summary": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
-          "author": "Zane Irwin"
-        },
-        {
           "id": "e372633b5b233689",
           "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
@@ -640,6 +640,14 @@
           "author": "Shawna Richer"
         },
         {
+          "id": "6889f6850840a198",
+          "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "published": "2026-12-19T19:21:34.000Z",
+          "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+          "author": "Mark Landler"
+        },
+        {
           "id": "6b4fcc360fc3e1f6",
           "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
           "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
@@ -688,12 +696,28 @@
           "author": "Mark Landler"
         },
         {
+          "id": "505ea8f096ebf43e",
+          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+          "published": "2026-12-18T16:34:17.000Z",
+          "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+          "author": "Michael D. Shear"
+        },
+        {
           "id": "b13220dac94458d8",
           "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
           "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
           "published": "2026-12-18T10:27:39.000Z",
           "summary": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
           "author": "Christina Goldbaum"
+        },
+        {
+          "id": "36ceffb064f7a187",
+          "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+          "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+          "published": "2026-12-19T14:20:43.000Z",
+          "summary": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
+          "author": "Christina Goldbaum, Leila Medina, Rebecca Suner and Joey Sendaydiego"
         }
       ]
     },
@@ -705,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:14.894Z",
+      "fetched": "2026-12-21T09:50:34.617Z",
       "count": 30,
       "items": [
         {
@@ -958,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:15.296Z",
+      "fetched": "2026-12-21T09:50:35.071Z",
       "count": 15,
       "items": [
         {
@@ -1091,9 +1115,17 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:21.886Z",
+      "fetched": "2026-12-21T09:50:39.539Z",
       "count": 10,
       "items": [
+        {
+          "id": "36647d1259bb81ec",
+          "title": "基于“智联拼缀”的甲骨新缀十组【刘杰 姚镕烨】",
+          "url": "https://www.xianqin.org/blog/archives/30558.html",
+          "published": "2026-12-21T08:42:17.000Z",
+          "summary": "刘杰 姚镕烨 河南师范大学计算机与信息工程学院（人工智能学院）、历史文化学院 甲骨智能计算河南省哲学社会科...",
+          "author": "鎔燁 姚"
+        },
         {
           "id": "9b594155b487420b",
           "title": "甲骨試綴第五十二、五十三則【丁澤佳】",
@@ -1165,14 +1197,6 @@
           "published": "2026-11-21T10:54:49.000Z",
           "summary": "甲骨試綴第五十一則 丁澤佳 2026級博士 首都師範大學甲骨文研究中心 甲骨試綴第五十一則：河南...",
           "author": "dingzejia"
-        },
-        {
-          "id": "0e159e2b66dfa3c6",
-          "title": "甲骨拼綴第178-179則【姚鎔燁】",
-          "url": "https://www.xianqin.org/blog/archives/27816.html",
-          "published": "2026-11-21T08:37:55.000Z",
-          "summary": "姚鎔燁 2026級博士研究生 河南師範大學歷史文化學院 甲骨智能計算河南省哲學社會科學聯合實驗室 第178則...",
-          "author": "鎔燁 姚"
         }
       ]
     },
@@ -1184,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:22.845Z",
+      "fetched": "2026-12-21T09:50:40.518Z",
       "count": 1,
       "items": [
         {
@@ -1205,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:23.232Z",
+      "fetched": "2026-12-21T09:50:40.869Z",
       "count": 10,
       "items": [
         {
@@ -1298,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:26.225Z",
+      "fetched": "2026-12-21T09:50:43.927Z",
       "count": 10,
       "items": [
         {
@@ -1391,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T07:06:26.559Z",
+      "fetched": "2026-12-21T09:50:44.237Z",
       "count": 10,
       "items": [
         {
