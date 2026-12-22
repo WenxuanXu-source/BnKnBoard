@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T00:44:55.217Z",
+  "generated": "2026-12-22T03:42:56.984Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:44.824Z",
+      "fetched": "2026-12-22T03:42:43.640Z",
       "count": 30,
       "items": [
         {
           "id": "6da4bc775d5257b5",
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T22:52:24.000Z",
+          "published": "2026-12-22T01:35:15.000Z",
           "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
           "author": ""
         },
@@ -153,7 +153,7 @@
           "id": "21cdfd03760a50ad",
           "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T19:12:03.000Z",
+          "published": "2026-12-22T03:36:05.000Z",
           "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "author": ""
         },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:45.172Z",
+      "fetched": "2026-12-22T03:42:43.943Z",
       "count": 30,
       "items": [
         {
@@ -387,36 +387,36 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "ed9b8b31070957a5",
+          "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "published": "2026-12-22T03:29:38.000Z",
+          "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email, free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaut…",
+          "author": "Graham Readfearn Environment and climate correspondent"
+        },
+        {
           "id": "ed17f22d964f9906",
-          "title": "Sydney Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+          "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
           "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-          "published": "2026-12-21T21:41:01.000Z",
-          "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email, free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel…",
-          "author": "Australian Associated Press"
+          "published": "2026-12-22T02:35:45.000Z",
+          "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email, free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of se…",
+          "author": "Nino Bucci and Australian Associated Press"
+        },
+        {
+          "id": "1090d8b626ba4682",
+          "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+          "published": "2026-12-22T01:52:46.000Z",
+          "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email, free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, J…",
+          "author": "Benita Kolovos Victorian state correspondent"
         },
         {
           "id": "4f074c61e5c2e022",
           "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
           "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
           "published": "2026-12-21T20:43:50.000Z",
-          "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email, free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency servi…",
-          "author": "Guardian staff"
-        },
-        {
-          "id": "ed9b8b31070957a5",
-          "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-          "published": "2026-12-21T14:00:39.000Z",
-          "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email, free app or daily news podcast Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring te…",
-          "author": "Graham Readfearn Environment and climate correspondent"
-        },
-        {
-          "id": "1090d8b626ba4682",
-          "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-          "published": "2026-12-21T14:00:38.000Z",
-          "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email, free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, J…",
-          "author": "Benita Kolovos Victorian state correspondent"
+          "summary": "Police allege the boy suffered head injury following incident at Seven Hills home. Get our breaking news email, free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were cal…",
+          "author": "Australian-Associated-Press"
         },
         {
           "id": "52db2a7a51535124",
@@ -516,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:45.541Z",
+      "fetched": "2026-12-22T03:42:44.293Z",
       "count": 30,
       "items": [
         {
           "id": "f8d3dcff359f2f95",
           "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-          "published": "2026-12-21T17:47:53.000Z",
+          "published": "2026-12-22T03:33:19.000Z",
           "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
           "author": "Yeganeh Torbati"
         },
@@ -611,7 +611,7 @@
           "id": "50fa3b92343b39ce",
           "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
           "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-          "published": "2026-12-21T21:03:49.000Z",
+          "published": "2026-12-21T21:03:50.000Z",
           "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
           "author": "Megan Specia"
         },
@@ -630,6 +630,14 @@
           "published": "2026-12-20T16:34:35.000Z",
           "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
           "author": "Aaron Boxerman and Heedo Abu Laban"
+        },
+        {
+          "id": "74652810aff3ae7b",
+          "title": "Drone Strike in Iraq Kills Several Iranians",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+          "published": "2026-12-22T03:32:58.000Z",
+          "summary": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
+          "author": "Ephrat Livni and Falih Hassan"
         },
         {
           "id": "58d16012cd368f75",
@@ -675,7 +683,7 @@
           "id": "a2682200d37d1434",
           "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
           "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-          "published": "2026-12-22T00:32:50.000Z",
+          "published": "2026-12-22T02:28:12.000Z",
           "summary": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
           "author": "Tiffany May"
         },
@@ -707,7 +715,7 @@
           "id": "f74653949c27e9ed",
           "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
           "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
-          "published": "2026-12-20T14:15:27.000Z",
+          "published": "2026-12-22T02:27:12.000Z",
           "summary": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
           "author": "Suhasini Raj and Pranav Baskar"
         },
@@ -750,14 +758,6 @@
           "published": "2026-12-19T18:17:53.000Z",
           "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
           "author": "Andrew Higgins"
-        },
-        {
-          "id": "0849bd3541d579f6",
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-          "published": "2026-12-19T20:04:12.000Z",
-          "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-          "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:45.915Z",
+      "fetched": "2026-12-22T03:42:44.619Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:46.498Z",
+      "fetched": "2026-12-22T03:42:45.381Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:49.978Z",
+      "fetched": "2026-12-22T03:42:49.688Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:51.519Z",
+      "fetched": "2026-12-22T03:42:50.847Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:52.039Z",
+      "fetched": "2026-12-22T03:42:51.204Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:54.593Z",
+      "fetched": "2026-12-22T03:42:56.408Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T00:44:54.968Z",
+      "fetched": "2026-12-22T03:42:56.735Z",
       "count": 10,
       "items": [
         {
