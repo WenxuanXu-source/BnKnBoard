@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T15:40:38.219Z",
+  "generated": "2026-12-22T18:39:34.568Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,25 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:24.771Z",
+      "fetched": "2026-12-22T18:39:23.317Z",
       "count": 28,
       "items": [
+        {
+          "id": "07e65d78b769d843",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T15:18:27.000Z",
+          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+          "author": ""
+        },
+        {
+          "id": "231a84d104654ce7",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T17:58:06.000Z",
+          "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+          "author": ""
+        },
         {
           "id": "4bc7d0addf083634",
           "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -30,22 +46,6 @@
           "author": ""
         },
         {
-          "id": "231a84d104654ce7",
-          "title": "Judges to deliver verdict in trial over Maradona's death",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T15:23:32.000Z",
-          "summary": "The court will rule whether six members of Maradona's medical team were criminally responsible for his death.",
-          "author": ""
-        },
-        {
-          "id": "abafb6871ea863fe",
-          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T06:00:17.000Z",
-          "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-          "author": ""
-        },
-        {
           "id": "0888eefc94a9c437",
           "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
           "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
@@ -54,11 +54,19 @@
           "author": ""
         },
         {
-          "id": "6b18841a480101b7",
-          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T11:56:42.000Z",
-          "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+          "id": "49bf290de9c941ed",
+          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T16:41:08.000Z",
+          "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+          "author": ""
+        },
+        {
+          "id": "9f14d7cb942c258b",
+          "title": "Houthis and Yemen government trade blame after strike kills 17",
+          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T17:11:51.000Z",
+          "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
           "author": ""
         },
         {
@@ -78,19 +86,11 @@
           "author": ""
         },
         {
-          "id": "4455e75d63fe831e",
-          "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T12:42:34.000Z",
-          "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-          "author": ""
-        },
-        {
-          "id": "0ba0458e38af34ac",
-          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T11:40:09.000Z",
-          "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+          "id": "279c69d2a8e10981",
+          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T18:05:19.000Z",
+          "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
           "author": ""
         },
         {
@@ -99,6 +99,30 @@
           "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T09:11:43.000Z",
           "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+          "author": ""
+        },
+        {
+          "id": "4455e75d63fe831e",
+          "title": "Trump announces deal to sell Red Cross building to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T18:10:32.000Z",
+          "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+          "author": ""
+        },
+        {
+          "id": "20b60e92968300b7",
+          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T11:56:42.000Z",
+          "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+          "author": ""
+        },
+        {
+          "id": "0ba0458e38af34ac",
+          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T17:38:10.000Z",
+          "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
           "author": ""
         },
         {
@@ -115,30 +139,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T02:55:57.000Z",
           "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-          "author": ""
-        },
-        {
-          "id": "9d7c116ccfde8de5",
-          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T17:59:27.000Z",
-          "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-          "author": ""
-        },
-        {
-          "id": "5c54fc25a132b3b0",
-          "title": "Two polar bears killed in Iceland after rare sighting in country",
-          "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T18:58:37.000Z",
-          "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-          "author": ""
-        },
-        {
-          "id": "e476a1f786f0e7fa",
-          "title": "Greenland's PM says plan made in case he was seized by US",
-          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T16:47:35.000Z",
-          "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
           "author": ""
         },
         {
@@ -198,6 +198,14 @@
           "author": ""
         },
         {
+          "id": "c37bda5cbd3f1b36",
+          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T06:00:17.000Z",
+          "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+          "author": ""
+        },
+        {
           "id": "26a74a48cb26c09f",
           "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
           "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
@@ -228,14 +236,6 @@
           "published": "2026-12-21T23:02:47.000Z",
           "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
           "author": ""
-        },
-        {
-          "id": "9ebf38db64d796df",
-          "title": "We're optimistic about the new Spanish government",
-          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T00:27:51.000Z",
-          "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-          "author": ""
         }
       ]
     },
@@ -247,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:25.058Z",
+      "fetched": "2026-12-22T18:39:23.639Z",
       "count": 30,
       "items": [
         {
@@ -291,6 +291,14 @@
           "author": "Associated Press"
         },
         {
+          "id": "16eda0cfab724c6b",
+          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+          "published": "2026-12-22T15:57:53.000Z",
+          "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s…",
+          "author": "Tiago Rogero South America correspondent"
+        },
+        {
           "id": "0920603b2628a96a",
           "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
           "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
@@ -323,14 +331,6 @@
           "author": "Andrew Roth in Washington"
         },
         {
-          "id": "bdb8fc3853436585",
-          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-          "published": "2026-12-20T23:07:02.000Z",
-          "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an …",
-          "author": "Robert Mackey"
-        },
-        {
           "id": "0933b805a0e9a335",
           "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
           "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
@@ -343,7 +343,7 @@
           "title": "Chinese spies thought to have targeted US news site reporting on national security",
           "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
           "published": "2026-12-22T13:13:07.000Z",
-          "summary": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led …",
+          "summary": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led …",
           "author": "Robert Booth UK technology editor"
         },
         {
@@ -411,6 +411,14 @@
           "author": "Josh Butler, Josh Taylor and Luca Ittimani"
         },
         {
+          "id": "5fc3ce479420a5c9",
+          "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+          "published": "2026-12-22T15:47:35.000Z",
+          "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final…",
+          "author": "Sid Lowe in Madrid"
+        },
+        {
           "id": "beacc257bc53efeb",
           "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
           "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
@@ -443,12 +451,12 @@
           "author": "Lisa O’Carroll Senior correspondent"
         },
         {
-          "id": "ba2972acfd9d1014",
-          "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
-          "url": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
-          "published": "2026-12-22T06:00:56.000Z",
-          "summary": "Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional Authorities in a small region of the Spanish Pyrenees have accused the makers of a new TV drama based on the notorious poisoning of a brown bear of peddling u…",
-          "author": "Sam Jones"
+          "id": "905f17668d85cf09",
+          "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+          "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+          "published": "2026-12-22T18:01:51.000Z",
+          "summary": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not…",
+          "author": "Emma Graham-Harrison in Jerusalem"
         },
         {
           "id": "9e1cb6d272aa6d32",
@@ -481,14 +489,6 @@
           "published": "2026-12-21T21:56:46.000Z",
           "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibe…",
           "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "43a3ee8e703ec131",
-          "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-          "published": "2026-12-21T16:50:44.000Z",
-          "summary": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politician…",
-          "author": "Emma Graham-Harrison in Jerusalem"
         }
       ]
     },
@@ -500,16 +500,48 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:25.363Z",
+      "fetched": "2026-12-22T18:39:24.098Z",
       "count": 30,
       "items": [
         {
           "id": "3b14e61282d1bc8f",
           "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
           "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-          "published": "2026-12-22T10:57:52.000Z",
+          "published": "2026-12-22T18:31:08.000Z",
           "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
           "author": "Hannah Beech, Sajal Pradhan and Lam Yik Fei"
+        },
+        {
+          "id": "71b53f3b42496ffe",
+          "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+          "published": "2026-12-22T18:18:15.000Z",
+          "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+          "author": "Michael Schwirtz and Julian E. Barnes"
+        },
+        {
+          "id": "13a32c57a895d34e",
+          "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+          "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+          "published": "2026-12-22T15:48:40.000Z",
+          "summary": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.",
+          "author": "Hari Kumar and Pranav Baskar"
+        },
+        {
+          "id": "3a2f67d444ceae90",
+          "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+          "published": "2026-12-22T16:46:22.000Z",
+          "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
+          "author": "Lynsey Chutel and Egill Bjarnason"
+        },
+        {
+          "id": "287f217d913a6f8c",
+          "title": "What to Know About the Anti-Government Protests in Israel",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+          "published": "2026-12-22T18:24:40.000Z",
+          "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+          "author": "Natan Odenheimer and Leo Sands"
         },
         {
           "id": "96b5b473db53e83f",
@@ -520,12 +552,28 @@
           "author": "Andrew E. Kramer and David Guttenfelder"
         },
         {
+          "id": "e1c335843df01ced",
+          "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+          "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+          "published": "2026-12-22T18:34:00.000Z",
+          "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
+          "author": "Emiliano Rodríguez Mega"
+        },
+        {
           "id": "382a8a5d09fbb75e",
           "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
           "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
           "published": "2026-12-22T10:00:39.000Z",
           "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
           "author": "Simon Romero"
+        },
+        {
+          "id": "c09069f60db4533c",
+          "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
+          "published": "2026-12-22T17:41:30.000Z",
+          "summary": "Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.",
+          "author": "Michael D. Shear"
         },
         {
           "id": "473726b54a5247cb",
@@ -568,52 +616,12 @@
           "author": "Yeganeh Torbati"
         },
         {
-          "id": "e73485a7fd93225f",
-          "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-          "published": "2026-12-22T14:13:49.000Z",
-          "summary": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-          "author": "Michael Schwirtz and Adam Goldman"
-        },
-        {
-          "id": "aa5deefe41e3214d",
-          "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-          "published": "2026-12-21T13:33:52.000Z",
-          "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "a61361cf7c8d1880",
-          "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-          "published": "2026-12-22T10:40:42.000Z",
-          "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-          "author": "Leily Nikounazar and Erika Solomon"
-        },
-        {
-          "id": "0bc1e137655a6251",
-          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-          "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-          "published": "2026-12-21T22:51:03.000Z",
-          "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
-          "author": "Ephrat Livni"
-        },
-        {
-          "id": "f1efb68882fc2f25",
-          "title": "What We Know About Iran’s Military Budget",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-          "published": "2026-12-22T08:46:47.000Z",
-          "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-          "author": "Yeganeh Torbati"
-        },
-        {
-          "id": "9b9d7c825677ea83",
-          "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-          "published": "2026-12-22T11:25:32.000Z",
-          "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
-          "author": "Michael D. Shear"
+          "id": "3287a4e7cdeaa859",
+          "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
+          "published": "2026-12-22T18:08:41.000Z",
+          "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
+          "author": "Adam Nossiter"
         },
         {
           "id": "c0a40684c36f3431",
@@ -630,6 +638,14 @@
           "published": "2026-12-22T15:28:27.000Z",
           "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
           "author": "Reed Abelson and Tara Siegel Bernard"
+        },
+        {
+          "id": "a61361cf7c8d1880",
+          "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+          "published": "2026-12-22T10:40:42.000Z",
+          "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+          "author": "Leily Nikounazar and Erika Solomon"
         },
         {
           "id": "69ef5494acc1e169",
@@ -651,9 +667,17 @@
           "id": "58d16012cd368f75",
           "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
           "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-          "published": "2026-12-21T22:25:39.000Z",
+          "published": "2026-12-22T16:21:33.000Z",
           "summary": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
           "author": "Clay Risen"
+        },
+        {
+          "id": "0bc1e137655a6251",
+          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+          "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+          "published": "2026-12-21T22:51:03.000Z",
+          "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+          "author": "Ephrat Livni"
         },
         {
           "id": "77df8ae52eb8575f",
@@ -672,6 +696,30 @@
           "author": "Aaron Boxerman"
         },
         {
+          "id": "9b9d7c825677ea83",
+          "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+          "published": "2026-12-22T11:25:32.000Z",
+          "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
+          "author": "Michael D. Shear"
+        },
+        {
+          "id": "aa5deefe41e3214d",
+          "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+          "published": "2026-12-21T13:33:52.000Z",
+          "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "f1efb68882fc2f25",
+          "title": "What We Know About Iran’s Military Budget",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+          "published": "2026-12-22T08:46:47.000Z",
+          "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+          "author": "Yeganeh Torbati"
+        },
+        {
           "id": "ad4ad981861c22ca",
           "title": "The Irreplaceable Eyewitness",
           "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
@@ -680,68 +728,20 @@
           "author": "Joseph Kahn"
         },
         {
+          "id": "e73485a7fd93225f",
+          "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+          "published": "2026-12-22T14:13:49.000Z",
+          "summary": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+          "author": "Michael Schwirtz and Adam Goldman"
+        },
+        {
           "id": "7e4d19141718c3f6",
           "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
           "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
           "published": "2026-12-21T10:00:22.000Z",
           "summary": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
           "author": "Kenneth Chang, Katrina Miller and K. R. Callaway"
-        },
-        {
-          "id": "c60ac3553e6f83cd",
-          "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
-          "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-          "published": "2026-12-21T23:49:53.000Z",
-          "summary": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
-          "author": "Katrina Miller"
-        },
-        {
-          "id": "a2682200d37d1434",
-          "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
-          "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-          "published": "2026-12-22T04:31:34.000Z",
-          "summary": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
-          "author": "Tiffany May"
-        },
-        {
-          "id": "6978fde5de5130ea",
-          "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
-          "published": "2026-12-21T08:45:38.000Z",
-          "summary": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
-          "author": "Jeanna Smialek"
-        },
-        {
-          "id": "50fa3b92343b39ce",
-          "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-          "published": "2026-12-21T21:03:50.000Z",
-          "summary": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
-          "author": "Megan Specia"
-        },
-        {
-          "id": "e372633b5b233689",
-          "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-          "published": "2026-12-20T23:39:25.000Z",
-          "summary": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
-          "author": "Ephrat Livni"
-        },
-        {
-          "id": "37329a038b8097c3",
-          "title": "A Deadly Virus Nears a Megacity",
-          "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-          "published": "2026-12-21T06:39:23.000Z",
-          "summary": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
-          "author": ""
-        },
-        {
-          "id": "132ee63ec1e46428",
-          "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-          "published": "2026-12-21T10:14:39.000Z",
-          "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
-          "author": "Andrew E. Kramer"
         }
       ]
     },
@@ -753,7 +753,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:25.667Z",
+      "fetched": "2026-12-22T18:39:24.443Z",
       "count": 30,
       "items": [
         {
@@ -1006,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:26.082Z",
+      "fetched": "2026-12-22T18:39:25.064Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:32.606Z",
+      "fetched": "2026-12-22T18:39:29.154Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:33.625Z",
+      "fetched": "2026-12-22T18:39:30.054Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:34.122Z",
+      "fetched": "2026-12-22T18:39:30.614Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:37.640Z",
+      "fetched": "2026-12-22T18:39:33.954Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T15:40:37.968Z",
+      "fetched": "2026-12-22T18:39:34.317Z",
       "count": 10,
       "items": [
         {
