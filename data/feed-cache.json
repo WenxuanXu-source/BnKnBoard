@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T18:39:34.568Z",
+  "generated": "2026-12-22T21:28:37.311Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,25 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:23.317Z",
-      "count": 28,
+      "fetched": "2026-12-22T21:28:25.728Z",
+      "count": 29,
       "items": [
+        {
+          "id": "0bbd1be46dcd9bed",
+          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T21:08:21.000Z",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "author": ""
+        },
+        {
+          "id": "96c89cfbe457f6df",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T20:04:03.000Z",
+          "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+          "author": ""
+        },
         {
           "id": "07e65d78b769d843",
           "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -30,14 +46,6 @@
           "author": ""
         },
         {
-          "id": "4bc7d0addf083634",
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T12:57:35.000Z",
-          "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-          "author": ""
-        },
-        {
           "id": "6da4bc775d5257b5",
           "title": "China and EU criticise US move to restrict AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -46,7 +54,15 @@
           "author": ""
         },
         {
-          "id": "0888eefc94a9c437",
+          "id": "6a935440623dc79b",
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T12:57:35.000Z",
+          "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+          "author": ""
+        },
+        {
+          "id": "5a682243a10c822d",
           "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
           "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T14:07:48.000Z",
@@ -54,7 +70,7 @@
           "author": ""
         },
         {
-          "id": "49bf290de9c941ed",
+          "id": "8e43ed189a685e7d",
           "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
           "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T16:41:08.000Z",
@@ -99,14 +115,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T09:11:43.000Z",
           "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
-          "author": ""
-        },
-        {
-          "id": "4455e75d63fe831e",
-          "title": "Trump announces deal to sell Red Cross building to his library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T18:10:32.000Z",
-          "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
           "author": ""
         },
         {
@@ -247,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:23.639Z",
+      "fetched": "2026-12-22T21:28:26.028Z",
       "count": 30,
       "items": [
         {
@@ -371,6 +379,14 @@
           "author": "Guardian staff and agencies"
         },
         {
+          "id": "f4393f47ae46681b",
+          "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+          "published": "2026-12-22T19:59:35.000Z",
+          "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email, free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after he…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "ed9b8b31070957a5",
           "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
           "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
@@ -388,7 +404,7 @@
         },
         {
           "id": "e9bc47015e7319f4",
-          "title": "Nearly one in 10 recently-bought properties selling at a loss as house price downturn hits",
+          "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
           "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
           "published": "2026-12-22T13:01:03.000Z",
           "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email, free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter…",
@@ -399,16 +415,8 @@
           "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
           "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
           "published": "2026-12-22T11:29:52.000Z",
-          "summary": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for allege…",
+          "summary": "New South Wales civil and administrative tribunal finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homos…",
           "author": "Luca Ittimani"
-        },
-        {
-          "id": "21fe3396cfe5b8af",
-          "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-          "published": "2026-12-22T07:12:12.000Z",
-          "summary": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email, free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security…",
-          "author": "Josh Butler, Josh Taylor and Luca Ittimani"
         },
         {
           "id": "5fc3ce479420a5c9",
@@ -500,9 +508,17 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:24.098Z",
+      "fetched": "2026-12-22T21:28:26.565Z",
       "count": 30,
       "items": [
+        {
+          "id": "693a448c339aa71e",
+          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+          "published": "2026-12-22T21:23:32.000Z",
+          "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+          "author": "Neil MacFarquhar and Ephrat Livni"
+        },
         {
           "id": "3b14e61282d1bc8f",
           "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
@@ -515,7 +531,7 @@
           "id": "71b53f3b42496ffe",
           "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
           "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-          "published": "2026-12-22T18:18:15.000Z",
+          "published": "2026-12-22T19:28:04.000Z",
           "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
           "author": "Michael Schwirtz and Julian E. Barnes"
         },
@@ -539,7 +555,7 @@
           "id": "287f217d913a6f8c",
           "title": "What to Know About the Anti-Government Protests in Israel",
           "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-          "published": "2026-12-22T18:24:40.000Z",
+          "published": "2026-12-22T20:41:36.000Z",
           "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
           "author": "Natan Odenheimer and Leo Sands"
         },
@@ -555,7 +571,7 @@
           "id": "e1c335843df01ced",
           "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
           "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-          "published": "2026-12-22T18:34:00.000Z",
+          "published": "2026-12-22T21:00:49.000Z",
           "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
           "author": "Emiliano Rodríguez Mega"
         },
@@ -608,12 +624,28 @@
           "author": "Zane Irwin"
         },
         {
-          "id": "f8d3dcff359f2f95",
-          "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-          "published": "2026-12-22T08:46:11.000Z",
-          "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-          "author": "Yeganeh Torbati"
+          "id": "453a1d04b452dc54",
+          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+          "published": "2026-12-22T21:00:05.000Z",
+          "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+          "author": "Sheera Frenkel, Julian E. Barnes and Natan Odenheimer"
+        },
+        {
+          "id": "73f149c37a790015",
+          "title": "A.I. vs. a Killer Disease",
+          "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+          "published": "2026-12-22T20:41:41.000Z",
+          "summary": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
+          "author": "Stephanie Nolen"
+        },
+        {
+          "id": "b010cbace48834f6",
+          "title": "Small Solar Hits a Big Roadblock",
+          "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+          "published": "2026-12-22T18:46:37.000Z",
+          "summary": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+          "author": "Claire Brown"
         },
         {
           "id": "3287a4e7cdeaa859",
@@ -635,7 +667,7 @@
           "id": "127238d6fe1757af",
           "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
           "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-          "published": "2026-12-22T15:28:27.000Z",
+          "published": "2026-12-22T19:28:12.000Z",
           "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
           "author": "Reed Abelson and Tara Siegel Bernard"
         },
@@ -718,30 +750,6 @@
           "published": "2026-12-22T08:46:47.000Z",
           "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
           "author": "Yeganeh Torbati"
-        },
-        {
-          "id": "ad4ad981861c22ca",
-          "title": "The Irreplaceable Eyewitness",
-          "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
-          "published": "2026-12-21T10:03:09.000Z",
-          "summary": "As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.",
-          "author": "Joseph Kahn"
-        },
-        {
-          "id": "e73485a7fd93225f",
-          "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-          "published": "2026-12-22T14:13:49.000Z",
-          "summary": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-          "author": "Michael Schwirtz and Adam Goldman"
-        },
-        {
-          "id": "7e4d19141718c3f6",
-          "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
-          "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
-          "published": "2026-12-21T10:00:22.000Z",
-          "summary": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
-          "author": "Kenneth Chang, Katrina Miller and K. R. Callaway"
         }
       ]
     },
@@ -753,7 +761,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:24.443Z",
+      "fetched": "2026-12-22T21:28:26.850Z",
       "count": 30,
       "items": [
         {
@@ -1006,7 +1014,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:25.064Z",
+      "fetched": "2026-12-22T21:28:27.382Z",
       "count": 15,
       "items": [
         {
@@ -1139,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:29.154Z",
+      "fetched": "2026-12-22T21:28:31.923Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:30.054Z",
+      "fetched": "2026-12-22T21:28:33.079Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:30.614Z",
+      "fetched": "2026-12-22T21:28:33.552Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:33.954Z",
+      "fetched": "2026-12-22T21:28:36.707Z",
       "count": 10,
       "items": [
         {
@@ -1439,9 +1447,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T18:39:34.317Z",
+      "fetched": "2026-12-22T21:28:37.061Z",
       "count": 10,
       "items": [
+        {
+          "id": "16c5b0ae0567e33a",
+          "title": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
+          "published": "2026-12-22T19:00:00.000Z",
+          "summary": "Byline(s) Johanna Alonso Court Upholds Maryland Tuition-Equity Polices for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM",
+          "author": "Johanna Alonso"
+        },
         {
           "id": "a13945e17726a762",
           "title": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings",
@@ -1513,14 +1529,6 @@
           "published": "2026-12-18T08:00:00.000Z",
           "summary": "Byline(s) Josh Moody U of Maine Presque Isle President’s Death Ruled a Suicide Josh Moody Fri, 12/18/2026 - 03:00 AM",
           "author": "Josh Moody"
-        },
-        {
-          "id": "2cf39ad318610ce0",
-          "title": "‘Confiscation With a Signature Line’: One State’s War on Race-Based Scholarships",
-          "url": "https://www.insidehighered.com/news/diversity/2026/12/18/suits-uofl-foundation-misled-didnt-contact-donors-families",
-          "published": "2026-12-18T08:00:00.000Z",
-          "summary": "Lawsuits allege the University of Louisville and its foundation misled or didn’t contact scholarship donors or their families before changing who could receive their gifts. It’s part of a fight across Kentucky.",
-          "author": "Ryan Quinn"
         }
       ]
     }
