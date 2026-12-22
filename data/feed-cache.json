@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:51:46.085Z",
+  "generated": "2026-12-22T09:43:27.573Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:36.631Z",
-      "count": 30,
+      "fetched": "2026-12-22T09:43:15.816Z",
+      "count": 28,
       "items": [
         {
           "id": "6da4bc775d5257b5",
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T06:38:41.000Z",
+          "published": "2026-12-22T06:54:51.000Z",
           "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+          "author": ""
+        },
+        {
+          "id": "abafb6871ea863fe",
+          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T06:00:17.000Z",
+          "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
           "author": ""
         },
         {
@@ -30,11 +38,11 @@
           "author": ""
         },
         {
-          "id": "ae2b3bc9c0a26054",
-          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T17:59:27.000Z",
-          "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+          "id": "c951f86569761035",
+          "title": "India bans foreigners from joining anti-government protests",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T07:46:08.000Z",
+          "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
           "author": ""
         },
         {
@@ -46,7 +54,23 @@
           "author": ""
         },
         {
-          "id": "31af8437ec8ebe29",
+          "id": "2a0ba91a1f05c315",
+          "title": "Singapore jails man who punched passenger for reclining seat on flight",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T09:11:43.000Z",
+          "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+          "author": ""
+        },
+        {
+          "id": "ae2b3bc9c0a26054",
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T17:59:27.000Z",
+          "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+          "author": ""
+        },
+        {
+          "id": "5c54fc25a132b3b0",
           "title": "Two polar bears killed in Iceland after rare sighting in country",
           "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T18:58:37.000Z",
@@ -54,19 +78,27 @@
           "author": ""
         },
         {
-          "id": "0682f69230f8e2f8",
-          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T00:12:22.000Z",
-          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "id": "e3da8355adba67e4",
+          "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T17:38:19.000Z",
+          "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
           "author": ""
         },
         {
-          "id": "cfd3fe334d7d316a",
+          "id": "e476a1f786f0e7fa",
           "title": "Greenland's PM says plan made in case he was seized by US",
           "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T16:47:35.000Z",
           "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+          "author": ""
+        },
+        {
+          "id": "383cb4fa153d1adb",
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T02:55:57.000Z",
+          "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
           "author": ""
         },
         {
@@ -110,22 +142,6 @@
           "author": ""
         },
         {
-          "id": "40d359a4cb35598a",
-          "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-          "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T13:01:36.000Z",
-          "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-          "author": ""
-        },
-        {
-          "id": "22e454eceb34dfdd",
-          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T15:23:05.000Z",
-          "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-          "author": ""
-        },
-        {
           "id": "0a7e5383fd99a9c3",
           "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
           "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
@@ -134,99 +150,11 @@
           "author": ""
         },
         {
-          "id": "ec4196ba27172fa5",
-          "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T12:15:31.000Z",
-          "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
-          "author": ""
-        },
-        {
-          "id": "f5e3f97589ad69e7",
-          "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-          "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T10:43:28.000Z",
-          "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-          "author": ""
-        },
-        {
-          "id": "21cdfd03760a50ad",
-          "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T03:36:05.000Z",
-          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-          "author": ""
-        },
-        {
-          "id": "9e64100a103ae71f",
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T03:20:39.000Z",
-          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-          "author": ""
-        },
-        {
-          "id": "cd6632ffc695b9b5",
-          "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-          "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T06:10:07.000Z",
-          "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
-          "author": ""
-        },
-        {
-          "id": "8252796f75cddf5f",
-          "title": "China detains 60 people in diseased pork scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T05:06:46.000Z",
-          "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-          "author": ""
-        },
-        {
-          "id": "707148b60461a0bb",
-          "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T09:28:34.000Z",
-          "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-          "author": ""
-        },
-        {
-          "id": "2fb74c2f15be5272",
-          "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-          "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T04:56:57.000Z",
-          "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-          "author": ""
-        },
-        {
-          "id": "bc744e0fdcedecc8",
-          "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T05:29:11.000Z",
-          "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-          "author": ""
-        },
-        {
-          "id": "5459d277f52ad93b",
-          "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-          "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T07:25:04.000Z",
-          "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-          "author": ""
-        },
-        {
-          "id": "6f17034030764049",
-          "title": "Storm to cause 'problems with Christmas travel' in the US",
-          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T18:20:30.000Z",
-          "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-          "author": ""
-        },
-        {
-          "id": "5a6045798f1e109f",
-          "title": "'Dunesday' helps smash US box office record with $465m weekend",
-          "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T20:05:13.000Z",
-          "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+          "id": "3b327fb22f48bd1c",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T22:13:31.000Z",
+          "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
           "author": ""
         },
         {
@@ -252,6 +180,62 @@
           "published": "2026-12-20T16:23:27.000Z",
           "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
           "author": ""
+        },
+        {
+          "id": "d30e9959896dd9fc",
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20T00:16:54.000Z",
+          "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+          "author": ""
+        },
+        {
+          "id": "1bc326880166f269",
+          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19T00:16:22.000Z",
+          "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+          "author": ""
+        },
+        {
+          "id": "a8ad61d281698298",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T23:06:49.000Z",
+          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+          "author": ""
+        },
+        {
+          "id": "26a74a48cb26c09f",
+          "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+          "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T00:34:03.000Z",
+          "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+          "author": ""
+        },
+        {
+          "id": "86276fb2ef0cb52e",
+          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T00:12:22.000Z",
+          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "author": ""
+        },
+        {
+          "id": "a6274bae03bbbfae",
+          "title": "Many at Stanford want to know why a student charged with rape returned to class",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T02:48:47.000Z",
+          "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+          "author": ""
+        },
+        {
+          "id": "9ebf38db64d796df",
+          "title": "We're optimistic about the new Spanish government",
+          "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T00:27:51.000Z",
+          "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+          "author": ""
         }
       ]
     },
@@ -263,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:36.933Z",
+      "fetched": "2026-12-22T09:43:16.220Z",
       "count": 30,
       "items": [
         {
@@ -387,20 +371,28 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "ed9b8b31070957a5",
+          "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "published": "2026-12-22T07:26:22.000Z",
+          "summary": "Melbourne records a high of 38.6C, 14C above the December average, while Hobart recorded a maximum of 39.7C Get our breaking news email, free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on Tuesday a…",
+          "author": "Graham Readfearn, Achol Arok and Luca Ittimani"
+        },
+        {
+          "id": "21fe3396cfe5b8af",
+          "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+          "published": "2026-12-22T07:12:12.000Z",
+          "summary": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email, free app or daily news podcast The data of nearly 30,000 people and 6,900 businesses have been accessed in a hack involving Queensland Health as security…",
+          "author": "Josh Butler, Josh Taylor and Luca Ittimani"
+        },
+        {
           "id": "1090d8b626ba4682",
           "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
           "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
           "published": "2026-12-22T06:10:55.000Z",
           "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email, free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, J…",
           "author": "Benita Kolovos Victorian state correspondent"
-        },
-        {
-          "id": "ed9b8b31070957a5",
-          "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-          "published": "2026-12-22T06:07:11.000Z",
-          "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email, free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on T…",
-          "author": "Graham Readfearn Environment and climate correspondent and Achol Arok"
         },
         {
           "id": "ab507e9393b04d85",
@@ -419,12 +411,20 @@
           "author": "Jordyn Beazley"
         },
         {
-          "id": "1ff288f2e540d15d",
-          "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
-          "published": "2026-12-22T04:02:50.000Z",
-          "summary": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email, free app or daily news podcast A man who was Tasered more than a dozen times and shot five times with “less-let…",
-          "author": "Nino Bucci"
+          "id": "d65be77f93f2c7ec",
+          "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+          "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+          "published": "2026-12-22T09:00:02.000Z",
+          "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wide r…",
+          "author": "Pippa Neill Environment reporter"
+        },
+        {
+          "id": "9b2106cf13929773",
+          "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+          "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+          "published": "2026-12-22T07:00:56.000Z",
+          "summary": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden British people had a higher chance of being refused post-Brexit residency in Sweden than in any other country in the EU, data shows. Country-by-country data analysed by the…",
+          "author": "Lisa O’Carroll Senior correspondent"
         },
         {
           "id": "ba2972acfd9d1014",
@@ -451,20 +451,12 @@
           "author": "Pjotr Sauer"
         },
         {
-          "id": "41284f46a61b3530",
-          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-          "published": "2026-12-21T12:49:50.000Z",
-          "summary": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant, as Brussels says it is “deeply concerne…",
-          "author": "Jon Henley in Paris"
-        },
-        {
-          "id": "fbcdc8340da06985",
-          "title": "Sicily approves €500-a-month grants for young people who stay on the island",
-          "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-          "published": "2026-12-21T10:39:38.000Z",
-          "summary": "Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic d…",
-          "author": "Lorenzo Tondo in Palermo"
+          "id": "c8eb512e6d2c52dd",
+          "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
+          "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+          "published": "2026-12-22T08:00:03.000Z",
+          "summary": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man pro…",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "8a84211e671a11e8",
@@ -497,14 +489,6 @@
           "published": "2026-12-21T14:31:15.000Z",
           "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to …",
           "author": "Emma Graham-Harrison in Jerusalem and Lorenzo Tondo"
-        },
-        {
-          "id": "279cfa7ef0d0a8d1",
-          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-          "published": "2026-12-21T02:00:16.000Z",
-          "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central B…",
-          "author": "Agence France-Presse"
         }
       ]
     },
@@ -516,14 +500,22 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:37.274Z",
+      "fetched": "2026-12-22T09:43:16.625Z",
       "count": 30,
       "items": [
+        {
+          "id": "a61361cf7c8d1880",
+          "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+          "published": "2026-12-22T05:01:05.000Z",
+          "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+          "author": "Leily Nikounazar and Erika Solomon"
+        },
         {
           "id": "f8d3dcff359f2f95",
           "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-          "published": "2026-12-22T03:33:19.000Z",
+          "published": "2026-12-22T08:46:11.000Z",
           "summary": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
           "author": "Yeganeh Torbati"
         },
@@ -563,7 +555,7 @@
           "id": "f1efb68882fc2f25",
           "title": "What We Know About Iran’s Military Budget",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-          "published": "2026-12-21T10:11:10.000Z",
+          "published": "2026-12-22T08:46:47.000Z",
           "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
           "author": "Yeganeh Torbati"
         },
@@ -624,22 +616,6 @@
           "author": "Abdi Latif Dahir and Hwaida Saad"
         },
         {
-          "id": "d26c4bc17b74554e",
-          "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-          "published": "2026-12-20T16:34:35.000Z",
-          "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
-          "author": "Aaron Boxerman and Heedo Abu Laban"
-        },
-        {
-          "id": "a61361cf7c8d1880",
-          "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-          "published": "2026-12-22T05:01:05.000Z",
-          "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-          "author": "Leily Nikounazar and Erika Solomon"
-        },
-        {
           "id": "69ef5494acc1e169",
           "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
           "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
@@ -667,7 +643,7 @@
           "id": "77df8ae52eb8575f",
           "title": "America’s New Grip on Cuba",
           "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
-          "published": "2026-12-22T05:52:41.000Z",
+          "published": "2026-12-22T05:52:42.000Z",
           "summary": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
           "author": "Jack Nicas"
         },
@@ -720,6 +696,14 @@
           "author": ""
         },
         {
+          "id": "d26c4bc17b74554e",
+          "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "published": "2026-12-20T16:34:35.000Z",
+          "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+          "author": "Aaron Boxerman and Heedo Abu Laban"
+        },
+        {
           "id": "f97629593f73828d",
           "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
           "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
@@ -769,7 +753,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:37.585Z",
+      "fetched": "2026-12-22T09:43:16.974Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:37.945Z",
+      "fetched": "2026-12-22T09:43:17.379Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:41.758Z",
+      "fetched": "2026-12-22T09:43:22.518Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:42.918Z",
+      "fetched": "2026-12-22T09:43:23.498Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:43.273Z",
+      "fetched": "2026-12-22T09:43:23.860Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:45.518Z",
+      "fetched": "2026-12-22T09:43:26.975Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T06:51:45.836Z",
+      "fetched": "2026-12-22T09:43:27.323Z",
       "count": 10,
       "items": [
         {
