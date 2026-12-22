@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:32:32.284Z",
+  "generated": "2026-12-22T00:44:55.217Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:21.286Z",
+      "fetched": "2026-12-22T00:44:44.824Z",
       "count": 30,
       "items": [
+        {
+          "id": "6da4bc775d5257b5",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T22:52:24.000Z",
+          "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "author": ""
+        },
         {
           "id": "259256c66d574b8f",
           "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
           "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T18:35:49.000Z",
           "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-          "author": ""
-        },
-        {
-          "id": "a80de896faef621e",
-          "title": "China vows measures against US laws to restrict AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T15:54:41.000Z",
-          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
           "author": ""
         },
         {
@@ -38,19 +38,19 @@
           "author": ""
         },
         {
+          "id": "587066c803d292e6",
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T22:44:35.000Z",
+          "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+          "author": ""
+        },
+        {
           "id": "31af8437ec8ebe29",
           "title": "Two polar bears killed in Iceland after rare sighting in country",
           "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T18:58:37.000Z",
           "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-          "author": ""
-        },
-        {
-          "id": "62a1d600446a6ed5",
-          "title": "Four Seasons singer Frankie Valli dies aged 92",
-          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T13:26:08.000Z",
-          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
           "author": ""
         },
         {
@@ -70,10 +70,18 @@
           "author": ""
         },
         {
+          "id": "2da68bd9a0fbbcb1",
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T23:02:47.000Z",
+          "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+          "author": ""
+        },
+        {
           "id": "7087b76241164d8c",
           "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
           "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T14:53:39.000Z",
+          "published": "2026-12-21T22:46:57.000Z",
           "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
           "author": ""
         },
@@ -83,6 +91,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-21T13:08:30.000Z",
           "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+          "author": ""
+        },
+        {
+          "id": "90e7ac71b97a45bb",
+          "title": "Four Seasons singer Frankie Valli dies aged 92",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T13:26:08.000Z",
+          "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
           "author": ""
         },
         {
@@ -236,22 +252,6 @@
           "published": "2026-12-20T16:23:27.000Z",
           "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
           "author": ""
-        },
-        {
-          "id": "d30e9959896dd9fc",
-          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T00:16:54.000Z",
-          "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-          "author": ""
-        },
-        {
-          "id": "1bc326880166f269",
-          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:16:22.000Z",
-          "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:21.605Z",
+      "fetched": "2026-12-22T00:44:45.172Z",
       "count": 30,
       "items": [
         {
@@ -311,7 +311,7 @@
           "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
           "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
           "published": "2026-12-21T16:32:03.000Z",
-          "summary": "Miner says it has halted discharges that it blamed on Andes snowmelt and is working to stop more spills into waterway The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a river in Chile, which it blamed…",
+          "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a r…",
           "author": "Rob Davies and Associated Press"
         },
         {
@@ -387,11 +387,19 @@
           "author": "Michelle R Smith"
         },
         {
+          "id": "ed17f22d964f9906",
+          "title": "Sydney Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+          "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+          "published": "2026-12-21T21:41:01.000Z",
+          "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email, free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have foreshadowed defamation action in the latest chapter of the Pullman hotel…",
+          "author": "Australian Associated Press"
+        },
+        {
           "id": "4f074c61e5c2e022",
           "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
           "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
           "published": "2026-12-21T20:43:50.000Z",
-          "summary": "Police allege the boy suffered head injury following incident at Seven Hills home Get our breaking news email, free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were call…",
+          "summary": "Police allege the boy suffered head injury following incident at Seven Hills home on Bulah Way Get our breaking news email, free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency servi…",
           "author": "Guardian staff"
         },
         {
@@ -417,14 +425,6 @@
           "published": "2026-12-21T08:42:47.000Z",
           "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email, free app or daily news podcast Well-known Melbourne identity Mick Gatto has denied any wrongdoing a…",
           "author": "Australian Associated Press"
-        },
-        {
-          "id": "9d23b9c508488212",
-          "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-          "published": "2026-12-21T06:12:59.000Z",
-          "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email, free app or daily news podcast A third major heatwave of the summer has created catastrophic bushfire conditions in parts of the count…",
-          "author": "Graham Readfearn and Australian Associated Press"
         },
         {
           "id": "4a0dd9baf5cf50ee",
@@ -467,6 +467,14 @@
           "author": "Lauren Almeida"
         },
         {
+          "id": "3723709b0256cf28",
+          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+          "published": "2026-12-21T21:56:46.000Z",
+          "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibe…",
+          "author": "Patrick Wintour Diplomatic editor"
+        },
+        {
           "id": "43a3ee8e703ec131",
           "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
           "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
@@ -481,14 +489,6 @@
           "published": "2026-12-21T14:31:15.000Z",
           "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to …",
           "author": "Emma Graham-Harrison in Jerusalem and Lorenzo Tondo"
-        },
-        {
-          "id": "3723709b0256cf28",
-          "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
-          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-          "published": "2026-12-21T10:34:37.000Z",
-          "summary": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the Briti…",
-          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "279cfa7ef0d0a8d1",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:21.948Z",
+      "fetched": "2026-12-22T00:44:45.541Z",
       "count": 30,
       "items": [
         {
@@ -555,7 +555,7 @@
           "id": "0bc1e137655a6251",
           "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
           "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-          "published": "2026-12-21T20:59:09.000Z",
+          "published": "2026-12-21T22:51:03.000Z",
           "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
           "author": "Ephrat Livni"
         },
@@ -632,6 +632,14 @@
           "author": "Aaron Boxerman and Heedo Abu Laban"
         },
         {
+          "id": "58d16012cd368f75",
+          "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+          "published": "2026-12-21T22:25:39.000Z",
+          "summary": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
+          "author": "Clay Risen"
+        },
+        {
           "id": "f9c8c9a748470c84",
           "title": "America’s New Grip on Cuba",
           "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
@@ -651,7 +659,7 @@
           "id": "7e4d19141718c3f6",
           "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
           "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
-          "published": "2026-12-21T10:00:21.000Z",
+          "published": "2026-12-21T10:00:22.000Z",
           "summary": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
           "author": "Kenneth Chang, Katrina Miller and K. R. Callaway"
         },
@@ -659,16 +667,16 @@
           "id": "c60ac3553e6f83cd",
           "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
           "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-          "published": "2026-12-21T18:23:44.000Z",
+          "published": "2026-12-21T23:49:53.000Z",
           "summary": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
           "author": "Katrina Miller"
         },
         {
           "id": "a2682200d37d1434",
-          "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+          "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
           "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-          "published": "2026-12-21T09:46:25.000Z",
-          "summary": "Three people in the northwestern region of Xinjiang were infected, including a 79-year-old woman who died.",
+          "published": "2026-12-22T00:32:50.000Z",
+          "summary": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
           "author": "Tiffany May"
         },
         {
@@ -750,14 +758,6 @@
           "published": "2026-12-19T20:04:12.000Z",
           "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
           "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous"
-        },
-        {
-          "id": "5a2056b442fadabf",
-          "title": "Short Story",
-          "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-          "published": "2026-12-19T11:23:11.000Z",
-          "summary": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
-          "author": "Melissa Kirsch"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:22.366Z",
+      "fetched": "2026-12-22T00:44:45.915Z",
       "count": 30,
       "items": [
         {
@@ -819,6 +819,14 @@
           "published": "2026-12-21T00:00:00.000Z",
           "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
           "author": "Henry Farrell"
+        },
+        {
+          "id": "3c8d5b00452abea4",
+          "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+          "url": "https://www.nature.com/articles/d41586-026-04177-7",
+          "published": "2026-12-21T00:00:00.000Z",
+          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04177-7 The company has already filed patent applications related to some of its early findings from the initiative.",
+          "author": "Elie Dolgin"
         },
         {
           "id": "ba804ba85efe678c",
@@ -1003,14 +1011,6 @@
           "published": "2026-12-17T00:00:00.000Z",
           "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
           "author": "Rachel Fieldhouse"
-        },
-        {
-          "id": "a877365620b2cdd2",
-          "title": "This Moon rock could be long-sought piece of lunar mantle",
-          "url": "https://www.nature.com/articles/d41586-026-04158-w",
-          "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04158-w The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed.",
-          "author": "Jonathan O’Callaghan"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:23.061Z",
+      "fetched": "2026-12-22T00:44:46.498Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:27.253Z",
+      "fetched": "2026-12-22T00:44:49.978Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:28.255Z",
+      "fetched": "2026-12-22T00:44:51.519Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:28.690Z",
+      "fetched": "2026-12-22T00:44:52.039Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:31.653Z",
+      "fetched": "2026-12-22T00:44:54.593Z",
       "count": 10,
       "items": [
         {
@@ -1455,9 +1455,17 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-21T21:32:32.035Z",
+      "fetched": "2026-12-22T00:44:54.968Z",
       "count": 10,
       "items": [
+        {
+          "id": "a13945e17726a762",
+          "title": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/21/usc-must-pay-25m-damages-using-doctored-rankings",
+          "published": "2026-12-21T21:29:00.000Z",
+          "summary": "Byline(s) Emma Whitford USC Ordered to Pay $25M in Damages for Using Doctored Rankings Emma Whitford Mon, 12/21/2026 - 04:29 PM",
+          "author": "Emma Whitford"
+        },
         {
           "id": "66160800b0058e56",
           "title": "College Sports Overhaul Passes Congress, Ushering in New Era",
@@ -1529,14 +1537,6 @@
           "published": "2026-12-18T08:00:00.000Z",
           "summary": "Lawsuits allege the University of Louisville and its foundation misled or didn’t contact scholarship donors or their families before changing who could receive their gifts. It’s part of a fight across Kentucky.",
           "author": "Ryan Quinn"
-        },
-        {
-          "id": "3227c8bff478f04d",
-          "title": "Don’t Shoot the Messenger",
-          "url": "https://www.insidehighered.com/opinion/views/2026/12/18/walz-essay-makes-ai-cheating-harder-ignore-opinion",
-          "published": "2026-12-18T08:00:00.000Z",
-          "summary": "It’s not as if Riley Walz is the only person outsourcing his education to a bot. His essay, unwelcome as it may be, makes it harder for higher ed to ignore a serious problem.",
-          "author": "Elizabeth Redden"
         }
       ]
     }
