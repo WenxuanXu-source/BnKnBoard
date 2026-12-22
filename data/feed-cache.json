@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T03:42:56.984Z",
+  "generated": "2026-12-22T06:51:46.085Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:43.640Z",
+      "fetched": "2026-12-22T06:51:36.631Z",
       "count": 30,
       "items": [
         {
           "id": "6da4bc775d5257b5",
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T01:35:15.000Z",
-          "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "published": "2026-12-22T06:38:41.000Z",
+          "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
           "author": ""
         },
         {
@@ -151,7 +151,7 @@
         },
         {
           "id": "21cdfd03760a50ad",
-          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T03:36:05.000Z",
           "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
@@ -263,9 +263,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:43.943Z",
+      "fetched": "2026-12-22T06:51:36.933Z",
       "count": 30,
       "items": [
+        {
+          "id": "993033dfbae466c4",
+          "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+          "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+          "published": "2026-12-22T05:00:56.000Z",
+          "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return ho…",
+          "author": "Jacob Walter in Moyale and Carlos Mureithi in Nairobi"
+        },
         {
           "id": "11034cdd7b9734d2",
           "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
@@ -297,14 +305,6 @@
           "published": "2026-12-18T20:06:26.000Z",
           "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts s…",
           "author": "Associated Press"
-        },
-        {
-          "id": "59162ba423dde4f3",
-          "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-          "published": "2026-12-17T21:58:47.000Z",
-          "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board sa…",
-          "author": "Reuters"
         },
         {
           "id": "1cdb2331d281e093",
@@ -387,44 +387,52 @@
           "author": "Michelle R Smith"
         },
         {
-          "id": "ed9b8b31070957a5",
-          "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-          "published": "2026-12-22T03:29:38.000Z",
-          "summary": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email, free app or daily news podcast Almost 11,000 homes and businesses in South Australia have had their power cut as a precaut…",
-          "author": "Graham Readfearn Environment and climate correspondent"
-        },
-        {
-          "id": "ed17f22d964f9906",
-          "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-          "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-          "published": "2026-12-22T02:35:45.000Z",
-          "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email, free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have foreshadowed defamation action against two women who accused them of se…",
-          "author": "Nino Bucci and Australian Associated Press"
-        },
-        {
           "id": "1090d8b626ba4682",
           "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
           "url": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-          "published": "2026-12-22T01:52:46.000Z",
+          "published": "2026-12-22T06:10:55.000Z",
           "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email, free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, J…",
           "author": "Benita Kolovos Victorian state correspondent"
         },
         {
-          "id": "4f074c61e5c2e022",
-          "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-          "published": "2026-12-21T20:43:50.000Z",
-          "summary": "Police allege the boy suffered head injury following incident at Seven Hills home. Get our breaking news email, free app or daily news podcast A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west. Emergency services were cal…",
-          "author": "Australian-Associated-Press"
+          "id": "ed9b8b31070957a5",
+          "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+          "published": "2026-12-22T06:07:11.000Z",
+          "summary": "Total fire bans in force across large parts of Victoria, SA and Tasmania as temperatures expected to climb into 40s Get our breaking news email, free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania on T…",
+          "author": "Graham Readfearn Environment and climate correspondent and Achol Arok"
         },
         {
-          "id": "52db2a7a51535124",
-          "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-          "published": "2026-12-21T08:42:47.000Z",
-          "summary": "Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry Get our breaking news email, free app or daily news podcast Well-known Melbourne identity Mick Gatto has denied any wrongdoing a…",
-          "author": "Australian Associated Press"
+          "id": "ab507e9393b04d85",
+          "title": "One Nation tells members of $16m war chest ahead of next federal election",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+          "published": "2026-12-22T04:54:35.000Z",
+          "summary": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email, free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations i…",
+          "author": "Henry Belot"
+        },
+        {
+          "id": "5f179e9aeb071384",
+          "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+          "published": "2026-12-22T04:20:53.000Z",
+          "summary": "‘No evidence’ the Minns government’s tough approach is working and age of criminal responsibility should be raised, inquiry finds Get our breaking news email, free app or daily news podcast There is no evidence the Minns government’s tough on youth crime approach has had any effe…",
+          "author": "Jordyn Beazley"
+        },
+        {
+          "id": "1ff288f2e540d15d",
+          "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
+          "published": "2026-12-22T04:02:50.000Z",
+          "summary": "The weapons, which police describe as less harmful than firearms, were used on Mark Jason Smith after he barricaded himself inside his home Get our breaking news email, free app or daily news podcast A man who was Tasered more than a dozen times and shot five times with “less-let…",
+          "author": "Nino Bucci"
+        },
+        {
+          "id": "ba2972acfd9d1014",
+          "title": "TV drama based on Cachou the poisoned bear sparks row in rural Spain",
+          "url": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
+          "published": "2026-12-22T06:00:56.000Z",
+          "summary": "Authorities in region where animal died have accused series of peddling rural stereotypes, but makers say it is fictional Authorities in a small region of the Spanish Pyrenees have accused the makers of a new TV drama based on the notorious poisoning of a brown bear of peddling u…",
+          "author": "Sam Jones"
         },
         {
           "id": "4a0dd9baf5cf50ee",
@@ -459,12 +467,12 @@
           "author": "Lorenzo Tondo in Palermo"
         },
         {
-          "id": "94587281e5d89a3e",
-          "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-          "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-          "published": "2026-12-21T08:31:35.000Z",
-          "summary": "Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident How long can organisations keep your data, and should you be concerned? Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack o…",
-          "author": "Lauren Almeida"
+          "id": "8a84211e671a11e8",
+          "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
+          "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
+          "published": "2026-12-22T06:00:55.000Z",
+          "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at …",
+          "author": "Julian Borger Senior international correspondent"
         },
         {
           "id": "3723709b0256cf28",
@@ -497,14 +505,6 @@
           "published": "2026-12-21T02:00:16.000Z",
           "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central B…",
           "author": "Agence France-Presse"
-        },
-        {
-          "id": "36da345e9f8b2ec1",
-          "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-          "published": "2026-12-20T15:52:00.000Z",
-          "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stu…",
-          "author": "Frances Mao"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:44.293Z",
+      "fetched": "2026-12-22T06:51:37.274Z",
       "count": 30,
       "items": [
         {
@@ -632,6 +632,22 @@
           "author": "Aaron Boxerman and Heedo Abu Laban"
         },
         {
+          "id": "a61361cf7c8d1880",
+          "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+          "published": "2026-12-22T05:01:05.000Z",
+          "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+          "author": "Leily Nikounazar and Erika Solomon"
+        },
+        {
+          "id": "69ef5494acc1e169",
+          "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+          "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+          "published": "2026-12-22T05:00:03.000Z",
+          "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+          "author": "Nailah Morgan, Ahmer Khan and Caroline Kim"
+        },
+        {
           "id": "74652810aff3ae7b",
           "title": "Drone Strike in Iraq Kills Several Iranians",
           "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
@@ -648,10 +664,10 @@
           "author": "Clay Risen"
         },
         {
-          "id": "f9c8c9a748470c84",
+          "id": "77df8ae52eb8575f",
           "title": "America’s New Grip on Cuba",
-          "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-          "published": "2026-12-21T21:01:43.000Z",
+          "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
+          "published": "2026-12-22T05:52:41.000Z",
           "summary": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
           "author": "Jack Nicas"
         },
@@ -683,7 +699,7 @@
           "id": "a2682200d37d1434",
           "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
           "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-          "published": "2026-12-22T02:28:12.000Z",
+          "published": "2026-12-22T04:31:34.000Z",
           "summary": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
           "author": "Tiffany May"
         },
@@ -742,22 +758,6 @@
           "published": "2026-12-20T18:45:50.000Z",
           "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
           "author": "Alex Williams"
-        },
-        {
-          "id": "cfc40a9016624bcb",
-          "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-          "published": "2026-12-20T08:53:31.000Z",
-          "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "21e36ddf71185609",
-          "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-          "published": "2026-12-19T18:17:53.000Z",
-          "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-          "author": "Andrew Higgins"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:44.619Z",
+      "fetched": "2026-12-22T06:51:37.585Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:45.381Z",
+      "fetched": "2026-12-22T06:51:37.945Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:49.688Z",
+      "fetched": "2026-12-22T06:51:41.758Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:50.847Z",
+      "fetched": "2026-12-22T06:51:42.918Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:51.204Z",
+      "fetched": "2026-12-22T06:51:43.273Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:56.408Z",
+      "fetched": "2026-12-22T06:51:45.518Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T03:42:56.735Z",
+      "fetched": "2026-12-22T06:51:45.836Z",
       "count": 10,
       "items": [
         {
