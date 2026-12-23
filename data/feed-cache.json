@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T03:43:22.463Z",
+  "generated": "2026-12-23T06:51:11.482Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:11.193Z",
+      "fetched": "2026-12-23T06:51:00.399Z",
       "count": 30,
       "items": [
         {
@@ -22,6 +22,38 @@
           "author": ""
         },
         {
+          "id": "abaf875622a63810",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T06:15:28.000Z",
+          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "author": ""
+        },
+        {
+          "id": "7ae8ba34a2b1c18b",
+          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T03:54:52.000Z",
+          "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+          "author": ""
+        },
+        {
+          "id": "0b010beb6d687c58",
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T00:36:26.000Z",
+          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+          "author": ""
+        },
+        {
+          "id": "d6bbd2fa5ca60da5",
+          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T01:18:57.000Z",
+          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+          "author": ""
+        },
+        {
           "id": "580d3e4117900b3a",
           "title": "SpaceX makes historic double catch of Starship rocket",
           "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
@@ -30,35 +62,19 @@
           "author": ""
         },
         {
-          "id": "96c89cfbe457f6df",
-          "title": "What we know about Ukraine's new ballistic missile",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T20:04:03.000Z",
-          "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+          "id": "479ae631c0c373a3",
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T23:17:10.000Z",
+          "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
           "author": ""
         },
         {
-          "id": "07e65d78b769d843",
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T21:32:03.000Z",
-          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-          "author": ""
-        },
-        {
-          "id": "231a84d104654ce7",
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T17:58:06.000Z",
-          "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-          "author": ""
-        },
-        {
-          "id": "6da4bc775d5257b5",
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T14:38:28.000Z",
-          "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+          "id": "7fa3e8d3e8578bfb",
+          "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+          "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T00:23:56.000Z",
+          "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
           "author": ""
         },
         {
@@ -67,6 +83,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T12:57:35.000Z",
           "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+          "author": ""
+        },
+        {
+          "id": "4fc5ef1c890f7f59",
+          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T00:24:28.000Z",
+          "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+          "author": ""
+        },
+        {
+          "id": "32496cfaf5017f1e",
+          "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T03:03:02.000Z",
+          "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
           "author": ""
         },
         {
@@ -83,6 +115,14 @@
           "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T16:41:08.000Z",
           "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+          "author": ""
+        },
+        {
+          "id": "99c0687b59c30447",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T20:04:03.000Z",
+          "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
           "author": ""
         },
         {
@@ -212,46 +252,6 @@
           "published": "2026-12-19T00:16:22.000Z",
           "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
           "author": ""
-        },
-        {
-          "id": "c37bda5cbd3f1b36",
-          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T06:00:17.000Z",
-          "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-          "author": ""
-        },
-        {
-          "id": "26a74a48cb26c09f",
-          "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-          "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T00:34:03.000Z",
-          "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
-          "author": ""
-        },
-        {
-          "id": "65a2d802f3fdf5fc",
-          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T18:35:49.000Z",
-          "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-          "author": ""
-        },
-        {
-          "id": "a8ad61d281698298",
-          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T12:25:25.000Z",
-          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-          "author": ""
-        },
-        {
-          "id": "56c2856a33a81edc",
-          "title": "Why Canada is asking citizens to keep cash on hand",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T23:02:47.000Z",
-          "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-          "author": ""
         }
       ]
     },
@@ -263,9 +263,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:11.518Z",
+      "fetched": "2026-12-23T06:51:00.752Z",
       "count": 30,
       "items": [
+        {
+          "id": "1d61489f4fcdf9e5",
+          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+          "published": "2026-12-23T06:00:25.000Z",
+          "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists a…",
+          "author": "Kate Ravilious"
+        },
         {
           "id": "17f16a4eb90b3c03",
           "title": "US homeland security orders Somali refugees to leave country or be deported",
@@ -297,14 +305,6 @@
           "published": "2026-12-21T09:28:17.000Z",
           "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high …",
           "author": "Megan Davies for MetDesk"
-        },
-        {
-          "id": "b97dc10c15e14ff0",
-          "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-          "published": "2026-12-20T06:00:59.000Z",
-          "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say th…",
-          "author": "Rebecca Ratcliffe"
         },
         {
           "id": "f053476d00bf7c50",
@@ -347,6 +347,14 @@
           "author": "Rob Davies and Associated Press"
         },
         {
+          "id": "b1ee87e4e6587e19",
+          "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+          "published": "2026-12-23T05:12:59.000Z",
+          "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the countr…",
+          "author": "Guardian staff and agencies"
+        },
+        {
           "id": "0933b805a0e9a335",
           "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
           "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
@@ -379,12 +387,20 @@
           "author": "Reuters"
         },
         {
-          "id": "310cbeae85b1befc",
-          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-          "published": "2026-12-19T01:17:07.000Z",
-          "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade defi…",
-          "author": "Guardian staff and agencies"
+          "id": "f4393f47ae46681b",
+          "title": "After the heatwave come the storms: Sydney battered by damaging winds and heavy rain",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+          "published": "2026-12-23T06:42:29.000Z",
+          "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email, free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures we…",
+          "author": "Stephanie Convery and Henry Belot"
+        },
+        {
+          "id": "724eb347dbdf2bb2",
+          "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+          "published": "2026-12-23T04:42:33.000Z",
+          "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email, free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online s…",
+          "author": "Luca Ittimani and Josh Taylor"
         },
         {
           "id": "f1ce626a2b95b28c",
@@ -395,28 +411,12 @@
           "author": "Benita Kolovos Victorian state correspondent"
         },
         {
-          "id": "724eb347dbdf2bb2",
-          "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-          "published": "2026-12-23T02:12:44.000Z",
-          "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email, free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online s…",
-          "author": "Luca Ittimani"
-        },
-        {
           "id": "2f798b0cd2f621da",
           "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
           "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
           "published": "2026-12-22T23:00:15.000Z",
           "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email, free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed…",
           "author": "Tess Ikonomou"
-        },
-        {
-          "id": "f4393f47ae46681b",
-          "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-          "published": "2026-12-22T22:52:59.000Z",
-          "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email, free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling …",
-          "author": "Stephanie Convery and Australian Associated Press"
         },
         {
           "id": "ed9b8b31070957a5",
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:11.856Z",
+      "fetched": "2026-12-23T06:51:01.179Z",
       "count": 30,
       "items": [
         {
@@ -632,6 +632,22 @@
           "author": "Zane Irwin"
         },
         {
+          "id": "0f1ce7059ed44d6e",
+          "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+          "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+          "published": "2026-12-23T05:01:07.000Z",
+          "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
+          "author": "Javier C. Hernández and Kiuko Notoya"
+        },
+        {
+          "id": "2d646f7c07473e19",
+          "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html",
+          "published": "2026-12-23T05:00:21.000Z",
+          "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
+          "author": "Emiliano Rodríguez Mega and Alejandro Cegarra"
+        },
+        {
           "id": "453a1d04b452dc54",
           "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
           "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
@@ -643,7 +659,7 @@
           "id": "73f149c37a790015",
           "title": "A.I. vs. a Killer Disease",
           "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
-          "published": "2026-12-22T20:41:41.000Z",
+          "published": "2026-12-23T06:44:23.000Z",
           "summary": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
           "author": "Stephanie Nolen"
         },
@@ -742,22 +758,6 @@
           "published": "2026-12-22T11:25:32.000Z",
           "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
           "author": "Michael D. Shear"
-        },
-        {
-          "id": "aa5deefe41e3214d",
-          "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-          "published": "2026-12-21T13:33:52.000Z",
-          "summary": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "f1efb68882fc2f25",
-          "title": "What We Know About Iran’s Military Budget",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-          "published": "2026-12-22T08:46:47.000Z",
-          "summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
-          "author": "Yeganeh Torbati"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:12.142Z",
+      "fetched": "2026-12-23T06:51:01.533Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:12.614Z",
+      "fetched": "2026-12-23T06:51:01.998Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:17.132Z",
+      "fetched": "2026-12-23T06:51:06.832Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:17.984Z",
+      "fetched": "2026-12-23T06:51:07.764Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:18.837Z",
+      "fetched": "2026-12-23T06:51:08.302Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:21.839Z",
+      "fetched": "2026-12-23T06:51:10.899Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T03:43:22.212Z",
+      "fetched": "2026-12-23T06:51:11.232Z",
       "count": 10,
       "items": [
         {
