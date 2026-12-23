@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:20:51.359Z",
+  "generated": "2026-12-23T22:38:28.190Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:37.118Z",
-      "count": 29,
+      "fetched": "2026-12-23T22:38:19.288Z",
+      "count": 28,
       "items": [
         {
           "id": "7ae8ba34a2b1c18b",
           "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T13:37:26.000Z",
+          "published": "2026-12-23T18:43:15.000Z",
           "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "author": ""
+        },
+        {
+          "id": "67fca942d4f1335d",
+          "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T22:16:20.000Z",
+          "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
           "author": ""
         },
         {
@@ -33,7 +41,7 @@
           "id": "5a07383db81dfe64",
           "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
           "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T13:25:05.000Z",
+          "published": "2026-12-23T16:56:28.000Z",
           "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
           "author": ""
         },
@@ -54,19 +62,19 @@
           "author": ""
         },
         {
-          "id": "abaf875622a63810",
+          "id": "622fe5f74237f57f",
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T16:54:36.000Z",
+          "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+          "author": ""
+        },
+        {
+          "id": "4bc83df9f168b3d7",
           "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
           "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23T15:26:37.000Z",
           "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-          "author": ""
-        },
-        {
-          "id": "4455e75d63fe831e",
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T10:54:54.000Z",
-          "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
           "author": ""
         },
         {
@@ -75,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23T11:09:01.000Z",
           "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+          "author": ""
+        },
+        {
+          "id": "4455e75d63fe831e",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T10:54:54.000Z",
+          "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
           "author": ""
         },
         {
@@ -150,22 +166,6 @@
           "author": ""
         },
         {
-          "id": "9f14d7cb942c258b",
-          "title": "Houthis and Yemen government trade blame after strike kills 17",
-          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T17:11:51.000Z",
-          "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-          "author": ""
-        },
-        {
-          "id": "933adaf2ab549519",
-          "title": "Iran blames US for deadly drone strike in Iraq",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T12:47:13.000Z",
-          "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-          "author": ""
-        },
-        {
           "id": "4bde32be4393ff43",
           "title": "India bans foreigners from joining anti-government protests",
           "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
@@ -174,16 +174,8 @@
           "author": ""
         },
         {
-          "id": "279c69d2a8e10981",
-          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T18:05:19.000Z",
-          "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-          "author": ""
-        },
-        {
           "id": "d1e8e46ab20703f8",
-          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
           "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23T14:08:12.000Z",
           "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
@@ -255,9 +247,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:37.414Z",
+      "fetched": "2026-12-23T22:38:19.659Z",
       "count": 30,
       "items": [
+        {
+          "id": "f4cdabc8f162075b",
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+          "published": "2026-12-23T20:55:41.000Z",
+          "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportati…",
+          "author": "Auzzy Byrdsell"
+        },
         {
           "id": "1d61489f4fcdf9e5",
           "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
@@ -291,12 +291,12 @@
           "author": "Associated Press in Cairo"
         },
         {
-          "id": "b3bbef48e4582808",
-          "title": "Storm Diane batters Spain with 20-metre waves",
-          "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-          "published": "2026-12-21T09:28:17.000Z",
-          "summary": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high …",
-          "author": "Megan Davies for MetDesk"
+          "id": "5043376bcf586770",
+          "title": "Six people arrested in Panama over deaths of two American women",
+          "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+          "published": "2026-12-23T18:40:47.000Z",
+          "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence. Lyn Bishop and her fri…",
+          "author": "Keely Aouga"
         },
         {
           "id": "f053476d00bf7c50",
@@ -319,7 +319,7 @@
           "title": "US military kills two people in strike on alleged drug boat in Caribbean",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
           "published": "2026-12-23T13:35:13.000Z",
-          "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administrati…",
+          "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleg…",
           "author": "Associated Press"
         },
         {
@@ -331,12 +331,12 @@
           "author": "Oscar Lopez in Mexico City"
         },
         {
-          "id": "16eda0cfab724c6b",
-          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-          "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-          "published": "2026-12-22T15:57:53.000Z",
-          "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s…",
-          "author": "Tiago Rogero South America correspondent"
+          "id": "00337118390d5519",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "published": "2026-12-23T17:14:53.000Z",
+          "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced…",
+          "author": "Rebecca Bailey and agencies"
         },
         {
           "id": "0933b805a0e9a335",
@@ -345,14 +345,6 @@
           "published": "2026-12-23T10:30:22.000Z",
           "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jim…",
           "author": "Rebecca Bailey"
-        },
-        {
-          "id": "00337118390d5519",
-          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-          "published": "2026-12-23T10:23:24.000Z",
-          "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced…",
-          "author": "Reuters"
         },
         {
           "id": "0b66130cd1f8c8c9",
@@ -377,6 +369,14 @@
           "published": "2026-12-22T13:13:07.000Z",
           "summary": "Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led …",
           "author": "Robert Booth UK technology editor"
+        },
+        {
+          "id": "84715cd81b536c66",
+          "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+          "published": "2026-12-23T22:12:05.000Z",
+          "summary": "Bureau of Meteorology forecasts top of 21C for Sydney on Friday, as cool change eases bushfire conditions in south-eastern states Get our breaking news email, free app or daily news podcast After sweltering through three major heatwaves in a matter of weeks, several Australian ca…",
+          "author": "Guardian staff with AAP"
         },
         {
           "id": "4c3ed20354a36867",
@@ -411,12 +411,36 @@
           "author": "Luca Ittimani and Josh Taylor"
         },
         {
-          "id": "f1ce626a2b95b28c",
-          "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-          "published": "2026-12-23T02:50:06.000Z",
-          "summary": "Debate on move-on laws delayed as Coalition plan to ram through six pieces of legislation before Christmas falters Get our breaking news email, free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion …",
-          "author": "Benita Kolovos Victorian state correspondent"
+          "id": "d40ba9cd6ea068d5",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "published": "2026-12-23T19:28:27.000Z",
+          "summary": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked …",
+          "author": "Nadeem Badshah"
+        },
+        {
+          "id": "cdfa44a953f9a080",
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "published": "2026-12-23T17:21:09.000Z",
+          "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the count…",
+          "author": "Pjotr Sauer"
+        },
+        {
+          "id": "451c81bbee6af720",
+          "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+          "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+          "published": "2026-12-23T16:32:16.000Z",
+          "summary": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapp…",
+          "author": "Associated Press"
+        },
+        {
+          "id": "279caed2cb72b477",
+          "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+          "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+          "published": "2026-12-23T16:23:09.000Z",
+          "summary": "James ‘Fergie’ Chambers, a donor to Palestinian causes who is fighting extradition, petitions high court Lawyers for James “Fergie” Chambers have petitioned the Irish high court to rule that last month’s raid of the US citizen’s Dublin house at the request of the Trump administra…",
+          "author": "Timothy Pratt"
         },
         {
           "id": "9385386c6e9ff026",
@@ -425,38 +449,6 @@
           "published": "2026-12-23T14:53:08.000Z",
           "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alle…",
           "author": "Kim Willsher in Paris"
-        },
-        {
-          "id": "f72543e64bd45c94",
-          "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
-          "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
-          "published": "2026-12-23T14:33:16.000Z",
-          "summary": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to th…",
-          "author": "Kate Connolly in Berlin"
-        },
-        {
-          "id": "cdfa44a953f9a080",
-          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-          "published": "2026-12-23T14:07:25.000Z",
-          "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the count…",
-          "author": "Pjotr Sauer"
-        },
-        {
-          "id": "35a8998b398013f5",
-          "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-          "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
-          "published": "2026-12-23T13:32:58.000Z",
-          "summary": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime mini…",
-          "author": "Ashifa Kassam European community affairs correspondent"
-        },
-        {
-          "id": "b8e6c99ca6eedef3",
-          "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
-          "url": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
-          "published": "2026-12-23T13:01:11.000Z",
-          "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours A man in rural Austria has been fined €150 after his loud alarm clock repeatedly disturbed neighbours. Christoph Bacher, who lives in a flat in the mountain town of Saalfelden near…",
-          "author": "Agence France-Presse in Vienna"
         },
         {
           "id": "d361257bbffd4e42",
@@ -471,7 +463,7 @@
           "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
           "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
           "published": "2026-12-23T14:22:17.000Z",
-          "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 202…",
+          "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of B…",
           "author": "Joanna Partridge"
         },
         {
@@ -508,7 +500,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:37.734Z",
+      "fetched": "2026-12-23T22:38:20.010Z",
       "count": 30,
       "items": [
         {
@@ -547,23 +539,31 @@
           "id": "eb5fe1d0cdf3cb31",
           "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
           "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-          "published": "2026-12-23T16:14:08.000Z",
+          "published": "2026-12-23T19:17:55.000Z",
           "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
           "author": "Aaron Boxerman"
+        },
+        {
+          "id": "7ccee67bffd08899",
+          "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+          "published": "2026-12-23T18:41:29.000Z",
+          "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+          "author": "Frances Robles"
         },
         {
           "id": "abf89665e9ffac7e",
           "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
           "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-          "published": "2026-12-23T14:32:58.000Z",
+          "published": "2026-12-23T20:25:24.000Z",
           "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-          "author": "Abdi Latif Dahir"
+          "author": "Abdi Latif Dahir and Hwaida Saad"
         },
         {
           "id": "0cb90f5b07efbcd1",
           "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
           "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-          "published": "2026-12-23T14:39:49.000Z",
+          "published": "2026-12-23T18:59:06.000Z",
           "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
           "author": "Andrew E. Kramer"
         },
@@ -571,9 +571,17 @@
           "id": "41601cc2d3b6720e",
           "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
           "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-          "published": "2026-12-23T13:18:18.000Z",
+          "published": "2026-12-23T16:35:57.000Z",
           "summary": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
           "author": "Adam Goldman and Eric Schmitt"
+        },
+        {
+          "id": "7011dbf4fd0dcc49",
+          "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+          "published": "2026-12-23T17:23:30.000Z",
+          "summary": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
+          "author": "Jason Horowitz"
         },
         {
           "id": "3b14e61282d1bc8f",
@@ -592,6 +600,14 @@
           "author": "Michael Schwirtz and Julian E. Barnes"
         },
         {
+          "id": "9df8a4f378d14625",
+          "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
+          "published": "2026-12-23T19:05:01.000Z",
+          "summary": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
+          "author": "Emiliano Rodríguez Mega"
+        },
+        {
           "id": "13a32c57a895d34e",
           "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
           "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
@@ -600,28 +616,20 @@
           "author": "Hari Kumar and Pranav Baskar"
         },
         {
-          "id": "287f217d913a6f8c",
-          "title": "What to Know About the Anti-Government Protests in Israel",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-          "published": "2026-12-23T12:39:32.000Z",
-          "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
-          "author": "Natan Odenheimer and Leo Sands"
+          "id": "7fb6fff1e6ffceb2",
+          "title": "10 Historic Days",
+          "url": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
+          "published": "2026-12-23T20:43:07.000Z",
+          "summary": "Historians and scholars debated which days of the past 175 years changed the world. These made the cut.",
+          "author": ""
         },
         {
-          "id": "f40fef09dc91bceb",
-          "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
-          "published": "2026-12-23T15:44:25.000Z",
-          "summary": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
-          "author": "Rebecca R. Ruiz"
-        },
-        {
-          "id": "c09069f60db4533c",
-          "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
-          "published": "2026-12-22T17:41:30.000Z",
-          "summary": "Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.",
-          "author": "Michael D. Shear"
+          "id": "439daafa83eef82b",
+          "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
+          "url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
+          "published": "2026-12-23T16:31:44.000Z",
+          "summary": "As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”",
+          "author": "Richard Goldstein"
         },
         {
           "id": "c5999d3e1a8f0afd",
@@ -630,6 +638,14 @@
           "published": "2026-12-23T14:35:45.000Z",
           "summary": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.",
           "author": "Tiffany May and Stephen Castle"
+        },
+        {
+          "id": "f40fef09dc91bceb",
+          "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+          "published": "2026-12-23T18:31:57.000Z",
+          "summary": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
+          "author": "Rebecca R. Ruiz"
         },
         {
           "id": "453a1d04b452dc54",
@@ -643,7 +659,7 @@
           "id": "693a448c339aa71e",
           "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
           "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-          "published": "2026-12-23T10:16:03.000Z",
+          "published": "2026-12-23T17:25:34.000Z",
           "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
           "author": "Neil MacFarquhar and Ephrat Livni"
         },
@@ -664,6 +680,14 @@
           "author": "Claire Brown"
         },
         {
+          "id": "287f217d913a6f8c",
+          "title": "What to Know About the Anti-Government Protests in Israel",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+          "published": "2026-12-23T12:39:32.000Z",
+          "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+          "author": "Natan Odenheimer and Leo Sands"
+        },
+        {
           "id": "82f95d7b8e642f2f",
           "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
           "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
@@ -678,6 +702,14 @@
           "published": "2026-12-22T21:00:49.000Z",
           "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
           "author": "Emiliano Rodríguez Mega"
+        },
+        {
+          "id": "c09069f60db4533c",
+          "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
+          "published": "2026-12-22T17:41:30.000Z",
+          "summary": "Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.",
+          "author": "Michael D. Shear"
         },
         {
           "id": "3a2f67d444ceae90",
@@ -710,46 +742,6 @@
           "published": "2026-12-22T13:04:17.000Z",
           "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
           "author": "Andrew E. Kramer and David Guttenfelder"
-        },
-        {
-          "id": "473726b54a5247cb",
-          "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-          "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-          "published": "2026-12-22T10:01:41.000Z",
-          "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-          "author": "Annie Correal and Nathalia Angarita"
-        },
-        {
-          "id": "c0a40684c36f3431",
-          "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
-          "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
-          "published": "2026-12-22T10:01:37.000Z",
-          "summary": "Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.",
-          "author": "Chico Harlan and Hiroko Tabuchi"
-        },
-        {
-          "id": "127238d6fe1757af",
-          "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-          "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-          "published": "2026-12-22T19:28:12.000Z",
-          "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-          "author": "Reed Abelson and Tara Siegel Bernard"
-        },
-        {
-          "id": "382a8a5d09fbb75e",
-          "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
-          "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
-          "published": "2026-12-22T10:00:39.000Z",
-          "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
-          "author": "Simon Romero"
-        },
-        {
-          "id": "a61361cf7c8d1880",
-          "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-          "published": "2026-12-22T10:40:42.000Z",
-          "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
-          "author": "Leily Nikounazar and Erika Solomon"
         }
       ]
     },
@@ -761,9 +753,17 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:38.093Z",
+      "fetched": "2026-12-23T22:38:20.329Z",
       "count": 30,
       "items": [
+        {
+          "id": "52d7bd6f77d85abe",
+          "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
+          "author": "Benjamin Thompson"
+        },
         {
           "id": "611662e185c8f673",
           "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
@@ -803,6 +803,14 @@
           "published": "2026-12-23T00:00:00.000Z",
           "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
           "author": "Ramiro de Ávila Peres"
+        },
+        {
+          "id": "c764e5a8005dab75",
+          "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+          "url": "https://www.nature.com/articles/d41586-026-04180-y",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
+          "author": "James Dinneen"
         },
         {
           "id": "de61299dccd40936",
@@ -851,6 +859,14 @@
           "published": "2026-12-23T00:00:00.000Z",
           "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
           "author": "Ana Rita Agra Almeida Quadros"
+        },
+        {
+          "id": "36de875cf76c6f39",
+          "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11573-6",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+          "author": "Zhoucheng Xu"
         },
         {
           "id": "731cf603b348d4f2",
@@ -979,30 +995,6 @@
           "published": "2026-12-23T00:00:00.000Z",
           "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
           "author": "Tong Wang"
-        },
-        {
-          "id": "2764444a545d2a6d",
-          "title": "Job satisfaction trends need a closer look",
-          "url": "https://www.nature.com/articles/d41586-026-04182-w",
-          "published": "2026-12-22T00:00:00.000Z",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-w Job satisfaction trends need a closer look",
-          "author": "Jingrui Hou"
-        },
-        {
-          "id": "57b5ecb8d98d628f",
-          "title": "What is the function of consciousness? The answer could shape AI",
-          "url": "https://www.nature.com/articles/d41586-026-04185-7",
-          "published": "2026-12-22T00:00:00.000Z",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI",
-          "author": "Mikael Lundqvist"
-        },
-        {
-          "id": "1f94fc21c31e9f2b",
-          "title": "Scientific responsibility does not end at publication",
-          "url": "https://www.nature.com/articles/d41586-026-04183-9",
-          "published": "2026-12-22T00:00:00.000Z",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication",
-          "author": "Zihai Li"
         }
       ]
     },
@@ -1014,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:38.534Z",
+      "fetched": "2026-12-23T22:38:20.861Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:47.201Z",
+      "fetched": "2026-12-23T22:38:24.169Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:48.092Z",
+      "fetched": "2026-12-23T22:38:25.311Z",
       "count": 1,
       "items": [
         {
@@ -1261,11 +1253,11 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:48.459Z",
+      "fetched": "2026-12-23T22:38:25.665Z",
       "count": 10,
       "items": [
         {
-          "id": "831a885ecf3f3625",
+          "id": "3e648ab9e89a8e46",
           "title": "Geographies of Poverty in China",
           "url": "https://madeinchinajournal.com/2026/12/16/geographies-of-poverty-in-china/",
           "published": "2026-12-16T09:40:42.000Z",
@@ -1273,7 +1265,7 @@
           "author": "Sarah Rogers"
         },
         {
-          "id": "4a096ce0dcdf5ea4",
+          "id": "b0992d091db35d0a",
           "title": "Internet Vulgarities in China: A Conversation with Dino Ge Zhang and Jian Xu",
           "url": "https://madeinchinajournal.com/2026/12/02/internet-vulgarities-in-china-a-conversation-with-dino-ge-zhang-and-jian-xu/",
           "published": "2026-12-02T09:01:21.000Z",
@@ -1281,7 +1273,7 @@
           "author": "John Postill"
         },
         {
-          "id": "8fc5cfbbc66d4683",
+          "id": "f91469484eac856b",
           "title": "Infrastructural Urbanism in Contemporary China",
           "url": "https://madeinchinajournal.com/2026/11/30/infrastructural-urbanism-in-contemporary-china/",
           "published": "2026-11-30T10:11:52.000Z",
@@ -1289,23 +1281,23 @@
           "author": "Hao Wang"
         },
         {
-          "id": "b511c3a13497acdc",
-          "title": "Episode 14: Saving the Earth",
+          "id": "054ff929ac4e3a4d",
+          "title": "Episode 14 | Saving the Earth",
           "url": "https://madeinchinajournal.com/2026/11/24/episode-14-saving-the-earth/",
           "published": "2026-11-24T16:09:00.000Z",
           "summary": "Generations of Chinese schoolchildren were taught the Maoist slogan, ‘Humankind is certain to conquer nature’, while the current Chinese leadership under Xi Jinping has rebranded itself as a champion of environmental protection. Echoing the past, the Chinese Government’s ‘green d…",
           "author": "Gateway to Global China Podcast"
         },
         {
-          "id": "a6c16fd29c4cf0d0",
+          "id": "bacc80bebda9ecc8",
           "title": "Reporting the Future to Mao: Time-Travel Web Novels and the Digital Afterlives of Maoism",
           "url": "https://madeinchinajournal.com/2026/11/13/reporting-the-future-to-mao-time-travel-web-novels-and-the-digital-afterlives-of-maoism/",
           "published": "2026-11-13T08:40:49.000Z",
-          "summary": "Memories of the Mao era are usually sought in state commemoration or personal recollection. This essay turns instead to Chinese web fiction, examining a genre of time-travel novels in which a protagonist from the 2020s returns to 1950 and reports China’s future to Mao Zedong. The…",
+          "summary": "Beijing, 1950. A young man from the 2020s sits across from Mao Zedong and begins to report on the future by playing him documentaries. He starts with what is reassuring: how railways will one day blanket the land, how spacecraft will rise into the sky, how hundreds of millions wi…",
           "author": "Zewei Wu"
         },
         {
-          "id": "9b42b5b5a8b4a996",
+          "id": "f94b935ee2c852b7",
           "title": "The Chinese Boy with Golden Hair and Jade-Green Eyes",
           "url": "https://madeinchinajournal.com/2026/11/10/the-chinese-boy-with-golden-hair-and-jade-green-eyes/",
           "published": "2026-11-10T08:17:14.000Z",
@@ -1313,7 +1305,7 @@
           "author": "Suvi Rautio"
         },
         {
-          "id": "224874279f260952",
+          "id": "7b26241c4daec6d4",
           "title": "A Hundred Flowers: A Conversation with Dayton Lekner",
           "url": "https://madeinchinajournal.com/2026/11/02/a-hundred-flowers-a-conversation-with-dayton-lekner/",
           "published": "2026-11-02T15:56:03.000Z",
@@ -1321,7 +1313,7 @@
           "author": "Dayton Lekner"
         },
         {
-          "id": "74f338937f878785",
+          "id": "b474eb7c6d21d8e6",
           "title": "Borne Back Ceaselessly into the Past: Reactionary Politics in China",
           "url": "https://madeinchinajournal.com/2026/10/29/borne-back-ceaselessly-into-the-past-reactionary-politics-in-china/",
           "published": "2026-10-29T09:29:33.000Z",
@@ -1329,7 +1321,7 @@
           "author": "Minglu Chen"
         },
         {
-          "id": "068ee1d0f6ddc80a",
+          "id": "525bb8451eb5830c",
           "title": "Episode 13 | Arise, Workers of China",
           "url": "https://madeinchinajournal.com/2026/10/26/episode-13-arise-workers-of-china/",
           "published": "2026-10-26T11:21:20.000Z",
@@ -1337,7 +1329,7 @@
           "author": "Gateway to Global China Podcast"
         },
         {
-          "id": "67d9d6fe21f2ada4",
+          "id": "5713b75690f32dc4",
           "title": "On Bureaucratic Ownership: From Anti-Bureaucratism to Anti-Official Profiteering",
           "url": "https://madeinchinajournal.com/2026/10/20/on-bureaucratic-ownership-from-anti-bureaucratism-to-anti-official-profiteering/",
           "published": "2026-10-20T07:40:33.000Z",
@@ -1354,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:50.776Z",
+      "fetched": "2026-12-23T22:38:27.615Z",
       "count": 10,
       "items": [
         {
@@ -1447,15 +1439,23 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T16:20:51.109Z",
+      "fetched": "2026-12-23T22:38:27.940Z",
       "count": 10,
       "items": [
         {
+          "id": "09a7acb73f88fd0a",
+          "title": "ED Restricts APA Accreditation Arm",
+          "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
+          "published": "2026-12-23T22:00:00.000Z",
+          "summary": "Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements.",
+          "author": "Josh Moody"
+        },
+        {
           "id": "16c5b0ae0567e33a",
-          "title": "Court Upholds Maryland Tuition-Equity Polices for Undocumented Students",
+          "title": "Court Upholds Maryland Tuition-Equity Policies for Undocumented Students",
           "url": "https://www.insidehighered.com/news/quick-takes/2026/12/22/court-upholds-md-state-tuition-undocumented-students",
           "published": "2026-12-22T19:00:00.000Z",
-          "summary": "Byline(s) Johanna Alonso Court Upholds Maryland Tuition-Equity Polices for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM",
+          "summary": "Byline(s) Johanna Alonso Court Upholds Maryland Tuition-Equity Policies for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM",
           "author": "Johanna Alonso"
         },
         {
@@ -1521,14 +1521,6 @@
           "published": "2026-12-18T08:00:00.000Z",
           "summary": "From a faux documentary on Penn State’s Nittany Lion mascot to a retrospective on Carleton College’s arboretum, 2026’s holiday videos bring laughs and reflection on the past year.",
           "author": "Johanna Alonso"
-        },
-        {
-          "id": "e53c94639a885760",
-          "title": "U of Maine Presque Isle President’s Death Ruled a Suicide",
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/u-maine-presque-isle-presidents-death-ruled-suicide",
-          "published": "2026-12-18T08:00:00.000Z",
-          "summary": "Byline(s) Josh Moody U of Maine Presque Isle President’s Death Ruled a Suicide Josh Moody Fri, 12/18/2026 - 03:00 AM",
-          "author": "Josh Moody"
         }
       ]
     }
