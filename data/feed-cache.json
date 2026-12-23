@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:28:37.311Z",
+  "generated": "2026-12-23T00:44:41.044Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:25.728Z",
-      "count": 29,
+      "fetched": "2026-12-23T00:44:31.667Z",
+      "count": 30,
       "items": [
         {
           "id": "0bbd1be46dcd9bed",
-          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
           "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T21:08:21.000Z",
+          "published": "2026-12-22T23:41:27.000Z",
           "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "author": ""
+        },
+        {
+          "id": "580d3e4117900b3a",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T20:13:34.000Z",
+          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
           "author": ""
         },
         {
@@ -33,7 +41,7 @@
           "id": "07e65d78b769d843",
           "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
           "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T15:18:27.000Z",
+          "published": "2026-12-22T21:32:03.000Z",
           "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
           "author": ""
         },
@@ -63,9 +71,9 @@
         },
         {
           "id": "5a682243a10c822d",
-          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
           "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T14:07:48.000Z",
+          "published": "2026-12-22T22:17:03.000Z",
           "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
           "author": ""
         },
@@ -255,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:26.028Z",
+      "fetched": "2026-12-23T00:44:31.961Z",
       "count": 30,
       "items": [
         {
@@ -379,12 +387,20 @@
           "author": "Guardian staff and agencies"
         },
         {
+          "id": "2f798b0cd2f621da",
+          "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+          "published": "2026-12-22T23:00:15.000Z",
+          "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email, free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed…",
+          "author": "Tess Ikonomou"
+        },
+        {
           "id": "f4393f47ae46681b",
-          "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+          "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
           "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-          "published": "2026-12-22T19:59:35.000Z",
-          "summary": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email, free app or daily news podcast Cooler conditions are expected to bring some relief for firefighters in Victoria and Tasmania after he…",
-          "author": "Australian Associated Press"
+          "published": "2026-12-22T22:52:59.000Z",
+          "summary": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email, free app or daily news podcast Substantial rain and a cool change overnight has helped firefighters battling …",
+          "author": "Stephanie Convery and Australian Associated Press"
         },
         {
           "id": "ed9b8b31070957a5",
@@ -411,12 +427,12 @@
           "author": "Jonathan Barrett Business editor"
         },
         {
-          "id": "9a85cf5f30ed0101",
-          "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
-          "published": "2026-12-22T11:29:52.000Z",
-          "summary": "New South Wales civil and administrative tribunal finds it lacks authority to judge Latham’s claim of constitutional breach A tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP Alex Greenwich as compensation for alleged homos…",
-          "author": "Luca Ittimani"
+          "id": "cdfa44a953f9a080",
+          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "published": "2026-12-22T21:33:45.000Z",
+          "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was…",
+          "author": "Agence France-Presse in Kyiv"
         },
         {
           "id": "5fc3ce479420a5c9",
@@ -451,19 +467,19 @@
           "author": "Pippa Neill Environment reporter"
         },
         {
-          "id": "9b2106cf13929773",
-          "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
-          "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
-          "published": "2026-12-22T07:00:56.000Z",
-          "summary": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden British people had a higher chance of being refused post-Brexit residency in Sweden than in any other country in the EU, data shows. Country-by-country data analysed by the…",
-          "author": "Lisa O’Carroll Senior correspondent"
+          "id": "466956a43a2d60a0",
+          "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "published": "2026-12-22T22:55:51.000Z",
+          "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former…",
+          "author": "Andrew Roth in Washington"
         },
         {
           "id": "905f17668d85cf09",
-          "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+          "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
           "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
           "published": "2026-12-22T18:01:51.000Z",
-          "summary": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not…",
+          "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eas…",
           "author": "Emma Graham-Harrison in Jerusalem"
         },
         {
@@ -489,14 +505,6 @@
           "published": "2026-12-22T06:00:55.000Z",
           "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at …",
           "author": "Julian Borger Senior international correspondent"
-        },
-        {
-          "id": "3723709b0256cf28",
-          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-          "published": "2026-12-21T21:56:46.000Z",
-          "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general for an initial two months as the British decision to block Lana Nusseibe…",
-          "author": "Patrick Wintour Diplomatic editor"
         }
       ]
     },
@@ -508,14 +516,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:26.565Z",
+      "fetched": "2026-12-23T00:44:32.245Z",
       "count": 30,
       "items": [
         {
           "id": "693a448c339aa71e",
           "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
           "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-          "published": "2026-12-22T21:23:32.000Z",
+          "published": "2026-12-22T23:21:32.000Z",
           "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
           "author": "Neil MacFarquhar and Ephrat Livni"
         },
@@ -648,9 +656,9 @@
           "author": "Claire Brown"
         },
         {
-          "id": "3287a4e7cdeaa859",
+          "id": "82f95d7b8e642f2f",
           "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
           "published": "2026-12-22T18:08:41.000Z",
           "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
           "author": "Adam Nossiter"
@@ -761,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:26.850Z",
+      "fetched": "2026-12-23T00:44:32.538Z",
       "count": 30,
       "items": [
         {
@@ -1014,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:27.382Z",
+      "fetched": "2026-12-23T00:44:32.999Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:31.923Z",
+      "fetched": "2026-12-23T00:44:36.382Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:33.079Z",
+      "fetched": "2026-12-23T00:44:38.207Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:33.552Z",
+      "fetched": "2026-12-23T00:44:38.562Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:36.707Z",
+      "fetched": "2026-12-23T00:44:40.474Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-22T21:28:37.061Z",
+      "fetched": "2026-12-23T00:44:40.794Z",
       "count": 10,
       "items": [
         {
