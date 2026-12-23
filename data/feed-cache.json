@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T06:51:11.482Z",
+  "generated": "2026-12-23T16:20:51.359Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,43 +10,83 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:00.399Z",
-      "count": 30,
+      "fetched": "2026-12-23T16:20:37.118Z",
+      "count": 29,
       "items": [
         {
-          "id": "0bbd1be46dcd9bed",
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T01:08:35.000Z",
-          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+          "id": "7ae8ba34a2b1c18b",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T13:37:26.000Z",
+          "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "author": ""
+        },
+        {
+          "id": "aae23058f020d6dc",
+          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T16:02:19.000Z",
+          "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+          "author": ""
+        },
+        {
+          "id": "5a07383db81dfe64",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T13:25:05.000Z",
+          "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+          "author": ""
+        },
+        {
+          "id": "36cae5092e326631",
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T12:36:17.000Z",
+          "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+          "author": ""
+        },
+        {
+          "id": "0595d2de7c91781e",
+          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T08:03:46.000Z",
+          "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
           "author": ""
         },
         {
           "id": "abaf875622a63810",
           "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
           "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T06:15:28.000Z",
+          "published": "2026-12-23T15:26:37.000Z",
           "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
           "author": ""
         },
         {
-          "id": "7ae8ba34a2b1c18b",
-          "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T03:54:52.000Z",
-          "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+          "id": "4455e75d63fe831e",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T10:54:54.000Z",
+          "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
           "author": ""
         },
         {
-          "id": "0b010beb6d687c58",
-          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T00:36:26.000Z",
-          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+          "id": "afb8d38a14628c4e",
+          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T11:09:01.000Z",
+          "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
           "author": ""
         },
         {
-          "id": "d6bbd2fa5ca60da5",
+          "id": "38e4ceb733754dcf",
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T10:18:51.000Z",
+          "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+          "author": ""
+        },
+        {
+          "id": "a47dfc7e4238518c",
           "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
           "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23T01:18:57.000Z",
@@ -54,19 +94,19 @@
           "author": ""
         },
         {
-          "id": "580d3e4117900b3a",
+          "id": "26f45d715bd661d4",
+          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T08:04:26.000Z",
+          "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+          "author": ""
+        },
+        {
+          "id": "ab5dfa753692ce22",
           "title": "SpaceX makes historic double catch of Starship rocket",
           "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-22T20:13:34.000Z",
           "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-          "author": ""
-        },
-        {
-          "id": "479ae631c0c373a3",
-          "title": "Inside Trump's $25m deal to buy American Red Cross building",
-          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T23:17:10.000Z",
-          "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
           "author": ""
         },
         {
@@ -75,22 +115,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23T00:23:56.000Z",
           "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-          "author": ""
-        },
-        {
-          "id": "6a935440623dc79b",
-          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T12:57:35.000Z",
-          "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-          "author": ""
-        },
-        {
-          "id": "4fc5ef1c890f7f59",
-          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T00:24:28.000Z",
-          "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
           "author": ""
         },
         {
@@ -158,43 +182,19 @@
           "author": ""
         },
         {
-          "id": "0f20483fad25ffd8",
-          "title": "Singapore jails man who punched passenger for reclining seat on flight",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T09:11:43.000Z",
-          "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+          "id": "d1e8e46ab20703f8",
+          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T14:08:12.000Z",
+          "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
           "author": ""
         },
         {
-          "id": "20b60e92968300b7",
-          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T11:56:42.000Z",
-          "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-          "author": ""
-        },
-        {
-          "id": "0ba0458e38af34ac",
-          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T17:38:10.000Z",
-          "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-          "author": ""
-        },
-        {
-          "id": "e3da8355adba67e4",
-          "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
-          "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T17:38:19.000Z",
-          "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-          "author": ""
-        },
-        {
-          "id": "383cb4fa153d1adb",
-          "title": "US passes bill to ban prediction market bets on death and war",
-          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T02:55:57.000Z",
-          "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "id": "2dbe31143f61d260",
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T23:17:10.000Z",
+          "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
           "author": ""
         },
         {
@@ -206,51 +206,43 @@
           "author": ""
         },
         {
-          "id": "3b327fb22f48bd1c",
-          "title": "SpaceX successfully catches booster after Starship rocket launch",
-          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T22:13:31.000Z",
-          "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+          "id": "22683acd66dce761",
+          "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+          "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T00:36:26.000Z",
+          "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
           "author": ""
         },
         {
-          "id": "f8ff7e0a23d5a91c",
-          "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-          "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T12:31:25.000Z",
-          "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+          "id": "950849f3be2b3856",
+          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T00:24:28.000Z",
+          "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
           "author": ""
         },
         {
-          "id": "eed27ce492e35592",
-          "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-          "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21T06:24:40.000Z",
-          "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+          "id": "c37bda5cbd3f1b36",
+          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T06:00:17.000Z",
+          "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
           "author": ""
         },
         {
-          "id": "2d4160ee5ec5bac5",
-          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T16:23:27.000Z",
-          "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+          "id": "26a74a48cb26c09f",
+          "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+          "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T00:34:03.000Z",
+          "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
           "author": ""
         },
         {
-          "id": "d30e9959896dd9fc",
-          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20T00:16:54.000Z",
-          "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-          "author": ""
-        },
-        {
-          "id": "1bc326880166f269",
-          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19T00:16:22.000Z",
-          "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+          "id": "a8ad61d281698298",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T12:25:25.000Z",
+          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
           "author": ""
         }
       ]
@@ -263,7 +255,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:00.752Z",
+      "fetched": "2026-12-23T16:20:37.414Z",
       "count": 30,
       "items": [
         {
@@ -308,11 +300,35 @@
         },
         {
           "id": "f053476d00bf7c50",
-          "title": "Chile charges Anglo American executives over copper mine river spill",
+          "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
           "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-          "published": "2026-12-23T00:44:34.000Z",
-          "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill …",
-          "author": "Agence France-Presse"
+          "published": "2026-12-23T15:37:13.000Z",
+          "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the wor…",
+          "author": "Jonathan Watts"
+        },
+        {
+          "id": "dfa1866219f461c2",
+          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "published": "2026-12-23T14:57:51.000Z",
+          "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip o…",
+          "author": "Tiago Rogero South America correspondent"
+        },
+        {
+          "id": "0051301a672eab23",
+          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+          "published": "2026-12-23T13:35:13.000Z",
+          "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025 The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administrati…",
+          "author": "Associated Press"
+        },
+        {
+          "id": "2fb5e7faa18220c3",
+          "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+          "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+          "published": "2026-12-23T12:38:02.000Z",
+          "summary": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a …",
+          "author": "Oscar Lopez in Mexico City"
         },
         {
           "id": "16eda0cfab724c6b",
@@ -323,28 +339,28 @@
           "author": "Tiago Rogero South America correspondent"
         },
         {
-          "id": "0920603b2628a96a",
-          "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-          "published": "2026-12-22T15:00:06.000Z",
-          "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic w…",
-          "author": "Daniel Boffey Chief reporter"
+          "id": "0933b805a0e9a335",
+          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+          "published": "2026-12-23T10:30:22.000Z",
+          "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jim…",
+          "author": "Rebecca Bailey"
         },
         {
-          "id": "f1f813b6b061e757",
-          "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-          "published": "2026-12-22T14:18:33.000Z",
-          "summary": "Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history A former US ambassador who spent decades working for Cuba as a spy has agreed to be stripped of his citizenship – while also withdrawing a sworn admission that he beg…",
-          "author": "Edward Helmore and agencies"
+          "id": "00337118390d5519",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "published": "2026-12-23T10:23:24.000Z",
+          "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced…",
+          "author": "Reuters"
         },
         {
-          "id": "1cdb2331d281e093",
-          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
-          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-          "published": "2026-12-21T16:32:03.000Z",
-          "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a r…",
-          "author": "Rob Davies and Associated Press"
+          "id": "0b66130cd1f8c8c9",
+          "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+          "url": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+          "published": "2026-12-23T08:28:44.000Z",
+          "summary": "Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalis…",
+          "author": "Agence France-Presse in Wellington"
         },
         {
           "id": "b1ee87e4e6587e19",
@@ -355,14 +371,6 @@
           "author": "Guardian staff and agencies"
         },
         {
-          "id": "0933b805a0e9a335",
-          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-          "published": "2026-12-22T14:11:48.000Z",
-          "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jimmy Lai, a UK citizen who founded the p…",
-          "author": "Rebecca Bailey"
-        },
-        {
           "id": "634d10bc3c3ff3e8",
           "title": "Chinese spies thought to have targeted US news site reporting on national security",
           "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
@@ -371,24 +379,24 @@
           "author": "Robert Booth UK technology editor"
         },
         {
-          "id": "9d243df076d9330f",
-          "title": "China confirms first Mers virus cases since 2015, including one death",
-          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-          "published": "2026-12-21T05:58:56.000Z",
-          "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said. The cases – confirmed in U…",
-          "author": "Agence France-Presse"
+          "id": "4c3ed20354a36867",
+          "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
+          "published": "2026-12-23T14:00:38.000Z",
+          "summary": "Exclusive: Almost 73,000 people on jobseeker payments for a decade or more as access to age and disability pensions restricted, Anglicare finds Get our breaking news email, free app or daily news podcast Almost 73,000 people have been receiving jobseeker payments, or its predeces…",
+          "author": "Cait Kelly Inequality reporter"
         },
         {
-          "id": "8790e5e1ef03d6ae",
-          "title": "US Senate passes export-control bill amid Nvidia concerns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-          "published": "2026-12-21T00:19:42.000Z",
-          "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a …",
-          "author": "Reuters"
+          "id": "e426a6d9af8bce1c",
+          "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
+          "published": "2026-12-23T14:00:37.000Z",
+          "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email, free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that o…",
+          "author": "Achol Arok"
         },
         {
           "id": "f4393f47ae46681b",
-          "title": "After the heatwave come the storms: Sydney battered by damaging winds and heavy rain",
+          "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
           "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
           "published": "2026-12-23T06:42:29.000Z",
           "summary": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email, free app or daily news podcast Sydney has been lashed with severe thunderstorms and damaging winds less than a day after heatwave temperatures we…",
@@ -407,64 +415,72 @@
           "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
           "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
           "published": "2026-12-23T02:50:06.000Z",
-          "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email, free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of …",
+          "summary": "Debate on move-on laws delayed as Coalition plan to ram through six pieces of legislation before Christmas falters Get our breaking news email, free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion …",
           "author": "Benita Kolovos Victorian state correspondent"
         },
         {
-          "id": "2f798b0cd2f621da",
-          "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-          "published": "2026-12-22T23:00:15.000Z",
-          "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email, free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed…",
-          "author": "Tess Ikonomou"
+          "id": "9385386c6e9ff026",
+          "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+          "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+          "published": "2026-12-23T14:53:08.000Z",
+          "summary": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alle…",
+          "author": "Kim Willsher in Paris"
         },
         {
-          "id": "ed9b8b31070957a5",
-          "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-          "published": "2026-12-22T15:19:34.000Z",
-          "summary": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email, free app or daily news podcast Emergency bushfire warnings have been issued across parts of Victoria, South Aust…",
-          "author": "Graham Readfearn, Achol Arok and Luca Ittimani"
+          "id": "f72543e64bd45c94",
+          "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+          "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+          "published": "2026-12-23T14:33:16.000Z",
+          "summary": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to th…",
+          "author": "Kate Connolly in Berlin"
         },
         {
           "id": "cdfa44a953f9a080",
-          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
           "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-          "published": "2026-12-22T21:33:45.000Z",
-          "summary": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go…",
-          "author": "Guardian staff and agencies"
+          "published": "2026-12-23T14:07:25.000Z",
+          "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the count…",
+          "author": "Pjotr Sauer"
         },
         {
-          "id": "5fc3ce479420a5c9",
-          "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-          "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-          "published": "2026-12-22T15:47:35.000Z",
-          "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final…",
-          "author": "Sid Lowe in Madrid"
+          "id": "35a8998b398013f5",
+          "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+          "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+          "published": "2026-12-23T13:32:58.000Z",
+          "summary": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime mini…",
+          "author": "Ashifa Kassam European community affairs correspondent"
         },
         {
-          "id": "beacc257bc53efeb",
-          "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-          "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
-          "published": "2026-12-22T11:19:18.000Z",
-          "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials …",
-          "author": "Jon Henley Europe correspondent"
+          "id": "b8e6c99ca6eedef3",
+          "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
+          "url": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
+          "published": "2026-12-23T13:01:11.000Z",
+          "summary": "Truck driver says he thought fine was a joke but officials cite complaint and reports by neighbours A man in rural Austria has been fined €150 after his loud alarm clock repeatedly disturbed neighbours. Christoph Bacher, who lives in a flat in the mountain town of Saalfelden near…",
+          "author": "Agence France-Presse in Vienna"
         },
         {
-          "id": "5fcf9c126e193625",
-          "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
-          "url": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
-          "published": "2026-12-22T10:56:13.000Z",
-          "summary": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, …",
-          "author": "Peter Beaumont near Zaporizhzhia"
+          "id": "d361257bbffd4e42",
+          "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+          "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+          "published": "2026-12-23T16:12:28.000Z",
+          "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping impo…",
+          "author": "Joseph Gedeon in Washington"
         },
         {
-          "id": "d65be77f93f2c7ec",
-          "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
-          "url": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
-          "published": "2026-12-22T09:00:02.000Z",
-          "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found. NO 2 pollution can come from a wide r…",
-          "author": "Pippa Neill Environment reporter"
+          "id": "559dd3c32979f961",
+          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+          "published": "2026-12-23T14:22:17.000Z",
+          "summary": "Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 202…",
+          "author": "Joanna Partridge"
+        },
+        {
+          "id": "6b73141bc0b30a88",
+          "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+          "published": "2026-12-23T11:55:29.000Z",
+          "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his pr…",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
           "id": "466956a43a2d60a0",
@@ -479,32 +495,8 @@
           "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
           "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
           "published": "2026-12-22T18:01:51.000Z",
-          "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eas…",
+          "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied Cold weather inflicts more misery on Gaza - in pictures The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a …",
           "author": "Emma Graham-Harrison in Jerusalem"
-        },
-        {
-          "id": "9e1cb6d272aa6d32",
-          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-          "published": "2026-12-22T13:27:25.000Z",
-          "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians an…",
-          "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "c8eb512e6d2c52dd",
-          "title": "Deal to unify Libya after 15 years of east-west division falters over incendiary report",
-          "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
-          "published": "2026-12-22T08:00:03.000Z",
-          "summary": "Man proposed by US to become president allegedly linked to destabilisation plot against western Libya this summer A deal to end to 15 years of military and political divisions between east and west Libya has been put in jeopardy by an internal military report claiming the man pro…",
-          "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "8a84211e671a11e8",
-          "title": "Human rights experts urge Oman to call off deportation of Guantánamo Yemenis",
-          "url": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
-          "published": "2026-12-22T06:00:55.000Z",
-          "summary": "UN panel says moving the 11 men to Yemen despite the dire security conditions would put their lives at grave risk A UN panel of human rights experts has called on Oman to halt the proposed deportation of 11 former Guantánamo prisoners to Yemen, saying it would put their lives at …",
-          "author": "Julian Borger Senior international correspondent"
         }
       ]
     },
@@ -516,16 +508,72 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:01.179Z",
+      "fetched": "2026-12-23T16:20:37.734Z",
       "count": 30,
       "items": [
         {
-          "id": "693a448c339aa71e",
-          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-          "published": "2026-12-22T23:21:32.000Z",
-          "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-          "author": "Neil MacFarquhar and Ephrat Livni"
+          "id": "e239306fc06a054e",
+          "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+          "published": "2026-12-23T14:32:15.000Z",
+          "summary": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+          "author": "Carlotta Gall and Oleksandr Chubko"
+        },
+        {
+          "id": "88b1dc5ed24c32c0",
+          "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+          "published": "2026-12-23T15:47:29.000Z",
+          "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
+          "author": "Emiliano Rodríguez Mega and Alejandro Cegarra"
+        },
+        {
+          "id": "24420bb7928e1c9e",
+          "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+          "published": "2026-12-23T10:19:19.000Z",
+          "summary": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
+          "author": "Raja Abdulrahim and Nanna Heitmann"
+        },
+        {
+          "id": "0f1ce7059ed44d6e",
+          "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+          "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+          "published": "2026-12-23T15:46:51.000Z",
+          "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
+          "author": "Javier C. Hernández and Kiuko Notoya"
+        },
+        {
+          "id": "eb5fe1d0cdf3cb31",
+          "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+          "published": "2026-12-23T16:14:08.000Z",
+          "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "abf89665e9ffac7e",
+          "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+          "published": "2026-12-23T14:32:58.000Z",
+          "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+          "author": "Abdi Latif Dahir"
+        },
+        {
+          "id": "0cb90f5b07efbcd1",
+          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+          "published": "2026-12-23T14:39:49.000Z",
+          "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+          "author": "Andrew E. Kramer"
+        },
+        {
+          "id": "41601cc2d3b6720e",
+          "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+          "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+          "published": "2026-12-23T13:18:18.000Z",
+          "summary": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+          "author": "Adam Goldman and Eric Schmitt"
         },
         {
           "id": "3b14e61282d1bc8f",
@@ -552,44 +600,20 @@
           "author": "Hari Kumar and Pranav Baskar"
         },
         {
-          "id": "3a2f67d444ceae90",
-          "title": "Icelandic Police Kill Polar Bears That Came Ashore",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
-          "published": "2026-12-22T16:46:23.000Z",
-          "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
-          "author": "Lynsey Chutel and Egill Bjarnason"
-        },
-        {
           "id": "287f217d913a6f8c",
           "title": "What to Know About the Anti-Government Protests in Israel",
           "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-          "published": "2026-12-22T20:41:36.000Z",
+          "published": "2026-12-23T12:39:32.000Z",
           "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
           "author": "Natan Odenheimer and Leo Sands"
         },
         {
-          "id": "96b5b473db53e83f",
-          "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-          "published": "2026-12-22T13:04:17.000Z",
-          "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-          "author": "Andrew E. Kramer and David Guttenfelder"
-        },
-        {
-          "id": "e1c335843df01ced",
-          "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-          "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-          "published": "2026-12-22T21:00:49.000Z",
-          "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
-          "author": "Emiliano Rodríguez Mega"
-        },
-        {
-          "id": "382a8a5d09fbb75e",
-          "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
-          "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
-          "published": "2026-12-22T10:00:39.000Z",
-          "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
-          "author": "Simon Romero"
+          "id": "f40fef09dc91bceb",
+          "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+          "published": "2026-12-23T15:44:25.000Z",
+          "summary": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
+          "author": "Rebecca R. Ruiz"
         },
         {
           "id": "c09069f60db4533c",
@@ -600,52 +624,12 @@
           "author": "Michael D. Shear"
         },
         {
-          "id": "473726b54a5247cb",
-          "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-          "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-          "published": "2026-12-22T10:01:41.000Z",
-          "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
-          "author": "Annie Correal and Nathalia Angarita"
-        },
-        {
-          "id": "6cdeee9610973c94",
-          "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-          "published": "2026-12-22T13:26:38.000Z",
-          "summary": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
-          "author": "Hwaida Saad and Abdi Latif Dahir"
-        },
-        {
-          "id": "c485411534d262c6",
-          "title": "What to Know About the Mysterious New MERS Cases in China",
-          "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-          "published": "2026-12-22T14:28:54.000Z",
-          "summary": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
-          "author": "Lily Kuo"
-        },
-        {
-          "id": "8ca083b008d23449",
-          "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-          "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-          "published": "2026-12-21T05:01:06.000Z",
-          "summary": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
-          "author": "Zane Irwin"
-        },
-        {
-          "id": "0f1ce7059ed44d6e",
-          "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
-          "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
-          "published": "2026-12-23T05:01:07.000Z",
-          "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
-          "author": "Javier C. Hernández and Kiuko Notoya"
-        },
-        {
-          "id": "2d646f7c07473e19",
-          "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html",
-          "published": "2026-12-23T05:00:21.000Z",
-          "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
-          "author": "Emiliano Rodríguez Mega and Alejandro Cegarra"
+          "id": "c5999d3e1a8f0afd",
+          "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+          "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+          "published": "2026-12-23T14:35:45.000Z",
+          "summary": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.",
+          "author": "Tiffany May and Stephen Castle"
         },
         {
           "id": "453a1d04b452dc54",
@@ -654,6 +638,14 @@
           "published": "2026-12-22T21:00:05.000Z",
           "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
           "author": "Sheera Frenkel, Julian E. Barnes and Natan Odenheimer"
+        },
+        {
+          "id": "693a448c339aa71e",
+          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+          "published": "2026-12-23T10:16:03.000Z",
+          "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+          "author": "Neil MacFarquhar and Ephrat Livni"
         },
         {
           "id": "73f149c37a790015",
@@ -680,6 +672,54 @@
           "author": "Adam Nossiter"
         },
         {
+          "id": "e1c335843df01ced",
+          "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+          "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+          "published": "2026-12-22T21:00:49.000Z",
+          "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
+          "author": "Emiliano Rodríguez Mega"
+        },
+        {
+          "id": "3a2f67d444ceae90",
+          "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+          "published": "2026-12-22T16:46:23.000Z",
+          "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
+          "author": "Lynsey Chutel and Egill Bjarnason"
+        },
+        {
+          "id": "c485411534d262c6",
+          "title": "What to Know About the Mysterious New MERS Cases in China",
+          "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+          "published": "2026-12-23T15:10:19.000Z",
+          "summary": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
+          "author": "Lily Kuo"
+        },
+        {
+          "id": "6cdeee9610973c94",
+          "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+          "published": "2026-12-22T13:26:38.000Z",
+          "summary": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
+          "author": "Hwaida Saad and Abdi Latif Dahir"
+        },
+        {
+          "id": "96b5b473db53e83f",
+          "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+          "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+          "published": "2026-12-22T13:04:17.000Z",
+          "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
+          "author": "Andrew E. Kramer and David Guttenfelder"
+        },
+        {
+          "id": "473726b54a5247cb",
+          "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
+          "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+          "published": "2026-12-22T10:01:41.000Z",
+          "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
+          "author": "Annie Correal and Nathalia Angarita"
+        },
+        {
           "id": "c0a40684c36f3431",
           "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
           "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
@@ -696,68 +736,20 @@
           "author": "Reed Abelson and Tara Siegel Bernard"
         },
         {
+          "id": "382a8a5d09fbb75e",
+          "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+          "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+          "published": "2026-12-22T10:00:39.000Z",
+          "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
+          "author": "Simon Romero"
+        },
+        {
           "id": "a61361cf7c8d1880",
           "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
           "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
           "published": "2026-12-22T10:40:42.000Z",
           "summary": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
           "author": "Leily Nikounazar and Erika Solomon"
-        },
-        {
-          "id": "69ef5494acc1e169",
-          "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
-          "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-          "published": "2026-12-23T02:33:02.000Z",
-          "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
-          "author": "Nailah Morgan, Ahmer Khan and Caroline Kim"
-        },
-        {
-          "id": "74652810aff3ae7b",
-          "title": "Drone Strike in Iraq Kills Several Iranians",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-          "published": "2026-12-22T03:32:58.000Z",
-          "summary": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
-          "author": "Ephrat Livni and Falih Hassan"
-        },
-        {
-          "id": "58d16012cd368f75",
-          "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-          "published": "2026-12-22T16:21:33.000Z",
-          "summary": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
-          "author": "Clay Risen"
-        },
-        {
-          "id": "0bc1e137655a6251",
-          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-          "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-          "published": "2026-12-21T22:51:03.000Z",
-          "summary": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
-          "author": "Ephrat Livni"
-        },
-        {
-          "id": "77df8ae52eb8575f",
-          "title": "America’s New Grip on Cuba",
-          "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
-          "published": "2026-12-22T05:52:42.000Z",
-          "summary": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
-          "author": "Jack Nicas"
-        },
-        {
-          "id": "74e4ee1abbd71899",
-          "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
-          "published": "2026-12-21T20:26:17.000Z",
-          "summary": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "9b9d7c825677ea83",
-          "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
-          "published": "2026-12-22T11:25:32.000Z",
-          "summary": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
-          "author": "Michael D. Shear"
         }
       ]
     },
@@ -769,9 +761,225 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:01.533Z",
+      "fetched": "2026-12-23T16:20:38.093Z",
       "count": 30,
       "items": [
+        {
+          "id": "611662e185c8f673",
+          "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
+          "author": "Xin Lu"
+        },
+        {
+          "id": "442737cdaba7cfae",
+          "title": "Defective human somitogenesis in the absence of HOX genes",
+          "url": "https://www.nature.com/articles/s41586-026-11564-7",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
+          "author": "Kongju Zhu"
+        },
+        {
+          "id": "49027005c8fe0234",
+          "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+          "url": "https://www.nature.com/articles/d41586-026-03609-8",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating t…",
+          "author": ""
+        },
+        {
+          "id": "a7d93c4d7f7007ae",
+          "title": "Robotic telesurgery brings surgical expertise across continents",
+          "url": "https://www.nature.com/articles/d41586-026-03946-8",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complicati…",
+          "author": ""
+        },
+        {
+          "id": "4e0fd86408cc5941",
+          "title": "Improving our historical record",
+          "url": "https://www.nature.com/articles/d41586-026-04093-w",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
+          "author": "Ramiro de Ávila Peres"
+        },
+        {
+          "id": "de61299dccd40936",
+          "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+          "url": "https://www.nature.com/articles/d41586-026-04157-x",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
+          "author": "James Dinneen"
+        },
+        {
+          "id": "b7b04a1d2a9f489e",
+          "title": "AI can use smartwatch signals to detect high blood pressure",
+          "url": "https://www.nature.com/articles/d41586-026-03871-w",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The system was as accurate at de…",
+          "author": ""
+        },
+        {
+          "id": "b3a5fd6341ae5cc4",
+          "title": "PubPeer to pay moderators as numbers of comments climb",
+          "url": "https://www.nature.com/articles/d41586-026-04105-9",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
+          "author": "Dalmeet Singh Chawla"
+        },
+        {
+          "id": "8b704e213820ef1e",
+          "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+          "url": "https://www.nature.com/articles/d41586-026-04096-7",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
+          "author": "Sabine Botha"
+        },
+        {
+          "id": "7a6897e29c59424b",
+          "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
+          "url": "https://www.nature.com/articles/d41586-026-03957-5",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.",
+          "author": "Pascal Cuxac"
+        },
+        {
+          "id": "513310f7cdf7bdd0",
+          "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+          "url": "https://www.nature.com/articles/d41586-026-03858-7",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
+          "author": "Ana Rita Agra Almeida Quadros"
+        },
+        {
+          "id": "731cf603b348d4f2",
+          "title": "Lost in the machine: what AI still can’t translate",
+          "url": "https://www.nature.com/articles/d41586-026-04021-y",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
+          "author": "Jianzhong Xu"
+        },
+        {
+          "id": "5f5023b1f38990e6",
+          "title": "Brain cells that insulate nerves can switch into a damaging state — and back again",
+          "url": "https://www.nature.com/articles/d41586-026-03943-x",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling …",
+          "author": ""
+        },
+        {
+          "id": "4d1cb693973f52de",
+          "title": "Poor outcomes in colon cancer when tissue and cell state change together",
+          "url": "https://www.nature.com/articles/d41586-026-03863-w",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated …",
+          "author": ""
+        },
+        {
+          "id": "6b9343118643100f",
+          "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+          "url": "https://www.nature.com/articles/d41586-026-03321-7",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.",
+          "author": "Holly Else"
+        },
+        {
+          "id": "2ce0a26c011d5739",
+          "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity",
+          "url": "https://www.nature.com/articles/s41586-026-11435-1",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.",
+          "author": "Kuo Xiao"
+        },
+        {
+          "id": "27e40689bf167a16",
+          "title": "Versatile photonic integration of modulation-free stabilized lasers",
+          "url": "https://www.nature.com/articles/s41586-026-11487-3",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, p…",
+          "author": "David A. S. Heim"
+        },
+        {
+          "id": "747834f04b028e18",
+          "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
+          "url": "https://www.nature.com/articles/s41586-026-11442-2",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11442-2 Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight…",
+          "author": "Christopher J. Ohmer"
+        },
+        {
+          "id": "e8b70e5f66da7c20",
+          "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+          "url": "https://www.nature.com/articles/s41586-026-11327-4",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11327-4 Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synapti…",
+          "author": "Courtney E. Yaeger"
+        },
+        {
+          "id": "a7dcd9ac9be6f598",
+          "title": "A neural clock underlying an auditory memory",
+          "url": "https://www.nature.com/articles/s41586-026-11469-5",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.",
+          "author": "Andrew H. Bahle"
+        },
+        {
+          "id": "2fd6027e87f7e7f8",
+          "title": "Large language model use distorts the scientific record with hallucinated citations",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11457-9 An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated citations, which disproportionately come from smaller teams and less-experienced authors, favour prominent and male scho…",
+          "author": "Zhenyue Zhao"
+        },
+        {
+          "id": "9690c0327a0f09fe",
+          "title": "Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome",
+          "url": "https://www.nature.com/articles/s41586-026-11429-z",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11429-z Clostridioides difficile is highly susceptible to bottromycin A2, which traps elongation factor Tu (EF-Tu) on the ribosome in a complex with Gly-tRNA, leading to arrest of translation at glycine codons.",
+          "author": "Dmitrii Y. Travin"
+        },
+        {
+          "id": "3e9fa6cc2aaff578",
+          "title": "T cell responses distinguish oral dysplasia cases that progressed to cancer",
+          "url": "https://www.nature.com/articles/s41586-026-11460-0",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11460-0 T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguishes lesions that progress from those that do not, providing evidence that interfero…",
+          "author": "Jingya Qiu"
+        },
+        {
+          "id": "fec2d6c12825ab3d",
+          "title": "Creating spin-squeezed states of molecules trapped in optical tweezers",
+          "url": "https://www.nature.com/articles/s41586-026-11481-9",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11481-9 Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.",
+          "author": "Connor M. Holland"
+        },
+        {
+          "id": "4a97fb88b828ac42",
+          "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis",
+          "url": "https://www.nature.com/articles/s41586-026-11451-1",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11451-1 Endosomal trafficking defects caused by extracellular protein aggregation activate a conserved mitochondrial stress-response pathway that enhances endosomal recycling and extracellular proteostasis, promot…",
+          "author": "Avijit Mallick"
+        },
+        {
+          "id": "09334212eb1e7214",
+          "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
+          "url": "https://www.nature.com/articles/s41586-026-11420-8",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11420-8 SARS-CoV-2 virion maturation driven by a nucleocapsid–RNA condensate shape the virus's internal protein core, allowing it to efficiently deform membranes and be packaged into new virus particles.",
+          "author": "Rini Ravindran"
+        },
+        {
+          "id": "c95851ff8454ee39",
+          "title": "On-chip training and planning with cognitive maps on a memristive chip",
+          "url": "https://www.nature.com/articles/s41586-026-11456-w",
+          "published": "2026-12-23T00:00:00.000Z",
+          "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.",
+          "author": "Tong Wang"
+        },
         {
           "id": "2764444a545d2a6d",
           "title": "Job satisfaction trends need a closer look",
@@ -795,222 +1003,6 @@
           "published": "2026-12-22T00:00:00.000Z",
           "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9 Scientific responsibility does not end at publication",
           "author": "Zihai Li"
-        },
-        {
-          "id": "8ac7cdd63c59efa9",
-          "title": "Spider bites in the spotlight",
-          "url": "https://www.nature.com/articles/d41586-026-03729-1",
-          "published": "2026-12-22T00:00:00.000Z",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1 Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.",
-          "author": ""
-        },
-        {
-          "id": "b366e0e7eda8df15",
-          "title": "Journals mustn’t penalize authors who use AI for language support",
-          "url": "https://www.nature.com/articles/d41586-026-04184-8",
-          "published": "2026-12-22T00:00:00.000Z",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8 Journals mustn’t penalize authors who use AI for language support",
-          "author": "Basem E. Keshta"
-        },
-        {
-          "id": "52dd99705e622642",
-          "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
-          "url": "https://www.nature.com/articles/d41586-026-03980-6",
-          "published": "2026-12-22T00:00:00.000Z",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6 Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
-          "author": ""
-        },
-        {
-          "id": "c50ded06ec29c22b",
-          "title": "Fixing a hole in vertebrate evolution",
-          "url": "https://www.nature.com/articles/d41586-026-04097-6",
-          "published": "2026-12-22T00:00:00.000Z",
-          "summary": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04097-6 The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.",
-          "author": "Tetsuto Miyashita"
-        },
-        {
-          "id": "6e0524e04c37196f",
-          "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-          "url": "https://www.nature.com/articles/s41586-026-11555-8",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8 Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
-          "author": "Kwang-Soo Kim"
-        },
-        {
-          "id": "fe046c07d44892d5",
-          "title": "Rest Ye Merry, Scientists: a song for this year's science news",
-          "url": "https://www.nature.com/articles/d41586-026-04166-w",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-w A scientific year in review, carol-style.",
-          "author": "Maren Hunsberger"
-        },
-        {
-          "id": "2db0fa0e5e38f4a9",
-          "title": "US NSF pushes for fast-track PhDs for science students",
-          "url": "https://www.nature.com/articles/d41586-026-04133-5",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5 The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
-          "author": "Kaia Glickman"
-        },
-        {
-          "id": "b3475a18407d1a9b",
-          "title": "How to spot the career wins sitting in your inbox",
-          "url": "https://www.nature.com/articles/d41586-026-03968-2",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2 Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
-          "author": "Claire Hart"
-        },
-        {
-          "id": "28c5611bf42af5f2",
-          "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
-          "url": "https://www.nature.com/articles/s41586-026-11551-y",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-y Author Correction: Towards autonomous medical artificial intelligence agents",
-          "author": "Dyke Ferber"
-        },
-        {
-          "id": "342305ac704d87a1",
-          "title": "Artificial general intelligence is coming: taming it will require democratic reforms",
-          "url": "https://www.nature.com/articles/d41586-026-04045-4",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4 AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
-          "author": "Henry Farrell"
-        },
-        {
-          "id": "3c8d5b00452abea4",
-          "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
-          "url": "https://www.nature.com/articles/d41586-026-04177-7",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04177-7 The company has already filed patent applications related to some of its early findings from the initiative.",
-          "author": "Elie Dolgin"
-        },
-        {
-          "id": "ba804ba85efe678c",
-          "title": "Microbe mug shots: what drawing cartoons taught me about communicating science",
-          "url": "https://www.nature.com/articles/d41586-026-03477-2",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03477-2 Marta Tufet used her decades of experience in global health to make illustrations that became a viral hit.",
-          "author": "Marta Tufet Bayona"
-        },
-        {
-          "id": "084b639a7287abff",
-          "title": "Tragic gene-editing deaths in children expose weaknesses in China’s ethics governance",
-          "url": "https://www.nature.com/articles/d41586-026-04135-3",
-          "published": "2026-12-21T00:00:00.000Z",
-          "summary": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04135-3 Those who participate in trials of cell and gene therapies — especially children — need better protection.",
-          "author": "Jiayou Shi"
-        },
-        {
-          "id": "0996ee094716657a",
-          "title": "100 Years of Attenborough: a festive song by Nature",
-          "url": "https://www.nature.com/articles/d41586-026-04164-y",
-          "published": "2026-12-19T00:00:00.000Z",
-          "summary": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
-          "author": "Nick Petrić Howe"
-        },
-        {
-          "id": "8bddda53fa8b4894",
-          "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-          "url": "https://www.nature.com/articles/s41586-026-11216-w",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
-          "author": "Olga Martins de Brito"
-        },
-        {
-          "id": "59d1ed3758fc2e79",
-          "title": "Magical leaves and dug-up poetry: Books in brief",
-          "url": "https://www.nature.com/articles/d41586-026-04046-3",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.",
-          "author": "Andrew Robinson"
-        },
-        {
-          "id": "2396d06cc137a4a3",
-          "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
-          "url": "https://www.nature.com/articles/s41586-026-11410-w",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
-          "author": "Zexu Li"
-        },
-        {
-          "id": "6e401170b1a58bf5",
-          "title": "Briefing Chat: What's in store for AI in 2027?",
-          "url": "https://www.nature.com/articles/d41586-026-04172-y",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.",
-          "author": "Benjamin Thompson"
-        },
-        {
-          "id": "3277476ca6d11b40",
-          "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
-          "url": "https://www.nature.com/articles/d41586-026-04162-0",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0 Stone tools indicate that a population lived in Arabia for a time — researchers are debating whether they migrated from Africa.",
-          "author": "Mohammed El-Said"
-        },
-        {
-          "id": "ae4a5e6ad32b62a3",
-          "title": "The nostalgia trap",
-          "url": "https://www.nature.com/articles/d41586-026-04091-y",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04091-y Better by design.",
-          "author": "M. J. Pettit"
-        },
-        {
-          "id": "d5a04fc1bb8ebfee",
-          "title": "The setbacks that catapulted these 14 scientists to career success",
-          "url": "https://www.nature.com/articles/d41586-026-04073-0",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0 Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
-          "author": "Nada Soufi"
-        },
-        {
-          "id": "9b6e2c34a778ee04",
-          "title": "Developing your grant-proposal playbook",
-          "url": "https://www.nature.com/articles/d41586-026-03778-6",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6 Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
-          "author": "N. G. Boeck"
-        },
-        {
-          "id": "def6434388338dcf",
-          "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-          "url": "https://www.nature.com/articles/d41586-026-03912-4",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4 Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.",
-          "author": "Elliot Yates"
-        },
-        {
-          "id": "322242b41c5e153f",
-          "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere",
-          "url": "https://www.nature.com/articles/d41586-026-04094-9",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04094-9 Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise.",
-          "author": "James Dinneen"
-        },
-        {
-          "id": "26ffedc2da7b2eaf",
-          "title": "Five AI discoveries from the world’s biggest machine-learning conference",
-          "url": "https://www.nature.com/articles/d41586-026-04106-8",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.",
-          "author": "Mohana Basu"
-        },
-        {
-          "id": "a3c6f3ae66376056",
-          "title": "Speed up retractions — or slow down publication",
-          "url": "https://www.nature.com/articles/d41586-026-04144-2",
-          "published": "2026-12-18T00:00:00.000Z",
-          "summary": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04144-2 Journals are quick to promise rapid publication times. What if they had to do the same for corrections?",
-          "author": "Adam Marcus"
-        },
-        {
-          "id": "cf535d7c874e14da",
-          "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
-          "url": "https://www.nature.com/articles/d41586-026-04072-1",
-          "published": "2026-12-17T00:00:00.000Z",
-          "summary": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
-          "author": ""
         }
       ]
     },
@@ -1022,9 +1014,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:01.998Z",
+      "fetched": "2026-12-23T16:20:38.534Z",
       "count": 15,
       "items": [
+        {
+          "id": "b677ac6e4787ada4",
+          "title": "Cambridge reaches 30 unicorn businesses, highlighting Britain's potential as an Innovation Nation.",
+          "url": "https://www.cam.ac.uk/news/cambridge-reaches-30-unicorn-businesses-highlighting-britains-potential-as-an-innovation-nation",
+          "published": "2026-12-23T14:02:11.000Z",
+          "summary": "Cambridge’s innovation ecosystem This milestone reflects the strength, diversity and global competitiveness of Cambridge’s innovation ecosystem, and its ability to turn world-leading research and ideas into high-growth businesses. The Government's Hope for Britain 10-year plan se…",
+          "author": "Lawrence Morris"
+        },
         {
           "id": "e2e3cb2b90251d98",
           "title": "Philanthropist Jennifer Gross gives £2m to support sustainability mission at Cambridge’s Whittle Laboratory",
@@ -1130,14 +1130,6 @@
           "author": "Sarah Collins"
         },
         {
-          "id": "5e63b9dd479eab89",
-          "title": "AI points researchers to novel coronaviruses in museum’s frozen bats",
-          "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
-          "published": "2026-12-04T10:00:18.000Z",
-          "summary": "In a study led by the University of Cambridge, 16 coronavirus variants have been found in bat specimens collected from Angola and the Democratic Republic of the Congo. Several of these bat species were not previously known to host coronaviruses. The team also detected three seque…",
-          "author": "Jacqueline Garget"
-        },
-        {
           "id": "e8771716c2319636",
           "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
           "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
@@ -1155,7 +1147,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:06.832Z",
+      "fetched": "2026-12-23T16:20:47.201Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1240,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:07.764Z",
+      "fetched": "2026-12-23T16:20:48.092Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1261,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:08.302Z",
+      "fetched": "2026-12-23T16:20:48.459Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1354,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:10.899Z",
+      "fetched": "2026-12-23T16:20:50.776Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1447,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T06:51:11.232Z",
+      "fetched": "2026-12-23T16:20:51.109Z",
       "count": 10,
       "items": [
         {
