@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T00:44:41.044Z",
+  "generated": "2026-12-23T03:43:22.463Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:31.667Z",
+      "fetched": "2026-12-23T03:43:11.193Z",
       "count": 30,
       "items": [
         {
           "id": "0bbd1be46dcd9bed",
           "title": "Trump confirms deal to sell historic property near White House to his library foundation",
           "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T23:41:27.000Z",
+          "published": "2026-12-23T01:08:35.000Z",
           "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
           "author": ""
         },
@@ -263,9 +263,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:31.961Z",
+      "fetched": "2026-12-23T03:43:11.518Z",
       "count": 30,
       "items": [
+        {
+          "id": "17f16a4eb90b3c03",
+          "title": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+          "published": "2026-12-23T00:55:17.000Z",
+          "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social medi…",
+          "author": "Cecilia Nowell"
+        },
         {
           "id": "993033dfbae466c4",
           "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
@@ -299,12 +307,12 @@
           "author": "Rebecca Ratcliffe"
         },
         {
-          "id": "28e62d104ec57f93",
-          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-          "published": "2026-12-18T20:06:26.000Z",
-          "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts s…",
-          "author": "Associated Press"
+          "id": "f053476d00bf7c50",
+          "title": "Chile charges Anglo American executives over copper mine river spill",
+          "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+          "published": "2026-12-23T00:44:34.000Z",
+          "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a copper mine spill …",
+          "author": "Agence France-Presse"
         },
         {
           "id": "16eda0cfab724c6b",
@@ -337,14 +345,6 @@
           "published": "2026-12-21T16:32:03.000Z",
           "summary": "Miner says it has halted discharges it blamed on Andes snowmelt and is working to stop more spillage, while president demands ‘exemplary sanctions’ The copper miner Anglo American is struggling to contain a growing environmental crisis from a toxic spill that has contaminated a r…",
           "author": "Rob Davies and Associated Press"
-        },
-        {
-          "id": "1a51297f471d4c1e",
-          "title": "Escalating US threats against Cuba raise fears of surprise attack",
-          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-          "published": "2026-12-21T10:00:31.000Z",
-          "summary": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday …",
-          "author": "Andrew Roth in Washington"
         },
         {
           "id": "0933b805a0e9a335",
@@ -387,6 +387,22 @@
           "author": "Guardian staff and agencies"
         },
         {
+          "id": "f1ce626a2b95b28c",
+          "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+          "published": "2026-12-23T02:50:06.000Z",
+          "summary": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email, free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of …",
+          "author": "Benita Kolovos Victorian state correspondent"
+        },
+        {
+          "id": "724eb347dbdf2bb2",
+          "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+          "published": "2026-12-23T02:12:44.000Z",
+          "summary": "Corporate regulator Asic apologises for disruption to business as blood donor medical records at research institute exposed Get our breaking news email, free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online s…",
+          "author": "Luca Ittimani"
+        },
+        {
           "id": "2f798b0cd2f621da",
           "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
           "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
@@ -411,28 +427,12 @@
           "author": "Graham Readfearn, Achol Arok and Luca Ittimani"
         },
         {
-          "id": "b1a90c07c41a684a",
-          "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-          "published": "2026-12-22T13:01:04.000Z",
-          "summary": "Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email, free app or daily news podcast Every politician in Australia’s parliament will be issued with mobile duress alarms register…",
-          "author": "Krishani Dhanji"
-        },
-        {
-          "id": "e9bc47015e7319f4",
-          "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
-          "published": "2026-12-22T13:01:03.000Z",
-          "summary": "Those selling homes in Melbourne, ACT and Sydney most likely to lose money, as experts says recent buyers have had little time to accumulate gains Get our breaking news email, free app or daily news podcast Almost one in 10 recent property buyers who sold in the September quarter…",
-          "author": "Jonathan Barrett Business editor"
-        },
-        {
           "id": "cdfa44a953f9a080",
           "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
           "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
           "published": "2026-12-22T21:33:45.000Z",
-          "summary": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was…",
-          "author": "Agence France-Presse in Kyiv"
+          "summary": "Attacks came the night before Moscow and Kyiv were due to begin the first of three holiday ceasefires Russian strikes on two Ukrainian cities have killed at least seven people, authorities said Tuesday, the night before ​the first of a series of ‌holiday ceasefires was due ‌to go…",
+          "author": "Guardian staff and agencies"
         },
         {
           "id": "5fc3ce479420a5c9",
@@ -468,10 +468,10 @@
         },
         {
           "id": "466956a43a2d60a0",
-          "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
           "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-          "published": "2026-12-22T22:55:51.000Z",
-          "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former…",
+          "published": "2026-12-23T00:57:38.000Z",
+          "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyah…",
           "author": "Andrew Roth in Washington"
         },
         {
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:32.245Z",
+      "fetched": "2026-12-23T03:43:11.856Z",
       "count": 30,
       "items": [
         {
@@ -539,7 +539,7 @@
           "id": "71b53f3b42496ffe",
           "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
           "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-          "published": "2026-12-22T19:28:04.000Z",
+          "published": "2026-12-22T19:28:05.000Z",
           "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
           "author": "Michael Schwirtz and Julian E. Barnes"
         },
@@ -555,7 +555,7 @@
           "id": "3a2f67d444ceae90",
           "title": "Icelandic Police Kill Polar Bears That Came Ashore",
           "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
-          "published": "2026-12-22T16:46:22.000Z",
+          "published": "2026-12-22T16:46:23.000Z",
           "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
           "author": "Lynsey Chutel and Egill Bjarnason"
         },
@@ -691,7 +691,7 @@
           "id": "69ef5494acc1e169",
           "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
           "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
-          "published": "2026-12-22T12:04:39.000Z",
+          "published": "2026-12-23T02:33:02.000Z",
           "summary": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
           "author": "Nailah Morgan, Ahmer Khan and Caroline Kim"
         },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:32.538Z",
+      "fetched": "2026-12-23T03:43:12.142Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:32.999Z",
+      "fetched": "2026-12-23T03:43:12.614Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:36.382Z",
+      "fetched": "2026-12-23T03:43:17.132Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:38.207Z",
+      "fetched": "2026-12-23T03:43:17.984Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:38.562Z",
+      "fetched": "2026-12-23T03:43:18.837Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:40.474Z",
+      "fetched": "2026-12-23T03:43:21.839Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-23T00:44:40.794Z",
+      "fetched": "2026-12-23T03:43:22.212Z",
       "count": 10,
       "items": [
         {
