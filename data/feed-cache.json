@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:23:07.803Z",
+  "generated": "2026-12-24T20:28:59.316Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:22:53.440Z",
-      "count": 28,
+      "fetched": "2026-12-24T20:28:48.445Z",
+      "count": 25,
       "items": [
         {
           "id": "abc719c4aa56cf43",
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
           "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T12:14:10.000Z",
-          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-          "author": ""
-        },
-        {
-          "id": "07dad1ce29b32666",
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T04:50:47.000Z",
-          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "published": "2026-12-24T17:14:35.000Z",
+          "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
           "author": ""
         },
         {
@@ -38,23 +30,55 @@
           "author": ""
         },
         {
+          "id": "acafeefca6316995",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T15:31:12.000Z",
+          "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+          "author": ""
+        },
+        {
+          "id": "a2c5ff1e6c93b4be",
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T16:58:08.000Z",
+          "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+          "author": ""
+        },
+        {
           "id": "e2fa8606b1a72e3a",
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T12:32:00.000Z",
+          "published": "2026-12-24T16:40:54.000Z",
           "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
           "author": ""
         },
         {
-          "id": "67fca942d4f1335d",
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T11:15:33.000Z",
-          "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+          "id": "9d59ff36bd1d3cca",
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T14:22:48.000Z",
+          "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
           "author": ""
         },
         {
-          "id": "2d312e72e8bd44dc",
+          "id": "0f8f520fca00c3e5",
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T11:29:05.000Z",
+          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+          "author": ""
+        },
+        {
+          "id": "c9e5412ebd2f4781",
+          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T12:35:23.000Z",
+          "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+          "author": ""
+        },
+        {
+          "id": "d36a8528b7cbcbc0",
           "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
           "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T04:06:39.000Z",
@@ -62,11 +86,11 @@
           "author": ""
         },
         {
-          "id": "73b3f7c3c4d1c99b",
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T11:29:05.000Z",
-          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+          "id": "0f8987f6297c0659",
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T14:25:11.000Z",
+          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
           "author": ""
         },
         {
@@ -118,51 +142,27 @@
           "author": ""
         },
         {
-          "id": "4bc83df9f168b3d7",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T15:26:37.000Z",
-          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "id": "84ea6bbb07e7fe85",
+          "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T18:08:52.000Z",
+          "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
           "author": ""
         },
         {
-          "id": "409e88b7e0da68d8",
-          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T16:56:28.000Z",
-          "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+          "id": "edf5e90519321ad2",
+          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T17:33:06.000Z",
+          "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
           "author": ""
         },
         {
-          "id": "afb8d38a14628c4e",
-          "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T11:09:01.000Z",
-          "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-          "author": ""
-        },
-        {
-          "id": "4455e75d63fe831e",
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T10:54:54.000Z",
-          "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-          "author": ""
-        },
-        {
-          "id": "a47dfc7e4238518c",
-          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T01:18:57.000Z",
-          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-          "author": ""
-        },
-        {
-          "id": "26f45d715bd661d4",
-          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T08:04:26.000Z",
-          "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+          "id": "533d03a6502aec44",
+          "title": "Why talk of US military action against Cuba is growing",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T19:30:36.000Z",
+          "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
           "author": ""
         },
         {
@@ -171,30 +171,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T12:22:55.000Z",
           "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-          "author": ""
-        },
-        {
-          "id": "10b271855567a141",
-          "title": "The complicated politics of Clint Eastwood",
-          "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T22:56:45.000Z",
-          "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-          "author": ""
-        },
-        {
-          "id": "d1e8e46ab20703f8",
-          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T14:08:12.000Z",
-          "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-          "author": ""
-        },
-        {
-          "id": "2dbe31143f61d260",
-          "title": "Inside Trump's $25m deal to buy American Red Cross building",
-          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-22T23:17:10.000Z",
-          "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
           "author": ""
         },
         {
@@ -247,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:22:53.834Z",
+      "fetched": "2026-12-24T20:28:48.885Z",
       "count": 30,
       "items": [
         {
@@ -294,7 +270,7 @@
           "id": "b2e86f63ca81fb55",
           "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
           "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "published": "2026-12-24T12:13:31.000Z",
+          "published": "2026-12-24T15:23:55.000Z",
           "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niñ…",
           "author": "Tiago Rogero South America correspondent"
         },
@@ -371,6 +347,22 @@
           "author": "Guardian staff and agencies"
         },
         {
+          "id": "47777f045637ce6f",
+          "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+          "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+          "published": "2026-12-24T14:00:27.000Z",
+          "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email, free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction o…",
+          "author": "Josh Taylor Technology reporter"
+        },
+        {
+          "id": "30e17b93edace8f0",
+          "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+          "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+          "published": "2026-12-24T14:00:26.000Z",
+          "summary": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email, free app or daily news podcast Australia’s biggest property price drop in decades …",
+          "author": "Luca Ittimani"
+        },
+        {
           "id": "0b7f33383206bbe4",
           "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
           "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
@@ -395,28 +387,28 @@
           "author": "Tess Ikonomou"
         },
         {
-          "id": "f411f46f4da05d34",
-          "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-          "published": "2026-12-24T05:32:10.000Z",
-          "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email, free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new …",
-          "author": "Kat Wong"
-        },
-        {
-          "id": "84715cd81b536c66",
-          "title": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-          "published": "2026-12-24T04:56:33.000Z",
-          "summary": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email, free app or daily news podcast Storms, rain and hazardous surf conditions are forecast for parts of sou…",
-          "author": "Graham Readfearn and Australian Associated Press"
-        },
-        {
           "id": "d1c325d43876718a",
-          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-          "published": "2026-12-24T13:07:52.000Z",
+          "published": "2026-12-24T14:06:53.000Z",
           "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukra…",
           "author": "Taz Ali"
+        },
+        {
+          "id": "82d20fae606314ec",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "published": "2026-12-24T14:01:14.000Z",
+          "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead t…",
+          "author": "Associated Press"
+        },
+        {
+          "id": "22b6d0cb67773644",
+          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "published": "2026-12-24T13:52:43.000Z",
+          "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even…",
+          "author": "Sam Jones and agencies"
         },
         {
           "id": "1f55e59eec61458c",
@@ -427,28 +419,12 @@
           "author": "Linda Geddes"
         },
         {
-          "id": "22b6d0cb67773644",
-          "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-          "published": "2026-12-24T10:10:38.000Z",
-          "summary": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to b…",
-          "author": "Sam Jones and agencies"
-        },
-        {
           "id": "21b3e3d213fe12dd",
           "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
           "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
           "published": "2026-12-24T07:55:50.000Z",
-          "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Business live – latest updates Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette ma…",
+          "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan To…",
           "author": "Lauren Almeida"
-        },
-        {
-          "id": "29cbc22062f8bf69",
-          "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-          "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-          "published": "2026-12-24T06:00:54.000Z",
-          "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, t…",
-          "author": "Ajit Niranjan Europe environment correspondent"
         },
         {
           "id": "d361257bbffd4e42",
@@ -500,7 +476,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:22:54.151Z",
+      "fetched": "2026-12-24T20:28:49.394Z",
       "count": 30,
       "items": [
         {
@@ -520,28 +496,36 @@
           "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega"
         },
         {
+          "id": "1b85b23de8086988",
+          "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+          "published": "2026-12-24T18:10:23.000Z",
+          "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+          "author": "Andrew E. Kramer"
+        },
+        {
+          "id": "dbe207a8cfc20afb",
+          "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+          "published": "2026-12-24T14:43:45.000Z",
+          "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+          "author": "Neil MacFarquhar"
+        },
+        {
+          "id": "64d3c92cf28f1270",
+          "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+          "published": "2026-12-24T17:44:40.000Z",
+          "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+          "author": "Zia ur-Rehman"
+        },
+        {
           "id": "56c4ac2aa3c47964",
           "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
           "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-          "published": "2026-12-24T10:27:31.000Z",
+          "published": "2026-12-24T15:47:46.000Z",
           "summary": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
           "author": "Siobhán O’Grady and Yurii Shyvala"
-        },
-        {
-          "id": "88b1dc5ed24c32c0",
-          "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-          "published": "2026-12-23T15:47:29.000Z",
-          "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
-          "author": "Emiliano Rodríguez Mega and Alejandro Cegarra"
-        },
-        {
-          "id": "0cb90f5b07efbcd1",
-          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-          "published": "2026-12-24T08:58:13.000Z",
-          "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-          "author": "Andrew E. Kramer"
         },
         {
           "id": "1ee67cf864e229fc",
@@ -552,12 +536,12 @@
           "author": "Saif Hasnat, Pranav Baskar and Hari Kumar"
         },
         {
-          "id": "8e0ded4a017b06c8",
-          "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
-          "url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
-          "published": "2026-12-24T10:00:21.000Z",
-          "summary": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
-          "author": "Matina Stevis-Gridneff"
+          "id": "88b1dc5ed24c32c0",
+          "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+          "published": "2026-12-23T15:47:29.000Z",
+          "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
+          "author": "Emiliano Rodríguez Mega and Alejandro Cegarra"
         },
         {
           "id": "0f1ce7059ed44d6e",
@@ -566,6 +550,22 @@
           "published": "2026-12-23T15:46:51.000Z",
           "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
           "author": "Javier C. Hernández and Kiuko Notoya"
+        },
+        {
+          "id": "0cb90f5b07efbcd1",
+          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+          "published": "2026-12-24T08:58:13.000Z",
+          "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+          "author": "Andrew E. Kramer"
+        },
+        {
+          "id": "8e0ded4a017b06c8",
+          "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+          "url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+          "published": "2026-12-24T10:00:21.000Z",
+          "summary": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
+          "author": "Matina Stevis-Gridneff"
         },
         {
           "id": "269dfd695ba1f860",
@@ -584,14 +584,6 @@
           "author": "Carlotta Gall and Oleksandr Chubko"
         },
         {
-          "id": "eb5fe1d0cdf3cb31",
-          "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-          "published": "2026-12-24T02:24:32.000Z",
-          "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
-          "author": "Aaron Boxerman"
-        },
-        {
           "id": "7ccee67bffd08899",
           "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
           "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
@@ -600,20 +592,12 @@
           "author": "Frances Robles"
         },
         {
-          "id": "abf89665e9ffac7e",
-          "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-          "published": "2026-12-23T20:25:24.000Z",
-          "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-          "author": "Abdi Latif Dahir and Hwaida Saad"
-        },
-        {
-          "id": "7011dbf4fd0dcc49",
-          "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
-          "published": "2026-12-23T17:23:30.000Z",
-          "summary": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
-          "author": "Jason Horowitz"
+          "id": "b06fab6d3a1b2196",
+          "title": "The Big Climate Stories You May Have Missed",
+          "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+          "published": "2026-12-24T17:27:07.000Z",
+          "summary": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
+          "author": "Claire Brown"
         },
         {
           "id": "e52ba5711525cd7f",
@@ -640,6 +624,14 @@
           "author": "Emiliano Rodríguez Mega"
         },
         {
+          "id": "7011dbf4fd0dcc49",
+          "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+          "published": "2026-12-23T17:23:30.000Z",
+          "summary": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
+          "author": "Jason Horowitz"
+        },
+        {
           "id": "439daafa83eef82b",
           "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
           "url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
@@ -662,6 +654,22 @@
           "published": "2026-12-23T16:35:58.000Z",
           "summary": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
           "author": "Adam Goldman and Eric Schmitt"
+        },
+        {
+          "id": "eb5fe1d0cdf3cb31",
+          "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+          "published": "2026-12-24T02:24:32.000Z",
+          "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "abf89665e9ffac7e",
+          "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+          "published": "2026-12-23T20:25:24.000Z",
+          "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+          "author": "Abdi Latif Dahir and Hwaida Saad"
         },
         {
           "id": "f40fef09dc91bceb",
@@ -710,38 +718,6 @@
           "published": "2026-12-22T18:46:37.000Z",
           "summary": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
           "author": "Claire Brown"
-        },
-        {
-          "id": "287f217d913a6f8c",
-          "title": "What to Know About the Anti-Government Protests in Israel",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-          "published": "2026-12-23T12:39:32.000Z",
-          "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
-          "author": "Natan Odenheimer and Leo Sands"
-        },
-        {
-          "id": "71b53f3b42496ffe",
-          "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-          "published": "2026-12-22T19:28:05.000Z",
-          "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
-          "author": "Michael Schwirtz and Julian E. Barnes"
-        },
-        {
-          "id": "82f95d7b8e642f2f",
-          "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-          "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
-          "published": "2026-12-22T18:08:41.000Z",
-          "summary": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
-          "author": "Adam Nossiter"
-        },
-        {
-          "id": "e1c335843df01ced",
-          "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-          "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-          "published": "2026-12-22T21:00:49.000Z",
-          "summary": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
-          "author": "Emiliano Rodríguez Mega"
         }
       ]
     },
@@ -753,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:22:54.481Z",
+      "fetched": "2026-12-24T20:28:49.787Z",
       "count": 30,
       "items": [
         {
@@ -1006,9 +982,17 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:22:54.892Z",
+      "fetched": "2026-12-24T20:28:50.508Z",
       "count": 15,
       "items": [
+        {
+          "id": "473b2e19eb8e5cce",
+          "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
+          "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury",
+          "published": "2026-12-24T19:00:00.000Z",
+          "summary": "The international team of researchers, led by the University of Cambridge and Houston Methodist, developed a flexible electronic implant that wraps around a single nerve to both read and control bladder and bowel function. In tests carried out in rats, the device could detect and…",
+          "author": "Sarah Collins"
+        },
         {
           "id": "b677ac6e4787ada4",
           "title": "Cambridge reaches 30 unicorn businesses, highlighting Britain's potential as an Innovation Nation.",
@@ -1120,14 +1104,6 @@
           "published": "2026-12-07T10:00:00.000Z",
           "summary": "The researchers, led by the University of Cambridge, used machine learning to isolate the direct causal effect of extreme cold on carbon emissions from heating homes and buildings. Their findings, based on climate and population data from the UK, European Union, the US, China, Ca…",
           "author": "Sarah Collins"
-        },
-        {
-          "id": "e8771716c2319636",
-          "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
-          "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
-          "published": "2026-12-04T10:00:00.000Z",
-          "summary": "Kidney cancer is often curable if found early, but most small tumours cause no symptoms. It is estimated that almost 9 in 10 early-stage kidney cancers are asymptomatic. There is currently no reliable blood or urine test that can be used for widespread screening, making early det…",
-          "author": "Craig Brierley"
         }
       ]
     },
@@ -1139,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:23:02.914Z",
+      "fetched": "2026-12-24T20:28:54.521Z",
       "count": 10,
       "items": [
         {
@@ -1232,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:23:03.816Z",
+      "fetched": "2026-12-24T20:28:55.689Z",
       "count": 1,
       "items": [
         {
@@ -1253,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:23:04.167Z",
+      "fetched": "2026-12-24T20:28:56.079Z",
       "count": 10,
       "items": [
         {
@@ -1346,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:23:07.207Z",
+      "fetched": "2026-12-24T20:28:58.679Z",
       "count": 10,
       "items": [
         {
@@ -1439,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T13:23:07.554Z",
+      "fetched": "2026-12-24T20:28:59.066Z",
       "count": 10,
       "items": [
         {
