@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:28:59.316Z",
+  "generated": "2026-12-25T01:06:43.379Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:48.445Z",
+      "fetched": "2026-12-25T01:06:30.901Z",
       "count": 25,
       "items": [
         {
@@ -22,11 +22,19 @@
           "author": ""
         },
         {
-          "id": "ffd2b38db59ea45a",
-          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T12:52:12.000Z",
-          "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+          "id": "6f703aa6f89b38e1",
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T20:56:02.000Z",
+          "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "author": ""
+        },
+        {
+          "id": "f61d6079e4c8e553",
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T23:14:29.000Z",
+          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
           "author": ""
         },
         {
@@ -38,6 +46,14 @@
           "author": ""
         },
         {
+          "id": "2ea657e3124d2097",
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T19:16:27.000Z",
+          "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+          "author": ""
+        },
+        {
           "id": "a2c5ff1e6c93b4be",
           "title": "Belgium's king uses Christmas message to call for end to political crisis",
           "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
@@ -46,7 +62,15 @@
           "author": ""
         },
         {
-          "id": "e2fa8606b1a72e3a",
+          "id": "98ca98d9d3945904",
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T20:54:43.000Z",
+          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "author": ""
+        },
+        {
+          "id": "728c954a2ac9d05c",
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T16:40:54.000Z",
@@ -54,7 +78,7 @@
           "author": ""
         },
         {
-          "id": "9d59ff36bd1d3cca",
+          "id": "fb3bef8a80c48a32",
           "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
           "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T14:22:48.000Z",
@@ -65,7 +89,7 @@
           "id": "0f8f520fca00c3e5",
           "title": "Australian mainland set for first white Christmas in 20 years",
           "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T11:29:05.000Z",
+          "published": "2026-12-24T23:45:25.000Z",
           "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
           "author": ""
         },
@@ -118,35 +142,19 @@
           "author": ""
         },
         {
-          "id": "bcf00fd74673f0cd",
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T16:54:36.000Z",
-          "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-          "author": ""
-        },
-        {
-          "id": "5ee501120ef5f77b",
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T16:02:19.000Z",
-          "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-          "author": ""
-        },
-        {
-          "id": "a56d09d0dfc23e5b",
-          "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T08:03:46.000Z",
-          "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+          "id": "123c768b8de74645",
+          "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T19:53:56.000Z",
+          "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
           "author": ""
         },
         {
           "id": "84ea6bbb07e7fe85",
-          "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
           "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T18:08:52.000Z",
-          "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+          "published": "2026-12-24T22:55:49.000Z",
+          "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
           "author": ""
         },
         {
@@ -163,14 +171,6 @@
           "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T19:30:36.000Z",
           "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-          "author": ""
-        },
-        {
-          "id": "fd12de38ae954c97",
-          "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-          "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T12:22:55.000Z",
-          "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
           "author": ""
         },
         {
@@ -223,7 +223,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:48.885Z",
+      "fetched": "2026-12-25T01:06:31.197Z",
       "count": 30,
       "items": [
         {
@@ -347,6 +347,14 @@
           "author": "Guardian staff and agencies"
         },
         {
+          "id": "a820b1f607a79e99",
+          "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+          "published": "2026-12-25T00:36:33.000Z",
+          "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email, free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on C…",
+          "author": "Ben Smee"
+        },
+        {
           "id": "47777f045637ce6f",
           "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
           "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
@@ -359,7 +367,7 @@
           "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
           "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
           "published": "2026-12-24T14:00:26.000Z",
-          "summary": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email, free app or daily news podcast Australia’s biggest property price drop in decades …",
+          "summary": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email, free app or daily news podcast Australia’s biggest property price drop in…",
           "author": "Luca Ittimani"
         },
         {
@@ -377,14 +385,6 @@
           "published": "2026-12-24T06:59:34.000Z",
           "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten to roll across the shop floor and dozens of bottles of vani…",
           "author": "Achol Arok"
-        },
-        {
-          "id": "314c98aa94b9eeda",
-          "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
-          "published": "2026-12-24T06:17:25.000Z",
-          "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email, free app or daily news podcast Anthony Albanese has acknowledged people will be doing it tough this festive season, as the federal government finishes a difficult …",
-          "author": "Tess Ikonomou"
         },
         {
           "id": "d1c325d43876718a",
@@ -476,7 +476,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:49.394Z",
+      "fetched": "2026-12-25T01:06:31.501Z",
       "count": 30,
       "items": [
         {
@@ -491,7 +491,7 @@
           "id": "84bf1f2593ecae24",
           "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
           "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-          "published": "2026-12-24T10:00:51.000Z",
+          "published": "2026-12-24T23:06:11.000Z",
           "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
           "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega"
         },
@@ -507,7 +507,7 @@
           "id": "dbe207a8cfc20afb",
           "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
           "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-          "published": "2026-12-24T14:43:45.000Z",
+          "published": "2026-12-24T22:27:55.000Z",
           "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
           "author": "Neil MacFarquhar"
         },
@@ -729,7 +729,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:49.787Z",
+      "fetched": "2026-12-25T01:06:31.808Z",
       "count": 30,
       "items": [
         {
@@ -982,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:50.508Z",
+      "fetched": "2026-12-25T01:06:32.211Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:54.521Z",
+      "fetched": "2026-12-25T01:06:38.538Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:55.689Z",
+      "fetched": "2026-12-25T01:06:39.500Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:56.079Z",
+      "fetched": "2026-12-25T01:06:39.844Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:58.679Z",
+      "fetched": "2026-12-25T01:06:42.828Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-24T20:28:59.066Z",
+      "fetched": "2026-12-25T01:06:43.130Z",
       "count": 10,
       "items": [
         {
