@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T01:06:43.379Z",
+  "generated": "2026-12-25T09:57:03.023Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:30.901Z",
-      "count": 25,
+      "fetched": "2026-12-25T09:56:48.929Z",
+      "count": 26,
       "items": [
         {
-          "id": "abc719c4aa56cf43",
-          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T17:14:35.000Z",
-          "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+          "id": "7ad6075eb90cfe48",
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T09:02:53.000Z",
+          "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
           "author": ""
         },
         {
@@ -31,9 +31,9 @@
         },
         {
           "id": "f61d6079e4c8e553",
-          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T23:14:29.000Z",
+          "published": "2026-12-25T01:21:15.000Z",
           "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
           "author": ""
         },
@@ -67,6 +67,14 @@
           "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T20:54:43.000Z",
           "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "author": ""
+        },
+        {
+          "id": "f3ae9934cc8cdec7",
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T00:22:28.000Z",
+          "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
           "author": ""
         },
         {
@@ -223,7 +231,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:31.197Z",
+      "fetched": "2026-12-25T09:56:49.317Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +315,14 @@
           "author": "Associated Press"
         },
         {
+          "id": "b60f8533cccbda90",
+          "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+          "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+          "published": "2026-12-25T05:00:46.000Z",
+          "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the…",
+          "author": "Chris Baraniuk"
+        },
+        {
           "id": "d359577897b8ae3c",
           "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
           "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
@@ -339,19 +355,35 @@
           "author": "Agence France-Presse in Wellington"
         },
         {
-          "id": "b1ee87e4e6587e19",
-          "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-          "published": "2026-12-23T05:12:59.000Z",
-          "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the countr…",
-          "author": "Guardian staff and agencies"
+          "id": "4761c4344d170ebe",
+          "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+          "published": "2026-12-25T08:50:57.000Z",
+          "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east t…",
+          "author": "Brendan Wood"
+        },
+        {
+          "id": "0b52b5d6bccef4cc",
+          "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+          "published": "2026-12-25T05:24:13.000Z",
+          "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email, free app or daily news podcast While millions of Australians gather around the table with their families for Christmas …",
+          "author": "Kat Wong"
         },
         {
           "id": "a820b1f607a79e99",
           "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
           "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-          "published": "2026-12-25T00:36:33.000Z",
-          "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email, free app or daily news podcast Australians have woken to heavy rain, damaging winds and unseasonably chilly conditions on C…",
+          "published": "2026-12-25T04:15:30.000Z",
+          "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email, free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly cond…",
+          "author": "Ben Smee"
+        },
+        {
+          "id": "a2963f0acbd4a3ec",
+          "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+          "published": "2026-12-25T02:23:50.000Z",
+          "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email, free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s e…",
           "author": "Ben Smee"
         },
         {
@@ -363,28 +395,20 @@
           "author": "Josh Taylor Technology reporter"
         },
         {
-          "id": "30e17b93edace8f0",
-          "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-          "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-          "published": "2026-12-24T14:00:26.000Z",
-          "summary": "As property prices in Australia’s capital cities and elsewhere continue dropping, there are key questions prospective home buyers, current owners and renters alike want answered Get our breaking news email, free app or daily news podcast Australia’s biggest property price drop in…",
-          "author": "Luca Ittimani"
+          "id": "0aed07425f2b9224",
+          "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+          "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+          "published": "2026-12-25T08:00:47.000Z",
+          "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested …",
+          "author": "Lauren Almeida"
         },
         {
-          "id": "0b7f33383206bbe4",
-          "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-          "published": "2026-12-24T08:50:31.000Z",
-          "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email, free app or daily news podcast The bodies of three children have been found during a major search operation for a group of five pe…",
-          "author": "Guardian reporters"
-        },
-        {
-          "id": "01c440cb930c9009",
-          "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
-          "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
-          "published": "2026-12-24T06:59:34.000Z",
-          "summary": "Staff take to social media to describe ‘40 years worth of coriander paste’ and crates of broccoli In one Woolworths store, crates of milk are crammed into the cool rooms. In another, trolleys full of watermelons threaten to roll across the shop floor and dozens of bottles of vani…",
-          "author": "Achol Arok"
+          "id": "22b6d0cb67773644",
+          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+          "published": "2026-12-25T02:59:32.000Z",
+          "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even…",
+          "author": "Sam Jones and agencies"
         },
         {
           "id": "d1c325d43876718a",
@@ -403,14 +427,6 @@
           "author": "Associated Press"
         },
         {
-          "id": "22b6d0cb67773644",
-          "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-          "published": "2026-12-24T13:52:43.000Z",
-          "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even…",
-          "author": "Sam Jones and agencies"
-        },
-        {
           "id": "1f55e59eec61458c",
           "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
           "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
@@ -419,12 +435,12 @@
           "author": "Linda Geddes"
         },
         {
-          "id": "21b3e3d213fe12dd",
-          "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-          "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-          "published": "2026-12-24T07:55:50.000Z",
-          "summary": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn Look through the boardroom fug: Imperial Brands has capitulated too cheaply Imperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan To…",
-          "author": "Lauren Almeida"
+          "id": "8415676419e96622",
+          "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+          "published": "2026-12-25T06:00:44.000Z",
+          "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no gre…",
+          "author": "Andrew Roth in Jerusalem"
         },
         {
           "id": "d361257bbffd4e42",
@@ -457,14 +473,6 @@
           "published": "2026-12-23T00:57:38.000Z",
           "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyah…",
           "author": "Andrew Roth in Washington"
-        },
-        {
-          "id": "905f17668d85cf09",
-          "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-          "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-          "published": "2026-12-22T18:01:51.000Z",
-          "summary": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied Cold weather inflicts more misery on Gaza - in pictures The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a …",
-          "author": "Emma Graham-Harrison in Jerusalem"
         }
       ]
     },
@@ -476,9 +484,65 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:31.501Z",
+      "fetched": "2026-12-25T09:56:49.628Z",
       "count": 30,
       "items": [
+        {
+          "id": "ed95c597f403c9e0",
+          "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+          "published": "2026-12-25T06:48:42.000Z",
+          "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
+          "author": "River Akira Davis and Kiuko Notoya"
+        },
+        {
+          "id": "eec5563a71716845",
+          "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+          "published": "2026-12-25T05:01:31.000Z",
+          "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+          "author": "Karla Adam"
+        },
+        {
+          "id": "60800d3993e5448b",
+          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+          "published": "2026-12-25T05:01:28.000Z",
+          "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
+          "author": "Paul Sonne, Valerie Hopkins and Polina Ivanova"
+        },
+        {
+          "id": "70d232086f0285b6",
+          "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+          "published": "2026-12-25T05:01:18.000Z",
+          "summary": "Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.",
+          "author": "Anupreeta Das, Binod Ghimire and Lam Yik Fei"
+        },
+        {
+          "id": "f28b31080f8a3c35",
+          "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
+          "published": "2026-12-25T05:01:25.000Z",
+          "summary": "The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.",
+          "author": "Anupreeta Das, Binod Ghimire and Lam Yik Fei"
+        },
+        {
+          "id": "70e4d4d12f29e7bf",
+          "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+          "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+          "published": "2026-12-25T05:01:20.000Z",
+          "summary": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
+          "author": "Chris Buckley"
+        },
+        {
+          "id": "1b85b23de8086988",
+          "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+          "published": "2026-12-24T18:10:23.000Z",
+          "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+          "author": "Andrew E. Kramer"
+        },
         {
           "id": "06c6679896043222",
           "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
@@ -494,14 +558,6 @@
           "published": "2026-12-24T23:06:11.000Z",
           "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
           "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega"
-        },
-        {
-          "id": "1b85b23de8086988",
-          "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-          "published": "2026-12-24T18:10:23.000Z",
-          "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-          "author": "Andrew E. Kramer"
         },
         {
           "id": "dbe207a8cfc20afb",
@@ -544,52 +600,28 @@
           "author": "Emiliano Rodríguez Mega and Alejandro Cegarra"
         },
         {
-          "id": "0f1ce7059ed44d6e",
-          "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
-          "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
-          "published": "2026-12-23T15:46:51.000Z",
-          "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
-          "author": "Javier C. Hernández and Kiuko Notoya"
+          "id": "89fc5994f0341821",
+          "title": "Photos: Christmas Celebrations Around the World",
+          "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+          "published": "2026-12-25T08:48:49.000Z",
+          "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+          "author": "Keith Bedford"
         },
         {
-          "id": "0cb90f5b07efbcd1",
-          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-          "published": "2026-12-24T08:58:13.000Z",
-          "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-          "author": "Andrew E. Kramer"
+          "id": "1b685b1d06bc11ad",
+          "title": "What Nepal’s Flood Survivors Need to Rebuild",
+          "url": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
+          "published": "2026-12-25T05:00:00.000Z",
+          "summary": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
+          "author": "Anupreeta Das, Leila Medina, Rebecca Suner and Lam Yik Fei"
         },
         {
-          "id": "8e0ded4a017b06c8",
-          "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
-          "url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
-          "published": "2026-12-24T10:00:21.000Z",
-          "summary": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
-          "author": "Matina Stevis-Gridneff"
-        },
-        {
-          "id": "269dfd695ba1f860",
-          "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
-          "published": "2026-12-24T01:19:48.000Z",
-          "summary": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
-          "author": "James Wagner and Jody García"
-        },
-        {
-          "id": "e239306fc06a054e",
-          "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-          "published": "2026-12-23T14:32:16.000Z",
-          "summary": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-          "author": "Carlotta Gall and Oleksandr Chubko"
-        },
-        {
-          "id": "7ccee67bffd08899",
-          "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-          "published": "2026-12-24T01:09:32.000Z",
-          "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-          "author": "Frances Robles"
+          "id": "75ad8a6368a2ac1a",
+          "title": "Pope Calls for Peace During Christmas Eve Mass",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+          "published": "2026-12-25T01:34:37.000Z",
+          "summary": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
+          "author": "Ishani Desai"
         },
         {
           "id": "b06fab6d3a1b2196",
@@ -608,6 +640,22 @@
           "author": "Leo Sands"
         },
         {
+          "id": "8e0ded4a017b06c8",
+          "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+          "url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+          "published": "2026-12-24T10:00:21.000Z",
+          "summary": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
+          "author": "Matina Stevis-Gridneff"
+        },
+        {
+          "id": "269dfd695ba1f860",
+          "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+          "published": "2026-12-24T01:19:48.000Z",
+          "summary": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
+          "author": "James Wagner and Jody García"
+        },
+        {
           "id": "7fb6fff1e6ffceb2",
           "title": "10 Historic Days",
           "url": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
@@ -616,10 +664,18 @@
           "author": ""
         },
         {
+          "id": "7ccee67bffd08899",
+          "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+          "published": "2026-12-24T01:09:32.000Z",
+          "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+          "author": "Frances Robles"
+        },
+        {
           "id": "9df8a4f378d14625",
           "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
           "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
-          "published": "2026-12-23T19:05:01.000Z",
+          "published": "2026-12-23T19:05:02.000Z",
           "summary": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
           "author": "Emiliano Rodríguez Mega"
         },
@@ -656,68 +712,20 @@
           "author": "Adam Goldman and Eric Schmitt"
         },
         {
+          "id": "0cb90f5b07efbcd1",
+          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+          "published": "2026-12-24T08:58:13.000Z",
+          "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+          "author": "Andrew E. Kramer"
+        },
+        {
           "id": "eb5fe1d0cdf3cb31",
           "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
           "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
           "published": "2026-12-24T02:24:32.000Z",
           "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
           "author": "Aaron Boxerman"
-        },
-        {
-          "id": "abf89665e9ffac7e",
-          "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
-          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
-          "published": "2026-12-23T20:25:24.000Z",
-          "summary": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
-          "author": "Abdi Latif Dahir and Hwaida Saad"
-        },
-        {
-          "id": "f40fef09dc91bceb",
-          "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
-          "published": "2026-12-23T18:31:57.000Z",
-          "summary": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
-          "author": "Rebecca R. Ruiz"
-        },
-        {
-          "id": "24420bb7928e1c9e",
-          "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
-          "published": "2026-12-23T10:19:19.000Z",
-          "summary": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
-          "author": "Raja Abdulrahim and Nanna Heitmann"
-        },
-        {
-          "id": "453a1d04b452dc54",
-          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-          "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-          "published": "2026-12-22T21:00:05.000Z",
-          "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-          "author": "Sheera Frenkel, Julian E. Barnes and Natan Odenheimer"
-        },
-        {
-          "id": "693a448c339aa71e",
-          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-          "published": "2026-12-23T17:25:34.000Z",
-          "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-          "author": "Neil MacFarquhar and Ephrat Livni"
-        },
-        {
-          "id": "73f149c37a790015",
-          "title": "A.I. vs. a Killer Disease",
-          "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
-          "published": "2026-12-23T06:44:23.000Z",
-          "summary": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
-          "author": "Stephanie Nolen"
-        },
-        {
-          "id": "b010cbace48834f6",
-          "title": "Small Solar Hits a Big Roadblock",
-          "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
-          "published": "2026-12-22T18:46:37.000Z",
-          "summary": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
-          "author": "Claire Brown"
         }
       ]
     },
@@ -727,8 +735,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "HTTP 503",
       "fetched": "2026-12-25T01:06:31.808Z",
       "count": 30,
       "items": [
@@ -982,7 +990,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:32.211Z",
+      "fetched": "2026-12-25T09:56:50.339Z",
       "count": 15,
       "items": [
         {
@@ -1115,7 +1123,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:38.538Z",
+      "fetched": "2026-12-25T09:56:56.980Z",
       "count": 10,
       "items": [
         {
@@ -1208,7 +1216,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:39.500Z",
+      "fetched": "2026-12-25T09:56:57.958Z",
       "count": 1,
       "items": [
         {
@@ -1229,7 +1237,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:39.844Z",
+      "fetched": "2026-12-25T09:56:58.290Z",
       "count": 10,
       "items": [
         {
@@ -1322,7 +1330,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:42.828Z",
+      "fetched": "2026-12-25T09:57:02.463Z",
       "count": 10,
       "items": [
         {
@@ -1415,7 +1423,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T01:06:43.130Z",
+      "fetched": "2026-12-25T09:57:02.773Z",
       "count": 10,
       "items": [
         {
