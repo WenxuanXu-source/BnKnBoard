@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T09:57:03.023Z",
+  "generated": "2026-12-25T18:25:10.053Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:56:48.929Z",
-      "count": 26,
+      "fetched": "2026-12-25T18:25:00.339Z",
+      "count": 28,
       "items": [
         {
           "id": "7ad6075eb90cfe48",
-          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
           "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T09:02:53.000Z",
-          "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+          "published": "2026-12-25T13:03:48.000Z",
+          "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
           "author": ""
         },
         {
@@ -30,19 +30,27 @@
           "author": ""
         },
         {
-          "id": "f61d6079e4c8e553",
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T01:21:15.000Z",
-          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "id": "448de41195ccec1c",
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T14:01:20.000Z",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
           "author": ""
         },
         {
-          "id": "acafeefca6316995",
-          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T15:31:12.000Z",
-          "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+          "id": "e9dc6c45b45a1cef",
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T17:30:13.000Z",
+          "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+          "author": ""
+        },
+        {
+          "id": "a2c41a0fc6694f91",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T16:09:00.000Z",
+          "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
           "author": ""
         },
         {
@@ -54,19 +62,11 @@
           "author": ""
         },
         {
-          "id": "a2c5ff1e6c93b4be",
-          "title": "Belgium's king uses Christmas message to call for end to political crisis",
-          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T16:58:08.000Z",
-          "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-          "author": ""
-        },
-        {
-          "id": "98ca98d9d3945904",
-          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T20:54:43.000Z",
-          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "id": "3c87aa89ffedab26",
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T17:00:53.000Z",
+          "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
           "author": ""
         },
         {
@@ -78,11 +78,43 @@
           "author": ""
         },
         {
+          "id": "00553874fee2c2d3",
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T16:58:08.000Z",
+          "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+          "author": ""
+        },
+        {
+          "id": "94ac85f0ee6e842d",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T23:14:26.000Z",
+          "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+          "author": ""
+        },
+        {
+          "id": "29856207549140e3",
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T20:54:43.000Z",
+          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "author": ""
+        },
+        {
           "id": "728c954a2ac9d05c",
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T16:40:54.000Z",
           "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "author": ""
+        },
+        {
+          "id": "0f8f520fca00c3e5",
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T23:45:25.000Z",
+          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
           "author": ""
         },
         {
@@ -94,11 +126,11 @@
           "author": ""
         },
         {
-          "id": "0f8f520fca00c3e5",
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T23:45:25.000Z",
-          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+          "id": "4dc256171f4f0586",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T15:31:12.000Z",
+          "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
           "author": ""
         },
         {
@@ -131,22 +163,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T03:20:17.000Z",
           "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-          "author": ""
-        },
-        {
-          "id": "8823e539b59cf480",
-          "title": "Peru landslide death toll jumps as rescue efforts continue",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T13:07:54.000Z",
-          "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-          "author": ""
-        },
-        {
-          "id": "d08dc5a136f99a53",
-          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T12:36:17.000Z",
-          "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
           "author": ""
         },
         {
@@ -190,27 +206,19 @@
           "author": ""
         },
         {
-          "id": "ddda7f9f93962638",
-          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T12:46:02.000Z",
-          "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+          "id": "78b58623aeede1b5",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T14:55:53.000Z",
+          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
           "author": ""
         },
         {
-          "id": "43dbc1e63955ef94",
-          "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-          "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T23:00:52.000Z",
-          "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-          "author": ""
-        },
-        {
-          "id": "f17b14c241cdbc6f",
-          "title": "The doctor taking on India's healthcare giants to save children",
-          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T22:54:43.000Z",
-          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+          "id": "80f2846b898d5db3",
+          "title": "The Nairobi roundabout home to 50 churches",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T00:09:13.000Z",
+          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
           "author": ""
         },
         {
@@ -219,6 +227,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23T00:36:26.000Z",
           "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+          "author": ""
+        },
+        {
+          "id": "f17b14c241cdbc6f",
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T22:54:43.000Z",
+          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
           "author": ""
         }
       ]
@@ -231,7 +247,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:56:49.317Z",
+      "fetched": "2026-12-25T18:25:00.629Z",
       "count": 30,
       "items": [
         {
@@ -355,6 +371,14 @@
           "author": "Agence France-Presse in Wellington"
         },
         {
+          "id": "d2f1d4994564d32b",
+          "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+          "published": "2026-12-25T14:00:54.000Z",
+          "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email, free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the …",
+          "author": "Josh Taylor Technology reporter"
+        },
+        {
           "id": "4761c4344d170ebe",
           "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
           "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
@@ -387,12 +411,28 @@
           "author": "Ben Smee"
         },
         {
-          "id": "47777f045637ce6f",
-          "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-          "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-          "published": "2026-12-24T14:00:27.000Z",
-          "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email, free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction o…",
-          "author": "Josh Taylor Technology reporter"
+          "id": "16f85b576c1af844",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "published": "2026-12-25T14:57:53.000Z",
+          "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas m…",
+          "author": "Angela Giuffrida and agencies"
+        },
+        {
+          "id": "3d5b47021fcd9f50",
+          "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+          "published": "2026-12-25T14:00:56.000Z",
+          "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amaz…",
+          "author": "Damien Gayle Environment correspondent"
+        },
+        {
+          "id": "003a6632a46c07c4",
+          "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "published": "2026-12-25T11:58:39.000Z",
+          "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour …",
+          "author": "Sam Jones and agencies"
         },
         {
           "id": "0aed07425f2b9224",
@@ -409,30 +449,6 @@
           "published": "2026-12-25T02:59:32.000Z",
           "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even…",
           "author": "Sam Jones and agencies"
-        },
-        {
-          "id": "d1c325d43876718a",
-          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-          "published": "2026-12-24T14:06:53.000Z",
-          "summary": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukra…",
-          "author": "Taz Ali"
-        },
-        {
-          "id": "82d20fae606314ec",
-          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-          "published": "2026-12-24T14:01:14.000Z",
-          "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead t…",
-          "author": "Associated Press"
-        },
-        {
-          "id": "1f55e59eec61458c",
-          "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-          "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-          "published": "2026-12-24T11:45:47.000Z",
-          "summary": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly…",
-          "author": "Linda Geddes"
         },
         {
           "id": "8415676419e96622",
@@ -484,9 +500,33 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:56:49.628Z",
+      "fetched": "2026-12-25T18:25:00.914Z",
       "count": 30,
       "items": [
+        {
+          "id": "bb65dba26ce1f30b",
+          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+          "published": "2026-12-25T17:33:12.000Z",
+          "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+          "author": "Michael D. Shear"
+        },
+        {
+          "id": "38e9fe3038375ead",
+          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "published": "2026-12-25T17:47:16.000Z",
+          "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+          "author": "Cassandra Vinograd"
+        },
+        {
+          "id": "a7e0021b354e600e",
+          "title": "The Priest Who Became a D.J.",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
+          "published": "2026-12-25T10:00:11.000Z",
+          "summary": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
+          "author": "Jason Horowitz and Ana Brigida"
+        },
         {
           "id": "ed95c597f403c9e0",
           "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
@@ -494,14 +534,6 @@
           "published": "2026-12-25T06:48:42.000Z",
           "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
           "author": "River Akira Davis and Kiuko Notoya"
-        },
-        {
-          "id": "eec5563a71716845",
-          "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-          "published": "2026-12-25T05:01:31.000Z",
-          "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
-          "author": "Karla Adam"
         },
         {
           "id": "60800d3993e5448b",
@@ -512,6 +544,22 @@
           "author": "Paul Sonne, Valerie Hopkins and Polina Ivanova"
         },
         {
+          "id": "2d15183c41e9bde7",
+          "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+          "published": "2026-12-25T15:50:06.000Z",
+          "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+          "author": "Elisabetta Povoledo"
+        },
+        {
+          "id": "eec5563a71716845",
+          "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+          "published": "2026-12-25T13:12:58.000Z",
+          "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+          "author": "Karla Adam"
+        },
+        {
           "id": "70d232086f0285b6",
           "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
           "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
@@ -520,12 +568,28 @@
           "author": "Anupreeta Das, Binod Ghimire and Lam Yik Fei"
         },
         {
+          "id": "ac280540a16d326b",
+          "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
+          "url": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
+          "published": "2026-12-25T10:01:01.000Z",
+          "summary": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
+          "author": "James Wagner and Luis Antonio Rojas"
+        },
+        {
           "id": "f28b31080f8a3c35",
           "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
           "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
           "published": "2026-12-25T05:01:25.000Z",
           "summary": "The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.",
           "author": "Anupreeta Das, Binod Ghimire and Lam Yik Fei"
+        },
+        {
+          "id": "fbffe48ca5e25090",
+          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+          "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+          "published": "2026-12-25T10:01:22.000Z",
+          "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+          "author": "Vjosa Isai"
         },
         {
           "id": "70e4d4d12f29e7bf",
@@ -552,58 +616,10 @@
           "author": "John Bartlett and Cristóbal Olivares"
         },
         {
-          "id": "84bf1f2593ecae24",
-          "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-          "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-          "published": "2026-12-24T23:06:11.000Z",
-          "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-          "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega"
-        },
-        {
-          "id": "dbe207a8cfc20afb",
-          "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-          "published": "2026-12-24T22:27:55.000Z",
-          "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
-          "author": "Neil MacFarquhar"
-        },
-        {
-          "id": "64d3c92cf28f1270",
-          "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-          "published": "2026-12-24T17:44:40.000Z",
-          "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
-          "author": "Zia ur-Rehman"
-        },
-        {
-          "id": "56c4ac2aa3c47964",
-          "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
-          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-          "published": "2026-12-24T15:47:46.000Z",
-          "summary": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
-          "author": "Siobhán O’Grady and Yurii Shyvala"
-        },
-        {
-          "id": "1ee67cf864e229fc",
-          "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
-          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
-          "published": "2026-12-24T13:11:49.000Z",
-          "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
-          "author": "Saif Hasnat, Pranav Baskar and Hari Kumar"
-        },
-        {
-          "id": "88b1dc5ed24c32c0",
-          "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-          "published": "2026-12-23T15:47:29.000Z",
-          "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
-          "author": "Emiliano Rodríguez Mega and Alejandro Cegarra"
-        },
-        {
           "id": "89fc5994f0341821",
           "title": "Photos: Christmas Celebrations Around the World",
           "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-          "published": "2026-12-25T08:48:49.000Z",
+          "published": "2026-12-25T15:09:59.000Z",
           "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
           "author": "Keith Bedford"
         },
@@ -611,7 +627,7 @@
           "id": "1b685b1d06bc11ad",
           "title": "What Nepal’s Flood Survivors Need to Rebuild",
           "url": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
-          "published": "2026-12-25T05:00:00.000Z",
+          "published": "2026-12-25T13:23:44.000Z",
           "summary": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
           "author": "Anupreeta Das, Leila Medina, Rebecca Suner and Lam Yik Fei"
         },
@@ -619,7 +635,7 @@
           "id": "75ad8a6368a2ac1a",
           "title": "Pope Calls for Peace During Christmas Eve Mass",
           "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
-          "published": "2026-12-25T01:34:37.000Z",
+          "published": "2026-12-25T01:34:38.000Z",
           "summary": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
           "author": "Ishani Desai"
         },
@@ -632,12 +648,52 @@
           "author": "Claire Brown"
         },
         {
+          "id": "64d3c92cf28f1270",
+          "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+          "published": "2026-12-24T17:44:40.000Z",
+          "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+          "author": "Zia ur-Rehman"
+        },
+        {
+          "id": "dbe207a8cfc20afb",
+          "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+          "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+          "published": "2026-12-24T22:27:55.000Z",
+          "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+          "author": "Neil MacFarquhar"
+        },
+        {
+          "id": "1ee67cf864e229fc",
+          "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+          "published": "2026-12-24T13:11:49.000Z",
+          "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+          "author": "Saif Hasnat, Pranav Baskar and Hari Kumar"
+        },
+        {
+          "id": "56c4ac2aa3c47964",
+          "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+          "published": "2026-12-24T15:47:46.000Z",
+          "summary": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+          "author": "Siobhán O’Grady and Yurii Shyvala"
+        },
+        {
           "id": "e52ba5711525cd7f",
           "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
           "url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
           "published": "2026-12-24T10:03:23.000Z",
           "summary": "The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.",
           "author": "Leo Sands"
+        },
+        {
+          "id": "84bf1f2593ecae24",
+          "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+          "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+          "published": "2026-12-24T23:06:11.000Z",
+          "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+          "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega"
         },
         {
           "id": "8e0ded4a017b06c8",
@@ -686,46 +742,6 @@
           "published": "2026-12-23T17:23:30.000Z",
           "summary": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
           "author": "Jason Horowitz"
-        },
-        {
-          "id": "439daafa83eef82b",
-          "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
-          "url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
-          "published": "2026-12-23T16:31:44.000Z",
-          "summary": "As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”",
-          "author": "Richard Goldstein"
-        },
-        {
-          "id": "c5999d3e1a8f0afd",
-          "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
-          "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
-          "published": "2026-12-23T14:35:45.000Z",
-          "summary": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.",
-          "author": "Tiffany May and Stephen Castle"
-        },
-        {
-          "id": "41601cc2d3b6720e",
-          "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
-          "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-          "published": "2026-12-23T16:35:58.000Z",
-          "summary": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
-          "author": "Adam Goldman and Eric Schmitt"
-        },
-        {
-          "id": "0cb90f5b07efbcd1",
-          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-          "published": "2026-12-24T08:58:13.000Z",
-          "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-          "author": "Andrew E. Kramer"
-        },
-        {
-          "id": "eb5fe1d0cdf3cb31",
-          "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-          "published": "2026-12-24T02:24:32.000Z",
-          "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
-          "author": "Aaron Boxerman"
         }
       ]
     },
@@ -990,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:56:50.339Z",
+      "fetched": "2026-12-25T18:25:01.812Z",
       "count": 15,
       "items": [
         {
@@ -1123,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:56:56.980Z",
+      "fetched": "2026-12-25T18:25:05.354Z",
       "count": 10,
       "items": [
         {
@@ -1216,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:56:57.958Z",
+      "fetched": "2026-12-25T18:25:07.399Z",
       "count": 1,
       "items": [
         {
@@ -1237,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:56:58.290Z",
+      "fetched": "2026-12-25T18:25:07.721Z",
       "count": 10,
       "items": [
         {
@@ -1330,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:57:02.463Z",
+      "fetched": "2026-12-25T18:25:09.486Z",
       "count": 10,
       "items": [
         {
@@ -1423,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-25T09:57:02.773Z",
+      "fetched": "2026-12-25T18:25:09.803Z",
       "count": 10,
       "items": [
         {
