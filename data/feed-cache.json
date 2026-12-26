@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T17:25:26.484Z",
+  "generated": "2026-12-26T21:27:52.470Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:12.438Z",
-      "count": 27,
+      "fetched": "2026-12-26T21:27:40.315Z",
+      "count": 30,
       "items": [
         {
           "id": "516c625507143570",
-          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T13:05:14.000Z",
-          "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+          "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
           "author": ""
         },
         {
@@ -30,11 +30,27 @@
           "author": ""
         },
         {
-          "id": "57b7c06208bfb5fc",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T15:19:58.000Z",
-          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "id": "dc4bd8cd641caa30",
+          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T19:03:59.000Z",
+          "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+          "author": ""
+        },
+        {
+          "id": "c7e46a7321f317bb",
+          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T18:27:47.000Z",
+          "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+          "author": ""
+        },
+        {
+          "id": "956e9659e9d10245",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T20:45:16.000Z",
+          "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
           "author": ""
         },
         {
@@ -46,7 +62,15 @@
           "author": ""
         },
         {
-          "id": "f0bd566c30e58b2d",
+          "id": "57b7c06208bfb5fc",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T15:19:58.000Z",
+          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "author": ""
+        },
+        {
+          "id": "9919367be41b1f5c",
           "title": "At least 14 elderly people killed in retirement home fire in Brazil",
           "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T12:10:29.000Z",
@@ -54,7 +78,7 @@
           "author": ""
         },
         {
-          "id": "a215eb53d93f0d3d",
+          "id": "1563e517b52e837a",
           "title": "Japan's defence minister admits failures over soldier's death",
           "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T05:10:00.000Z",
@@ -62,7 +86,7 @@
           "author": ""
         },
         {
-          "id": "75d811e4e47582b3",
+          "id": "a0efd27a4cbc50d8",
           "title": "Love Is Blind South Africa fuels debate over paying bride prices",
           "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T00:02:20.000Z",
@@ -158,6 +182,14 @@
           "author": ""
         },
         {
+          "id": "222d77b5240035ae",
+          "title": "Watch: Landslide captured on CCTV in Indonesia",
+          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T20:33:37.000Z",
+          "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+          "author": ""
+        },
+        {
           "id": "9f77c218509e42a5",
           "title": "Rescuers search for survivors after deadly Ecuador landslides",
           "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
@@ -179,14 +211,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T22:55:49.000Z",
           "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-          "author": ""
-        },
-        {
-          "id": "edf5e90519321ad2",
-          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-          "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T17:33:06.000Z",
-          "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
           "author": ""
         },
         {
@@ -239,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:12.771Z",
+      "fetched": "2026-12-26T21:27:40.696Z",
       "count": 30,
       "items": [
         {
@@ -492,30 +516,30 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:13.280Z",
+      "fetched": "2026-12-26T21:27:41.096Z",
       "count": 30,
       "items": [
         {
           "id": "32b82517579b8c8d",
           "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
           "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-          "published": "2026-12-26T13:11:02.000Z",
+          "published": "2026-12-26T17:51:00.000Z",
           "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
           "author": "Andrew E. Kramer and Lars Dolder"
         },
         {
           "id": "6f05d66cb7c72388",
-          "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+          "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
           "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-          "published": "2026-12-26T15:37:45.000Z",
-          "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-          "author": "Aaron Boxerman"
+          "published": "2026-12-26T20:26:42.000Z",
+          "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+          "author": "Aaron Boxerman and Natan Odenheimer"
         },
         {
           "id": "81d096e4d2201e80",
           "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
           "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-          "published": "2026-12-26T16:53:01.000Z",
+          "published": "2026-12-26T18:51:15.000Z",
           "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
           "author": "Euan Ward"
         },
@@ -608,6 +632,14 @@
           "author": "Paul Sonne, Valerie Hopkins and Polina Ivanova"
         },
         {
+          "id": "eaac6b92aea8b003",
+          "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+          "published": "2026-12-26T20:45:09.000Z",
+          "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+          "author": "Abdi Latif Dahir"
+        },
+        {
           "id": "e74219b56c4c0eab",
           "title": "Good Advice",
           "url": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
@@ -625,9 +657,9 @@
         },
         {
           "id": "cc7ecb5281cacf49",
-          "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
           "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-          "published": "2026-12-26T10:00:29.000Z",
+          "published": "2026-12-26T20:18:06.000Z",
           "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
           "author": "Edward Wong"
         },
@@ -726,14 +758,6 @@
           "published": "2026-12-24T17:27:07.000Z",
           "summary": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
           "author": "Claire Brown"
-        },
-        {
-          "id": "64d3c92cf28f1270",
-          "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
-          "published": "2026-12-24T17:44:40.000Z",
-          "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
-          "author": "Zia ur-Rehman"
         }
       ]
     },
@@ -998,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:14.122Z",
+      "fetched": "2026-12-26T21:27:42.272Z",
       "count": 15,
       "items": [
         {
@@ -1131,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:21.746Z",
+      "fetched": "2026-12-26T21:27:47.159Z",
       "count": 10,
       "items": [
         {
@@ -1224,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:22.653Z",
+      "fetched": "2026-12-26T21:27:48.349Z",
       "count": 1,
       "items": [
         {
@@ -1245,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:23.131Z",
+      "fetched": "2026-12-26T21:27:48.846Z",
       "count": 10,
       "items": [
         {
@@ -1338,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:25.903Z",
+      "fetched": "2026-12-26T21:27:51.891Z",
       "count": 10,
       "items": [
         {
@@ -1431,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T17:25:26.234Z",
+      "fetched": "2026-12-26T21:27:52.220Z",
       "count": 10,
       "items": [
         {
