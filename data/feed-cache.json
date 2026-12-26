@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T00:57:11.593Z",
+  "generated": "2026-12-26T09:29:08.779Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,23 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:01.402Z",
-      "count": 23,
+      "fetched": "2026-12-26T09:28:58.969Z",
+      "count": 25,
       "items": [
         {
           "id": "516c625507143570",
-          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T23:21:36.000Z",
-          "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+          "published": "2026-12-26T07:32:20.000Z",
+          "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+          "author": ""
+        },
+        {
+          "id": "57b7c06208bfb5fc",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T08:34:20.000Z",
+          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
           "author": ""
         },
         {
@@ -38,14 +46,6 @@
           "author": ""
         },
         {
-          "id": "a2c41a0fc6694f91",
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T16:09:00.000Z",
-          "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-          "author": ""
-        },
-        {
           "id": "3c87aa89ffedab26",
           "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
           "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
@@ -54,19 +54,51 @@
           "author": ""
         },
         {
-          "id": "2ea657e3124d2097",
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T19:16:27.000Z",
-          "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-          "author": ""
-        },
-        {
           "id": "b71cef4047480f9d",
           "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
           "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-25T00:22:28.000Z",
           "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+          "author": ""
+        },
+        {
+          "id": "0a69f6710986f28d",
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T17:42:42.000Z",
+          "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+          "author": ""
+        },
+        {
+          "id": "71e91333babb821f",
+          "title": "Al Jazeera network banned from operating in Pakistan",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T07:05:51.000Z",
+          "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+          "author": ""
+        },
+        {
+          "id": "9919367be41b1f5c",
+          "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T05:23:39.000Z",
+          "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "author": ""
+        },
+        {
+          "id": "1563e517b52e837a",
+          "title": "Japan's defence minister admits communication failures in soldier's death",
+          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T05:10:00.000Z",
+          "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+          "author": ""
+        },
+        {
+          "id": "8eb3f68f331fe4ea",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T16:09:00.000Z",
+          "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
           "author": ""
         },
         {
@@ -94,22 +126,6 @@
           "author": ""
         },
         {
-          "id": "00553874fee2c2d3",
-          "title": "Belgium's king uses Christmas message to call for end to political crisis",
-          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T16:58:08.000Z",
-          "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-          "author": ""
-        },
-        {
-          "id": "0f8f520fca00c3e5",
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T23:45:25.000Z",
-          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-          "author": ""
-        },
-        {
           "id": "fb3bef8a80c48a32",
           "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
           "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
@@ -123,6 +139,14 @@
           "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24T15:31:12.000Z",
           "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+          "author": ""
+        },
+        {
+          "id": "9f77c218509e42a5",
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T03:50:18.000Z",
+          "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
           "author": ""
         },
         {
@@ -150,11 +174,11 @@
           "author": ""
         },
         {
-          "id": "533d03a6502aec44",
-          "title": "Why talk of US military action against Cuba is growing",
-          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T19:30:36.000Z",
-          "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+          "id": "4ed838b848262098",
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T02:46:24.000Z",
+          "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
           "author": ""
         },
         {
@@ -188,14 +212,6 @@
           "published": "2026-12-23T22:54:43.000Z",
           "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
           "author": ""
-        },
-        {
-          "id": "0adcc7370fba730f",
-          "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T19:55:03.000Z",
-          "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-          "author": ""
         }
       ]
     },
@@ -207,9 +223,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:01.774Z",
+      "fetched": "2026-12-26T09:28:59.357Z",
       "count": 30,
       "items": [
+        {
+          "id": "dfb71af2414cf8d7",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "published": "2026-12-26T07:15:27.000Z",
+          "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The hea…",
+          "author": "Agence France-Presse"
+        },
         {
           "id": "f4cdabc8f162075b",
           "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
@@ -243,12 +267,28 @@
           "author": "Jacob Walter in Moyale and Carlos Mureithi in Nairobi"
         },
         {
-          "id": "11034cdd7b9734d2",
-          "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-          "published": "2026-12-21T16:37:32.000Z",
-          "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, …",
-          "author": "Associated Press in Cairo"
+          "id": "d31b6f55db97ff17",
+          "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+          "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+          "published": "2026-12-26T08:00:17.000Z",
+          "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof …",
+          "author": "Natricia Duncan"
+        },
+        {
+          "id": "11cce741c20951d7",
+          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "published": "2026-12-26T07:27:33.000Z",
+          "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the east…",
+          "author": "Guardian staff and agencies"
+        },
+        {
+          "id": "0f6b9dc326ef46c6",
+          "title": "At least 14 die in retirement home fire in Brazil",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "published": "2026-12-26T05:27:33.000Z",
+          "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said …",
+          "author": "Agence France-Presse"
         },
         {
           "id": "b2e86f63ca81fb55",
@@ -265,30 +305,6 @@
           "published": "2026-12-23T22:46:32.000Z",
           "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip o…",
           "author": "Tiago Rogero South America correspondent"
-        },
-        {
-          "id": "5043376bcf586770",
-          "title": "Six people arrested in Panama over deaths of two American women",
-          "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-          "published": "2026-12-23T18:40:47.000Z",
-          "summary": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence. Lyn Bishop and her fri…",
-          "author": "Keely Aouga"
-        },
-        {
-          "id": "f053476d00bf7c50",
-          "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-          "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-          "published": "2026-12-23T15:37:13.000Z",
-          "summary": "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the wor…",
-          "author": "Jonathan Watts"
-        },
-        {
-          "id": "0051301a672eab23",
-          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-          "published": "2026-12-23T13:35:13.000Z",
-          "summary": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleg…",
-          "author": "Associated Press"
         },
         {
           "id": "b60f8533cccbda90",
@@ -331,6 +347,22 @@
           "author": "Agence France-Presse in Wellington"
         },
         {
+          "id": "238d58f0d002c038",
+          "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+          "published": "2026-12-26T04:12:09.000Z",
+          "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email, free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorolo…",
+          "author": "Achol Arok"
+        },
+        {
+          "id": "0045d85e2d5e985b",
+          "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+          "published": "2026-12-26T02:14:08.000Z",
+          "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionar…",
+          "author": "Cait Kelly"
+        },
+        {
           "id": "d2f1d4994564d32b",
           "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
           "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
@@ -355,20 +387,28 @@
           "author": "Kat Wong"
         },
         {
-          "id": "a820b1f607a79e99",
-          "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-          "published": "2026-12-25T04:15:30.000Z",
-          "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email, free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly cond…",
-          "author": "Ben Smee"
+          "id": "1389ddfa84957ac5",
+          "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+          "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+          "published": "2026-12-26T08:08:26.000Z",
+          "summary": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of o…",
+          "author": "Angela Giuffrida in Bargino"
         },
         {
-          "id": "a2963f0acbd4a3ec",
-          "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-          "published": "2026-12-25T02:23:50.000Z",
-          "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email, free app or daily news podcast Authorities have found the bodies of two men who had been missing after a boating disaster off Tasmania’s e…",
-          "author": "Ben Smee"
+          "id": "208b3093d3dc88e5",
+          "title": "Western public opinion towards AI defined by distrust, survey finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "published": "2026-12-26T08:08:11.000Z",
+          "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrict…",
+          "author": "Jon Henley"
+        },
+        {
+          "id": "41abe6639ac55c1a",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "published": "2026-12-26T05:10:34.000Z",
+          "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow…",
+          "author": "Guardian staff and agencies"
         },
         {
           "id": "612dfa0fcf9473af",
@@ -385,30 +425,6 @@
           "published": "2026-12-25T21:54:32.000Z",
           "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian…",
           "author": "Sam Jones and agencies"
-        },
-        {
-          "id": "16f85b576c1af844",
-          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "published": "2026-12-25T14:57:53.000Z",
-          "summary": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas m…",
-          "author": "Angela Giuffrida and agencies"
-        },
-        {
-          "id": "3d5b47021fcd9f50",
-          "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-          "url": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-          "published": "2026-12-25T14:00:56.000Z",
-          "summary": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amaz…",
-          "author": "Damien Gayle Environment correspondent"
-        },
-        {
-          "id": "0aed07425f2b9224",
-          "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-          "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-          "published": "2026-12-25T08:00:47.000Z",
-          "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested …",
-          "author": "Lauren Almeida"
         },
         {
           "id": "8415676419e96622",
@@ -460,9 +476,17 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:02.058Z",
+      "fetched": "2026-12-26T09:28:59.707Z",
       "count": 30,
       "items": [
+        {
+          "id": "32b82517579b8c8d",
+          "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "published": "2026-12-26T02:52:16.000Z",
+          "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+          "author": "Lars Dolder"
+        },
         {
           "id": "bb65dba26ce1f30b",
           "title": "King Charles Warns of A.I. Dangers in Christmas Address",
@@ -470,6 +494,14 @@
           "published": "2026-12-25T19:26:08.000Z",
           "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
           "author": "Michael D. Shear"
+        },
+        {
+          "id": "f26e4548201f88a6",
+          "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+          "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+          "published": "2026-12-26T05:01:08.000Z",
+          "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+          "author": "Ségolène Le Stradic"
         },
         {
           "id": "38e9fe3038375ead",
@@ -480,10 +512,18 @@
           "author": "Cassandra Vinograd"
         },
         {
+          "id": "75058f5b95d1ab0a",
+          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+          "published": "2026-12-25T23:55:28.000Z",
+          "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+          "author": "Yonette Joseph"
+        },
+        {
           "id": "a7e0021b354e600e",
           "title": "The Priest Who Became a D.J.",
           "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-          "published": "2026-12-25T10:00:11.000Z",
+          "published": "2026-12-25T10:00:12.000Z",
           "summary": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
           "author": "Jason Horowitz and Ana Brigida"
         },
@@ -515,7 +555,7 @@
           "id": "eec5563a71716845",
           "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
           "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-          "published": "2026-12-25T13:12:58.000Z",
+          "published": "2026-12-26T08:11:54.000Z",
           "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
           "author": "Karla Adam"
         },
@@ -544,14 +584,6 @@
           "author": "Anupreeta Das, Binod Ghimire and Lam Yik Fei"
         },
         {
-          "id": "fbffe48ca5e25090",
-          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-          "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-          "published": "2026-12-25T10:01:22.000Z",
-          "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-          "author": "Vjosa Isai"
-        },
-        {
           "id": "70e4d4d12f29e7bf",
           "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
           "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
@@ -560,34 +592,18 @@
           "author": "Chris Buckley"
         },
         {
-          "id": "1b85b23de8086988",
-          "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-          "published": "2026-12-24T18:10:23.000Z",
-          "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-          "author": "Andrew E. Kramer"
-        },
-        {
-          "id": "06c6679896043222",
-          "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
-          "url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
-          "published": "2026-12-24T10:00:12.000Z",
-          "summary": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
-          "author": "John Bartlett and Cristóbal Olivares"
-        },
-        {
-          "id": "75058f5b95d1ab0a",
-          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-          "published": "2026-12-25T23:55:27.000Z",
-          "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
-          "author": "Yonette Joseph"
+          "id": "fbffe48ca5e25090",
+          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+          "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+          "published": "2026-12-25T10:01:22.000Z",
+          "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+          "author": "Vjosa Isai"
         },
         {
           "id": "89fc5994f0341821",
           "title": "Photos: Christmas Celebrations Around the World",
           "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-          "published": "2026-12-25T22:14:02.000Z",
+          "published": "2026-12-26T08:04:20.000Z",
           "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
           "author": "Keith Bedford"
         },
@@ -606,6 +622,14 @@
           "published": "2026-12-25T01:34:38.000Z",
           "summary": "Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.",
           "author": "Ishani Desai"
+        },
+        {
+          "id": "1b85b23de8086988",
+          "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+          "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+          "published": "2026-12-24T18:10:23.000Z",
+          "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+          "author": "Andrew E. Kramer"
         },
         {
           "id": "b06fab6d3a1b2196",
@@ -672,6 +696,14 @@
           "author": "Matina Stevis-Gridneff"
         },
         {
+          "id": "06c6679896043222",
+          "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+          "url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+          "published": "2026-12-24T10:00:12.000Z",
+          "summary": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
+          "author": "John Bartlett and Cristóbal Olivares"
+        },
+        {
           "id": "269dfd695ba1f860",
           "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
           "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
@@ -686,22 +718,6 @@
           "published": "2026-12-24T06:42:04.000Z",
           "summary": "Historians and scholars debated which days of the past 175 years changed the world. These made the cut.",
           "author": ""
-        },
-        {
-          "id": "7ccee67bffd08899",
-          "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-          "published": "2026-12-24T01:09:32.000Z",
-          "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-          "author": "Frances Robles"
-        },
-        {
-          "id": "9df8a4f378d14625",
-          "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
-          "published": "2026-12-23T19:05:02.000Z",
-          "summary": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
-          "author": "Emiliano Rodríguez Mega"
         }
       ]
     },
@@ -966,7 +982,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:03.336Z",
+      "fetched": "2026-12-26T09:29:00.361Z",
       "count": 15,
       "items": [
         {
@@ -1099,7 +1115,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:06.693Z",
+      "fetched": "2026-12-26T09:29:04.115Z",
       "count": 10,
       "items": [
         {
@@ -1192,7 +1208,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:08.629Z",
+      "fetched": "2026-12-26T09:29:05.377Z",
       "count": 1,
       "items": [
         {
@@ -1213,7 +1229,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:08.964Z",
+      "fetched": "2026-12-26T09:29:05.729Z",
       "count": 10,
       "items": [
         {
@@ -1306,7 +1322,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:11.026Z",
+      "fetched": "2026-12-26T09:29:08.160Z",
       "count": 10,
       "items": [
         {
@@ -1399,7 +1415,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T00:57:11.342Z",
+      "fetched": "2026-12-26T09:29:08.529Z",
       "count": 10,
       "items": [
         {
