@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T21:27:52.470Z",
+  "generated": "2026-12-27T04:39:36.520Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,25 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:40.315Z",
+      "fetched": "2026-12-27T04:39:25.800Z",
       "count": 30,
       "items": [
+        {
+          "id": "9c3d4261c29f1194",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T00:38:41.000Z",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "author": ""
+        },
+        {
+          "id": "4ed05d5bf38024ad",
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T00:40:13.000Z",
+          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "author": ""
+        },
         {
           "id": "516c625507143570",
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -39,22 +55,22 @@
         },
         {
           "id": "c7e46a7321f317bb",
-          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
           "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T18:27:47.000Z",
-          "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+          "published": "2026-12-26T23:03:13.000Z",
+          "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
           "author": ""
         },
         {
-          "id": "956e9659e9d10245",
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T20:45:16.000Z",
-          "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+          "id": "feb54834791b78cd",
+          "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T04:12:33.000Z",
+          "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
           "author": ""
         },
         {
-          "id": "cc8c195af047cdd7",
+          "id": "1fec292f9b27c418",
           "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
           "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T16:14:23.000Z",
@@ -62,7 +78,15 @@
           "author": ""
         },
         {
-          "id": "57b7c06208bfb5fc",
+          "id": "8a5e61ca5c4f986f",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T20:45:16.000Z",
+          "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+          "author": ""
+        },
+        {
+          "id": "bc6ed2149ca54476",
           "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
           "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T15:19:58.000Z",
@@ -158,27 +182,11 @@
           "author": ""
         },
         {
-          "id": "94ac85f0ee6e842d",
-          "title": "DR Congo floods kill at least 115 in Kinshasa",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T23:14:26.000Z",
-          "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-          "author": ""
-        },
-        {
-          "id": "29856207549140e3",
-          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T20:54:43.000Z",
-          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-          "author": ""
-        },
-        {
-          "id": "728c954a2ac9d05c",
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T16:40:54.000Z",
-          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "id": "93b97830d3f36acf",
+          "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+          "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T23:06:43.000Z",
+          "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
           "author": ""
         },
         {
@@ -214,6 +222,22 @@
           "author": ""
         },
         {
+          "id": "5f5959edbce88ed6",
+          "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T00:03:03.000Z",
+          "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+          "author": ""
+        },
+        {
+          "id": "1e7cc9a4d39ca5f9",
+          "title": "Korean food is having a global moment - but is struggling at home",
+          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T23:05:52.000Z",
+          "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+          "author": ""
+        },
+        {
           "id": "4ed838b848262098",
           "title": "Cockroaches, memes and cricket: What got India talking in 2026",
           "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
@@ -228,30 +252,6 @@
           "published": "2026-12-26T17:10:46.000Z",
           "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
           "author": ""
-        },
-        {
-          "id": "80f2846b898d5db3",
-          "title": "The Nairobi roundabout home to 50 churches",
-          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T00:09:13.000Z",
-          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-          "author": ""
-        },
-        {
-          "id": "aed5bed81afe846d",
-          "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-          "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T00:02:53.000Z",
-          "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-          "author": ""
-        },
-        {
-          "id": "f17b14c241cdbc6f",
-          "title": "The doctor taking on India's healthcare giants to save children",
-          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23T22:54:43.000Z",
-          "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:40.696Z",
+      "fetched": "2026-12-27T04:39:26.079Z",
       "count": 30,
       "items": [
         {
@@ -387,6 +387,22 @@
           "author": "Rebecca Bailey"
         },
         {
+          "id": "c24a9cc2a1629fef",
+          "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+          "published": "2026-12-27T04:26:39.000Z",
+          "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email, free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month,…",
+          "author": "Stephanie Convery and Andrew Messenger"
+        },
+        {
+          "id": "01a5c5652fe070dd",
+          "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+          "published": "2026-12-27T01:28:23.000Z",
+          "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email, free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other …",
+          "author": "Andrew Messenger"
+        },
+        {
           "id": "238d58f0d002c038",
           "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
           "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
@@ -399,7 +415,7 @@
           "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
           "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
           "published": "2026-12-26T02:14:08.000Z",
-          "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email, free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in respon…",
+          "summary": "Move is in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email, free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in respon…",
           "author": "Cait Kelly"
         },
         {
@@ -409,22 +425,6 @@
           "published": "2026-12-25T14:00:54.000Z",
           "summary": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email, free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the …",
           "author": "Josh Taylor Technology reporter"
-        },
-        {
-          "id": "4761c4344d170ebe",
-          "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-          "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-          "published": "2026-12-25T08:50:57.000Z",
-          "summary": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east t…",
-          "author": "Brendan Wood"
-        },
-        {
-          "id": "0b52b5d6bccef4cc",
-          "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-          "published": "2026-12-25T05:24:13.000Z",
-          "summary": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email, free app or daily news podcast While millions of Australians gather around the table with their families for Christmas …",
-          "author": "Kat Wong"
         },
         {
           "id": "c722c41ac126d8e4",
@@ -467,6 +467,22 @@
           "author": "Jane Clinton"
         },
         {
+          "id": "d0e423cc1e097deb",
+          "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "published": "2026-12-27T01:52:53.000Z",
+          "summary": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, aft…",
+          "author": "Associated Press"
+        },
+        {
+          "id": "2256725c63b7f068",
+          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "published": "2026-12-26T21:51:28.000Z",
+          "summary": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack…",
+          "author": "William Christou"
+        },
+        {
           "id": "d2325193a3702351",
           "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
           "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
@@ -489,22 +505,6 @@
           "published": "2026-12-23T16:12:28.000Z",
           "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping impo…",
           "author": "Joseph Gedeon in Washington"
-        },
-        {
-          "id": "559dd3c32979f961",
-          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
-          "published": "2026-12-23T14:22:17.000Z",
-          "summary": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of B…",
-          "author": "Joanna Partridge"
-        },
-        {
-          "id": "6b73141bc0b30a88",
-          "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-          "published": "2026-12-23T11:55:29.000Z",
-          "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his pr…",
-          "author": "Patrick Wintour Diplomatic editor"
         }
       ]
     },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:41.096Z",
+      "fetched": "2026-12-27T04:39:26.344Z",
       "count": 30,
       "items": [
         {
@@ -529,10 +529,10 @@
         },
         {
           "id": "6f05d66cb7c72388",
-          "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
           "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-          "published": "2026-12-26T20:26:42.000Z",
-          "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+          "published": "2026-12-27T00:02:46.000Z",
+          "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
           "author": "Aaron Boxerman and Natan Odenheimer"
         },
         {
@@ -571,7 +571,7 @@
           "id": "14e170c181362f1f",
           "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
           "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-          "published": "2026-12-26T10:54:18.000Z",
+          "published": "2026-12-26T22:27:05.000Z",
           "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
           "author": "Zia ur-Rehman"
         },
@@ -630,6 +630,14 @@
           "published": "2026-12-25T05:01:28.000Z",
           "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
           "author": "Paul Sonne, Valerie Hopkins and Polina Ivanova"
+        },
+        {
+          "id": "638635433ee8a0f7",
+          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+          "published": "2026-12-26T22:26:50.000Z",
+          "summary": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+          "author": "Alan Yuhas and Abdi Latif Dahir"
         },
         {
           "id": "eaac6b92aea8b003",
@@ -750,14 +758,6 @@
           "published": "2026-12-24T18:10:23.000Z",
           "summary": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
           "author": "Andrew E. Kramer"
-        },
-        {
-          "id": "b06fab6d3a1b2196",
-          "title": "The Big Climate Stories You May Have Missed",
-          "url": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
-          "published": "2026-12-24T17:27:07.000Z",
-          "summary": "Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.",
-          "author": "Claire Brown"
         }
       ]
     },
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:42.272Z",
+      "fetched": "2026-12-27T04:39:26.975Z",
       "count": 15,
       "items": [
         {
@@ -1155,9 +1155,17 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:47.159Z",
+      "fetched": "2026-12-27T04:39:31.842Z",
       "count": 10,
       "items": [
+        {
+          "id": "bd8bcaa41371bd45",
+          "title": "甲骨綴合第二十一～二十五則【沈駿杰】",
+          "url": "https://www.xianqin.org/blog/archives/30581.html",
+          "published": "2026-12-27T02:47:32.000Z",
+          "summary": "甲骨綴合第二十一～二十五則 沈駿杰 政大中文系碩士 第二十一則 一、著錄號 A：《上博》2426.604（《大...",
+          "author": "muztach"
+        },
         {
           "id": "36647d1259bb81ec",
           "title": "基于“智联拼缀”的甲骨新缀十组【刘杰 姚镕烨】",
@@ -1229,14 +1237,6 @@
           "published": "2026-11-29T10:01:48.000Z",
           "summary": "甲骨試綴第107-108則 秦楓 政治大學中文系博士生 第107則 A： 冬320 B：上博17...",
           "author": "muztach"
-        },
-        {
-          "id": "853b0b922771e162",
-          "title": "甲骨試綴第五十一則【丁澤佳】",
-          "url": "https://www.xianqin.org/blog/archives/27794.html",
-          "published": "2026-11-21T10:54:49.000Z",
-          "summary": "甲骨試綴第五十一則 丁澤佳 2026級博士 首都師範大學甲骨文研究中心 甲骨試綴第五十一則：河南...",
-          "author": "dingzejia"
         }
       ]
     },
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:48.349Z",
+      "fetched": "2026-12-27T04:39:33.275Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:48.846Z",
+      "fetched": "2026-12-27T04:39:33.577Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:51.891Z",
+      "fetched": "2026-12-27T04:39:35.972Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-26T21:27:52.220Z",
+      "fetched": "2026-12-27T04:39:36.269Z",
       "count": 10,
       "items": [
         {
