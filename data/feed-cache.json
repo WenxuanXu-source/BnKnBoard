@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T12:45:49.125Z",
+  "generated": "2026-12-27T19:27:59.826Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,15 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:37.915Z",
-      "count": 30,
+      "fetched": "2026-12-27T19:27:49.729Z",
+      "count": 24,
       "items": [
         {
           "id": "9c3d4261c29f1194",
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T12:36:21.000Z",
+          "published": "2026-12-27T17:51:10.000Z",
           "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "author": ""
-        },
-        {
-          "id": "4ed05d5bf38024ad",
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T09:13:58.000Z",
-          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
           "author": ""
         },
         {
@@ -38,7 +30,47 @@
           "author": ""
         },
         {
-          "id": "2d99da62e1d32db3",
+          "id": "4f0a64e9fdb8f9bf",
+          "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T13:34:38.000Z",
+          "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+          "author": ""
+        },
+        {
+          "id": "4ef8c868f1f61927",
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T18:18:37.000Z",
+          "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+          "author": ""
+        },
+        {
+          "id": "feb54834791b78cd",
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T15:37:15.000Z",
+          "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+          "author": ""
+        },
+        {
+          "id": "4ed05d5bf38024ad",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T09:13:58.000Z",
+          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "author": ""
+        },
+        {
+          "id": "2f1314d92d82fe0a",
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T16:09:39.000Z",
+          "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+          "author": ""
+        },
+        {
+          "id": "63da79889f53bc5b",
           "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
           "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T12:01:12.000Z",
@@ -46,27 +78,11 @@
           "author": ""
         },
         {
-          "id": "6559b6347b8a7eb0",
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T16:48:08.000Z",
-          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-          "author": ""
-        },
-        {
-          "id": "c7e46a7321f317bb",
+          "id": "3ef4749f404bca68",
           "title": "Beirut flights to resume after street protests stopped air travel",
           "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T09:18:03.000Z",
           "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-          "author": ""
-        },
-        {
-          "id": "feb54834791b78cd",
-          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T07:26:19.000Z",
-          "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
           "author": ""
         },
         {
@@ -83,6 +99,14 @@
           "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T19:03:59.000Z",
           "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+          "author": ""
+        },
+        {
+          "id": "e6246b305c3dc3cc",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T16:48:08.000Z",
+          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
           "author": ""
         },
         {
@@ -110,91 +134,27 @@
           "author": ""
         },
         {
-          "id": "1563e517b52e837a",
-          "title": "Japan's defence minister admits failures over soldier's death",
-          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T05:10:00.000Z",
-          "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+          "id": "e16800404a17abfe",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T19:07:14.000Z",
+          "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
           "author": ""
         },
         {
-          "id": "9919367be41b1f5c",
-          "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T12:10:29.000Z",
-          "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "id": "f7274086bcf45186",
+          "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T16:40:24.000Z",
+          "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
           "author": ""
         },
         {
-          "id": "a0efd27a4cbc50d8",
-          "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-          "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T00:02:20.000Z",
-          "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-          "author": ""
-        },
-        {
-          "id": "6cc64f435f6e72da",
-          "title": "Bruce Willis' wife calls for US dementia registry",
-          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T21:01:04.000Z",
-          "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-          "author": ""
-        },
-        {
-          "id": "71e91333babb821f",
-          "title": "Al Jazeera network banned from operating in Pakistan",
-          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T07:05:51.000Z",
-          "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-          "author": ""
-        },
-        {
-          "id": "cf25d794a15958cc",
-          "title": "US storm continues to disrupt holiday travel",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T15:12:08.000Z",
-          "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-          "author": ""
-        },
-        {
-          "id": "f3ae9934cc8cdec7",
-          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T00:22:28.000Z",
-          "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-          "author": ""
-        },
-        {
-          "id": "4a66608f92f1f2ae",
-          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T19:26:38.000Z",
-          "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-          "author": ""
-        },
-        {
-          "id": "9cbe9633fc828cfd",
-          "title": "Harry Potter fans and critics give their verdicts on new TV show",
-          "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T17:42:42.000Z",
-          "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-          "author": ""
-        },
-        {
-          "id": "057f71ddbbf00bb2",
-          "title": "China warns of global economic chaos over US chip law",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T14:01:20.000Z",
-          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-          "author": ""
-        },
-        {
-          "id": "8eb3f68f331fe4ea",
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T16:09:00.000Z",
-          "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+          "id": "5f52566f73a55fdb",
+          "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+          "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T07:58:57.000Z",
+          "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
           "author": ""
         },
         {
@@ -203,38 +163,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T23:06:43.000Z",
           "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
-          "author": ""
-        },
-        {
-          "id": "222d77b5240035ae",
-          "title": "Watch: Landslide captured on CCTV in Indonesia",
-          "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T20:33:37.000Z",
-          "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-          "author": ""
-        },
-        {
-          "id": "9f77c218509e42a5",
-          "title": "Rescuers search for survivors after deadly Ecuador landslides",
-          "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T03:50:18.000Z",
-          "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-          "author": ""
-        },
-        {
-          "id": "123c768b8de74645",
-          "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T19:53:56.000Z",
-          "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-          "author": ""
-        },
-        {
-          "id": "84ea6bbb07e7fe85",
-          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24T22:55:49.000Z",
-          "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
           "author": ""
         },
         {
@@ -252,6 +180,30 @@
           "published": "2026-12-26T23:05:52.000Z",
           "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
           "author": ""
+        },
+        {
+          "id": "4ed838b848262098",
+          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T02:46:24.000Z",
+          "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+          "author": ""
+        },
+        {
+          "id": "78b58623aeede1b5",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26T17:10:46.000Z",
+          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+          "author": ""
+        },
+        {
+          "id": "80f2846b898d5db3",
+          "title": "The Nairobi roundabout home to 50 churches",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T00:09:13.000Z",
+          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+          "author": ""
         }
       ]
     },
@@ -263,9 +215,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:38.356Z",
+      "fetched": "2026-12-27T19:27:50.037Z",
       "count": 30,
       "items": [
+        {
+          "id": "d7f19cf2dd8855ea",
+          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "published": "2026-12-27T16:48:23.000Z",
+          "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened…",
+          "author": "Sam Jones and agencies"
+        },
         {
           "id": "0bf53279ea79ae27",
           "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
@@ -297,14 +257,6 @@
           "published": "2026-12-23T06:00:25.000Z",
           "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists a…",
           "author": "Kate Ravilious"
-        },
-        {
-          "id": "17f16a4eb90b3c03",
-          "title": "US homeland security orders Somali refugees to leave country or be deported",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-          "published": "2026-12-23T00:55:17.000Z",
-          "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social medi…",
-          "author": "Cecilia Nowell"
         },
         {
           "id": "4517b06cfd05d26c",
@@ -387,6 +339,14 @@
           "author": "Rebecca Bailey"
         },
         {
+          "id": "25821bbb596ca59d",
+          "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+          "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+          "published": "2026-12-27T14:00:56.000Z",
+          "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email, free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outl…",
+          "author": "Patrick Commins"
+        },
+        {
           "id": "01a5c5652fe070dd",
           "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
           "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
@@ -419,12 +379,20 @@
           "author": "Achol Arok"
         },
         {
-          "id": "0045d85e2d5e985b",
-          "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-          "published": "2026-12-26T02:14:08.000Z",
-          "summary": "Move is in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email, free app or daily news podcast The Iranian government has declared the Royal Australian Navy a terrorist organisation in respon…",
-          "author": "Cait Kelly"
+          "id": "91c9bdb49e1ceca1",
+          "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+          "published": "2026-12-27T15:25:24.000Z",
+          "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland…",
+          "author": "Jessica Elgot Deputy political editor"
+        },
+        {
+          "id": "ecb3132588aa122d",
+          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+          "published": "2026-12-27T12:44:01.000Z",
+          "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war …",
+          "author": "Jessica Elgot Deputy political editor"
         },
         {
           "id": "e0c45b5e2f16e63e",
@@ -451,27 +419,19 @@
           "author": "Daniel Boffey Chief reporter"
         },
         {
-          "id": "41abe6639ac55c1a",
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "published": "2026-12-26T14:39:23.000Z",
-          "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to exten…",
-          "author": "William Christou and agencies"
-        },
-        {
-          "id": "1389ddfa84957ac5",
-          "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
-          "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
-          "published": "2026-12-26T08:08:26.000Z",
-          "summary": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of o…",
-          "author": "Angela Giuffrida in Bargino"
+          "id": "11e7d287e41b5350",
+          "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+          "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+          "published": "2026-12-27T18:18:58.000Z",
+          "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon s…",
+          "author": "Jason Burke in Jerusalem"
         },
         {
           "id": "d0e423cc1e097deb",
-          "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+          "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
           "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-          "published": "2026-12-27T09:45:53.000Z",
-          "summary": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot…",
+          "published": "2026-12-27T17:13:32.000Z",
+          "summary": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a ne…",
           "author": "Jason Burke in Jerusalem"
         },
         {
@@ -497,14 +457,6 @@
           "published": "2026-12-26T16:23:08.000Z",
           "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities sa…",
           "author": "William Christou"
-        },
-        {
-          "id": "8415676419e96622",
-          "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-          "published": "2026-12-25T06:00:44.000Z",
-          "summary": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no gre…",
-          "author": "Andrew Roth in Jerusalem"
         }
       ]
     },
@@ -516,14 +468,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:38.768Z",
+      "fetched": "2026-12-27T19:27:50.383Z",
       "count": 30,
       "items": [
         {
           "id": "7d34846b1c669729",
           "title": "How Ukraine Is Fighting Russia Around the World",
           "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-          "published": "2026-12-27T10:00:59.000Z",
+          "published": "2026-12-27T10:01:00.000Z",
           "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
           "author": "Carlotta Gall, Oleksandr Chubko and Hussam Hammoud"
         },
@@ -531,23 +483,47 @@
           "id": "c4845184fc22d785",
           "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
           "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-          "published": "2026-12-27T10:01:57.000Z",
+          "published": "2026-12-27T10:01:58.000Z",
           "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
           "author": "Genevieve Glatsky, Carlos Viguria and Marco Garro"
+        },
+        {
+          "id": "843c99a1b9797c64",
+          "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+          "published": "2026-12-27T15:36:36.000Z",
+          "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+          "author": "Aaron Boxerman"
+        },
+        {
+          "id": "c2275c9728498767",
+          "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+          "published": "2026-12-27T18:07:13.000Z",
+          "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+          "author": "Kim Barker"
         },
         {
           "id": "9c42deb5a546edb4",
           "title": "In Yemen, an Ancient Port City Girds for War",
           "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-          "published": "2026-12-27T10:01:02.000Z",
+          "published": "2026-12-27T13:35:15.000Z",
           "summary": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
           "author": "Abdi Latif Dahir and David Guttenfelder"
+        },
+        {
+          "id": "b257004dfb2c7c01",
+          "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+          "published": "2026-12-27T16:44:42.000Z",
+          "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
+          "author": "Lynsey Chutel"
         },
         {
           "id": "2b5d95f0668ceed0",
           "title": "Will Serbia’s New Government Take On Russia?",
           "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "published": "2026-12-27T05:01:22.000Z",
+          "published": "2026-12-27T16:54:42.000Z",
           "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
           "author": "Andrew Higgins"
         },
@@ -555,7 +531,7 @@
           "id": "7b3012cdf03b6ace",
           "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
           "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
-          "published": "2026-12-27T05:01:17.000Z",
+          "published": "2026-12-27T05:01:18.000Z",
           "summary": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
           "author": "Motoko Rich"
         },
@@ -563,7 +539,7 @@
           "id": "0412eff016ab187a",
           "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
           "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
-          "published": "2026-12-27T05:01:10.000Z",
+          "published": "2026-12-27T05:01:11.000Z",
           "summary": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
           "author": "Paul Sonne"
         },
@@ -592,36 +568,12 @@
           "author": "Aaron Boxerman and Natan Odenheimer"
         },
         {
-          "id": "81d096e4d2201e80",
-          "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-          "published": "2026-12-26T18:51:15.000Z",
-          "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-          "author": "Euan Ward"
-        },
-        {
           "id": "f26e4548201f88a6",
           "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
           "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
           "published": "2026-12-26T05:01:09.000Z",
           "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
           "author": "Ségolène Le Stradic"
-        },
-        {
-          "id": "9da15804a7e12b86",
-          "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-          "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-          "published": "2026-12-26T14:20:05.000Z",
-          "summary": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-          "author": "Steven Lee Myers and Nanna Heitmann"
-        },
-        {
-          "id": "0ec600001fbec971",
-          "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-          "published": "2026-12-26T15:33:20.000Z",
-          "summary": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
-          "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir"
         },
         {
           "id": "287f217d913a6f8c",
@@ -635,9 +587,17 @@
           "id": "eaac6b92aea8b003",
           "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
           "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-          "published": "2026-12-26T20:45:09.000Z",
+          "published": "2026-12-26T20:45:10.000Z",
           "summary": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
           "author": "Abdi Latif Dahir"
+        },
+        {
+          "id": "81d096e4d2201e80",
+          "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+          "published": "2026-12-26T18:51:15.000Z",
+          "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+          "author": "Euan Ward"
         },
         {
           "id": "e74219b56c4c0eab",
@@ -664,10 +624,26 @@
           "author": "Zia ur-Rehman"
         },
         {
+          "id": "0ec600001fbec971",
+          "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+          "published": "2026-12-26T15:33:20.000Z",
+          "summary": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
+          "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir"
+        },
+        {
+          "id": "9da15804a7e12b86",
+          "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+          "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+          "published": "2026-12-26T14:20:05.000Z",
+          "summary": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+          "author": "Steven Lee Myers and Nanna Heitmann"
+        },
+        {
           "id": "cc7ecb5281cacf49",
           "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
           "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-          "published": "2026-12-26T20:18:06.000Z",
+          "published": "2026-12-26T20:18:07.000Z",
           "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
           "author": "Edward Wong"
         },
@@ -734,30 +710,6 @@
           "published": "2026-12-26T15:50:13.000Z",
           "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
           "author": "River Akira Davis and Kiuko Notoya"
-        },
-        {
-          "id": "eec5563a71716845",
-          "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-          "published": "2026-12-26T08:11:54.000Z",
-          "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
-          "author": "Karla Adam"
-        },
-        {
-          "id": "60800d3993e5448b",
-          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-          "published": "2026-12-27T08:00:30.000Z",
-          "summary": "Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.",
-          "author": "Paul Sonne, Valerie Hopkins and Polina Ivanova"
-        },
-        {
-          "id": "f28b31080f8a3c35",
-          "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
-          "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
-          "published": "2026-12-25T05:01:25.000Z",
-          "summary": "The grim task of identifying the thousands of people killed by the catastrophic August flooding continues as many still wait for news of lost loved ones.",
-          "author": "Anupreeta Das, Binod Ghimire and Lam Yik Fei"
         }
       ]
     },
@@ -1022,7 +974,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:39.884Z",
+      "fetched": "2026-12-27T19:27:51.328Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1107,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:44.193Z",
+      "fetched": "2026-12-27T19:27:55.472Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1200,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:45.328Z",
+      "fetched": "2026-12-27T19:27:56.671Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1221,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:45.691Z",
+      "fetched": "2026-12-27T19:27:57.031Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1314,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:48.518Z",
+      "fetched": "2026-12-27T19:27:59.219Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1407,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T12:45:48.876Z",
+      "fetched": "2026-12-27T19:27:59.577Z",
       "count": 10,
       "items": [
         {
