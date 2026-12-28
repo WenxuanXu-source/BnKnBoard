@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T19:27:59.826Z",
+  "generated": "2026-12-28T00:39:56.634Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:49.729Z",
+      "fetched": "2026-12-28T00:39:46.245Z",
       "count": 24,
       "items": [
         {
@@ -19,6 +19,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T17:51:10.000Z",
           "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "author": ""
+        },
+        {
+          "id": "2ffb78ef73b9984e",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T21:08:48.000Z",
+          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
           "author": ""
         },
         {
@@ -41,7 +49,7 @@
           "id": "4ef8c868f1f61927",
           "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
           "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T18:18:37.000Z",
+          "published": "2026-12-27T22:37:54.000Z",
           "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
           "author": ""
         },
@@ -49,16 +57,8 @@
           "id": "feb54834791b78cd",
           "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
           "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T15:37:15.000Z",
+          "published": "2026-12-27T21:55:31.000Z",
           "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-          "author": ""
-        },
-        {
-          "id": "4ed05d5bf38024ad",
-          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T09:13:58.000Z",
-          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
           "author": ""
         },
         {
@@ -67,6 +67,14 @@
           "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T16:09:39.000Z",
           "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+          "author": ""
+        },
+        {
+          "id": "6f9e2b8b282c0c9c",
+          "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T09:13:58.000Z",
+          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
           "author": ""
         },
         {
@@ -123,14 +131,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-26T15:19:58.000Z",
           "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-          "author": ""
-        },
-        {
-          "id": "df497f80a8266ef7",
-          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T13:05:14.000Z",
-          "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
           "author": ""
         },
         {
@@ -215,7 +215,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:50.037Z",
+      "fetched": "2026-12-28T00:39:46.616Z",
       "count": 30,
       "items": [
         {
@@ -259,6 +259,14 @@
           "author": "Kate Ravilious"
         },
         {
+          "id": "fe0302da48163a5d",
+          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "published": "2026-12-27T21:47:29.000Z",
+          "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during whic…",
+          "author": "Edward Helmore"
+        },
+        {
           "id": "4517b06cfd05d26c",
           "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
           "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
@@ -289,14 +297,6 @@
           "published": "2026-12-26T05:27:33.000Z",
           "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said …",
           "author": "Agence France-Presse"
-        },
-        {
-          "id": "b2e86f63ca81fb55",
-          "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-          "published": "2026-12-24T15:23:55.000Z",
-          "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niñ…",
-          "author": "Tiago Rogero South America correspondent"
         },
         {
           "id": "8abb6e94d5c173af",
@@ -339,6 +339,14 @@
           "author": "Rebecca Bailey"
         },
         {
+          "id": "ab3a587aa0fa40a4",
+          "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+          "published": "2026-12-27T23:39:54.000Z",
+          "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Me…",
+          "author": "Andrew Messenger"
+        },
+        {
           "id": "25821bbb596ca59d",
           "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
           "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
@@ -371,12 +379,12 @@
           "author": "Stephanie Convery and Andrew Messenger"
         },
         {
-          "id": "238d58f0d002c038",
-          "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-          "published": "2026-12-26T04:12:09.000Z",
-          "summary": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email, free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorolo…",
-          "author": "Achol Arok"
+          "id": "98e033cf8402d0b0",
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "published": "2026-12-27T22:33:48.000Z",
+          "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triu…",
+          "author": "Nadeem Badshah"
         },
         {
           "id": "91c9bdb49e1ceca1",
@@ -409,14 +417,6 @@
           "published": "2026-12-27T07:00:44.000Z",
           "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Ma…",
           "author": "Gwyn Topham Transport correspondent"
-        },
-        {
-          "id": "c722c41ac126d8e4",
-          "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-          "published": "2026-12-26T15:00:25.000Z",
-          "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immig…",
-          "author": "Daniel Boffey Chief reporter"
         },
         {
           "id": "11e7d287e41b5350",
@@ -468,7 +468,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:50.383Z",
+      "fetched": "2026-12-28T00:39:47.021Z",
       "count": 30,
       "items": [
         {
@@ -491,7 +491,7 @@
           "id": "843c99a1b9797c64",
           "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
           "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-          "published": "2026-12-27T15:36:36.000Z",
+          "published": "2026-12-27T20:48:54.000Z",
           "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
           "author": "Aaron Boxerman"
         },
@@ -515,7 +515,7 @@
           "id": "b257004dfb2c7c01",
           "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
           "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-          "published": "2026-12-27T16:44:42.000Z",
+          "published": "2026-12-27T21:06:46.000Z",
           "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
           "author": "Lynsey Chutel"
         },
@@ -523,8 +523,8 @@
           "id": "2b5d95f0668ceed0",
           "title": "Will Serbia’s New Government Take On Russia?",
           "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "published": "2026-12-27T16:54:42.000Z",
-          "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+          "published": "2026-12-27T21:30:21.000Z",
+          "summary": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
           "author": "Andrew Higgins"
         },
         {
@@ -582,6 +582,22 @@
           "published": "2026-12-26T13:32:54.000Z",
           "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
           "author": "Natan Odenheimer and Leo Sands"
+        },
+        {
+          "id": "951ca3103083ff75",
+          "title": "A Quest to Undo Extinction",
+          "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+          "published": "2026-12-27T20:31:08.000Z",
+          "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+          "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
+        },
+        {
+          "id": "5482bfe53004bdad",
+          "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+          "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+          "published": "2026-12-27T19:34:21.000Z",
+          "summary": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+          "author": "Matthew Mpoke Bigg"
         },
         {
           "id": "eaac6b92aea8b003",
@@ -694,22 +710,6 @@
           "published": "2026-12-25T10:01:02.000Z",
           "summary": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
           "author": "James Wagner and Luis Antonio Rojas"
-        },
-        {
-          "id": "a7e0021b354e600e",
-          "title": "The Priest Who Became a D.J.",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-          "published": "2026-12-25T10:00:12.000Z",
-          "summary": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
-          "author": "Jason Horowitz and Ana Brigida"
-        },
-        {
-          "id": "ed95c597f403c9e0",
-          "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-          "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-          "published": "2026-12-26T15:50:13.000Z",
-          "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over the next five years, despite a heavy debt load.",
-          "author": "River Akira Davis and Kiuko Notoya"
         }
       ]
     },
@@ -974,7 +974,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:51.328Z",
+      "fetched": "2026-12-28T00:39:47.954Z",
       "count": 15,
       "items": [
         {
@@ -1107,7 +1107,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:55.472Z",
+      "fetched": "2026-12-28T00:39:51.995Z",
       "count": 10,
       "items": [
         {
@@ -1200,7 +1200,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:56.671Z",
+      "fetched": "2026-12-28T00:39:52.963Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1221,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:57.031Z",
+      "fetched": "2026-12-28T00:39:53.354Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1314,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:59.219Z",
+      "fetched": "2026-12-28T00:39:56.016Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1407,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-27T19:27:59.577Z",
+      "fetched": "2026-12-28T00:39:56.384Z",
       "count": 10,
       "items": [
         {
