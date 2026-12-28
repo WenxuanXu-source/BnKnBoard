@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T00:39:56.634Z",
+  "generated": "2026-12-28T10:55:49.020Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,11 +10,51 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:46.245Z",
-      "count": 24,
+      "fetched": "2026-12-28T10:55:38.674Z",
+      "count": 22,
       "items": [
         {
-          "id": "9c3d4261c29f1194",
+          "id": "8145bf68bb346e2f",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T08:29:23.000Z",
+          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "author": ""
+        },
+        {
+          "id": "60f8a28b548eb724",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T03:37:58.000Z",
+          "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "author": ""
+        },
+        {
+          "id": "f84253f19f82467c",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T23:05:52.000Z",
+          "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+          "author": ""
+        },
+        {
+          "id": "2ffb78ef73b9984e",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T03:10:33.000Z",
+          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "author": ""
+        },
+        {
+          "id": "3af2333870200d5e",
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T01:13:42.000Z",
+          "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+          "author": ""
+        },
+        {
+          "id": "bdf53ea1424ac9b3",
           "title": "Funeral held for Hezbollah commander killed in Israeli strike",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T17:51:10.000Z",
@@ -22,23 +62,15 @@
           "author": ""
         },
         {
-          "id": "2ffb78ef73b9984e",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T21:08:48.000Z",
-          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "id": "c664f8d8fd15ad3f",
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T07:15:27.000Z",
+          "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
           "author": ""
         },
         {
-          "id": "e8b775b5c6953f19",
-          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T08:33:11.000Z",
-          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-          "author": ""
-        },
-        {
-          "id": "4f0a64e9fdb8f9bf",
+          "id": "a9791c257c578249",
           "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
           "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T13:34:38.000Z",
@@ -46,7 +78,7 @@
           "author": ""
         },
         {
-          "id": "4ef8c868f1f61927",
+          "id": "d2397352c6741b1e",
           "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
           "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T22:37:54.000Z",
@@ -54,15 +86,15 @@
           "author": ""
         },
         {
-          "id": "feb54834791b78cd",
-          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T21:55:31.000Z",
-          "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+          "id": "2a813470196dfafb",
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-27T08:33:11.000Z",
+          "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
           "author": ""
         },
         {
-          "id": "2f1314d92d82fe0a",
+          "id": "3d7f81959726e4b4",
           "title": "Historic Paris BHV department store closes after 170 years",
           "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T16:09:39.000Z",
@@ -86,51 +118,11 @@
           "author": ""
         },
         {
-          "id": "3ef4749f404bca68",
-          "title": "Beirut flights to resume after street protests stopped air travel",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T09:18:03.000Z",
-          "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-          "author": ""
-        },
-        {
-          "id": "8a5e61ca5c4f986f",
-          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T20:45:16.000Z",
-          "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-          "author": ""
-        },
-        {
-          "id": "679b2050f34661cc",
-          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T19:03:59.000Z",
-          "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-          "author": ""
-        },
-        {
-          "id": "e6246b305c3dc3cc",
-          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T16:48:08.000Z",
-          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-          "author": ""
-        },
-        {
-          "id": "1fec292f9b27c418",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T16:14:23.000Z",
-          "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-          "author": ""
-        },
-        {
-          "id": "bc6ed2149ca54476",
-          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T15:19:58.000Z",
-          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "id": "72bc9ab196e8faef",
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T09:35:35.000Z",
+          "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
           "author": ""
         },
         {
@@ -158,11 +150,11 @@
           "author": ""
         },
         {
-          "id": "93b97830d3f36acf",
-          "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-          "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T23:06:43.000Z",
-          "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+          "id": "1f6dd39d13ba1dc7",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T10:28:26.000Z",
+          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
           "author": ""
         },
         {
@@ -190,14 +182,6 @@
           "author": ""
         },
         {
-          "id": "78b58623aeede1b5",
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T17:10:46.000Z",
-          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-          "author": ""
-        },
-        {
           "id": "80f2846b898d5db3",
           "title": "The Nairobi roundabout home to 50 churches",
           "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
@@ -215,9 +199,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:46.616Z",
+      "fetched": "2026-12-28T10:55:38.968Z",
       "count": 30,
       "items": [
+        {
+          "id": "c7849961c249f87f",
+          "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+          "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+          "published": "2026-12-28T05:00:10.000Z",
+          "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver …",
+          "author": "Rachel Savage Southern Africa correspondent. Photography and video by James Oatway"
+        },
         {
           "id": "d7f19cf2dd8855ea",
           "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
@@ -251,12 +243,20 @@
           "author": "Auzzy Byrdsell"
         },
         {
-          "id": "1d61489f4fcdf9e5",
-          "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-          "published": "2026-12-23T06:00:25.000Z",
-          "summary": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists a…",
-          "author": "Kate Ravilious"
+          "id": "05a0debf90f83381",
+          "title": "US launches ‘precision strike’ against Cuba, Trump says",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "published": "2026-12-28T10:49:45.000Z",
+          "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme…",
+          "author": "Léonie Chao-Fong, David Smith in Washington and Julian Borger in London"
+        },
+        {
+          "id": "fda505b081d08487",
+          "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+          "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+          "published": "2026-12-28T09:56:40.000Z",
+          "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. T…",
+          "author": "Jonathan Watts; graphics by Sara Fiorillo"
         },
         {
           "id": "fe0302da48163a5d",
@@ -283,20 +283,12 @@
           "author": "Natricia Duncan"
         },
         {
-          "id": "11cce741c20951d7",
-          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "published": "2026-12-26T07:27:33.000Z",
-          "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the east…",
-          "author": "Guardian staff and agencies"
-        },
-        {
-          "id": "0f6b9dc326ef46c6",
-          "title": "At least 14 die in retirement home fire in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
-          "published": "2026-12-26T05:27:33.000Z",
-          "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said …",
-          "author": "Agence France-Presse"
+          "id": "3e073acc7e800f2e",
+          "title": "Extreme snowfall kills at least nine in Kashmir region",
+          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+          "published": "2026-12-28T09:36:50.000Z",
+          "summary": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number o…",
+          "author": "Brendan Wood and Jodie Woodcock for MetDesk"
         },
         {
           "id": "8abb6e94d5c173af",
@@ -331,59 +323,51 @@
           "author": "Rebecca Bailey and agencies"
         },
         {
-          "id": "0933b805a0e9a335",
-          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-          "published": "2026-12-23T10:30:22.000Z",
-          "summary": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised. Jim…",
-          "author": "Rebecca Bailey"
+          "id": "f4a8bd832bfaa8fb",
+          "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach, police say",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+          "published": "2026-12-28T09:32:08.000Z",
+          "summary": "A man has been arrested after two swimmers died at Altona after an incident involving a jetski, police say Get our breaking news email, free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourne …",
+          "author": "Guardian staff"
+        },
+        {
+          "id": "4332ed0447180c51",
+          "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+          "published": "2026-12-28T09:07:05.000Z",
+          "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email, free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and S…",
+          "author": "Petra Stock and Australian Associated Press"
         },
         {
           "id": "ab3a587aa0fa40a4",
-          "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+          "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
           "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-          "published": "2026-12-27T23:39:54.000Z",
-          "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Me…",
+          "published": "2026-12-28T05:03:56.000Z",
+          "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email, free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorolo…",
           "author": "Andrew Messenger"
         },
         {
-          "id": "25821bbb596ca59d",
-          "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
-          "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
-          "published": "2026-12-27T14:00:56.000Z",
-          "summary": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email, free app or daily news podcast One year of angst about the economy ends, and another begins. It’s been tough in 2026, and the outl…",
-          "author": "Patrick Commins"
+          "id": "d7c395979c6969b4",
+          "title": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
+          "url": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
+          "published": "2026-12-28T03:20:17.000Z",
+          "summary": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email, free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the Lab…",
+          "author": "Nino Bucci"
         },
         {
-          "id": "01a5c5652fe070dd",
-          "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-          "published": "2026-12-27T06:21:25.000Z",
-          "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west Get our breaking news email, free app or daily news podcast Queenslanders are bracing for their first cyclone of the season, as households at the other …",
-          "author": "Andrew Messenger"
-        },
-        {
-          "id": "34cf7d07ef5b2548",
-          "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
-          "published": "2026-12-27T05:12:28.000Z",
-          "summary": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email, free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the lates…",
+          "id": "2b41b69a347f6658",
+          "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+          "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+          "published": "2026-12-28T01:18:43.000Z",
+          "summary": "New airline’s first plane arrives as it makes pitch of putting fun back in air travel – but it needs regulatory approval The next challenger to Australia’s domestic airline duopoly has entered the field, with VietJet Australia’s first plane landing in the country on Christmas Eve…",
           "author": "Stephanie Convery"
-        },
-        {
-          "id": "c24a9cc2a1629fef",
-          "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-          "published": "2026-12-27T04:26:39.000Z",
-          "summary": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email, free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month,…",
-          "author": "Stephanie Convery and Andrew Messenger"
         },
         {
           "id": "98e033cf8402d0b0",
           "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
           "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
           "published": "2026-12-27T22:33:48.000Z",
-          "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triu…",
+          "summary": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s hi…",
           "author": "Nadeem Badshah"
         },
         {
@@ -419,6 +403,14 @@
           "author": "Gwyn Topham Transport correspondent"
         },
         {
+          "id": "24c4369ca0f1bbe4",
+          "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+          "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+          "published": "2026-12-28T06:40:12.000Z",
+          "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-th…",
+          "author": "Hettie O'Brien"
+        },
+        {
           "id": "11e7d287e41b5350",
           "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
           "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
@@ -449,14 +441,6 @@
           "published": "2026-12-27T05:40:00.000Z",
           "summary": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Isr…",
           "author": "William Christou"
-        },
-        {
-          "id": "d2325193a3702351",
-          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "published": "2026-12-26T16:23:08.000Z",
-          "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities sa…",
-          "author": "William Christou"
         }
       ]
     },
@@ -468,9 +452,41 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:47.021Z",
+      "fetched": "2026-12-28T10:55:39.270Z",
       "count": 30,
       "items": [
+        {
+          "id": "5457d21b6847d1f6",
+          "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "published": "2026-12-28T10:51:31.000Z",
+          "summary": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
+          "author": "The New York Times"
+        },
+        {
+          "id": "57ca63ff85ce79bb",
+          "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+          "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+          "published": "2026-12-28T05:01:08.000Z",
+          "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
+          "author": "Ségolène Le Stradic"
+        },
+        {
+          "id": "08422d4f91324722",
+          "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+          "published": "2026-12-28T08:31:13.000Z",
+          "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+          "author": "Lily Kuo"
+        },
+        {
+          "id": "e00d503c7ec3094b",
+          "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+          "published": "2026-12-28T06:39:55.000Z",
+          "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.",
+          "author": "Saif Hasnat, Jeremy W. Peters and Hari Kumar"
+        },
         {
           "id": "7d34846b1c669729",
           "title": "How Ukraine Is Fighting Russia Around the World",
@@ -491,7 +507,7 @@
           "id": "843c99a1b9797c64",
           "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
           "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-          "published": "2026-12-27T20:48:54.000Z",
+          "published": "2026-12-28T01:58:20.000Z",
           "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
           "author": "Aaron Boxerman"
         },
@@ -523,7 +539,7 @@
           "id": "2b5d95f0668ceed0",
           "title": "Will Serbia’s New Government Take On Russia?",
           "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-          "published": "2026-12-27T21:30:21.000Z",
+          "published": "2026-12-28T10:13:06.000Z",
           "summary": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
           "author": "Andrew Higgins"
         },
@@ -544,50 +560,66 @@
           "author": "Paul Sonne"
         },
         {
-          "id": "638635433ee8a0f7",
-          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-          "published": "2026-12-26T22:26:50.000Z",
-          "summary": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
-          "author": "Alan Yuhas and Abdi Latif Dahir"
+          "id": "1f3ed0a2da5651a0",
+          "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+          "published": "2026-12-28T10:27:35.000Z",
+          "summary": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.",
+          "author": "Maggie Haberman"
         },
         {
-          "id": "32b82517579b8c8d",
-          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-          "published": "2026-12-26T17:51:00.000Z",
-          "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-          "author": "Andrew E. Kramer and Lars Dolder"
+          "id": "1e85089382f380ce",
+          "title": "The Animals That Took the Spotlight in 2026",
+          "url": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html",
+          "published": "2026-12-28T10:03:41.000Z",
+          "summary": "Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.",
+          "author": "Tim Balk"
         },
         {
-          "id": "6f05d66cb7c72388",
-          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-          "published": "2026-12-27T07:17:21.000Z",
-          "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
-          "author": "Aaron Boxerman and Natan Odenheimer"
+          "id": "d01a1b2a3777e912",
+          "title": "Key Moments Leading to the U.S. Strike on Cuba",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+          "published": "2026-12-28T08:47:34.000Z",
+          "summary": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.",
+          "author": "Ishani Desai"
         },
         {
-          "id": "f26e4548201f88a6",
-          "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-          "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-          "published": "2026-12-26T05:01:09.000Z",
-          "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-          "author": "Ségolène Le Stradic"
+          "id": "26c8f8449a72ba7b",
+          "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+          "published": "2026-12-28T07:54:17.000Z",
+          "summary": "",
+          "author": "Mark Mazzetti, Tyler Pager, Julian E. Barnes, Eric Schmitt, Anatoly Kurmanaev and Jack Nicas"
         },
         {
-          "id": "287f217d913a6f8c",
-          "title": "What to Know About the Anti-Government Protests in Israel",
-          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-          "published": "2026-12-26T13:32:54.000Z",
-          "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
-          "author": "Natan Odenheimer and Leo Sands"
+          "id": "b0abd5cc34671781",
+          "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
+          "published": "2026-12-28T07:37:41.000Z",
+          "summary": "",
+          "author": "Jack Nicas"
+        },
+        {
+          "id": "02fecb291ab03591",
+          "title": "Here’s the latest.",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+          "published": "2026-12-28T10:47:14.000Z",
+          "summary": "",
+          "author": "Maggie Haberman, Robert Jimison, James C. McKinley Jr. and Leo Sands"
+        },
+        {
+          "id": "589cfd4aa413358a",
+          "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+          "published": "2026-12-28T05:01:09.000Z",
+          "summary": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.",
+          "author": "Ephrat Livni and Adam B. Ellick"
         },
         {
           "id": "951ca3103083ff75",
           "title": "A Quest to Undo Extinction",
           "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-          "published": "2026-12-27T20:31:08.000Z",
+          "published": "2026-12-28T05:48:55.000Z",
           "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
           "author": "Claire Brown, Catrin Einhorn and Carl Zimmer"
         },
@@ -598,6 +630,14 @@
           "published": "2026-12-27T19:34:21.000Z",
           "summary": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
           "author": "Matthew Mpoke Bigg"
+        },
+        {
+          "id": "638635433ee8a0f7",
+          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+          "published": "2026-12-26T22:26:50.000Z",
+          "summary": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+          "author": "Alan Yuhas and Abdi Latif Dahir"
         },
         {
           "id": "eaac6b92aea8b003",
@@ -614,6 +654,14 @@
           "published": "2026-12-26T18:51:15.000Z",
           "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
           "author": "Euan Ward"
+        },
+        {
+          "id": "6f05d66cb7c72388",
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "published": "2026-12-27T07:17:21.000Z",
+          "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+          "author": "Aaron Boxerman and Natan Odenheimer"
         },
         {
           "id": "e74219b56c4c0eab",
@@ -646,70 +694,6 @@
           "published": "2026-12-26T15:33:20.000Z",
           "summary": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
           "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir"
-        },
-        {
-          "id": "9da15804a7e12b86",
-          "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-          "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-          "published": "2026-12-26T14:20:05.000Z",
-          "summary": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-          "author": "Steven Lee Myers and Nanna Heitmann"
-        },
-        {
-          "id": "cc7ecb5281cacf49",
-          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-          "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-          "published": "2026-12-26T20:18:07.000Z",
-          "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
-          "author": "Edward Wong"
-        },
-        {
-          "id": "75058f5b95d1ab0a",
-          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-          "published": "2026-12-26T15:45:54.000Z",
-          "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
-          "author": "Yonette Joseph"
-        },
-        {
-          "id": "bb65dba26ce1f30b",
-          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-          "published": "2026-12-26T15:53:42.000Z",
-          "summary": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
-          "author": "Michael D. Shear"
-        },
-        {
-          "id": "38e9fe3038375ead",
-          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-          "published": "2026-12-25T17:47:16.000Z",
-          "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-          "author": "Cassandra Vinograd"
-        },
-        {
-          "id": "2d15183c41e9bde7",
-          "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-          "published": "2026-12-25T15:50:06.000Z",
-          "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
-          "author": "Elisabetta Povoledo"
-        },
-        {
-          "id": "fbffe48ca5e25090",
-          "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-          "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-          "published": "2026-12-25T10:01:22.000Z",
-          "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-          "author": "Vjosa Isai"
-        },
-        {
-          "id": "ac280540a16d326b",
-          "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
-          "url": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
-          "published": "2026-12-25T10:01:02.000Z",
-          "summary": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
-          "author": "James Wagner and Luis Antonio Rojas"
         }
       ]
     },
@@ -974,7 +958,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:47.954Z",
+      "fetched": "2026-12-28T10:55:40.053Z",
       "count": 15,
       "items": [
         {
@@ -1107,7 +1091,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:51.995Z",
+      "fetched": "2026-12-28T10:55:43.972Z",
       "count": 10,
       "items": [
         {
@@ -1200,7 +1184,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:52.963Z",
+      "fetched": "2026-12-28T10:55:45.848Z",
       "count": 1,
       "items": [
         {
@@ -1221,7 +1205,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:53.354Z",
+      "fetched": "2026-12-28T10:55:46.379Z",
       "count": 10,
       "items": [
         {
@@ -1314,7 +1298,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:56.016Z",
+      "fetched": "2026-12-28T10:55:48.456Z",
       "count": 10,
       "items": [
         {
@@ -1407,7 +1391,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T00:39:56.384Z",
+      "fetched": "2026-12-28T10:55:48.769Z",
       "count": 10,
       "items": [
         {
