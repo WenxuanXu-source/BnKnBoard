@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T06:10:07.085Z",
+  "generated": "2026-12-29T16:58:37.693Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,9 +10,17 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:09:56.307Z",
-      "count": 23,
+      "fetched": "2026-12-29T16:58:19.993Z",
+      "count": 27,
       "items": [
+        {
+          "id": "c83c0156cab1e9ce",
+          "title": "US strike on Havana in maps and images",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T13:34:52.000Z",
+          "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+          "author": ""
+        },
         {
           "id": "2c3b0750b9a880b7",
           "title": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -30,35 +38,43 @@
           "author": ""
         },
         {
-          "id": "206ad1e65c5400ef",
-          "title": "Putin admits Russian cruise missile entered Finnish airspace",
-          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T20:03:17.000Z",
-          "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+          "id": "e20651769b5b5a68",
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T14:27:41.000Z",
+          "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
           "author": ""
         },
         {
-          "id": "b694cd0f1543a967",
-          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-29T05:11:42.000Z",
-          "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "id": "e8d3b5159bf0a727",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T11:19:52.000Z",
+          "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
           "author": ""
         },
         {
-          "id": "a42aa72e7bed1eba",
-          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T19:00:14.000Z",
-          "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+          "id": "82644dec7794124f",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T13:52:30.000Z",
+          "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
           "author": ""
         },
         {
-          "id": "2ffb78ef73b9984e",
+          "id": "19c6e0c74ce8ceee",
           "title": "Serbia's student-led movement declares victory in presidential election",
           "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-28T03:10:33.000Z",
           "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "author": ""
+        },
+        {
+          "id": "dd72450ee6172c99",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T11:22:35.000Z",
+          "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
           "author": ""
         },
         {
@@ -67,6 +83,14 @@
           "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-28T01:13:42.000Z",
           "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+          "author": ""
+        },
+        {
+          "id": "12bba2ec4532cabd",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T20:03:17.000Z",
+          "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
           "author": ""
         },
         {
@@ -110,6 +134,14 @@
           "author": ""
         },
         {
+          "id": "a5128ea7af9bcd02",
+          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T19:00:14.000Z",
+          "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+          "author": ""
+        },
+        {
           "id": "3d7f81959726e4b4",
           "title": "Historic Paris BHV department store closes after 170 years",
           "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
@@ -123,6 +155,22 @@
           "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-27T09:13:58.000Z",
           "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "author": ""
+        },
+        {
+          "id": "f75a50fd361c4939",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T16:44:33.000Z",
+          "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+          "author": ""
+        },
+        {
+          "id": "c9aa082d0f415feb",
+          "title": "How we got here: 7 moments that explain US-Cuba relations",
+          "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T19:52:02.000Z",
+          "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
           "author": ""
         },
         {
@@ -142,22 +190,6 @@
           "author": ""
         },
         {
-          "id": "f13ceb289960ff5e",
-          "title": "Why has the US launched an attack on Cuba?",
-          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T14:19:07.000Z",
-          "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-          "author": ""
-        },
-        {
-          "id": "a8c5272438e86ad9",
-          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T12:07:00.000Z",
-          "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-          "author": ""
-        },
-        {
           "id": "e6bf1d8f108ca945",
           "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
           "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
@@ -174,11 +206,11 @@
           "author": ""
         },
         {
-          "id": "5607348cdd750036",
-          "title": "How Canada is turning its cultural hits into a soft power play",
-          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-29T00:08:40.000Z",
-          "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+          "id": "08d0705b80853d15",
+          "title": "How the rivalry between the US and Cuba began",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T15:02:48.000Z",
+          "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
           "author": ""
         },
         {
@@ -207,7 +239,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:09:56.635Z",
+      "fetched": "2026-12-29T16:58:20.352Z",
       "count": 30,
       "items": [
         {
@@ -251,44 +283,44 @@
           "author": "Agence France-Presse"
         },
         {
-          "id": "40146f4369382ab6",
-          "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
-          "published": "2026-12-29T05:34:15.000Z",
-          "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after …",
-          "author": "Justin McCurry with agencies"
+          "id": "db6213c741d61bb4",
+          "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+          "published": "2026-12-29T14:57:07.000Z",
+          "summary": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear br…",
+          "author": "Rowena Mason Whitehall editor"
         },
         {
-          "id": "c9b13df4ca0f17da",
-          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-          "published": "2026-12-29T00:42:34.000Z",
-          "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to t…",
-          "author": "Sam Jones, David Smith in Washington and Julian Borger in London"
+          "id": "809b180837c622ba",
+          "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+          "published": "2026-12-29T13:28:39.000Z",
+          "summary": "Many countries call for need to uphold international law but are unwilling to explicitly state strikes were illegal US attack on Cuba – latest updates Faced with what has been widely described by international lawyers as a self-evident act of unlawful aggression by the Trump admi…",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "ccabb4c4d0f6c746",
-          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-          "published": "2026-12-28T22:24:45.000Z",
-          "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email, free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cub…",
-          "author": "Tess Ikonomou"
+          "id": "4baccc0892fc695a",
+          "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+          "published": "2026-12-29T13:00:54.000Z",
+          "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and m…",
+          "author": "Dara Kerr"
         },
         {
-          "id": "4d8cfa74b3d17410",
-          "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-          "published": "2026-12-28T20:02:43.000Z",
-          "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email, free app or daily news podcast Protest rallies are planned in several Aust…",
-          "author": "Sarah Basford Canales"
+          "id": "9566f6e4605a988d",
+          "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+          "published": "2026-12-29T13:00:54.000Z",
+          "summary": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. But the administration’s comments after the military action have left experts and officials questionin…",
+          "author": "Angélica Franganillo Diaz in Miami"
         },
         {
-          "id": "0d7035117b9080cc",
-          "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-          "published": "2026-12-28T19:50:09.000Z",
-          "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat…",
-          "author": "Ariana Baio"
+          "id": "4c820abf781f3b26",
+          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+          "published": "2026-12-29T11:09:31.000Z",
+          "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he add…",
+          "author": "Jem Bartholomew"
         },
         {
           "id": "3e073acc7e800f2e",
@@ -331,11 +363,35 @@
           "author": "Rebecca Bailey and agencies"
         },
         {
+          "id": "b167ca892e40c685",
+          "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+          "published": "2026-12-29T09:24:16.000Z",
+          "summary": "Damaging winds usher in cool change as Victorian SES registers nearly 1,000 calls for assistance in just six hours Follow our Australia politics live blog for latest updates A cool change sweeping across southern Victoria has brought damaging winds of more than 100 km/h, toppling…",
+          "author": "Petra Stock and Australian Associated Press"
+        },
+        {
+          "id": "70d17918e3fddf0b",
+          "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+          "published": "2026-12-29T08:56:50.000Z",
+          "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email, free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and tee…",
+          "author": "Cait Kelly"
+        },
+        {
+          "id": "16fa737e7e1225ef",
+          "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+          "published": "2026-12-29T08:19:45.000Z",
+          "summary": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email, free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US la…",
+          "author": "Zeina Khochaiche"
+        },
+        {
           "id": "150bf897ec93bfab",
           "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
           "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
           "published": "2026-12-29T05:53:47.000Z",
-          "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died AFL player Jarman Impey has died following a boating accident on the Murray River, his club has confirmed. Emergency services were cal…",
+          "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died Sam Mitchell was close to tears as he paid tribute to Jarman Impey, saying he was in shock after the death of the popular AFL All-Aust…",
           "author": "Nino Bucci and Australian Associated Press"
         },
         {
@@ -347,28 +403,12 @@
           "author": "Melissa Davey Medical editor"
         },
         {
-          "id": "b167ca892e40c685",
-          "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
-          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-          "published": "2026-12-29T04:09:26.000Z",
-          "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with dam…",
-          "author": "Petra Stock and Australian Associated Press"
-        },
-        {
-          "id": "70d17918e3fddf0b",
-          "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-          "published": "2026-12-29T03:55:55.000Z",
-          "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email, free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and tee…",
-          "author": "Cait Kelly and Australian Associated Press"
-        },
-        {
-          "id": "f6f45c36cd079f42",
-          "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-          "published": "2026-12-29T02:40:24.000Z",
-          "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email, free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in…",
-          "author": "Guardian staff and Australian Associated Press"
+          "id": "e767433c3edc17c3",
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+          "published": "2026-12-29T12:08:45.000Z",
+          "summary": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian pre…",
+          "author": "Pjotr Sauer"
         },
         {
           "id": "55e31d1e52dda78e",
@@ -400,14 +440,6 @@
           "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
           "published": "2026-12-27T15:25:24.000Z",
           "summary": "Ireland’s incoming taoiseach, Simon Harris, has said there is momentum towards Irish reunification and ‘it would be irresponsible not to plan’ The UK government has said there is “no basis” to suggest there is a majority in Northern Ireland who wish to leave the UK, after Ireland…",
-          "author": "Jessica Elgot Deputy political editor"
-        },
-        {
-          "id": "ecb3132588aa122d",
-          "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-          "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-          "published": "2026-12-27T12:44:01.000Z",
-          "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war …",
           "author": "Jessica Elgot Deputy political editor"
         },
         {
@@ -460,16 +492,88 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:09:57.011Z",
+      "fetched": "2026-12-29T16:58:20.722Z",
       "count": 30,
       "items": [
         {
-          "id": "5457d21b6847d1f6",
-          "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "published": "2026-12-29T06:07:30.000Z",
-          "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+          "id": "f890a8347906c140",
+          "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+          "published": "2026-12-29T16:52:54.000Z",
+          "summary": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
           "author": "The New York Times"
+        },
+        {
+          "id": "10dcb1ad6dae929c",
+          "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+          "published": "2026-12-29T15:51:46.000Z",
+          "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+          "author": "Christina Goldbaum and Saad Alnassife"
+        },
+        {
+          "id": "72eb7b881810cb34",
+          "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+          "published": "2026-12-29T13:03:00.000Z",
+          "summary": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
+          "author": "James Wagner"
+        },
+        {
+          "id": "b4f1c0ca2754aec6",
+          "title": "2026 Was a Year of Gold-Fueled Chaos",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+          "published": "2026-12-29T05:01:22.000Z",
+          "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
+          "author": "Justin Scheck and Abdi Latif Dahir"
+        },
+        {
+          "id": "b23a54202b9a8b4d",
+          "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+          "published": "2026-12-29T16:47:42.000Z",
+          "summary": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
+          "author": "Shuaib Almosawa, Abdi Latif Dahir and James McManagan"
+        },
+        {
+          "id": "a3607b577d167701",
+          "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+          "published": "2026-12-29T10:01:46.000Z",
+          "summary": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
+          "author": "Polina Ivanova"
+        },
+        {
+          "id": "8628aa67d9bfb1b5",
+          "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
+          "published": "2026-12-29T16:06:48.000Z",
+          "summary": "Mr. Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists.",
+          "author": "Julie Turkewitz and Simón Posada"
+        },
+        {
+          "id": "ab6fd0feea89349f",
+          "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+          "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+          "published": "2026-12-29T16:47:55.000Z",
+          "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+          "author": "Chris Buckley and Lily Kuo"
+        },
+        {
+          "id": "7ab9995839a300f3",
+          "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+          "published": "2026-12-29T16:11:41.000Z",
+          "summary": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+          "author": "Frances Robles"
+        },
+        {
+          "id": "3ebdf765a6eeaf6f",
+          "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+          "published": "2026-12-29T13:56:48.000Z",
+          "summary": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
+          "author": "Christina Goldbaum"
         },
         {
           "id": "57ca63ff85ce79bb",
@@ -478,14 +582,6 @@
           "published": "2026-12-28T22:39:54.000Z",
           "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
           "author": "Ségolène Le Stradic"
-        },
-        {
-          "id": "08422d4f91324722",
-          "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-          "published": "2026-12-28T22:09:52.000Z",
-          "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-          "author": "Lily Kuo"
         },
         {
           "id": "7c7831449ec65c8b",
@@ -499,105 +595,57 @@
           "id": "0b3426b2e2290096",
           "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-          "published": "2026-12-28T22:24:22.000Z",
+          "published": "2026-12-29T07:33:26.000Z",
           "summary": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
           "author": "Annie Correal"
         },
         {
-          "id": "e00d503c7ec3094b",
-          "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-          "published": "2026-12-28T13:12:47.000Z",
-          "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.",
-          "author": "Jeremy W. Peters, Saif Hasnat and Hari Kumar"
+          "id": "c04fb09be6d6e629",
+          "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+          "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+          "published": "2026-12-29T15:53:48.000Z",
+          "summary": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
+          "author": "Chloe W. Shakin"
         },
         {
-          "id": "7d34846b1c669729",
-          "title": "How Ukraine Is Fighting Russia Around the World",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-          "published": "2026-12-27T10:01:00.000Z",
-          "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-          "author": "Carlotta Gall, Oleksandr Chubko and Hussam Hammoud"
+          "id": "0f74a7cf791ffeb3",
+          "title": "Law Experts Condemn Strike on Cuba",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
+          "published": "2026-12-29T14:11:25.000Z",
+          "summary": "More than 120 people, most of them faculty members at U.S. universities and law schools, signed a letter saying that the attack violated international law.",
+          "author": "Amanda Taub"
         },
         {
-          "id": "f5a79620d60d6d0d",
-          "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
-          "published": "2026-12-28T14:27:45.000Z",
-          "summary": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
+          "id": "bebdd21eb55d696d",
+          "title": "Europe’s Far-right Parties Split on Trump’s Cuba Strike",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba",
+          "published": "2026-12-29T12:44:40.000Z",
+          "summary": "The divide shows some splintering of what once appeared to be an ideological alliance founded on cultural issues and opposition to migration.",
           "author": "Jim Tankersley"
         },
         {
-          "id": "c4845184fc22d785",
-          "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-          "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-          "published": "2026-12-27T10:01:58.000Z",
-          "summary": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
-          "author": "Genevieve Glatsky, Carlos Viguria and Marco Garro"
+          "id": "cc37c8ac23114bad",
+          "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
+          "published": "2026-12-29T15:14:30.000Z",
+          "summary": "",
+          "author": "Cassandra Vinograd"
         },
         {
-          "id": "843c99a1b9797c64",
-          "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-          "published": "2026-12-28T01:58:20.000Z",
-          "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
-          "author": "Aaron Boxerman"
+          "id": "a26f14f8b995a915",
+          "title": "Here’s the latest.",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+          "published": "2026-12-29T15:09:39.000Z",
+          "summary": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+          "author": "Annie Correal and Cassandra Vinograd"
         },
         {
-          "id": "c2275c9728498767",
-          "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-          "published": "2026-12-27T18:07:13.000Z",
-          "summary": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
-          "author": "Kim Barker"
-        },
-        {
-          "id": "9c42deb5a546edb4",
-          "title": "In Yemen, an Ancient Port City Girds for War",
-          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-          "published": "2026-12-27T13:35:15.000Z",
-          "summary": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
-          "author": "Abdi Latif Dahir and David Guttenfelder"
-        },
-        {
-          "id": "b257004dfb2c7c01",
-          "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-          "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-          "published": "2026-12-27T21:06:46.000Z",
-          "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
-          "author": "Lynsey Chutel"
-        },
-        {
-          "id": "72eb7b881810cb34",
-          "title": "After U.S. Strikes, Cubans Worry What Comes Next",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-          "published": "2026-12-29T05:01:31.000Z",
-          "summary": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
-          "author": "James Wagner"
-        },
-        {
-          "id": "68591975739c5c4d",
-          "title": "2026 Was a Year of Gold-Fueled Chaos",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
-          "published": "2026-12-29T05:01:22.000Z",
-          "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
-          "author": "Justin Scheck and Abdi Latif Dahir"
-        },
-        {
-          "id": "10dcb1ad6dae929c",
-          "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-          "published": "2026-12-29T05:01:12.000Z",
-          "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-          "author": "Christina Goldbaum and Saad Alnassife"
-        },
-        {
-          "id": "3ebdf765a6eeaf6f",
-          "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
-          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-          "published": "2026-12-29T05:01:05.000Z",
-          "summary": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
-          "author": "Christina Goldbaum"
+          "id": "1e456ce05a35826f",
+          "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+          "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+          "published": "2026-12-29T13:35:22.000Z",
+          "summary": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
+          "author": "The New York Times"
         },
         {
           "id": "e01bef1796836ce1",
@@ -627,16 +675,16 @@
           "id": "5f52516b10bcaa66",
           "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
-          "published": "2026-12-28T23:33:20.000Z",
+          "published": "2026-12-29T07:31:09.000Z",
           "summary": "The buildings appear to be warehouses, offices or possibly maintenance facilities.",
           "author": "Christoph Koettl and Elena Shao"
         },
         {
           "id": "9be541a8ae2532b5",
-          "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+          "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-          "published": "2026-12-28T22:42:56.000Z",
-          "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+          "published": "2026-12-29T09:18:35.000Z",
+          "summary": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
           "author": "Jack Nicas, Maggie Haberman and Thomas Fuller"
         },
         {
@@ -651,7 +699,7 @@
           "id": "77e11f3a291af362",
           "title": "What Trump Wants in Cuba",
           "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-          "published": "2026-12-29T05:51:53.000Z",
+          "published": "2026-12-29T05:51:54.000Z",
           "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
           "author": "Maggie Haberman, Tyler Pager, Jack Nicas and Leo Sands"
         },
@@ -673,9 +721,9 @@
         },
         {
           "id": "88f34ce32caea86c",
-          "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+          "title": "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say",
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-          "published": "2026-12-28T22:30:18.000Z",
+          "published": "2026-12-29T07:32:08.000Z",
           "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
           "author": "Gianluca Mezzofiore, Eric Schmitt, Malachy Browne, Cassandra Vinograd and Agnes Chang"
         },
@@ -686,22 +734,6 @@
           "published": "2026-12-28T21:02:41.000Z",
           "summary": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.",
           "author": "David C. Adams"
-        },
-        {
-          "id": "e1bac1951c2c3d50",
-          "title": "Cuba politics are personal for Rubio, and crucial for Florida Republicans.",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida",
-          "published": "2026-12-28T19:21:51.000Z",
-          "summary": "The military strikes on Cuba may not win over Americans who hoped President Trump would reject foreign entanglements. But they are popular in Florida.",
-          "author": "Patricia Mazzei"
-        },
-        {
-          "id": "42061279939a3bcb",
-          "title": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
-          "published": "2026-12-28T18:11:06.000Z",
-          "summary": "Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.",
-          "author": "David Ovalle"
         }
       ]
     },
@@ -712,7 +744,7 @@
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
       "status": "error",
-      "error": "HTTP 503",
+      "error": "HTTP 404",
       "fetched": "2026-12-25T01:06:31.808Z",
       "count": 30,
       "items": [
@@ -966,7 +998,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:09:57.935Z",
+      "fetched": "2026-12-29T16:58:22.004Z",
       "count": 15,
       "items": [
         {
@@ -1099,7 +1131,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:10:02.240Z",
+      "fetched": "2026-12-29T16:58:32.045Z",
       "count": 10,
       "items": [
         {
@@ -1192,7 +1224,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:10:03.406Z",
+      "fetched": "2026-12-29T16:58:33.396Z",
       "count": 1,
       "items": [
         {
@@ -1213,7 +1245,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:10:03.735Z",
+      "fetched": "2026-12-29T16:58:33.817Z",
       "count": 10,
       "items": [
         {
@@ -1306,7 +1338,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:10:06.515Z",
+      "fetched": "2026-12-29T16:58:37.059Z",
       "count": 10,
       "items": [
         {
@@ -1399,7 +1431,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-29T06:10:06.834Z",
+      "fetched": "2026-12-29T16:58:37.444Z",
       "count": 10,
       "items": [
         {
