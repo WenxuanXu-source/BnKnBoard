@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T22:02:38.558Z",
+  "generated": "2026-12-29T06:10:07.085Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,39 +10,47 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:27.210Z",
+      "fetched": "2026-12-29T06:09:56.307Z",
       "count": 23,
       "items": [
         {
-          "id": "d51472d4847413e8",
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T10:58:53.000Z",
-          "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+          "id": "2c3b0750b9a880b7",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T01:41:10.000Z",
+          "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
           "author": ""
         },
         {
-          "id": "8145bf68bb346e2f",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T08:29:23.000Z",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "id": "ff6793c3d6bcfed5",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T00:02:30.000Z",
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
           "author": ""
         },
         {
-          "id": "60f8a28b548eb724",
-          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T03:37:58.000Z",
-          "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "id": "206ad1e65c5400ef",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T20:03:17.000Z",
+          "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
           "author": ""
         },
         {
-          "id": "f84253f19f82467c",
-          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T23:05:52.000Z",
-          "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+          "id": "b694cd0f1543a967",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T05:11:42.000Z",
+          "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "author": ""
+        },
+        {
+          "id": "a42aa72e7bed1eba",
+          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28T19:00:14.000Z",
+          "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
           "author": ""
         },
         {
@@ -54,7 +62,7 @@
           "author": ""
         },
         {
-          "id": "3af2333870200d5e",
+          "id": "5d7dd2e3777d610d",
           "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
           "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-28T01:13:42.000Z",
@@ -71,7 +79,7 @@
         },
         {
           "id": "c664f8d8fd15ad3f",
-          "title": "Japan executes man who stabbed 19 people in a care home",
+          "title": "Japan executes man who stabbed 19 people to death in a care home",
           "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-28T07:15:27.000Z",
           "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
@@ -118,11 +126,11 @@
           "author": ""
         },
         {
-          "id": "63da79889f53bc5b",
-          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27T12:01:12.000Z",
-          "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+          "id": "2910d19a139e70f8",
+          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T01:01:47.000Z",
+          "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
           "author": ""
         },
         {
@@ -150,19 +158,27 @@
           "author": ""
         },
         {
-          "id": "72bc9ab196e8faef",
-          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T09:35:35.000Z",
-          "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+          "id": "e6bf1d8f108ca945",
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T02:49:28.000Z",
+          "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
           "author": ""
         },
         {
           "id": "1f6dd39d13ba1dc7",
           "title": "Why has the US struck Cuba and what do we know so far?",
           "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28T20:28:25.000Z",
+          "published": "2026-12-29T05:18:53.000Z",
           "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "author": ""
+        },
+        {
+          "id": "5607348cdd750036",
+          "title": "How Canada is turning its cultural hits into a soft power play",
+          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29T00:08:40.000Z",
+          "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
           "author": ""
         },
         {
@@ -180,22 +196,6 @@
           "published": "2026-12-26T23:05:52.000Z",
           "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
           "author": ""
-        },
-        {
-          "id": "4ed838b848262098",
-          "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-          "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-26T02:46:24.000Z",
-          "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-          "author": ""
-        },
-        {
-          "id": "80f2846b898d5db3",
-          "title": "The Nairobi roundabout home to 50 churches",
-          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-25T00:09:13.000Z",
-          "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-          "author": ""
         }
       ]
     },
@@ -207,7 +207,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:27.521Z",
+      "fetched": "2026-12-29T06:09:56.635Z",
       "count": 30,
       "items": [
         {
@@ -251,12 +251,36 @@
           "author": "Agence France-Presse"
         },
         {
+          "id": "40146f4369382ab6",
+          "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+          "published": "2026-12-29T05:34:15.000Z",
+          "summary": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after …",
+          "author": "Justin McCurry with agencies"
+        },
+        {
           "id": "c9b13df4ca0f17da",
-          "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
           "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-          "published": "2026-12-28T21:19:24.000Z",
+          "published": "2026-12-29T00:42:34.000Z",
           "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to t…",
           "author": "Sam Jones, David Smith in Washington and Julian Borger in London"
+        },
+        {
+          "id": "ccabb4c4d0f6c746",
+          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+          "published": "2026-12-28T22:24:45.000Z",
+          "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email, free app or daily news podcast Australia has opposed Donald Trump’s missile strikes on Cub…",
+          "author": "Tess Ikonomou"
+        },
+        {
+          "id": "4d8cfa74b3d17410",
+          "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+          "published": "2026-12-28T20:02:43.000Z",
+          "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email, free app or daily news podcast Protest rallies are planned in several Aust…",
+          "author": "Sarah Basford Canales"
         },
         {
           "id": "0d7035117b9080cc",
@@ -265,30 +289,6 @@
           "published": "2026-12-28T19:50:09.000Z",
           "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat…",
           "author": "Ariana Baio"
-        },
-        {
-          "id": "bad3f3661c243493",
-          "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-          "published": "2026-12-28T19:30:29.000Z",
-          "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba…",
-          "author": "Dan Sabbagh Defence and security editor"
-        },
-        {
-          "id": "293b19d76d36b30f",
-          "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-          "published": "2026-12-28T18:20:10.000Z",
-          "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba – live updates Cuban Americans in Miami’s neighborhood known as Little Havana filled the str…",
-          "author": "Richard Luscombe in Miami"
-        },
-        {
-          "id": "1f76a2f4fe4eebf1",
-          "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
-          "published": "2026-12-28T18:00:26.000Z",
-          "summary": "Lula’s general secretariat minister calls US strikes ‘imperialist aggression against the entire continent’ US attacks Cuba – live updates Why has the US attacked Cuba? Leftwing governments and politicians across Latin America have condemned Donald Trump’s strikes on Cuba, with th…",
-          "author": "Tom Phillips Latin America correspondent"
         },
         {
           "id": "3e073acc7e800f2e",
@@ -331,44 +331,52 @@
           "author": "Rebecca Bailey and agencies"
         },
         {
+          "id": "150bf897ec93bfab",
+          "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+          "published": "2026-12-29T05:53:47.000Z",
+          "summary": "Tributes flow for 31-year-old All-Australian defender Warning: This article contains references to an Indigenous Australian believed to have died AFL player Jarman Impey has died following a boating accident on the Murray River, his club has confirmed. Emergency services were cal…",
+          "author": "Nino Bucci and Australian Associated Press"
+        },
+        {
+          "id": "93df1be9a5195a64",
+          "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+          "published": "2026-12-29T04:57:00.000Z",
+          "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMA Get our breaking news email, free app or daily news podcast A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first t…",
+          "author": "Melissa Davey Medical editor"
+        },
+        {
+          "id": "b167ca892e40c685",
+          "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+          "published": "2026-12-29T04:09:26.000Z",
+          "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with dam…",
+          "author": "Petra Stock and Australian Associated Press"
+        },
+        {
+          "id": "70d17918e3fddf0b",
+          "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+          "published": "2026-12-29T03:55:55.000Z",
+          "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email, free app or daily news podcast Witnesses have described the moment an out-of-control jetski ploughed into swimmers, killing a man and tee…",
+          "author": "Cait Kelly and Australian Associated Press"
+        },
+        {
           "id": "f6f45c36cd079f42",
-          "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+          "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
           "url": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-          "published": "2026-12-28T21:19:55.000Z",
+          "published": "2026-12-29T02:40:24.000Z",
           "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email, free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in…",
-          "author": "Guardian staff"
+          "author": "Guardian staff and Australian Associated Press"
         },
         {
-          "id": "4d8cfa74b3d17410",
-          "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-          "published": "2026-12-28T20:02:43.000Z",
-          "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email, free app or daily news podcast Rallies in support of Cuba are planned in s…",
-          "author": "Sarah Basford Canales"
-        },
-        {
-          "id": "f4a8bd832bfaa8fb",
-          "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-          "published": "2026-12-28T16:16:31.000Z",
-          "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email, free app or daily news podcast Police are investigating the deaths of two swimmers after they were struck by a jetski at a beach in a Melbourn…",
-          "author": "Guardian staff"
-        },
-        {
-          "id": "dc5b6c9329e6e044",
-          "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
-          "published": "2026-12-28T14:00:21.000Z",
-          "summary": "Exclusive: Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election Get our breaking news email, free app or daily news podcast The head of Queensland’s powerful Council of Unions has called for “renewal” of the stat…",
-          "author": "Andrew Messenger and Ben Smee"
-        },
-        {
-          "id": "6ef80be3c22d76e7",
-          "title": "Bakers bemoan impossible cake designs inspired by AI",
-          "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-          "published": "2026-12-28T12:00:19.000Z",
-          "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wi…",
-          "author": "Nicola Davis Science correspondent"
+          "id": "55e31d1e52dda78e",
+          "title": "Ukraine on track to connect most renewable energy in almost five years",
+          "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+          "published": "2026-12-29T06:00:42.000Z",
+          "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures. Th…",
+          "author": "Jillian Ambrose Energy correspondent"
         },
         {
           "id": "fda505b081d08487",
@@ -401,14 +409,6 @@
           "published": "2026-12-27T12:44:01.000Z",
           "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war …",
           "author": "Jessica Elgot Deputy political editor"
-        },
-        {
-          "id": "e0c45b5e2f16e63e",
-          "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-          "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-          "published": "2026-12-27T07:00:46.000Z",
-          "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, i…",
-          "author": "Jennifer Rankin in Brussels"
         },
         {
           "id": "8536c6fc20493a42",
@@ -460,14 +460,14 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:27.839Z",
+      "fetched": "2026-12-29T06:09:57.011Z",
       "count": 30,
       "items": [
         {
           "id": "5457d21b6847d1f6",
-          "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+          "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
           "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "published": "2026-12-28T21:52:06.000Z",
+          "published": "2026-12-29T06:07:30.000Z",
           "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
           "author": "The New York Times"
         },
@@ -475,7 +475,7 @@
           "id": "57ca63ff85ce79bb",
           "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
           "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-          "published": "2026-12-28T16:53:47.000Z",
+          "published": "2026-12-28T22:39:54.000Z",
           "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
           "author": "Ségolène Le Stradic"
         },
@@ -483,7 +483,7 @@
           "id": "08422d4f91324722",
           "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
           "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-          "published": "2026-12-28T08:31:14.000Z",
+          "published": "2026-12-28T22:09:52.000Z",
           "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
           "author": "Lily Kuo"
         },
@@ -491,7 +491,7 @@
           "id": "7c7831449ec65c8b",
           "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
           "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-          "published": "2026-12-28T15:58:43.000Z",
+          "published": "2026-12-28T22:15:01.000Z",
           "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
           "author": "Johnatan Reiss, Aaron Boxerman and Natan Odenheimer"
         },
@@ -499,8 +499,8 @@
           "id": "0b3426b2e2290096",
           "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-          "published": "2026-12-28T19:55:18.000Z",
-          "summary": "In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region.",
+          "published": "2026-12-28T22:24:22.000Z",
+          "summary": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
           "author": "Annie Correal"
         },
         {
@@ -568,10 +568,82 @@
           "author": "Lynsey Chutel"
         },
         {
+          "id": "72eb7b881810cb34",
+          "title": "After U.S. Strikes, Cubans Worry What Comes Next",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+          "published": "2026-12-29T05:01:31.000Z",
+          "summary": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
+          "author": "James Wagner"
+        },
+        {
+          "id": "68591975739c5c4d",
+          "title": "2026 Was a Year of Gold-Fueled Chaos",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
+          "published": "2026-12-29T05:01:22.000Z",
+          "summary": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
+          "author": "Justin Scheck and Abdi Latif Dahir"
+        },
+        {
+          "id": "10dcb1ad6dae929c",
+          "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+          "published": "2026-12-29T05:01:12.000Z",
+          "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+          "author": "Christina Goldbaum and Saad Alnassife"
+        },
+        {
+          "id": "3ebdf765a6eeaf6f",
+          "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+          "published": "2026-12-29T05:01:05.000Z",
+          "summary": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
+          "author": "Christina Goldbaum"
+        },
+        {
+          "id": "e01bef1796836ce1",
+          "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+          "published": "2026-12-29T03:03:12.000Z",
+          "summary": "Two planes were especially close to the Cuban capital, according to the data.",
+          "author": "Charlie Smart"
+        },
+        {
+          "id": "3c5617a60e0928ee",
+          "title": "What Is the Guantánamo Bay Base in Cuba?",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+          "published": "2026-12-29T01:21:15.000Z",
+          "summary": "The naval station, the oldest American military installation abroad, has been at the center of several controversies in more than a century of operation.",
+          "author": "Ephrat Livni"
+        },
+        {
+          "id": "fbab0a4dc61cae9e",
+          "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
+          "published": "2026-12-28T23:45:18.000Z",
+          "summary": "After the U.S. attack, Cuba is faced with a far more powerful adversary intent on toppling its government, while its allies watch from afar.",
+          "author": "Jack Nicas"
+        },
+        {
+          "id": "5f52516b10bcaa66",
+          "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
+          "published": "2026-12-28T23:33:20.000Z",
+          "summary": "The buildings appear to be warehouses, offices or possibly maintenance facilities.",
+          "author": "Christoph Koettl and Elena Shao"
+        },
+        {
+          "id": "9be541a8ae2532b5",
+          "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+          "published": "2026-12-28T22:42:56.000Z",
+          "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+          "author": "Jack Nicas, Maggie Haberman and Thomas Fuller"
+        },
+        {
           "id": "74994abeede9f635",
           "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
           "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-          "published": "2026-12-28T20:58:36.000Z",
+          "published": "2026-12-28T22:44:30.000Z",
           "summary": "",
           "author": ""
         },
@@ -579,7 +651,7 @@
           "id": "77e11f3a291af362",
           "title": "What Trump Wants in Cuba",
           "url": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html",
-          "published": "2026-12-28T21:56:40.000Z",
+          "published": "2026-12-29T05:51:53.000Z",
           "summary": "The U.S. strikes on Havana represent a major escalation in the president’s push for regional dominance.",
           "author": "Maggie Haberman, Tyler Pager, Jack Nicas and Leo Sands"
         },
@@ -587,7 +659,7 @@
           "id": "79aa8d86555fd312",
           "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-          "published": "2026-12-28T21:36:08.000Z",
+          "published": "2026-12-28T23:00:02.000Z",
           "summary": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
           "author": "Maria Abi-Habib"
         },
@@ -595,7 +667,7 @@
           "id": "186f19899f32b471",
           "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
           "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-          "published": "2026-12-28T21:29:53.000Z",
+          "published": "2026-12-28T22:50:08.000Z",
           "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
           "author": "Edward Wong"
         },
@@ -603,7 +675,7 @@
           "id": "88f34ce32caea86c",
           "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
           "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-          "published": "2026-12-28T19:55:38.000Z",
+          "published": "2026-12-28T22:30:18.000Z",
           "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
           "author": "Gianluca Mezzofiore, Eric Schmitt, Malachy Browne, Cassandra Vinograd and Agnes Chang"
         },
@@ -630,78 +702,6 @@
           "published": "2026-12-28T18:11:06.000Z",
           "summary": "Hundreds of Cuban Americans gathered at historic celebration spots to demonstrate their support for military action to overthrow the island’s government.",
           "author": "David Ovalle"
-        },
-        {
-          "id": "a1b6c2939921301f",
-          "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html",
-          "published": "2026-12-28T18:54:25.000Z",
-          "summary": "The official, Bruno Rodríguez, said in the wake of U.S. strikes that the Cuban government had ordered American diplomats out of the country.",
-          "author": "Frances Robles"
-        },
-        {
-          "id": "c11d44075c596ead",
-          "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-          "published": "2026-12-28T18:58:09.000Z",
-          "summary": "At least one person was injured, residents and workers at the industrial complex said.",
-          "author": "Dariel Pradas"
-        },
-        {
-          "id": "2a2341c729a0bf3d",
-          "title": "Witness in Havana Recounts Moment U.S. Attacked",
-          "url": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
-          "published": "2026-12-28T16:32:19.000Z",
-          "summary": "A music producer captured the sound of U.S. strikes targeting a naval shipyard in Havana from his balcony on Monday.",
-          "author": "Jiawei Wang, Aritz Parra and James McManagan"
-        },
-        {
-          "id": "159d132d41fb5616",
-          "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
-          "published": "2026-12-28T14:40:06.000Z",
-          "summary": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
-          "author": "David E. Sanger"
-        },
-        {
-          "id": "c6ca91c9ced2684e",
-          "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
-          "published": "2026-12-28T16:07:58.000Z",
-          "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
-          "author": "Claire Moses"
-        },
-        {
-          "id": "2e98e44c27be74f1",
-          "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
-          "published": "2026-12-28T16:36:54.000Z",
-          "summary": "The administration has cited Cuba’s drone and missile program to justify its strike.",
-          "author": "Azam Ahmed"
-        },
-        {
-          "id": "2d3b50f1004fba4f",
-          "title": "Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
-          "published": "2026-12-28T12:29:08.000Z",
-          "summary": "",
-          "author": "Jack Nicas"
-        },
-        {
-          "id": "6113f6bf5808eb02",
-          "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
-          "published": "2026-12-28T19:30:56.000Z",
-          "summary": "The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.",
-          "author": "Aurelien Breeden"
-        },
-        {
-          "id": "d1b5448bacb64b37",
-          "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-          "published": "2026-12-28T20:48:11.000Z",
-          "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
-          "author": "Robert Jimison and Michael Gold"
         }
       ]
     },
@@ -966,7 +966,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:28.713Z",
+      "fetched": "2026-12-29T06:09:57.935Z",
       "count": 15,
       "items": [
         {
@@ -1099,7 +1099,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:32.949Z",
+      "fetched": "2026-12-29T06:10:02.240Z",
       "count": 10,
       "items": [
         {
@@ -1192,7 +1192,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:33.877Z",
+      "fetched": "2026-12-29T06:10:03.406Z",
       "count": 1,
       "items": [
         {
@@ -1213,7 +1213,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:34.303Z",
+      "fetched": "2026-12-29T06:10:03.735Z",
       "count": 10,
       "items": [
         {
@@ -1306,7 +1306,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:37.977Z",
+      "fetched": "2026-12-29T06:10:06.515Z",
       "count": 10,
       "items": [
         {
@@ -1399,9 +1399,25 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-28T22:02:38.308Z",
+      "fetched": "2026-12-29T06:10:06.834Z",
       "count": 10,
       "items": [
+        {
+          "id": "4d534a08b8e24261",
+          "title": "ED Restores Law School Accreditor’s Recognition—for Now",
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
+          "published": "2026-12-28T19:50:00.000Z",
+          "summary": "Byline(s) Kathryn Palmer ED Restores Law School Accreditor’s Recognition—for Now kathryn.palmer… Mon, 12/28/2026 - 02:50 PM",
+          "author": "kathryn.palmer@insidehighered.com"
+        },
+        {
+          "id": "b48425f09f811153",
+          "title": "The 2027 In-and-Out List",
+          "url": "https://www.insidehighered.com/news/institutions/2026/12/28/and-out-list-2027-edition",
+          "published": "2026-12-28T19:30:00.000Z",
+          "summary": "Predictions can be tricky, but we are making them anyway.",
+          "author": "Katherine Knott"
+        },
         {
           "id": "09a7acb73f88fd0a",
           "title": "ED Restricts APA Accreditation Arm",
@@ -1465,22 +1481,6 @@
           "published": "2026-12-18T08:00:00.000Z",
           "summary": "Byline(s) Katherine Knott Graduate Student Borrowing Drops After Loan Caps Take Effect Katherine Knott Fri, 12/18/2026 - 03:00 AM",
           "author": "Katherine Knott"
-        },
-        {
-          "id": "f2c62a0ca2aa2fe8",
-          "title": "The IHE Newsroom’s Favorite Stories of the Year",
-          "url": "https://www.insidehighered.com/news/institutions/2026/12/18/ihe-reporters-and-editors-share-favorite-stories-2026",
-          "published": "2026-12-18T08:00:00.000Z",
-          "summary": "Of all the articles we produced this year, these are the ones that stuck with us the most—for the questions they raised, the people they profiled and the higher ed trends they illuminated.",
-          "author": "Johanna Alonso"
-        },
-        {
-          "id": "0accfacd3d8b6130",
-          "title": "2026 College Holiday Greetings Are Creative, Funny and Heartfelt",
-          "url": "https://www.insidehighered.com/news/students/2026/12/18/year-end-higher-ed-videos-bring-holiday-cheer",
-          "published": "2026-12-18T08:00:00.000Z",
-          "summary": "From a faux documentary on Penn State’s Nittany Lion mascot to a retrospective on Carleton College’s arboretum, 2026’s holiday videos bring laughs and reflection on the past year.",
-          "author": "Johanna Alonso"
         }
       ]
     }
