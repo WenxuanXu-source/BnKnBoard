@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:58:35.049Z",
+  "generated": "2026-12-31T21:14:19.023Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,14 +10,14 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:24.751Z",
+      "fetched": "2026-12-31T21:14:09.316Z",
       "count": 30,
       "items": [
         {
           "id": "9ec782adf0b5cdcc",
           "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
           "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T13:29:33.000Z",
+          "published": "2026-12-31T17:53:40.000Z",
           "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
           "author": ""
         },
@@ -31,17 +31,17 @@
         },
         {
           "id": "ca6fc0aa47b525cd",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T11:25:36.000Z",
-          "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "published": "2026-12-31T20:15:31.000Z",
+          "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian mi…",
           "author": ""
         },
         {
           "id": "f11c743f9582df05",
           "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
           "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T08:35:33.000Z",
+          "published": "2026-12-31T21:12:28.000Z",
           "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
           "author": ""
         },
@@ -54,15 +54,15 @@
           "author": ""
         },
         {
-          "id": "8d84df192ed31723",
-          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T10:11:44.000Z",
-          "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+          "id": "61069995e185dbc0",
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T17:09:13.000Z",
+          "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
           "author": ""
         },
         {
-          "id": "4309f7e48a18264a",
+          "id": "c198dd6d73040fac",
           "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
           "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T11:08:35.000Z",
@@ -75,6 +75,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T10:52:37.000Z",
           "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+          "author": ""
+        },
+        {
+          "id": "2bde6994235af660",
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T10:11:44.000Z",
+          "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
           "author": ""
         },
         {
@@ -137,8 +145,8 @@
           "id": "23bf9356dda70b77",
           "title": "California's Rose Parade postponed for first time ever over relentless storm",
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T02:19:56.000Z",
-          "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+          "published": "2026-12-31T18:59:27.000Z",
+          "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
           "author": ""
         },
         {
@@ -238,19 +246,11 @@
           "author": ""
         },
         {
-          "id": "0264a4ae1331b131",
-          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T19:17:46.000Z",
-          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-          "author": ""
-        },
-        {
-          "id": "bd54476f80b04541",
-          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T18:49:24.000Z",
-          "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+          "id": "e1dd3b9c7c689e36",
+          "title": "Why has the US banned Chinese cars?",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T15:16:36.000Z",
+          "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
           "author": ""
         }
       ]
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:25.044Z",
+      "fetched": "2026-12-31T21:14:09.733Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,22 @@
           "author": "Sam Jones and agencies"
         },
         {
+          "id": "0d4afba6a46cc078",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+          "published": "2026-12-31T20:27:00.000Z",
+          "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted…",
+          "author": "Edward Helmore"
+        },
+        {
+          "id": "36ff9ec4cdb17ad2",
+          "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+          "published": "2026-12-31T18:24:38.000Z",
+          "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa…",
+          "author": "Rory Carroll"
+        },
+        {
           "id": "17c7b8184ddbab2e",
           "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
           "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
@@ -331,27 +347,11 @@
           "author": "Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier)"
         },
         {
-          "id": "1ac2cbf1faac35f9",
-          "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-          "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-          "published": "2026-12-30T19:58:33.000Z",
-          "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, M…",
-          "author": "Ruaridh Nicoll in Havana"
-        },
-        {
-          "id": "21c7535c9c43ddf5",
-          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-          "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-          "published": "2026-12-30T19:50:05.000Z",
-          "summary": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters…",
-          "author": "Jonathan Watts"
-        },
-        {
           "id": "27764ff54a72ddf0",
-          "title": "Reports highlight Chinese clampdown on unofficial Christian groups in 2026",
+          "title": "China accused of crackdown on unofficial Christian groups in 2026",
           "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
-          "published": "2026-12-31T13:26:34.000Z",
-          "summary": "Guardian review of data from church and rights organisations reveals string of raids and arrests across country over past year China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with servi…",
+          "published": "2026-12-31T14:18:30.000Z",
+          "summary": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of peo…",
           "author": "Guardian staff"
         },
         {
@@ -359,7 +359,7 @@
           "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
           "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
           "published": "2026-12-31T13:05:51.000Z",
-          "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking news email, free app or daily news podcast The Howard government lobbied the UN for …",
+          "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentag…",
           "author": "Sarah Basford Canales"
         },
         {
@@ -367,7 +367,7 @@
           "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
           "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
           "published": "2026-12-31T10:27:05.000Z",
-          "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap…",
+          "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay na…",
           "author": "Rob Davies"
         },
         {
@@ -388,18 +388,26 @@
         },
         {
           "id": "1b165378c3cd354d",
-          "title": "One million brave the rain for Sydney’s New Year celebrations",
+          "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
           "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-          "published": "2026-12-31T13:17:08.000Z",
-          "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email, free app or daily news podcast Around one million people have gathered around Sydney Harbour to celeb…",
+          "published": "2026-12-31T19:04:51.000Z",
+          "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email, free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to cel…",
           "author": "Australian Associated Press"
+        },
+        {
+          "id": "ec686a44c4a57c93",
+          "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+          "published": "2026-12-31T13:05:52.000Z",
+          "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Australia pushed to lead 2006 T…",
+          "author": "Sarah Basford Canales"
         },
         {
           "id": "dffade370b67db4e",
           "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
           "published": "2026-12-31T13:05:51.000Z",
-          "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ The former Howard government minister Nick Minchin has cast doubt on whether a hijacked plane hit the…",
+          "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ Cabinet papers: Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth…",
           "author": "Tom McIlroy Political editor"
         },
         {
@@ -407,48 +415,40 @@
           "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
           "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
           "published": "2026-12-31T13:05:50.000Z",
-          "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email, free app or daily news podcast Nick Minchin has revealed he confronted John Howard and Peter Costello over the Lib…",
-          "author": "Tom McIlroy, Political editor"
+          "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Howard government considered forcin…",
+          "author": "Tom McIlroy Political editor"
         },
         {
           "id": "5fb9d81f916fee4d",
           "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
           "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
           "published": "2026-12-31T13:05:50.000Z",
-          "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states The Howard government considered using federal law to force holdout states including Queensland to introduce daylight saving, in a bid to improve consis…",
+          "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says Australia pushed to lead 2006 Timor-Leste militar…",
           "author": "Tom McIlroy Political editor"
         },
         {
-          "id": "4dc249662b9a76cf",
-          "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
-          "published": "2026-12-31T06:18:30.000Z",
-          "summary": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email, free app or daily news podcast The Australian chapter of the rightwing activist group Turn…",
-          "author": "Sarah Basford Canales"
+          "id": "c5633f0119c2eaa0",
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+          "published": "2026-12-31T15:55:50.000Z",
+          "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the e…",
+          "author": "Peter Beaumont Senior international correspondent"
+        },
+        {
+          "id": "ca27b9b22af5bffe",
+          "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+          "published": "2026-12-31T15:38:06.000Z",
+          "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of sol…",
+          "author": "Stephen Burgen in Barcelona"
         },
         {
           "id": "c54b61cf51eea1d8",
           "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
           "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
           "published": "2026-12-31T13:41:41.000Z",
-          "summary": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed wit…",
+          "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with …",
           "author": "Jon Henley"
-        },
-        {
-          "id": "c5633f0119c2eaa0",
-          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-          "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-          "published": "2026-12-31T13:13:28.000Z",
-          "summary": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end o…",
-          "author": "Peter Beaumont Senior international correspondent"
-        },
-        {
-          "id": "3911bc6e9c317249",
-          "title": "European memorial for the victims of totalitarianism moves closer to reality",
-          "url": "https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution",
-          "published": "2026-12-31T12:00:49.000Z",
-          "summary": "Final letter of executed Czech dissident to her teenage daughter to form part of remembrance of millions of victims On a bright winter morning, a steady stream of people cross Esplanade Solidarność in Brussels, reading phones, pulling suitcases or walking purposefully across the …",
-          "author": "Jennifer Rankin in Brussels"
         },
         {
           "id": "28492750d0fad070",
@@ -467,11 +467,19 @@
           "author": "Jon Henley"
         },
         {
+          "id": "1faf46abb489121e",
+          "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "published": "2026-12-31T17:05:15.000Z",
+          "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on I…",
+          "author": "Jillian Ambrose Energy correspondent"
+        },
+        {
           "id": "93f759439432a4dd",
           "title": "Palestinian-American goes on hunger strike in Israeli detention",
           "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
           "published": "2026-12-31T13:24:24.000Z",
-          "summary": "Hatem al-Mohtasib being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad …",
+          "summary": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad con…",
           "author": "Geneva Abdul, Jason Burke and Shrai Popat"
         },
         {
@@ -497,14 +505,6 @@
           "published": "2026-12-30T22:30:00.000Z",
           "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been …",
           "author": "Reuters"
-        },
-        {
-          "id": "66aa4198aaa0130d",
-          "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-          "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-          "published": "2026-12-30T14:36:14.000Z",
-          "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by rac…",
-          "author": "Peter Beaumont Senior international correspondent"
         }
       ]
     },
@@ -516,30 +516,46 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:25.332Z",
+      "fetched": "2026-12-31T21:14:10.067Z",
       "count": 30,
       "items": [
         {
           "id": "67279d2b0760d47c",
-          "title": "The Year When Ukraine Went Back on the Offensive",
+          "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
           "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-          "published": "2026-12-31T10:01:26.000Z",
-          "summary": "Operation Whale, Ukraine’s largest counteroffensive in years, shows that momentum on the battlefield is no longer going Russia’s way.",
+          "published": "2026-12-31T15:44:07.000Z",
+          "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
           "author": "Constant Méheut, Olha Konovalova and Johanna-Maria Fritz"
         },
         {
           "id": "b02f50da1cc1c2e1",
           "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
           "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-          "published": "2026-12-31T11:01:54.000Z",
+          "published": "2026-12-31T20:51:03.000Z",
           "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
           "author": "Farnaz Fassihi"
         },
         {
-          "id": "839915a02086773e",
+          "id": "502c46910484a002",
+          "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+          "published": "2026-12-31T15:57:43.000Z",
+          "summary": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
+          "author": "Christopher F. Schuetze"
+        },
+        {
+          "id": "1909e8e4b18a8809",
+          "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+          "published": "2026-12-31T18:14:49.000Z",
+          "summary": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+          "author": "David M. Halbfinger and Johnatan Reiss"
+        },
+        {
+          "id": "fcb81ffa8ad449f2",
           "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-          "published": "2026-12-31T12:18:58.000Z",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+          "published": "2026-12-31T15:08:32.000Z",
           "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
           "author": "Yeganeh Torbati and Sanam Mahoozi"
         },
@@ -608,34 +624,34 @@
           "author": "Mark Landler"
         },
         {
-          "id": "9880a8692f39f178",
-          "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-          "published": "2026-12-30T19:59:42.000Z",
-          "summary": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
-          "author": "Safak Timur"
+          "id": "2d8295c70eca43c0",
+          "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
+          "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+          "published": "2026-12-31T21:10:22.000Z",
+          "summary": "An insurgent group in the country’s north has carried out several attacks on churches in recent weeks, according to church leaders.",
+          "author": "Tavares Cebola and Lynsey Chutel"
         },
         {
-          "id": "143226c418b61ac3",
-          "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-          "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-          "published": "2026-12-30T21:25:28.000Z",
-          "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-          "author": "Choe Sang-Hun"
+          "id": "1c0e71c8d6ba5f7e",
+          "title": "New Year’s 2027: Celebrations Around the World",
+          "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+          "published": "2026-12-31T18:44:10.000Z",
+          "summary": "See how people across the globe ushered in the new year.",
+          "author": "Victor Mather"
         },
         {
           "id": "82311cb3a0075984",
           "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
           "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-          "published": "2026-12-31T12:21:41.000Z",
-          "summary": "The cameraman Eltayib Hassan was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
+          "published": "2026-12-31T19:18:08.000Z",
+          "summary": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
           "author": "Brian O. Otieno and Abdalrahman Altayeb"
         },
         {
           "id": "e908f61bf3ac0a37",
           "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
           "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-          "published": "2026-12-31T13:36:41.000Z",
+          "published": "2026-12-31T20:02:29.000Z",
           "summary": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
           "author": "Showkat Nanda, Hari Kumar and Jeremy W. Peters"
         },
@@ -659,7 +675,7 @@
           "id": "c31d1bbad4100fce",
           "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
           "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-          "published": "2026-12-31T05:01:11.000Z",
+          "published": "2026-12-31T20:22:43.000Z",
           "summary": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
           "author": "Damien Cave"
         },
@@ -667,7 +683,7 @@
           "id": "67d63260f2fd0186",
           "title": "Who’s in Charge in Cuba",
           "url": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
-          "published": "2026-12-31T11:38:20.000Z",
+          "published": "2026-12-31T16:35:37.000Z",
           "summary": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
           "author": "Jack Nicas, Leila Medina, Rebecca Suner, Joey Sendaydiego and Coleman Lowndes"
         },
@@ -683,9 +699,17 @@
           "id": "ca1506b6942b2892",
           "title": "The Lives They Lived",
           "url": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html",
-          "published": "2026-12-31T05:42:26.000Z",
+          "published": "2026-12-31T05:42:27.000Z",
           "summary": "Remembering six people we lost in 2026 who changed how we see, hear and live.",
           "author": ""
+        },
+        {
+          "id": "9880a8692f39f178",
+          "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+          "published": "2026-12-30T19:59:42.000Z",
+          "summary": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+          "author": "Safak Timur"
         },
         {
           "id": "8af2ff4290840a58",
@@ -720,44 +744,20 @@
           "author": "Maria Abi-Habib"
         },
         {
+          "id": "143226c418b61ac3",
+          "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+          "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+          "published": "2026-12-30T21:25:28.000Z",
+          "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+          "author": "Choe Sang-Hun"
+        },
+        {
           "id": "eb42816cf81ef018",
           "title": "Long Before Castro, Dictators Ruled Cuba",
           "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
           "published": "2026-12-30T20:43:14.000Z",
           "summary": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
           "author": "Ephrat Livni"
-        },
-        {
-          "id": "1ce17e08a17232a5",
-          "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
-          "published": "2026-12-30T03:55:37.000Z",
-          "summary": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
-          "author": "Annie Correal and Jonathan Swan"
-        },
-        {
-          "id": "08575c611662c9fe",
-          "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
-          "published": "2026-12-30T07:20:55.000Z",
-          "summary": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.",
-          "author": "James Wagner"
-        },
-        {
-          "id": "3dec746e28f9649b",
-          "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-          "published": "2026-12-30T01:13:03.000Z",
-          "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
-          "author": "Anton Troianovski and Edward Wong"
-        },
-        {
-          "id": "490a71d11aacc843",
-          "title": "Behind Trump’s Western Hemisphere Power Play",
-          "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
-          "published": "2026-12-30T20:39:46.000Z",
-          "summary": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
-          "author": "David E. Sanger, Alexandra Ostasiewicz, Coleman Lowndes and Shawn Paik"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:25.649Z",
+      "fetched": "2026-12-31T21:14:10.478Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:26.240Z",
+      "fetched": "2026-12-31T21:14:11.032Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:30.223Z",
+      "fetched": "2026-12-31T21:14:14.520Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:32.102Z",
+      "fetched": "2026-12-31T21:14:15.586Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:32.427Z",
+      "fetched": "2026-12-31T21:14:16.140Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:34.513Z",
+      "fetched": "2026-12-31T21:14:18.439Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T13:58:34.799Z",
+      "fetched": "2026-12-31T21:14:18.772Z",
       "count": 10,
       "items": [
         {
