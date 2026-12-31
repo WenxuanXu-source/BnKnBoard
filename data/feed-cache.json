@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T21:05:14.091Z",
+  "generated": "2026-12-31T05:18:25.096Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:02.965Z",
-      "count": 29,
+      "fetched": "2026-12-31T05:18:13.985Z",
+      "count": 28,
       "items": [
         {
-          "id": "80b5db7941cc94ef",
-          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T16:12:12.000Z",
-          "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+          "id": "dd7aa7bc5d87fd40",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T04:30:42.000Z",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "author": ""
+        },
+        {
+          "id": "ca6fc0aa47b525cd",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T21:03:27.000Z",
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "author": ""
+        },
+        {
+          "id": "bee792b907890c54",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T01:52:39.000Z",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
           "author": ""
         },
         {
@@ -30,11 +46,11 @@
           "author": ""
         },
         {
-          "id": "fb2b2d315d7687e5",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T17:46:28.000Z",
-          "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+          "id": "4f8683b6825ac46a",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T04:03:45.000Z",
+          "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
           "author": ""
         },
         {
@@ -54,27 +70,27 @@
           "author": ""
         },
         {
-          "id": "802c72a8b258e8a1",
+          "id": "08098e685b6ad699",
           "title": "Bishop says more than 30 Christians beheaded in Mozambique",
           "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T15:35:16.000Z",
+          "published": "2026-12-31T01:16:09.000Z",
           "summary": "The latest attacks have drawn condemnation from countries around the world.",
           "author": ""
         },
         {
-          "id": "1ef4e76b3d65233c",
-          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T19:17:46.000Z",
-          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+          "id": "863bc39be48a335a",
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T16:12:12.000Z",
+          "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
           "author": ""
         },
         {
           "id": "23bf9356dda70b77",
-          "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T18:09:22.000Z",
-          "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+          "published": "2026-12-31T02:19:56.000Z",
+          "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
           "author": ""
         },
         {
@@ -150,19 +166,11 @@
           "author": ""
         },
         {
-          "id": "b4970999cedf773e",
-          "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T07:09:20.000Z",
-          "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-          "author": ""
-        },
-        {
-          "id": "66b437c0403e293f",
-          "title": "Ukrainians hope for respite ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T18:33:47.000Z",
-          "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+          "id": "4bc991737c0e5077",
+          "title": "Watch: On the ground in Cuba after US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T19:59:03.000Z",
+          "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
           "author": ""
         },
         {
@@ -190,19 +198,19 @@
           "author": ""
         },
         {
-          "id": "37a42f66f5400b83",
-          "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-          "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-29T17:48:33.000Z",
-          "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+          "id": "0264a4ae1331b131",
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T19:17:46.000Z",
+          "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
           "author": ""
         },
         {
-          "id": "f75a50fd361c4939",
-          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-29T16:44:33.000Z",
-          "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+          "id": "3a8a0d0179e714b0",
+          "title": "The 'quiet' Indian films that made a mark in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-30T23:17:53.000Z",
+          "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
           "author": ""
         },
         {
@@ -228,22 +236,6 @@
           "published": "2026-12-30T11:43:44.000Z",
           "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
           "author": ""
-        },
-        {
-          "id": "1b00feeb3a3e27e9",
-          "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-          "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T03:31:51.000Z",
-          "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-          "author": ""
-        },
-        {
-          "id": "2ab3ef780c4844a0",
-          "title": "US strike on Havana in maps and images",
-          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-29T13:34:52.000Z",
-          "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-          "author": ""
         }
       ]
     },
@@ -255,9 +247,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:03.254Z",
+      "fetched": "2026-12-31T05:18:14.412Z",
       "count": 30,
       "items": [
+        {
+          "id": "d5cd3df3c9e6e4ba",
+          "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+          "published": "2026-12-31T05:00:42.000Z",
+          "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, an…",
+          "author": "Eromo Egbejule West African correspondent"
+        },
         {
           "id": "581ee2d2d183790d",
           "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
@@ -291,27 +291,27 @@
           "author": "Eromo Egbejule in Port Harcourt and Yenagoa"
         },
         {
-          "id": "dfb71af2414cf8d7",
-          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-          "published": "2026-12-26T07:15:27.000Z",
-          "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The hea…",
-          "author": "Agence France-Presse"
+          "id": "67c9336c38a530d8",
+          "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "published": "2026-12-31T04:49:39.000Z",
+          "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes …",
+          "author": "Rory Carroll"
         },
         {
           "id": "ada3cdc7231124ce",
-          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
           "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "published": "2026-12-30T20:46:14.000Z",
-          "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspi…",
+          "published": "2026-12-30T22:27:55.000Z",
+          "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. …",
           "author": "Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier)"
         },
         {
           "id": "1ac2cbf1faac35f9",
-          "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+          "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
           "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
           "published": "2026-12-30T19:58:33.000Z",
-          "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on…",
+          "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, M…",
           "author": "Ruaridh Nicoll in Havana"
         },
         {
@@ -323,20 +323,20 @@
           "author": "Jonathan Watts"
         },
         {
-          "id": "67c9336c38a530d8",
-          "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-          "published": "2026-12-30T19:22:49.000Z",
-          "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further critic…",
-          "author": "Rory Carroll"
-        },
-        {
           "id": "5c2e78b0035d5cea",
           "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
           "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
           "published": "2026-12-30T16:48:18.000Z",
           "summary": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio, his secretary of state, is having “extremely good talks” with unnamed officials in Cuba, after the airstrike…",
           "author": "Shrai Popat"
+        },
+        {
+          "id": "8be52aa782ebd49d",
+          "title": "Chinese engines are powering new wave of Russian drones, experts say",
+          "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+          "published": "2026-12-31T05:00:43.000Z",
+          "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack d…",
+          "author": "Amy Hawkins in Beijing"
         },
         {
           "id": "4738f3dac2e19c78",
@@ -371,12 +371,20 @@
           "author": "Rebecca Bailey in Shenzhen"
         },
         {
-          "id": "b60f8533cccbda90",
-          "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-          "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-          "published": "2026-12-25T05:00:46.000Z",
-          "summary": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the…",
-          "author": "Chris Baraniuk"
+          "id": "b31c0ffcca5b3686",
+          "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+          "published": "2026-12-31T03:56:28.000Z",
+          "summary": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email, free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist i…",
+          "author": "Cait Kelly"
+        },
+        {
+          "id": "a0778bb1326c107a",
+          "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+          "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+          "published": "2026-12-31T02:08:58.000Z",
+          "summary": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email, free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. Th…",
+          "author": "Achol Arok"
         },
         {
           "id": "ad3dbd056a0c8af0",
@@ -403,20 +411,12 @@
           "author": "Petra Stock and Achol Arok"
         },
         {
-          "id": "a551156c30a456b3",
-          "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
-          "published": "2026-12-29T23:05:41.000Z",
-          "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email, free app or daily news podcast A driver has died in a car fire on the Sydney Harbour Bridge, with New South Wales police inve…",
-          "author": "Nino Bucci and Achol Arok"
-        },
-        {
-          "id": "1d37e253e83091d7",
-          "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-          "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-          "published": "2026-12-29T22:09:49.000Z",
-          "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and …",
-          "author": "Stephanie Convery"
+          "id": "4b4e6ac9bd905f8a",
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "published": "2026-12-30T23:18:16.000Z",
+          "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays bega…",
+          "author": "Peter Beaumont"
         },
         {
           "id": "0d1825cc5b8eccc2",
@@ -435,14 +435,6 @@
           "author": "Joanna Partridge"
         },
         {
-          "id": "4b4e6ac9bd905f8a",
-          "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
-          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-          "published": "2026-12-30T16:02:46.000Z",
-          "summary": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and n…",
-          "author": "Peter Beaumont"
-        },
-        {
           "id": "236aa2b9d4cc71a4",
           "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
           "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
@@ -459,6 +451,30 @@
           "author": "Julia Kollewe"
         },
         {
+          "id": "fbe7ebabd727a693",
+          "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+          "published": "2026-12-31T05:00:40.000Z",
+          "summary": "President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it At face value, it’s just a number. But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature an…",
+          "author": "Robert Tait in Washington"
+        },
+        {
+          "id": "df015df3ffca9b97",
+          "title": "Trump reportedly mulling new attacks on Iran",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "published": "2026-12-31T02:29:02.000Z",
+          "summary": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes against Iran, several US media outlets reported on Wednesday, just days after ordering airstrikes on C…",
+          "author": "Guardian staff and agencies"
+        },
+        {
+          "id": "89b31e33fea72d1d",
+          "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+          "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+          "published": "2026-12-30T22:30:00.000Z",
+          "summary": "British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been …",
+          "author": "Reuters"
+        },
+        {
           "id": "66aa4198aaa0130d",
           "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
           "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
@@ -473,30 +489,6 @@
           "published": "2026-12-30T05:00:11.000Z",
           "summary": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – somet…",
           "author": "William Christou in Beirut"
-        },
-        {
-          "id": "c3c96d9d21e07362",
-          "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-          "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-          "published": "2026-12-29T21:16:47.000Z",
-          "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new pr…",
-          "author": "Jason Burke in Jerusalem and Seham Tantesh in Gaza"
-        },
-        {
-          "id": "8536c6fc20493a42",
-          "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-          "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-          "published": "2026-12-28T17:16:46.000Z",
-          "summary": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Irania…",
-          "author": "Patrick Wintour Diplomatic editor"
-        },
-        {
-          "id": "3de0189b2a6debe7",
-          "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-          "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-          "published": "2026-12-28T13:02:52.000Z",
-          "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him …",
-          "author": "Jason Burke in Jerusalem"
         }
       ]
     },
@@ -508,7 +500,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:03.612Z",
+      "fetched": "2026-12-31T05:18:14.789Z",
       "count": 30,
       "items": [
         {
@@ -531,7 +523,7 @@
           "id": "2d147de9a2de1c78",
           "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
           "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-          "published": "2026-12-30T16:27:15.000Z",
+          "published": "2026-12-30T21:07:10.000Z",
           "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
           "author": "Kim Barker and Oleksandra Mykolyshyn"
         },
@@ -547,7 +539,7 @@
           "id": "53ea6e9429c9296f",
           "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
           "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-          "published": "2026-12-30T20:31:44.000Z",
+          "published": "2026-12-30T22:31:23.000Z",
           "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
           "author": "Genevieve Glatsky and José María León Cabrera"
         },
@@ -571,7 +563,7 @@
           "id": "143226c418b61ac3",
           "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
           "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-          "published": "2026-12-30T03:59:06.000Z",
+          "published": "2026-12-30T21:25:28.000Z",
           "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
           "author": "Choe Sang-Hun"
         },
@@ -616,6 +608,54 @@
           "author": "Christina Goldbaum and Saad Alnassife"
         },
         {
+          "id": "7af11b8aff6c2587",
+          "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+          "published": "2026-12-31T05:01:21.000Z",
+          "summary": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+          "author": "Farnaz Fassihi"
+        },
+        {
+          "id": "5b6d592df6397c51",
+          "title": "Cuban Officials Say They Are Digging In for a Fight",
+          "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
+          "published": "2026-12-31T05:01:19.000Z",
+          "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
+          "author": "Jack Nicas"
+        },
+        {
+          "id": "c31d1bbad4100fce",
+          "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+          "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
+          "published": "2026-12-31T05:01:11.000Z",
+          "summary": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
+          "author": "Damien Cave"
+        },
+        {
+          "id": "8ab3dd625c912765",
+          "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+          "published": "2026-12-31T05:01:10.000Z",
+          "summary": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
+          "author": "Stephen Castle"
+        },
+        {
+          "id": "67d63260f2fd0186",
+          "title": "Who’s in Charge in Cuba",
+          "url": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+          "published": "2026-12-31T01:57:12.000Z",
+          "summary": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
+          "author": "Jack Nicas, Leila Medina, Rebecca Suner, Joey Sendaydiego and Coleman Lowndes"
+        },
+        {
+          "id": "2e0d3fa550383aaa",
+          "title": "Trump Considers Blocking Somalis From Sending Money Home",
+          "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+          "published": "2026-12-30T23:24:58.000Z",
+          "summary": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
+          "author": "Hussein Mohamed and Brian O. Otieno"
+        },
+        {
           "id": "ca1506b6942b2892",
           "title": "The Lives They Lived",
           "url": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html",
@@ -627,7 +667,7 @@
           "id": "81c966bcc2b5e446",
           "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
           "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
-          "published": "2026-12-30T17:00:39.000Z",
+          "published": "2026-12-30T17:00:40.000Z",
           "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
           "author": "Ali Watkins"
         },
@@ -702,54 +742,6 @@
           "published": "2026-12-30T06:26:08.000Z",
           "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
           "author": "Chris Buckley and Lily Kuo"
-        },
-        {
-          "id": "8b7ecee20da46869",
-          "title": "The Pope Got a Surprise Present: A Puppy",
-          "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-          "published": "2026-12-29T22:46:05.000Z",
-          "summary": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
-          "author": "Amanda Holpuch and Elisabetta Povoledo"
-        },
-        {
-          "id": "d3636c433fe9d220",
-          "title": "Dirtier Air, Dirtier Water",
-          "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-          "published": "2026-12-29T19:53:49.000Z",
-          "summary": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
-          "author": "Claire Brown"
-        },
-        {
-          "id": "833122898376164e",
-          "title": "Several Cuban Activists Arrested After U.S. Strike",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-          "published": "2026-12-29T19:54:01.000Z",
-          "summary": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
-          "author": "Frances Robles"
-        },
-        {
-          "id": "8cc9ec3694ba623c",
-          "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-          "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-          "published": "2026-12-29T19:39:46.000Z",
-          "summary": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
-          "author": "Ivan Nechepurenko, Polina Ivanova and Johanna Lemola"
-        },
-        {
-          "id": "d415489a417ffe00",
-          "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-          "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-          "published": "2026-12-29T17:31:00.000Z",
-          "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-          "author": "James Paton"
-        },
-        {
-          "id": "b23a54202b9a8b4d",
-          "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-          "published": "2026-12-29T16:47:43.000Z",
-          "summary": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
-          "author": "Shuaib Almosawa, Abdi Latif Dahir and James McManagan"
         }
       ]
     },
@@ -759,8 +751,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2026-12-30T21:05:03.891Z",
       "count": 30,
       "items": [
@@ -1014,7 +1006,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:04.475Z",
+      "fetched": "2026-12-31T05:18:16.417Z",
       "count": 15,
       "items": [
         {
@@ -1147,7 +1139,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:08.747Z",
+      "fetched": "2026-12-31T05:18:19.953Z",
       "count": 10,
       "items": [
         {
@@ -1240,7 +1232,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:09.823Z",
+      "fetched": "2026-12-31T05:18:21.231Z",
       "count": 1,
       "items": [
         {
@@ -1261,7 +1253,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:10.245Z",
+      "fetched": "2026-12-31T05:18:21.578Z",
       "count": 10,
       "items": [
         {
@@ -1354,7 +1346,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:13.456Z",
+      "fetched": "2026-12-31T05:18:24.471Z",
       "count": 10,
       "items": [
         {
@@ -1447,7 +1439,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-30T21:05:13.841Z",
+      "fetched": "2026-12-31T05:18:24.847Z",
       "count": 10,
       "items": [
         {
