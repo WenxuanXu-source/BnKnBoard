@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:14:19.023Z",
+  "generated": "2027-01-01T05:41:00.630Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,19 +10,67 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:09.316Z",
+      "fetched": "2027-01-01T05:40:50.526Z",
       "count": 30,
       "items": [
         {
-          "id": "9ec782adf0b5cdcc",
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T17:53:40.000Z",
-          "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+          "id": "7ce58833ed73ccbb",
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T01:43:18.000Z",
+          "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
           "author": ""
         },
         {
-          "id": "336da8da9c808fa2",
+          "id": "e58542a734002cd6",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T04:10:27.000Z",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "author": ""
+        },
+        {
+          "id": "f83ec0e5176ce33a",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T21:09:02.000Z",
+          "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+          "author": ""
+        },
+        {
+          "id": "9dbcf06a8e59439a",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T21:46:27.000Z",
+          "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+          "author": ""
+        },
+        {
+          "id": "8ddc0b8076ae9f1c",
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T02:52:11.000Z",
+          "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+          "author": ""
+        },
+        {
+          "id": "6fbeede1abfadd85",
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T01:08:55.000Z",
+          "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+          "author": ""
+        },
+        {
+          "id": "d04343b759811924",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T20:15:31.000Z",
+          "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+          "author": ""
+        },
+        {
+          "id": "0dab0f2f6dcb9192",
           "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
           "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T12:33:17.000Z",
@@ -30,35 +78,19 @@
           "author": ""
         },
         {
-          "id": "ca6fc0aa47b525cd",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T20:15:31.000Z",
-          "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian mi…",
-          "author": ""
-        },
-        {
-          "id": "f11c743f9582df05",
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T21:12:28.000Z",
-          "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-          "author": ""
-        },
-        {
-          "id": "dd7aa7bc5d87fd40",
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T07:20:23.000Z",
-          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-          "author": ""
-        },
-        {
-          "id": "61069995e185dbc0",
+          "id": "67af75a46ce12f0c",
           "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
           "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T17:09:13.000Z",
           "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+          "author": ""
+        },
+        {
+          "id": "53df9310441925b2",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T07:20:23.000Z",
+          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
           "author": ""
         },
         {
@@ -145,7 +177,7 @@
           "id": "23bf9356dda70b77",
           "title": "California's Rose Parade postponed for first time ever over relentless storm",
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T18:59:27.000Z",
+          "published": "2027-01-01T02:43:08.000Z",
           "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
           "author": ""
         },
@@ -190,27 +222,19 @@
           "author": ""
         },
         {
-          "id": "01a5c47d8358bfc5",
-          "title": "New Dune film to be released in China despite cancellation of premiere",
-          "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T12:51:21.000Z",
-          "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+          "id": "8b8df3d70ed213aa",
+          "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+          "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T22:01:34.000Z",
+          "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
           "author": ""
         },
         {
-          "id": "75db28d3008cf369",
-          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T17:50:01.000Z",
-          "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-          "author": ""
-        },
-        {
-          "id": "ecab6d7f9e895792",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T10:47:35.000Z",
-          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "id": "1d632d0a873ff1f4",
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31T17:51:20.000Z",
+          "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
           "author": ""
         },
         {
@@ -228,30 +252,6 @@
           "published": "2026-12-30T13:02:34.000Z",
           "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
           "author": ""
-        },
-        {
-          "id": "c33b92b2e4613e86",
-          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-          "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T06:10:02.000Z",
-          "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-          "author": ""
-        },
-        {
-          "id": "9e4083370da38097",
-          "title": "Car leaves path of destruction in Colorado craft store crash",
-          "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T17:22:24.000Z",
-          "summary": "Local police released footage showing the vehicle inside the damaged store.",
-          "author": ""
-        },
-        {
-          "id": "e1dd3b9c7c689e36",
-          "title": "Why has the US banned Chinese cars?",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T15:16:36.000Z",
-          "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:09.733Z",
+      "fetched": "2027-01-01T05:40:50.826Z",
       "count": 30,
       "items": [
         {
@@ -307,6 +307,22 @@
           "author": "Sam Jones and agencies"
         },
         {
+          "id": "cc6b145c43a94fc6",
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "published": "2027-01-01T01:02:27.000Z",
+          "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used…",
+          "author": "Associated Press"
+        },
+        {
+          "id": "6f27b8cd08460c8e",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "published": "2026-12-31T23:20:27.000Z",
+          "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade …",
+          "author": "Reuters"
+        },
+        {
           "id": "0d4afba6a46cc078",
           "title": "Trump says US working to get stranded Americans out of Cuba",
           "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
@@ -329,22 +345,6 @@
           "published": "2026-12-31T11:00:49.000Z",
           "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strateg…",
           "author": "Angélica Franganillo Diaz in Miami"
-        },
-        {
-          "id": "67c9336c38a530d8",
-          "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-          "published": "2026-12-31T04:49:39.000Z",
-          "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes …",
-          "author": "Rory Carroll"
-        },
-        {
-          "id": "ada3cdc7231124ce",
-          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-          "published": "2026-12-30T22:27:55.000Z",
-          "summary": "This live blog is now closed. You can read our latest full report here: Cuban president vows never to surrender The Castros who could be key to how Cuba crisis plays out in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. …",
-          "author": "Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier)"
         },
         {
           "id": "27764ff54a72ddf0",
@@ -387,50 +387,50 @@
           "author": "Agence France-Presse"
         },
         {
-          "id": "1b165378c3cd354d",
-          "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-          "published": "2026-12-31T19:04:51.000Z",
-          "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email, free app or daily news podcast Huge crowds defied grim weather to gather around Sydney Harbour to cel…",
+          "id": "67fd9ce3c2261e6f",
+          "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+          "published": "2027-01-01T05:27:42.000Z",
+          "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email, free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher …",
+          "author": "Nino Bucci"
+        },
+        {
+          "id": "a5695ded73e67307",
+          "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+          "published": "2027-01-01T04:55:18.000Z",
+          "summary": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email, free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than $…",
           "author": "Australian Associated Press"
         },
         {
-          "id": "ec686a44c4a57c93",
-          "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
-          "published": "2026-12-31T13:05:52.000Z",
-          "summary": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Australia pushed to lead 2006 T…",
-          "author": "Sarah Basford Canales"
+          "id": "bb2924eb27b3dfa7",
+          "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+          "published": "2027-01-01T04:54:27.000Z",
+          "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email, free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia an…",
+          "author": "Achol Arok"
         },
         {
-          "id": "dffade370b67db4e",
-          "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-          "published": "2026-12-31T13:05:51.000Z",
-          "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ Cabinet papers: Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth…",
-          "author": "Tom McIlroy Political editor"
+          "id": "180af6931305f3cc",
+          "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+          "published": "2027-01-01T04:49:47.000Z",
+          "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email, free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near h…",
+          "author": "Penry Buckley NSW state reporter"
         },
         {
-          "id": "96e4679bc4414692",
-          "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-          "published": "2026-12-31T13:05:50.000Z",
-          "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash Howard government considered forcin…",
-          "author": "Tom McIlroy Political editor"
-        },
-        {
-          "id": "5fb9d81f916fee4d",
-          "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-          "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-          "published": "2026-12-31T13:05:50.000Z",
-          "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states Revelation of Howard-Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says Australia pushed to lead 2006 Timor-Leste militar…",
-          "author": "Tom McIlroy Political editor"
+          "id": "925dabb9972a0461",
+          "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+          "published": "2027-01-01T02:26:31.000Z",
+          "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a …",
+          "author": "Achol Arok"
         },
         {
           "id": "c5633f0119c2eaa0",
           "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
           "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-          "published": "2026-12-31T15:55:50.000Z",
+          "published": "2026-12-31T22:45:18.000Z",
           "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the e…",
           "author": "Peter Beaumont Senior international correspondent"
         },
@@ -516,7 +516,7 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:10.067Z",
+      "fetched": "2027-01-01T05:40:51.175Z",
       "count": 30,
       "items": [
         {
@@ -624,6 +624,30 @@
           "author": "Mark Landler"
         },
         {
+          "id": "79e701500eecc7d9",
+          "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+          "published": "2027-01-01T05:01:04.000Z",
+          "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+          "author": "Megan Specia"
+        },
+        {
+          "id": "fb08cd4c3849aaa2",
+          "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+          "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+          "published": "2026-12-31T23:33:45.000Z",
+          "summary": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
+          "author": "Genevieve Glatsky"
+        },
+        {
+          "id": "c67c0d981112a8f6",
+          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+          "published": "2027-01-01T00:21:33.000Z",
+          "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+          "author": "Ian Austen"
+        },
+        {
           "id": "2d8295c70eca43c0",
           "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
           "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
@@ -635,7 +659,7 @@
           "id": "1c0e71c8d6ba5f7e",
           "title": "New Year’s 2027: Celebrations Around the World",
           "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-          "published": "2026-12-31T18:44:10.000Z",
+          "published": "2027-01-01T05:22:07.000Z",
           "summary": "See how people across the globe ushered in the new year.",
           "author": "Victor Mather"
         },
@@ -734,30 +758,6 @@
           "published": "2026-12-30T10:00:07.000Z",
           "summary": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
           "author": "Victoria Kim and Matt Richtel"
-        },
-        {
-          "id": "af93fc87a859d512",
-          "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-          "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-          "published": "2026-12-30T13:33:52.000Z",
-          "summary": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-          "author": "Maria Abi-Habib"
-        },
-        {
-          "id": "143226c418b61ac3",
-          "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-          "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-          "published": "2026-12-30T21:25:28.000Z",
-          "summary": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
-          "author": "Choe Sang-Hun"
-        },
-        {
-          "id": "eb42816cf81ef018",
-          "title": "Long Before Castro, Dictators Ruled Cuba",
-          "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
-          "published": "2026-12-30T20:43:14.000Z",
-          "summary": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
-          "author": "Ephrat Livni"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:10.478Z",
+      "fetched": "2027-01-01T05:40:51.506Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:11.032Z",
+      "fetched": "2027-01-01T05:40:51.877Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:14.520Z",
+      "fetched": "2027-01-01T05:40:55.556Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:15.586Z",
+      "fetched": "2027-01-01T05:40:56.765Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:16.140Z",
+      "fetched": "2027-01-01T05:40:57.136Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:18.439Z",
+      "fetched": "2027-01-01T05:41:00.023Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2026-12-31T21:14:18.772Z",
+      "fetched": "2027-01-01T05:41:00.379Z",
       "count": 10,
       "items": [
         {
