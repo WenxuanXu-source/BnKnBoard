@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T05:41:00.630Z",
+  "generated": "2027-01-01T14:37:13.518Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,15 +10,47 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:50.526Z",
+      "fetched": "2027-01-01T14:37:00.443Z",
       "count": 30,
       "items": [
         {
-          "id": "7ce58833ed73ccbb",
-          "title": "At least 60 dead after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T01:43:18.000Z",
-          "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+          "id": "9dbcf06a8e59439a",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T10:41:37.000Z",
+          "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+          "author": ""
+        },
+        {
+          "id": "238211dca5e37042",
+          "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T13:10:09.000Z",
+          "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "author": ""
+        },
+        {
+          "id": "56ecd50d73b052be",
+          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T11:03:29.000Z",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "author": ""
+        },
+        {
+          "id": "7780c03e3d8db467",
+          "title": "In pictures: World rings in new year with spectacular celebrations",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T11:47:07.000Z",
+          "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+          "author": ""
+        },
+        {
+          "id": "9a57a7330fa329b0",
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T06:13:43.000Z",
+          "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
           "author": ""
         },
         {
@@ -30,7 +62,15 @@
           "author": ""
         },
         {
-          "id": "f83ec0e5176ce33a",
+          "id": "6fbeede1abfadd85",
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T01:08:55.000Z",
+          "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+          "author": ""
+        },
+        {
+          "id": "a392671aca2bad1a",
           "title": "'The toughest year for Cubans' - BBC reports from Havana",
           "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T21:09:02.000Z",
@@ -38,27 +78,11 @@
           "author": ""
         },
         {
-          "id": "9dbcf06a8e59439a",
-          "title": "Trump says US working to get stranded Americans out of Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31T21:46:27.000Z",
-          "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-          "author": ""
-        },
-        {
-          "id": "8ddc0b8076ae9f1c",
+          "id": "f5e31b86f5a280b7",
           "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
           "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
           "published": "2027-01-01T02:52:11.000Z",
           "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-          "author": ""
-        },
-        {
-          "id": "6fbeede1abfadd85",
-          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T01:08:55.000Z",
-          "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
           "author": ""
         },
         {
@@ -206,19 +230,11 @@
           "author": ""
         },
         {
-          "id": "e073c41d676e1ce9",
-          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T10:28:38.000Z",
-          "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-          "author": ""
-        },
-        {
-          "id": "5b3a41639231ef93",
-          "title": "Corsican crime figure shot dead in French Riviera",
-          "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T11:50:23.000Z",
-          "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+          "id": "b7446ae3a83a0888",
+          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T12:16:53.000Z",
+          "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
           "author": ""
         },
         {
@@ -226,7 +242,7 @@
           "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
           "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T22:01:34.000Z",
-          "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+          "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
           "author": ""
         },
         {
@@ -235,22 +251,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31T17:51:20.000Z",
           "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-          "author": ""
-        },
-        {
-          "id": "4bc991737c0e5077",
-          "title": "Watch: On the ground in Cuba after US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T19:59:03.000Z",
-          "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-          "author": ""
-        },
-        {
-          "id": "7db13c1e7c84d188",
-          "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-          "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T13:02:34.000Z",
-          "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
           "author": ""
         }
       ]
@@ -263,9 +263,17 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:50.826Z",
+      "fetched": "2027-01-01T14:37:00.791Z",
       "count": 30,
       "items": [
+        {
+          "id": "3fe581f3202039ad",
+          "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+          "published": "2027-01-01T10:45:20.000Z",
+          "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain…",
+          "author": "Rachel Savage"
+        },
         {
           "id": "fe421b959cb7c77c",
           "title": "After 30 years, is the ANC’s domination of South African politics fading?",
@@ -299,12 +307,12 @@
           "author": "Rachel Savage Southern Africa correspondent. Photography and video by James Oatway"
         },
         {
-          "id": "d7f19cf2dd8855ea",
-          "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-          "published": "2026-12-27T16:48:23.000Z",
-          "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened…",
-          "author": "Sam Jones and agencies"
+          "id": "98a01147bcc955aa",
+          "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+          "published": "2027-01-01T13:24:26.000Z",
+          "summary": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana. The former president said…",
+          "author": "Rory Carroll"
         },
         {
           "id": "cc6b145c43a94fc6",
@@ -337,14 +345,6 @@
           "published": "2026-12-31T18:24:38.000Z",
           "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa…",
           "author": "Rory Carroll"
-        },
-        {
-          "id": "17c7b8184ddbab2e",
-          "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-          "published": "2026-12-31T11:00:49.000Z",
-          "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strateg…",
-          "author": "Angélica Franganillo Diaz in Miami"
         },
         {
           "id": "27764ff54a72ddf0",
@@ -387,6 +387,22 @@
           "author": "Agence France-Presse"
         },
         {
+          "id": "87265c8e4643b6d3",
+          "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+          "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+          "published": "2027-01-01T10:56:01.000Z",
+          "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email, free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously injure…",
+          "author": "Australian Associated Press"
+        },
+        {
+          "id": "bb2924eb27b3dfa7",
+          "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+          "published": "2027-01-01T06:58:16.000Z",
+          "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email, free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia an…",
+          "author": "Achol Arok"
+        },
+        {
           "id": "67fd9ce3c2261e6f",
           "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
           "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
@@ -403,14 +419,6 @@
           "author": "Australian Associated Press"
         },
         {
-          "id": "bb2924eb27b3dfa7",
-          "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-          "published": "2027-01-01T04:54:27.000Z",
-          "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email, free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia an…",
-          "author": "Achol Arok"
-        },
-        {
           "id": "180af6931305f3cc",
           "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
           "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
@@ -419,12 +427,28 @@
           "author": "Penry Buckley NSW state reporter"
         },
         {
-          "id": "925dabb9972a0461",
-          "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-          "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-          "published": "2027-01-01T02:26:31.000Z",
-          "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a …",
-          "author": "Achol Arok"
+          "id": "d30a44a88164c1f0",
+          "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+          "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+          "published": "2027-01-01T13:49:01.000Z",
+          "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept th…",
+          "author": "Jon Henley Europe correspondent"
+        },
+        {
+          "id": "22fafa14e8be7782",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "published": "2027-01-01T13:26:36.000Z",
+          "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian agg…",
+          "author": "Luke Harding"
+        },
+        {
+          "id": "df1fc8b21f4773dc",
+          "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+          "published": "2027-01-01T10:00:15.000Z",
+          "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tuc…",
+          "author": "Rory Carroll Ireland correspondent"
         },
         {
           "id": "c5633f0119c2eaa0",
@@ -441,30 +465,6 @@
           "published": "2026-12-31T15:38:06.000Z",
           "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of sol…",
           "author": "Stephen Burgen in Barcelona"
-        },
-        {
-          "id": "c54b61cf51eea1d8",
-          "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-          "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-          "published": "2026-12-31T13:41:41.000Z",
-          "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with …",
-          "author": "Jon Henley"
-        },
-        {
-          "id": "28492750d0fad070",
-          "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-          "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-          "published": "2026-12-31T06:57:46.000Z",
-          "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and inj…",
-          "author": "Agence France-Presse"
-        },
-        {
-          "id": "5f2e2b91b0b38332",
-          "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-          "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-          "published": "2026-12-31T06:00:43.000Z",
-          "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the admini…",
-          "author": "Jon Henley"
         },
         {
           "id": "1faf46abb489121e",
@@ -516,9 +516,89 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:51.175Z",
+      "fetched": "2027-01-01T14:37:01.125Z",
       "count": 30,
       "items": [
+        {
+          "id": "1fc37766ad253c92",
+          "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+          "published": "2027-01-01T14:22:17.000Z",
+          "summary": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+          "author": "Maria Varenikova"
+        },
+        {
+          "id": "dda19eda77e67cd1",
+          "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+          "published": "2027-01-01T10:08:46.000Z",
+          "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+          "author": "Vivian Nereim"
+        },
+        {
+          "id": "1216fe2f525b56ca",
+          "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+          "published": "2027-01-01T14:23:49.000Z",
+          "summary": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+          "author": "Adam Rasgon and Abu Bakr Bashir"
+        },
+        {
+          "id": "1ad32db7b681e523",
+          "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+          "published": "2027-01-01T12:17:10.000Z",
+          "summary": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
+          "author": "Elisabetta Povoledo"
+        },
+        {
+          "id": "798031cd36aef9dc",
+          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+          "published": "2027-01-01T10:02:06.000Z",
+          "summary": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+          "author": "Annie Correal"
+        },
+        {
+          "id": "457e947529c2cd0a",
+          "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+          "published": "2027-01-01T09:59:03.000Z",
+          "summary": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
+          "author": "Natan Odenheimer"
+        },
+        {
+          "id": "ad488b7915bc74a8",
+          "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+          "published": "2027-01-01T14:16:10.000Z",
+          "summary": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+          "author": "Yeganeh Torbati"
+        },
+        {
+          "id": "b16e4e4606549d13",
+          "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+          "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+          "published": "2027-01-01T10:41:08.000Z",
+          "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
+          "author": "Verena Hölzl and Sun Narin"
+        },
+        {
+          "id": "79e701500eecc7d9",
+          "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+          "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+          "published": "2027-01-01T05:01:05.000Z",
+          "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+          "author": "Megan Specia"
+        },
+        {
+          "id": "c67c0d981112a8f6",
+          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+          "published": "2027-01-01T00:21:34.000Z",
+          "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+          "author": "Ian Austen"
+        },
         {
           "id": "67279d2b0760d47c",
           "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
@@ -552,100 +632,12 @@
           "author": "David M. Halbfinger and Johnatan Reiss"
         },
         {
-          "id": "fcb81ffa8ad449f2",
-          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-          "published": "2026-12-31T15:08:32.000Z",
-          "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-          "author": "Yeganeh Torbati and Sanam Mahoozi"
-        },
-        {
-          "id": "49ca7f641012df7b",
-          "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-          "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-          "published": "2026-12-31T05:01:20.000Z",
-          "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-          "author": "Jack Nicas"
-        },
-        {
-          "id": "8ab3dd625c912765",
-          "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
-          "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-          "published": "2026-12-31T05:01:10.000Z",
-          "summary": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
-          "author": "Stephen Castle"
-        },
-        {
-          "id": "5eadafd2b01ea0c0",
-          "title": "Tour Bus Crash in Turkey Kills at Least 23",
-          "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-          "published": "2026-12-31T13:00:22.000Z",
-          "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
-          "author": "Safak Timur"
-        },
-        {
-          "id": "3770065c34638a61",
-          "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-          "published": "2026-12-30T12:55:52.000Z",
-          "summary": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
-          "author": "Azam Ahmed and Tara Todras-Whitehill"
-        },
-        {
-          "id": "2d147de9a2de1c78",
-          "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-          "published": "2026-12-30T21:07:10.000Z",
-          "summary": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-          "author": "Kim Barker and Oleksandra Mykolyshyn"
-        },
-        {
-          "id": "506822f1f87cfe98",
-          "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-          "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-          "published": "2026-12-30T20:05:08.000Z",
-          "summary": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
-          "author": "Ephrat Livni"
-        },
-        {
-          "id": "53ea6e9429c9296f",
-          "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-          "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-          "published": "2026-12-30T22:31:23.000Z",
-          "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
-          "author": "Genevieve Glatsky and José María León Cabrera"
-        },
-        {
-          "id": "94d8dc09bb7f4e8e",
-          "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-          "published": "2026-12-30T12:31:35.000Z",
-          "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-          "author": "Mark Landler"
-        },
-        {
-          "id": "79e701500eecc7d9",
-          "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-          "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-          "published": "2027-01-01T05:01:04.000Z",
-          "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
-          "author": "Megan Specia"
-        },
-        {
           "id": "fb08cd4c3849aaa2",
           "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
           "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
           "published": "2026-12-31T23:33:45.000Z",
           "summary": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal.",
           "author": "Genevieve Glatsky"
-        },
-        {
-          "id": "c67c0d981112a8f6",
-          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-          "published": "2027-01-01T00:21:33.000Z",
-          "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-          "author": "Ian Austen"
         },
         {
           "id": "2d8295c70eca43c0",
@@ -659,7 +651,7 @@
           "id": "1c0e71c8d6ba5f7e",
           "title": "New Year’s 2027: Celebrations Around the World",
           "url": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-          "published": "2027-01-01T05:22:07.000Z",
+          "published": "2027-01-01T08:55:18.000Z",
           "summary": "See how people across the globe ushered in the new year.",
           "author": "Victor Mather"
         },
@@ -680,12 +672,28 @@
           "author": "Showkat Nanda, Hari Kumar and Jeremy W. Peters"
         },
         {
+          "id": "fcb81ffa8ad449f2",
+          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+          "published": "2026-12-31T15:08:32.000Z",
+          "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+          "author": "Yeganeh Torbati and Sanam Mahoozi"
+        },
+        {
           "id": "e7ab58f08688d13b",
           "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
           "url": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
           "published": "2026-12-31T10:01:04.000Z",
           "summary": "In the Northwest Territories, small communities are adopting street names for the first time as they face pressure to modernize.",
           "author": "Mark Colley"
+        },
+        {
+          "id": "5eadafd2b01ea0c0",
+          "title": "Tour Bus Crash in Turkey Kills at Least 23",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+          "published": "2026-12-31T13:00:22.000Z",
+          "summary": "In icy conditions, a passenger bus broke through barriers and rolled some 50 yards down a snowy bank. The vehicle had been traveling to Georgia for New Year’s.",
+          "author": "Safak Timur"
         },
         {
           "id": "fc2d495fa6b41a19",
@@ -696,12 +704,28 @@
           "author": "Yan Zhuang"
         },
         {
+          "id": "49ca7f641012df7b",
+          "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+          "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+          "published": "2026-12-31T05:01:20.000Z",
+          "summary": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
+          "author": "Jack Nicas"
+        },
+        {
           "id": "c31d1bbad4100fce",
           "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
           "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
           "published": "2026-12-31T20:22:43.000Z",
           "summary": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
           "author": "Damien Cave"
+        },
+        {
+          "id": "8ab3dd625c912765",
+          "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+          "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+          "published": "2026-12-31T05:01:10.000Z",
+          "summary": "As climate change brings unfamiliar heat and drought to Britain, the carbon-rich peat that blankets parts of the Scottish Highlands is increasingly at risk.",
+          "author": "Stephen Castle"
         },
         {
           "id": "67d63260f2fd0186",
@@ -728,36 +752,12 @@
           "author": ""
         },
         {
-          "id": "9880a8692f39f178",
-          "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-          "published": "2026-12-30T19:59:42.000Z",
-          "summary": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
-          "author": "Safak Timur"
-        },
-        {
-          "id": "8af2ff4290840a58",
-          "title": "Award-Winning Australian Writer Denies Using A.I.",
-          "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
-          "published": "2026-12-30T13:42:03.000Z",
-          "summary": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
-          "author": "Laura Chung"
-        },
-        {
-          "id": "81c966bcc2b5e446",
-          "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
-          "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
-          "published": "2026-12-30T17:00:40.000Z",
-          "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
-          "author": "Ali Watkins"
-        },
-        {
-          "id": "314a77f649e9fbcd",
-          "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
-          "url": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
-          "published": "2026-12-30T10:00:07.000Z",
-          "summary": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
-          "author": "Victoria Kim and Matt Richtel"
+          "id": "53ea6e9429c9296f",
+          "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+          "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+          "published": "2026-12-30T22:31:23.000Z",
+          "summary": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
+          "author": "Genevieve Glatsky and José María León Cabrera"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "site": "https://www.nature.com/nature/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:51.506Z",
+      "fetched": "2027-01-01T14:37:01.473Z",
       "count": 30,
       "items": [
         {
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:51.877Z",
+      "fetched": "2027-01-01T14:37:01.924Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:55.556Z",
+      "fetched": "2027-01-01T14:37:08.286Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:56.765Z",
+      "fetched": "2027-01-01T14:37:09.475Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:40:57.136Z",
+      "fetched": "2027-01-01T14:37:09.833Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:41:00.023Z",
+      "fetched": "2027-01-01T14:37:12.902Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-01T05:41:00.379Z",
+      "fetched": "2027-01-01T14:37:13.268Z",
       "count": 10,
       "items": [
         {
