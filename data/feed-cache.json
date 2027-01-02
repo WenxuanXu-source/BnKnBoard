@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T05:05:12.626Z",
+  "generated": "2027-01-02T13:09:19.637Z",
   "generator": "scripts/fetch-feeds.mjs",
   "feeds": [
     {
@@ -10,23 +10,31 @@
       "site": "https://www.bbc.com/news/world",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:04:58.887Z",
+      "fetched": "2027-01-02T13:09:06.056Z",
       "count": 30,
       "items": [
         {
-          "id": "238211dca5e37042",
-          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T17:37:50.000Z",
-          "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "id": "cd3e53b6636f84b2",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-02T12:31:31.000Z",
+          "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
           "author": ""
         },
         {
-          "id": "cfbcd04ebfd042a3",
-          "title": "Inside Havana shipyard targeted by US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T17:12:38.000Z",
-          "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+          "id": "4e9a3af34b61303b",
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-02T03:28:53.000Z",
+          "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+          "author": ""
+        },
+        {
+          "id": "b004c1b79b3f1654",
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-02T06:53:12.000Z",
+          "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
           "author": ""
         },
         {
@@ -46,35 +54,11 @@
           "author": ""
         },
         {
-          "id": "943e77b716110646",
-          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T15:21:46.000Z",
-          "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-          "author": ""
-        },
-        {
-          "id": "5c03e558ad1a35d4",
-          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T23:42:46.000Z",
-          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-          "author": ""
-        },
-        {
-          "id": "7780c03e3d8db467",
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T11:47:07.000Z",
-          "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-          "author": ""
-        },
-        {
-          "id": "7ceee8063eb1cc70",
-          "title": "Truck explosion in New York City injures eight people",
-          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T20:38:39.000Z",
-          "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+          "id": "096e96135241e398",
+          "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-02T02:33:52.000Z",
+          "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
           "author": ""
         },
         {
@@ -86,19 +70,19 @@
           "author": ""
         },
         {
-          "id": "f975dd3d26f63691",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T04:10:27.000Z",
-          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "id": "9ebf82225025e24f",
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-02T06:01:22.000Z",
+          "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
           "author": ""
         },
         {
-          "id": "978dbbb724eda3f7",
-          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T01:08:55.000Z",
-          "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+          "id": "7ceee8063eb1cc70",
+          "title": "Truck explosion in New York City injures eight people",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T20:38:39.000Z",
+          "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
           "author": ""
         },
         {
@@ -107,6 +91,30 @@
           "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
           "published": "2027-01-01T21:48:47.000Z",
           "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+          "author": ""
+        },
+        {
+          "id": "d68422570248b158",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T17:37:50.000Z",
+          "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+          "author": ""
+        },
+        {
+          "id": "88cb544363433a64",
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T15:21:46.000Z",
+          "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+          "author": ""
+        },
+        {
+          "id": "978dbbb724eda3f7",
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T01:08:55.000Z",
+          "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
           "author": ""
         },
         {
@@ -214,19 +222,19 @@
           "author": ""
         },
         {
-          "id": "863bc39be48a335a",
-          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-30T16:12:12.000Z",
-          "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+          "id": "6c85c4ee97f6b7f8",
+          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-02T11:15:04.000Z",
+          "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
           "author": ""
         },
         {
-          "id": "23bf9356dda70b77",
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T02:43:08.000Z",
-          "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+          "id": "0eade42327f20f11",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01T17:12:38.000Z",
+          "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
           "author": ""
         },
         {
@@ -244,14 +252,6 @@
           "published": "2026-12-31T21:09:02.000Z",
           "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
           "author": ""
-        },
-        {
-          "id": "e6a292ad7c030bb1",
-          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-          "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-          "published": "2027-01-01T14:39:55.000Z",
-          "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
-          "author": ""
         }
       ]
     },
@@ -263,7 +263,7 @@
       "site": "https://www.theguardian.com/world",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:04:59.182Z",
+      "fetched": "2027-01-02T13:09:06.358Z",
       "count": 30,
       "items": [
         {
@@ -307,11 +307,19 @@
           "author": "Rachel Savage Southern Africa correspondent. Photography and video by James Oatway"
         },
         {
+          "id": "7a02472bee7be995",
+          "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+          "published": "2027-01-02T09:01:35.000Z",
+          "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangero…",
+          "author": "Julian Borger Senior international correspondent"
+        },
+        {
           "id": "bf0a7227777b8cc8",
           "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
           "published": "2027-01-02T02:24:40.000Z",
-          "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrat…",
+          "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projectin…",
           "author": "David Smith in Washington"
         },
         {
@@ -337,14 +345,6 @@
           "published": "2027-01-01T01:02:27.000Z",
           "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used…",
           "author": "Associated Press"
-        },
-        {
-          "id": "6f27b8cd08460c8e",
-          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "published": "2026-12-31T23:20:27.000Z",
-          "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada, bu…",
-          "author": "Reuters"
         },
         {
           "id": "27764ff54a72ddf0",
@@ -388,10 +388,10 @@
         },
         {
           "id": "f3226c5b3b242a43",
-          "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+          "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
           "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
           "published": "2027-01-02T04:42:53.000Z",
-          "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email, free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 43C and heatwave warnings in pla…",
+          "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email, free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in pla…",
           "author": "Penry Buckley"
         },
         {
@@ -468,43 +468,43 @@
         },
         {
           "id": "4548340a8f640e63",
-          "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+          "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
           "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-          "published": "2027-01-02T04:36:58.000Z",
-          "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the late…",
-          "author": "Jonathan Yerushalmy (now); Joanna Walters and Ryan Fonseca (earlier)"
+          "published": "2027-01-02T12:57:37.000Z",
+          "summary": "Iran claims Mojtaba Khamenei not dead, though no independent confirmation is available Full report: US-Israeli airstrikes provoke retaliation by Iran Analysis: Trump lashes out with madness and fire What we know so far about the latest strikes Incoming US Senate majority leader C…",
+          "author": "Hamish Mackay (now); Nadeem Badshah Jonathan Yerushalmy, Joanna Walters and Ryan Fonseca (earlier)"
         },
         {
-          "id": "0d09639e18b81797",
-          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-          "published": "2027-01-02T02:14:50.000Z",
-          "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday morning, resuming major military operations in the 10-month-old co…",
-          "author": "Jason Burke in Jerusalem"
+          "id": "99a315cf81b384d7",
+          "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+          "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+          "published": "2027-01-02T12:46:06.000Z",
+          "summary": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone c…",
+          "author": "Patrick Daly"
         },
         {
-          "id": "a3b90068e1c5b6b9",
-          "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-          "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-          "published": "2027-01-02T00:30:16.000Z",
-          "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed …",
-          "author": "Edward Helmore"
+          "id": "e8dc2890473f358f",
+          "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+          "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+          "published": "2027-01-02T12:00:49.000Z",
+          "summary": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran – latest updates Full report: US and Israel launch airstrikes against Iran As Donald Trump launched his third attempt in 19 months to …",
+          "author": "Patrick Wintour Diplomatic editor"
         },
         {
-          "id": "b96cdb3eecbf1a10",
-          "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-          "published": "2027-01-01T22:48:52.000Z",
-          "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported, as a flurry o…",
-          "author": "Edward Helmore in New York"
+          "id": "a3dfffb6c28895a5",
+          "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+          "published": "2027-01-02T12:00:48.000Z",
+          "summary": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legal Adam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in New Jersey, says he intends to use Congress’s oversight power…",
+          "author": "Joseph Gedeon in Washington"
         },
         {
-          "id": "b61373898a915382",
-          "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-          "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-          "published": "2027-01-01T15:56:35.000Z",
-          "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eise…",
-          "author": "Jason Burke in Jerusalem"
+          "id": "9e8adcec8d27576a",
+          "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+          "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+          "published": "2027-01-02T06:02:31.000Z",
+          "summary": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – and for Iran’s revamped leadersh…",
+          "author": "Robert Tait in Washington"
         }
       ]
     },
@@ -516,9 +516,41 @@
       "site": "https://www.nytimes.com/section/world",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:04:59.513Z",
+      "fetched": "2027-01-02T13:09:06.639Z",
       "count": 30,
       "items": [
+        {
+          "id": "2918ad25242c962d",
+          "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+          "published": "2027-01-02T13:01:26.000Z",
+          "summary": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+          "author": "The New York Times"
+        },
+        {
+          "id": "9a1c9133a6c4a954",
+          "title": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+          "url": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+          "published": "2027-01-02T10:00:18.000Z",
+          "summary": "Many Canadians back the prime minister’s plan to sell more oil to Asia via a pipeline to the Pacific coast. Environmental and Indigenous groups warn it courts disaster.",
+          "author": "Matina Stevis-Gridneff and Amber Bracken"
+        },
+        {
+          "id": "7fb6e1b4e2794cb8",
+          "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+          "url": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+          "published": "2027-01-02T10:00:39.000Z",
+          "summary": "Climate change has upended weather patterns, adding to the woes for tea producers already struggling with labor shortages and shrinking output.",
+          "author": "Anupreeta Das, Hari Kumar and Atul Loke"
+        },
+        {
+          "id": "5469b6a0cda15f54",
+          "title": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+          "url": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+          "published": "2027-01-02T10:00:50.000Z",
+          "summary": "Investors lost $18 billion in the collapse of what officials have called a vast stock manipulation scheme. Suspected conspirators include financial regulators and governing party members.",
+          "author": "Ben Hubbard and Safak Timur"
+        },
         {
           "id": "1fc37766ad253c92",
           "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
@@ -600,36 +632,108 @@
           "author": "Yeganeh Torbati"
         },
         {
-          "id": "b16e4e4606549d13",
-          "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
-          "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
-          "published": "2027-01-01T10:41:08.000Z",
-          "summary": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
-          "author": "Verena Hölzl and Sun Narin"
+          "id": "17681f97df4f660b",
+          "title": "What to know about some of Iran’s nuclear sites.",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+          "published": "2027-01-02T12:15:47.000Z",
+          "summary": "",
+          "author": "The New York Times"
         },
         {
-          "id": "79e701500eecc7d9",
-          "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-          "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-          "published": "2027-01-01T19:13:58.000Z",
-          "summary": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
-          "author": "Megan Specia"
+          "id": "9444b57c5ca432f2",
+          "title": "Return to War",
+          "url": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+          "published": "2027-01-02T11:38:20.000Z",
+          "summary": "The U.S. and Israel launched a new round of strikes on Iran. Here’s what to know.",
+          "author": "the staff of The Morning"
         },
         {
-          "id": "c67c0d981112a8f6",
-          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-          "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-          "published": "2027-01-01T00:21:34.000Z",
-          "summary": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+          "id": "eb137e377d6411d6",
+          "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+          "published": "2027-01-02T11:39:05.000Z",
+          "summary": "Iranians described confusion and alarm as dozens of sites across the country were attacked by the United States and Israel.",
+          "author": "Farnaz Fassihi"
+        },
+        {
+          "id": "5a5dbf8317a93ea6",
+          "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+          "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+          "published": "2027-01-02T11:00:10.000Z",
+          "summary": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
           "author": "Ian Austen"
         },
         {
-          "id": "67279d2b0760d47c",
-          "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-          "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-          "published": "2027-01-02T01:53:31.000Z",
-          "summary": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-          "author": "Constant Méheut, Olha Konovalova and Johanna-Maria Fritz"
+          "id": "f47c107db931f48a",
+          "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+          "published": "2027-01-02T11:09:06.000Z",
+          "summary": "America’s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+          "author": "Euan Ward"
+        },
+        {
+          "id": "8243dddbf2ba05a4",
+          "title": "For Eisenkot, a War He Didn’t Want Has Political Advantages",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+          "published": "2027-01-02T10:18:34.000Z",
+          "summary": "Without explicitly naming his predecessor, Prime Minister Gadi Eisenkot drew sharp contrasts between his own approach to Iran and that of Benjamin Netanyahu.",
+          "author": "David M. Halbfinger"
+        },
+        {
+          "id": "2998f2081c0c94ca",
+          "title": "Canada’s New Oil Pipeline Worries Indigenous Groups",
+          "url": "https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html",
+          "published": "2027-01-02T10:00:25.000Z",
+          "summary": "A decade ago, a small oil spill off Canada’s Pacific Coast devastated an Indigenous community. With a new pipeline in the works, coastal First Nations worry it was a cautionary tale of what’s to come. Our Canada bureau chief, Matina Stevis-Gridneff, visited the Heiltsuk Nation to…",
+          "author": "Matina Stevis-Gridneff, Rebecca Suner, Joey Sendaydiego and Amber Bracken"
+        },
+        {
+          "id": "662a8288e5508a79",
+          "title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
+          "url": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+          "published": "2027-01-02T11:15:15.000Z",
+          "summary": "Unofficial restrictions at clubs in Seoul cater to Gen Z revelers by keeping millennials out. They reflect gentrification and South Korean social norms.",
+          "author": "Hahna Yoon"
+        },
+        {
+          "id": "e2de12920ad318a4",
+          "title": "Why Canada Wants a New Oil Pipeline",
+          "url": "https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html",
+          "published": "2027-01-02T10:00:03.000Z",
+          "summary": "Canada, squeezed by the Trump administration and pressured by Alberta, its oil-rich province, is putting aside environmental concerns and planning a major pipeline to export more oil to Asia. Matina Stevis-Gridneff, The New York Times’s Canada bureau chief, reports from Vancouver…",
+          "author": "Matina Stevis-Gridneff, Rebecca Suner, Joey Sendaydiego and Amber Bracken"
+        },
+        {
+          "id": "80c24543e73b53ef",
+          "title": "What sites have been targeted by the U.S., Israel and Iran?",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+          "published": "2027-01-02T13:01:24.000Z",
+          "summary": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
+          "author": "Yan Zhuang"
+        },
+        {
+          "id": "a5c3233f49544951",
+          "title": "Here’s the latest.",
+          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
+          "published": "2027-01-02T12:28:51.000Z",
+          "summary": "",
+          "author": "Aaron Boxerman, Yeganeh Torbati and Johnatan Reiss"
+        },
+        {
+          "id": "55c985950f441b62",
+          "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+          "published": "2027-01-02T07:26:00.000Z",
+          "summary": "The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.",
+          "author": "Yan Zhuang"
+        },
+        {
+          "id": "340123d4bf58fd59",
+          "title": "Why Targeting Iran’s Leadership Hasn’t Brought Regime Change",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
+          "published": "2027-01-02T07:10:02.000Z",
+          "summary": "It was not immediately clear whether Ayatollah Mojtaba Khamenei had been killed in the latest strikes. But Iran has tried to show that its government is not dependent on any one man.",
+          "author": "Yeganeh Torbati"
         },
         {
           "id": "dd0d49aa2ab4aaef",
@@ -643,7 +747,7 @@
           "id": "b326e14f0917e0e5",
           "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
           "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
-          "published": "2027-01-02T03:34:52.000Z",
+          "published": "2027-01-02T06:14:06.000Z",
           "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran. “I’m more of a kinetic” person, he said.",
           "author": "David E. Sanger"
         },
@@ -654,110 +758,6 @@
           "published": "2027-01-02T03:37:19.000Z",
           "summary": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
           "author": "Michael Gold"
-        },
-        {
-          "id": "eb221d92d9c901e9",
-          "title": "Kuwait says it is intercepting missile attacks from Iran.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
-          "published": "2027-01-02T01:52:20.000Z",
-          "summary": "",
-          "author": "Zane Irwin"
-        },
-        {
-          "id": "1d5755af2cad36ac",
-          "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
-          "published": "2027-01-02T01:47:32.000Z",
-          "summary": "",
-          "author": "Michael Gold"
-        },
-        {
-          "id": "073930b298ff2e13",
-          "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
-          "published": "2027-01-02T02:08:44.000Z",
-          "summary": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
-          "author": "Aaron Boxerman"
-        },
-        {
-          "id": "d8a63b0b0e412f5d",
-          "title": "Trump says he will hold a news conference Saturday morning.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
-          "published": "2027-01-02T03:11:08.000Z",
-          "summary": "",
-          "author": "Erica L. Green and Tyler Pager"
-        },
-        {
-          "id": "011e29d7c9aa2670",
-          "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
-          "published": "2027-01-02T01:48:57.000Z",
-          "summary": "",
-          "author": "Edward Wong"
-        },
-        {
-          "id": "7bfa6f2d7a222175",
-          "title": "Democrats threaten to withhold funding over war.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
-          "published": "2027-01-02T01:49:13.000Z",
-          "summary": "",
-          "author": "Michael Gold"
-        },
-        {
-          "id": "f750b1ff9cb80eb3",
-          "title": "Reports of deaths and injuries begin to surface in Iranian media.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
-          "published": "2027-01-02T01:25:57.000Z",
-          "summary": "",
-          "author": "Shirin Hakim"
-        },
-        {
-          "id": "fa85701f54e6cbe5",
-          "title": "Jordan says it is facing a missile attack.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
-          "published": "2027-01-02T01:49:29.000Z",
-          "summary": "",
-          "author": "Ephrat Livni"
-        },
-        {
-          "id": "b7da7b775f1f7146",
-          "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
-          "published": "2027-01-02T03:12:31.000Z",
-          "summary": "",
-          "author": "Eric Schmitt"
-        },
-        {
-          "id": "042d694cad4fdf83",
-          "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
-          "published": "2027-01-02T01:20:19.000Z",
-          "summary": "",
-          "author": "Ismaeel Naar"
-        },
-        {
-          "id": "eebfcdaf7b3d7cb3",
-          "title": "Renewed strikes follow a rushed entry into war.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
-          "published": "2027-01-02T01:50:07.000Z",
-          "summary": "",
-          "author": "Erica L. Green"
-        },
-        {
-          "id": "99d3d95e933e98a6",
-          "title": "Saudi Arabia urges de-escalation.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
-          "published": "2027-01-02T01:50:24.000Z",
-          "summary": "",
-          "author": "Ephrat Livni"
-        },
-        {
-          "id": "ca952545ef6d6d4e",
-          "title": "Iran’s security council tries to reassure its citizens.",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
-          "published": "2027-01-02T01:12:38.000Z",
-          "summary": "",
-          "author": "Shirin Hakim"
         }
       ]
     },
@@ -767,8 +767,8 @@
       "section": "academic",
       "url": "https://www.nature.com/nature.rss",
       "site": "https://www.nature.com/nature/",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "not an RSS/Atom document",
       "fetched": "2027-01-02T05:04:59.838Z",
       "count": 30,
       "items": [
@@ -1022,7 +1022,7 @@
       "site": "https://www.cam.ac.uk/news",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:05:00.447Z",
+      "fetched": "2027-01-02T13:09:07.820Z",
       "count": 15,
       "items": [
         {
@@ -1155,7 +1155,7 @@
       "site": "https://www.xianqin.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:05:07.907Z",
+      "fetched": "2027-01-02T13:09:14.918Z",
       "count": 10,
       "items": [
         {
@@ -1248,7 +1248,7 @@
       "site": "https://www.nri.cam.ac.uk/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:05:08.840Z",
+      "fetched": "2027-01-02T13:09:16.338Z",
       "count": 1,
       "items": [
         {
@@ -1269,7 +1269,7 @@
       "site": "https://madeinchinajournal.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:05:09.179Z",
+      "fetched": "2027-01-02T13:09:16.676Z",
       "count": 10,
       "items": [
         {
@@ -1362,7 +1362,7 @@
       "site": "https://www.thechinastory.org/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:05:12.037Z",
+      "fetched": "2027-01-02T13:09:19.075Z",
       "count": 10,
       "items": [
         {
@@ -1455,7 +1455,7 @@
       "site": "https://www.insidehighered.com/",
       "status": "ok",
       "error": "",
-      "fetched": "2027-01-02T05:05:12.376Z",
+      "fetched": "2027-01-02T13:09:19.386Z",
       "count": 10,
       "items": [
         {
